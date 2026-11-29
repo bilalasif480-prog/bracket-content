@@ -69,6 +69,30 @@ How the scripts follow it: `qa_site.py` and `check_basics.py` open pages as one 
    - `check_basics.py --live`
    - all slow (8 s) and read-only (the only form test is a bad email, which the server refuses before any email is sent)
 
+## ⛔ TOP RULE 4: QA LEVELS, AND ONE TEST AT A TIME (since 30 Nov 2026)
+Pick the level at intake and say it in the report. Top rules 1–3 apply at every level: no shortcuts, real visitors, and a human-level review of every screenshot.
+
+**Level 1: light QA, for simple sites** (brochure or marketing sites like bracketkw.com: pages, a contact form, a chat widget)
+- Screenshots of every page at 390, 768 and 1440 (`qa_site.py --widths 390,768,1440`), every one reviewed on contact sheets (N of N).
+- A real iPhone (iOS Simulator Safari) and a real Android (emulator Chrome) visit as a brand-new visitor: home, contact and any page that changed. Check:
+  - the loader clears
+  - the cookie banner
+  - the sticky header after a real scroll
+  - the menu
+  - the chat on the first tap
+- The contact form test: a bad email is refused, and a good test entry is sent only when Bilal agrees (logged in "Test data created").
+- The website basics check (`check_basics.py`, every Must item).
+- Spot checks on home and contact by hand, like a visitor: every button and link on those two pages.
+
+**Level 2: full QA, for e-commerce, bookings, logins and apps.** Level 2 includes everything in Level 1, plus everything else in this skill:
+- all of section 7
+- the visitor journeys
+- the conditions (large text, dark mode, slow 3G, other browsers)
+- section 2b's coverage matrix
+- every flow end to end (cart, checkout with test cards, booking, sign in, account), with test accounts
+
+**One test at a time.** Run tests one after another, never in parallel. Parallel runs overloaded this Mac on 29 Nov 2026: the emulator and Simulator timed out, pages failed to load, and the results were false FAILs and blank screenshots. Only the screenshot review (reading finished contact sheets) may be split between helpers.
+
 **Browsers, networks and settings: every run**
 | What | How | If it can't run |
 |---|---|---|
