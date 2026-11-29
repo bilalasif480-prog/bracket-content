@@ -8,6 +8,9 @@ The full Bracket QA process. `SKILL.md` is the skill text (also pasted into brac
 | `website-basics.md` | The checklist every website build must pass (QA fails the build on any missing Must item) |
 | `check_basics.py` | Automatic website basics checks: structure, SEO, forms, accessibility (axe), PageSpeed (`--lighthouse`), live server (`--live`) |
 | `qa_site.py` | Automatic website QA: functional clicks, UI-consistency inventory, content (UK spelling, wording, prices), screenshots at 320/390/768/1024/1440 with overlap and overflow checks |
+| `real_visit.py` | NO SHORTCUTS helpers used by every script: open pages like a real visitor (wait for the intro, tap the cookie banner), real taps and scrolls, the sticky-header-after-scroll check. Nothing is pre-set in storage or cookies |
+| `journeys.py` | Real visitor journeys: new / rejected / accepted / returning / old-cache visitors × typed, Google, Instagram, WhatsApp, inner page, back/forward, refresh, new tab, in-app × phone and desktop Chromium and WebKit. Reports PASS / FAIL / NOT TESTED / N/A |
+| `android_real.py` | The same journeys in real Chrome on the Android emulator: links opened from outside Chrome, `adb` swipes and taps |
 
 **Setup:**
 - Python 3 with `playwright` (`pip install playwright && playwright install chromium webkit`).
@@ -17,4 +20,4 @@ The full Bracket QA process. `SKILL.md` is the skill text (also pasted into brac
 
 On Bilal's Mac the skill lives in `~/.claude/skills/bracket-qa/`, which is why the paths in `SKILL.md` point there. In the cloud, run the scripts from this folder instead.
 
-No passwords, tokens or client data are in these files. Keep it that way: this repo is public.
+Staging passwords are read at run time (`--auth-env`, from an environment variable or `~/.bracket-devops.env`) and never stored here. No passwords, tokens or client data are in these files. Keep it that way: this repo is public.

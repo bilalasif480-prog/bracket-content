@@ -9,6 +9,8 @@ Findings have a severity: critical / high / medium / low, plus "review" for thin
 """
 import argparse, json, os, re, subprocess, sys, time, collections
 from urllib.parse import urlparse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from real_visit import visit, first_visit, close_greeting   # NO SHORTCUTS: real visitors only
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WIDTHS = [320, 390, 768, 1024, 1440]
@@ -43,12 +45,13 @@ def functional(p, base, pages, out):
     b = p.chromium.launch()
     for vpname, ctxargs in [("phone", {k: v for k, v in p.devices["Pixel 7"].items() if k != "default_browser_type"}), ("desktop", {"viewport": {"width": 1440, "height": 900}})]:
         ctx = b.new_context(**ctxargs)
-        ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1');sessionStorage.setItem('bk-chat-hi','1')}catch(e){}")
+        pg = ctx.new_page(); errs = []          # NO SHORTCUTS: one real visitor, nothing pre-set; they sit through the intro and tap Reject
+        pg.on("console", lambda m: errs.append(m.text + " @ " + str(m.location.get("url"))) if m.type == "error" else None)
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        first_visit(pg, base + "/", "reject")
         for u, demo in pages:
-            pg = ctx.new_page(); errs = []
-            pg.on("console", lambda m: errs.append(m.text + " @ " + str(m.location.get("url"))) if m.type == "error" else None)
-            pg.on("pageerror", lambda e: errs.append(str(e)))
-            pg.goto(base + u, wait_until="load"); time.sleep(0.8)
+            errs.clear()
+            visit(pg, base + u)
             # in-page anchors must have a target
             bad = [] if demo else pg.evaluate("[...document.querySelectorAll('a[href^=\"#\"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1))))")
             for h in sorted(set(bad)): find("medium", "functional", u, f"In-page link {h} has no target", steps=f"Open {u}, tap the link to {h}", expected="Scrolls to that section", actual="Nothing with that id on the page")
@@ -68,12 +71,11 @@ def functional(p, base, pages, out):
                 if r == "no-change":
                     find("high", "functional", u, f"Button does nothing: '{label}' ({vpname})", steps=f"Open {u} at {vpname} size, tap '{label}'", expected="Something visible happens (opens, toggles, navigates)", actual="No change in the page")
                 if pg.url.split("#")[0] != (base + u).split("#")[0] or r != "no-change":
-                    pg.goto(base + u, wait_until="load"); time.sleep(0.5)
+                    visit(pg, base + u)
                     pg.evaluate("""[...document.querySelectorAll('button, summary, [role=button], [aria-controls], [aria-expanded]')].filter(e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e);
                         return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && !e.closest('form') && !e.disabled && e.type !== 'submit'; }).forEach((e, i) => e.setAttribute('data-qa-i', i))""")
             errs = [e for e in errs if "cloudflareinsights" not in e and "/cdn-cgi/" not in e and not (u == "/404" and " 404 " in e)]
             if errs: find("high", "functional", u, f"Console errors ({vpname})", errs[:3], steps=f"Open {u}, open the console", expected="No errors", actual=errs[0][:200])
-            pg.close()
         ctx.close()
     b.close()
 
@@ -109,20 +111,20 @@ def consistency(p, base, pages, out):
     colours, fonts = collections.Counter(), collections.Counter()
     for vp in (390, 1440):
         ctx = b.new_context(viewport={"width": vp, "height": 900})
-        ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1');sessionStorage.setItem('bk-chat-hi','1')}catch(e){}")
+        pg = ctx.new_page(); first_visit(pg, base + "/", "reject")
         for u, demo in pages:
             if demo: continue
-            pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(0.6)
+            visit(pg, base + u)
             items, cols, fts = pg.evaluate(SIG_JS)
             for kind, variant, sig, text in items: inv[(kind, variant, vp)][sig].append((u, text))
-            colours.update(cols); fonts.update(fts); pg.close()
+            colours.update(cols); fonts.update(fts)
         ctx.close()
     # hover / focus states of each button variant (desktop), sampled on up to 3 pages
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
-    ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1')}catch(e){}")
+    first_visit(ctx.new_page(), base + "/", "reject")     # their cookie choice is remembered for the tabs below, as in a real browser
     states = collections.defaultdict(lambda: collections.defaultdict(list))
     for u, demo in [x for x in pages if not x[1]][:6]:
-        pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(0.6)
+        pg = ctx.new_page(); visit(pg, base + u)
         n = pg.evaluate("document.querySelectorAll('main .btn').length")
         for i in range(min(n, 6)):
             el = pg.locator("main .btn").nth(i)
@@ -195,12 +197,12 @@ def spell(words):
 
 def content(p, base, pages):
     b = p.chromium.launch(); ctx = b.new_context(viewport={"width": 1440, "height": 900})
-    ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1')}catch(e){}")
+    pg = ctx.new_page(); first_visit(pg, base + "/", "reject")
     words = collections.defaultdict(set); ctas = collections.defaultdict(collections.Counter); prices = collections.defaultdict(set)
     emails, phones = collections.Counter(), collections.Counter(); heads = []
     for u, demo in pages:
         if demo: continue
-        pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(0.4)
+        visit(pg, base + u)
         data = pg.evaluate("""() => ({ text: (document.querySelector('main') || document.body).innerText + '\\n' + (document.querySelector('footer') || {innerText: ''}).innerText,
             ctas: [...document.querySelectorAll('a.btn, button.btn, .btn')].filter(e => e.offsetWidth).map(e => [e.textContent.trim().replace(/\\s+/g, ' '), e.getAttribute('href') || 'button']),
             heads: [...document.querySelectorAll('main h1, main h2, main h3')].map(h => h.textContent.trim().replace(/\\s+/g, ' ')),
@@ -217,7 +219,6 @@ def content(p, base, pages):
         for m in re.finditer(r"([A-Za-z ]{0,40})£\s?(\d[\d,]*)", t): prices[re.sub(r"\s+", " ", m.group(1).strip().lower())[-28:]].add(m.group(2))
         emails.update(e.rstrip(".") for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", t)); phones.update(re.sub(r"\s", "", x) for x in re.findall(r"\+\d[\d ]{7,16}\d", t))
         for h in data["heads"]: heads.append((u, h))
-        pg.close()
     b.close()
     plain = [w for w in words if not (w[:1].isupper() and w.lower() not in words)]   # names and places (only ever capitalised) are skipped
     for w in spell(plain): find("medium", "content", ", ".join(sorted(words[w]))[:160], f"Possible spelling mistake: '{w}'", "check, or add to the allow-list if it is a name")
@@ -262,10 +263,10 @@ def visual(p, base, pages, out, shots=True):
     b = p.chromium.launch()
     for w in WIDTHS:
         ctx = b.new_context(viewport={"width": w, "height": 900 if w >= 1024 else 800}, is_mobile=w < 768, has_touch=w < 1024, device_scale_factor=1)
-        ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1');sessionStorage.setItem('bk-chat-hi','1')}catch(e){}")
+        pg = ctx.new_page(); first_visit(pg, base + "/", "reject"); close_greeting(pg)
         os.makedirs(f"{out}/shots/{w}", exist_ok=True)
         for u, demo in pages:
-            pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(0.6)
+            visit(pg, base + u)
             # scroll through the page first, so content that animates in on scroll is visible (for the checks and the screenshot)
             pg.evaluate("async () => { const h = () => document.documentElement.scrollHeight; for (let y = 0; y < h(); y += Math.round(innerHeight * .7)) { scrollTo({top: y, behavior: 'instant'}); await new Promise(r => setTimeout(r, 120)); } scrollTo({top: 0, behavior: 'instant'}); await new Promise(r => setTimeout(r, 900)); }")
             name = (u.strip("/") or "home").replace("/", "-")
@@ -275,7 +276,6 @@ def visual(p, base, pages, out, shots=True):
                 find(sev, "visual", u, f"{kind} at {w}px: {what}", f"{val} {txt}", shot=f"shots/{w}/{name}.jpg", steps=f"Open {u} at {w}px wide", expected="Nothing cut off, overlapping or wider than the screen", actual=f"{kind}: {what} {val} {txt}")
             sw = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
             if sw[0] > sw[1]: find("high", "visual", u, f"Page wider than the screen at {w}px ({sw[0]} > {sw[1]})", shot=f"shots/{w}/{name}.jpg")
-            pg.close()
         ctx.close()
     b.close()
 

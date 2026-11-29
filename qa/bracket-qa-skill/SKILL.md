@@ -5,6 +5,32 @@ description: "Bracket QA: Bilal's QA agent for Bracket client mobile apps AND ev
 
 # Bracket QA
 
+## ⛔ TOP RULE: NO SHORTCUTS (applies to every app, website and web app, before everything below)
+QA must test exactly the way real people use the product.
+
+- **Never pre-set anything** to skip a step: no localStorage, sessionStorage, cookies, flags, init scripts or URL switches to skip the loader, the cookie banner, the chat greeting, onboarding or anything else. A visitor sits through the intro and taps the banner button like a person (`real_visit.py` does this for the scripts).
+- **Test every visitor type:**
+  - a brand-new visitor (empty browser)
+  - a returning visitor
+  - a visitor who accepted cookies
+  - a visitor who rejected cookies
+  - a visitor with an old cached version of the site after a new deploy
+- **Test every way in:**
+  - typing the domain
+  - a link from Google, Instagram or WhatsApp (with `?utm=` or `?fbclid=`)
+  - landing directly on an inner page
+  - the back and forward buttons
+  - a page refresh
+  - a new tab
+  - in-app browsers (Instagram, WhatsApp/Facebook)
+- **For each one, everything must work on the first load, without a refresh:** the sticky header (after a real scroll, not just `position: sticky` in the CSS), the menu, the chat, the animations, the forms and all the latest changes (the newest CSS and JS versions, not an older cached page).
+- **Devices:** real iPhone Safari, iPhone Chrome, Android Chrome and desktop. Engine emulation (Playwright WebKit or Chromium) is extra evidence, never a substitute.
+- **Never mark PASS from a shortcut, a guess or a test-only setup.** If something can't be tested like a real user (no real touch, no real in-app browser, no real iPhone Chrome), report it as **NOT TESTED**, never PASS. A failure found in an emulation is still a FAIL.
+- **A test setup that hides a real-user bug is itself a QA failure.** Log it in the report as a QA failure, fix the test, and rerun.
+- **Prove the test can fail:** when a bug is reported by a real person, first reproduce it with the test (on the old build), then show the same test passing on the fix.
+
+How the scripts follow it: `qa_site.py` and `check_basics.py` open pages as one real visitor (they wait for the intro and tap Reject; nothing is pre-set), and `journeys.py` runs every visitor type × way in × engine with PASS / FAIL / NOT TESTED (section 7.2b).
+
 Bracket's (@bracketkw) QA agent for **mobile apps** (Flutter, React Native, native Android/iOS). It plans the testing, runs it on a real or emulated device, checks function, UI, UX and accessibility on every screen, and hands back a report with dev-ready bug tickets. It works like a senior manual QA: checklist first, flow by flow, evidence for every bug.
 
 Websites go to `websiteqa`, and every website or web app Bracket builds also gets the full website QA in section 7 below (websiteqa runs the same section). Code-level bug hunting (logic, API, data) goes to the QA Bug Hunter plugin (`/hunt`). Bracket QA can call `/hunt` on the app's repo if Bilal gives it one and wants code-level checks too.
@@ -177,6 +203,39 @@ plus the 4b real-phone checks: iOS Simulator (real Mobile Safari) and the Androi
 
 - **`check_basics.py`:** the website basics, accessibility (axe), speed (mobile PageSpeed per page) and SEO.
 - **`qa_site.py`:** functional, UI consistency, content, visual/responsive and screenshots.
+- **`journeys.py`:** real visitor journeys (see 7.2b). Run it every time, as well as the two above.
+
+### 7.2b Visitor journeys (NO SHORTCUTS, mandatory)
+```
+python3 ~/.claude/skills/bracket-qa/journeys.py --base <local URL or staging> --out <report folder> [--engine phone-webkit] [--auth-env DEV_AUTH]
+# old cached version, with a kept browser profile: run before the deploy, deploy, then run again
+python3 ~/.claude/skills/bracket-qa/journeys.py --base https://dev.domain --auth-env DEV_AUTH --profile <folder> --phase before
+python3 ~/.claude/skills/bracket-qa/journeys.py --base https://dev.domain --auth-env DEV_AUTH --profile <folder> --phase after
+```
+- **Visitors:** new, rejected, accepted, returning; plus old cache (`--profile` before and after a deploy).
+- **Ways in:** typed, Google, Instagram (utm + fbclid), WhatsApp (utm), an inner page, back/forward, refresh, a new tab, and in-app user agents (Instagram, Facebook/WhatsApp).
+- **Engines:** phone Chromium (Pixel 7), phone WebKit (iPhone 14), desktop Chromium and desktop WebKit.
+- **Checks, on the first load:**
+  - the intro clears by itself
+  - the page is the server's latest version (every CSS/JS reference versioned and loaded)
+  - the cookie banner, or the remembered choice
+  - nothing stuck invisible mid-animation
+  - the sticky header is on screen after a real scroll (a touch swipe or wheel; phone WebKit emulation can only scroll by script, which the report says)
+  - the phone artwork animation runs
+  - the menu opens and closes with one real tap, and the header stays
+  - the chat opens on the first tap, greets and closes
+  - the contact form takes typing and rejects a bad email
+  - no console errors
+- **Results:** PASS / FAIL / NOT TESTED / N/A (with a reason). An in-app user-agent pass is reported as NOT TESTED; open the link in the real Instagram and WhatsApp apps (Bilal's phone) for PASS.
+- **Real devices:** the same journeys by hand.
+  - Android emulator: real Chrome. Clear the site's data for a new visitor, open links with `adb shell am start -a android.intent.action.VIEW -d <url>` (like tapping a link in another app), then use `adb` swipes and taps.
+  - iOS Simulator: real Safari, never a test page that pre-sets anything.
+    - **A brand-new visitor without wiping the simulator:** open the site on an address Safari has never seen, e.g. `xcrun simctl openurl booted "http://new$RANDOM.localhost:<port>/"`. Every `*.localhost` name is a new, empty site to Safari.
+    - **A real browser scroll without touch input:** open a link to a section further down (`/#process`). Safari scrolls there itself, so a screenshot shows whether the sticky header is there.
+    - This reproduced the November 2026 first-visit bug in real Safari, and showed the fix working.
+  - Bilal's iPhone: iPhone Chrome and the in-app browsers.
+  - Anything not run on a real device is NOT TESTED.
+- **HTML caching (old cache visitor):** pages must be served with `Cache-Control: no-cache` (or `max-age=0`), and every CSS and JS file must have a `?v=` version. `check_basics.py --live` checks both on the real server; the local copy has no `.htaccess`, so check this there only.
 
 Automatic results are a starting point, not the verdict. Check every flagged item on the screen before it becomes a bug (a test-tool artefact is not a bug), and run the manual rows below.
 
@@ -255,9 +314,10 @@ One report (doc or `qa/<slug>-report.md`):
 3. **Component inventory:** each variant, its count and the pages it's on, with inconsistencies marked.
 4. **Website basics table** (ID, item, PASS / FAIL / N/A with reason, evidence).
 5. **Coverage:** a pages × widths × devices matrix (Done / Blocked with reason).
+5b. **Visitor journeys:** the `journeys.py` table (visitor × way in × engine: PASS / FAIL / NOT TESTED / N/A) and the real-device rows. Never write PASS for a row that was only emulated or skipped.
 6. **Not covered,** and **test data created** (enquiries sent, accounts made).
 
-**Verdict: PASS** only when there are 0 Critical, 0 High, 0 open Review items, and every website basics Must item passes. Medium and Low must be fixed before launch, unless Bilal explicitly accepts them in writing.
+**Verdict: PASS** only when there are 0 Critical, 0 High, 0 open Review items, 0 FAIL rows in the visitor journeys, and every website basics Must item passes. NOT TESTED rows are listed for Bilal with what he needs to check. Medium and Low must be fixed before launch, unless Bilal explicitly accepts them in writing.
 
 ### 7.12 Fix loop and handover
 1. websitebuilder fixes the bugs: no redesigns, the same design system, smallest change.

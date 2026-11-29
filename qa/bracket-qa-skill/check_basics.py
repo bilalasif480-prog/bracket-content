@@ -10,6 +10,8 @@ Prints PASS / FAIL / MANUAL per checklist ID (see SKILL.md) and exits 1 if any a
 import argparse, json, os, re, subprocess, sys, time, urllib.request, urllib.error, html as htmlmod, datetime
 from html.parser import HTMLParser
 from collections import defaultdict
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from real_visit import visit, first_visit, tap, header_after_scroll, scroll_like_person   # NO SHORTCUTS: real visitors only
 
 AXE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "axe.min.js")
 YEAR = str(datetime.date.today().year)
@@ -67,6 +69,16 @@ def static_checks(dist):
         p = Page(); p.feed(open(os.path.join(dist, rel), encoding="utf-8").read()); pages[rel] = p
     titles, descs = defaultdict(list), defaultdict(list)
     indexable = []
+    # old-cache visitors (NO SHORTCUTS rule): every own CSS/JS file must carry a ?v= version, and one version per file across pages,
+    # or a returning visitor keeps an old copy after a deploy (unversioned loader.css caused exactly this)
+    vers = defaultdict(set)
+    for rel in sorted(files):
+        for ref in re.findall(r'(?:href|src)="(/?[^"/:][^":]*\.(?:css|js)(?:\?[^"]*)?)"', open(os.path.join(dist, rel), encoding="utf-8").read()):
+            path, _, q = ref.partition("?")
+            if "v=" not in q: fail("E6", f"{url_of(rel)}: {path} has no ?v= version (returning visitors may keep an old copy)")
+            else: vers[path.lstrip("/")].add(q)
+    for path, qs in vers.items():
+        if len(qs) > 1: fail("E6", f"{path} is linked with {len(qs)} different versions {sorted(qs)[:3]}")
     for rel, p in pages.items():
         u = url_of(rel)
         robots = " ".join(a.get("content", "") for a in find(p, "meta", name="robots")).lower()
@@ -256,12 +268,12 @@ def runtime_checks(base, urls):
         ctxs = {}
         for n, a in sizes:
             ctxs[n] = b.new_context(bypass_csp=True, **a)
-            ctxs[n].add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1');sessionStorage.setItem('bk-chat-hi','1')}catch(e){}")
+            first_visit(ctxs[n].new_page(), base + "/", "reject")   # NO SHORTCUTS: a real visitor sits through the intro and taps Reject; nothing pre-set
         for u in urls:
             for n, _ in sizes:
                 pg = ctxs[n].new_page(); errs = []
                 pg.on("console", lambda m: errs.append(m.text + " @ " + str(m.location.get("url"))) if m.type == "error" else None)
-                r = pg.goto(base + u, wait_until="load"); time.sleep(0.8)
+                r, _ = visit(pg, base + u)
                 if u == "/404":
                     (ok if r.status == 404 else lambda i: fail(i, f"/404 returns {r.status}"))("H1")
                 w = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
@@ -277,7 +289,12 @@ def runtime_checks(base, urls):
                     else: ok("H4")
                     st = pg.evaluate("(() => { const h = document.querySelector('header'); return h ? getComputedStyle(h).position : 'none'; })()")
                     if u not in DEMO:
-                        (ok if st in ("sticky", "fixed") else lambda i: fail(i, f"{u}: header position {st}"))("A1")
+                        if st not in ("sticky", "fixed"): fail("A1", f"{u}: header position {st}")
+                        else:
+                            hs = header_after_scroll(pg)
+                            if hs and not hs["ok"]: fail("A1", f"{u}: header not on screen after scrolling {hs}")
+                            if hs: scroll_like_person(pg, -6000); time.sleep(0.5)   # back to the top, as a person would, before the first-screen checks
+                        ok("A1")
                     lz = pg.evaluate("[...document.images].filter(i => i.loading === 'lazy' && i.getBoundingClientRect().top < innerHeight && i.offsetWidth > 120).map(i => i.src.split('/').pop())")
                     if lz and u not in DEMO: fail("E3", f"{u}: lazy image in the first screen {lz[:2]}")
                     ok("E3")
@@ -310,10 +327,10 @@ def runtime_checks(base, urls):
                 pg.close()
         # menu (A5) on a phone, once per few pages
         for u in [x for x in urls if x in ("/", "/contact", "/services")] or urls[:2]:
-            pg = ctxs["phone"].new_page(); pg.goto(base + u); time.sleep(0.8)
+            pg = ctxs["phone"].new_page(); visit(pg, base + u)
             if pg.locator("[aria-controls], .menu-btn, #menuToggle").count():
-                pg.evaluate("scrollTo({top: 1500, behavior: 'instant'})"); time.sleep(1.5); y0 = pg.evaluate("Math.round(scrollY)")
-                btn = pg.locator("#menuToggle, .menu-btn").first; btn.evaluate("e => e.click()"); time.sleep(0.6)
+                header_after_scroll(pg, 1500); time.sleep(1.0); y0 = pg.evaluate("Math.round(scrollY)")
+                btn = pg.locator("#menuToggle, .menu-btn").first; tap(pg, btn); time.sleep(0.6)   # a real tap, not a JS click
                 st = pg.evaluate("""(() => { const m = document.getElementById(document.querySelector('#menuToggle, .menu-btn').getAttribute('aria-controls')) || document.querySelector('.mobile-nav'); const r = m.getBoundingClientRect(), h = document.querySelector('header').getBoundingClientRect();
                     return [getComputedStyle(m).visibility, Math.round(r.top), Math.round(r.bottom), innerHeight, Math.round(h.top)]; })()""")
                 if st[0] != "visible" or st[1] > 0 or abs(st[2] - st[3]) > 1 or st[4] != 0: fail("A5", f"{u}: menu {st}")
@@ -323,7 +340,7 @@ def runtime_checks(base, urls):
                 ok("A5")
             pg.close()
         # consent (J1, J2): fresh visitor
-        c = b.new_context(**phone); pg = c.new_page(); pg.goto(base + "/"); time.sleep(2.5)
+        c = b.new_context(**phone); pg = c.new_page(); visit(pg, base + "/"); time.sleep(1.5)
         if [k["name"] for k in c.cookies() if k["name"].startswith(("_ga", "_gid"))]: fail("J1", "analytics cookies before consent")
         else: ok("J1")
         btns = pg.evaluate("[...document.querySelectorAll('.ck button, [class*=cookie] button, [id*=cookie] button')].map(b => [b.textContent.trim(), b.offsetWidth, b.offsetHeight])")
