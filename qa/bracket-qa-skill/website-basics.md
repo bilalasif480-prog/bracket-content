@@ -61,6 +61,8 @@ python3 ~/.claude/skills/bracket-qa/check_basics.py --dist <built site folder> -
 | D3 | Readable text: body at least 16px, nothing below 12px | auto |
 | D4 | `<meta name="viewport" content="width=device-width, initial-scale=1">`, with zoom not disabled | auto |
 | D5 | bracket-qa section 4b real-phone checks pass on iPhone Safari, iPhone Chrome and Android Chrome | manual (real devices or simulators) |
+| D6 | Text follows the visitor's own text size: `html{font-size:100%}` (never a fixed px), sizes in rem, layout breakpoints in em. At 200% text (desktop browser setting, and phone text size at 200%) the page reflows with no sideways scrolling and nothing cut off | auto (`conditions.py --only large-text`) + real phones |
+| D7 | Cards in the same row line up: same image and card heights; buttons, links, bylines, prices and labels at the same height across the row | auto (`qa_site.py` row checks) + every screenshot reviewed |
 
 ## E. Speed
 

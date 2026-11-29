@@ -41,7 +41,10 @@ def engines(p):
     return {"phone-chromium": ("chromium", dev("Pixel 7"), "android"),
             "phone-webkit": ("webkit", dev("iPhone 14"), "iphone"),
             "desktop-chromium": ("chromium", {"viewport": {"width": 1440, "height": 900}}, None),
-            "desktop-webkit": ("webkit", {"viewport": {"width": 1440, "height": 900}}, None)}
+            "desktop-webkit": ("webkit", {"viewport": {"width": 1440, "height": 900}}, None),
+            "desktop-firefox": ("firefox", {"viewport": {"width": 1440, "height": 900}}, None),
+            "phone-firefox": ("firefox", {"viewport": {"width": 390, "height": 844}, "has_touch": True}, None),
+            "desktop-edge": ("chromium:msedge", {"viewport": {"width": 1440, "height": 900}}, None)}
 
 # ---------------- checks on the page as it is right now (first load, no refresh) ----------------
 LATEST_JS = r"""async () => {
@@ -132,7 +135,7 @@ def check_page(pg, kind, visitor, base, ctx_errs, form=False):
 
 # ---------------- one journey ----------------
 def journey(p, eng, kind, ctxargs, os_, base, visitor, way, auth, profile=None):
-    btype = getattr(p, eng); path, ref = WAYS[way]
+    eng, _, channel = eng.partition(":"); btype = getattr(p, eng); path, ref = WAYS[way]
     a = dict(ctxargs)
     if auth: a["http_credentials"] = auth
     if way.startswith("in-app"):
@@ -142,7 +145,10 @@ def journey(p, eng, kind, ctxargs, os_, base, visitor, way, auth, profile=None):
         os.makedirs(profile, exist_ok=True)
         ctx = btype.launch_persistent_context(profile, **a); b = None
     else:
-        b = btype.launch(); ctx = b.new_context(**a)
+        try: b = btype.launch(timeout=45000, **({"channel": channel} if channel else {}))
+        except Exception as e:
+            return {"browser available": ("NOT TESTED", f"{channel or eng} is not installed on this Mac: {str(e)[:80]}")}
+        ctx = b.new_context(**a)
     errs = []
     def watch(pg):
         pg.on("console", lambda m: errs.append(m.text + " @ " + str(m.location.get("url", ""))) if m.type == "error" else None); pg.on("pageerror", lambda e: errs.append(str(e)))
@@ -197,7 +203,8 @@ def journey(p, eng, kind, ctxargs, os_, base, visitor, way, auth, profile=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", required=True); ap.add_argument("--out", required=True)
-    ap.add_argument("--engine", default="phone-chromium,phone-webkit,desktop-chromium,desktop-webkit")
+    ap.add_argument("--engine", default="phone-chromium,phone-webkit,desktop-chromium,desktop-webkit,desktop-firefox,phone-firefox,desktop-edge")
+    ap.add_argument("--pace", type=float, default=0, help="seconds between journeys (use 8 on the live HosterPK server)")
     ap.add_argument("--visitors", default=",".join(VISITORS)); ap.add_argument("--ways", default=",".join(WAYS))
     ap.add_argument("--auth-env", help="name of an env var or a line in ~/.bracket-devops.env holding user:password (never printed)")
     ap.add_argument("--profile", help="folder for a kept browser profile (old cached version test)"); ap.add_argument("--phase", choices=["before", "after"])
@@ -222,9 +229,14 @@ def main():
                 res = journey(p, eng, kind, ctxargs, os_, base, "rejected" if a.phase == "before" else "cached", "typed", auth, profile=prof)
                 rows.append({"engine": kind, "visitor": "old-cache-" + a.phase, "way": "typed", "checks": res}); print(kind, "old cache", a.phase, flush=True)
                 continue
+            dead = False
             for visitor in a.visitors.split(","):
                 for way in a.ways.split(","):
+                    if dead: continue
                     res = journey(p, eng, kind, ctxargs, os_, base, visitor, way, auth)
+                    if res and list(res) == ["browser available"]:      # the browser can't start here: one NOT TESTED row for the engine
+                        dead = True; rows.append({"engine": kind, "visitor": "all", "way": "all", "checks": res}); print(kind, "NOT TESTED:", res["browser available"][1][:90], flush=True); continue
+                    if a.pace: time.sleep(a.pace)
                     if res is None: continue
                     rows.append({"engine": kind, "visitor": visitor, "way": way, "checks": res})
                     bad = [k for k, (s, _) in res.items() if s == "FAIL"]

@@ -31,6 +31,56 @@ QA must test exactly the way real people use the product.
 
 How the scripts follow it: `qa_site.py` and `check_basics.py` open pages as one real visitor (they wait for the intro and tap Reject; nothing is pre-set), and `journeys.py` runs every visitor type × way in × engine with PASS / FAIL / NOT TESTED (section 7.2b).
 
+## ⛔ TOP RULE 2: PROPER QA, LIKE A REAL HUMAN TESTER. NO SHORTCUTS. TIME DOES NOT MATTER.
+- **Thoroughness always beats speed.** Never save time by skipping, sampling or assuming.
+- **Never sample. Look at EVERY screenshot** (every page, every width, every device and condition) like a human designer and tester would.
+  - `sheets.py` puts every screenshot on contact sheets; `REVIEW.md` lists them all with a checkbox.
+  - Open every sheet. If helpers review sheets in parallel, each one lists the sheets it opened.
+- **Report the count:** "screenshots reviewed: N of N" (for example 155 of 155). If any weren't reviewed, QA is NOT done.
+- **Look for anything a real person would notice:** uneven sizes, misaligned items, odd gaps, cut-off content, overlapping, wrong colours, anything that looks broken or unprofessional.
+- **Compare items in the same row or group** (images, cards, buttons, links, labels, prices) for matching size and alignment.
+  - Card bottoms (buttons, links, "read more", bylines, prices) must line up across a row.
+  - `qa_site.py` checks this automatically (uneven images, uneven cards, bottoms or prices not aligned), but a person still looks.
+- **A script PASS is not enough.** Nothing is PASS until it has been looked at and used like a real person would.
+- **Screenshots must show what the visitor sees.** A full-page capture can drop a browser setting; Chromium's drops the tab's text size, for example. With any setting changed (text size, zoom), screenshot screen by screen while scrolling and stitch the result (`conditions.py` does this for large text). A screenshot taken that way is the evidence; a full-page shot that doesn't match the screen is not.
+- **A fix is not done until it is looked at again in every engine.** Lesson from November 2026: a text halo added for readability washed out the home headline (its gradient fill let the shadow through). It was found only because the screenshots were reviewed again. `qa_site.py` now checks headings with a transparent fill for shadows.
+- **Never mark PASS from a shortcut, a guess or a test-only setup.** If something can't be tested like a real user, report NOT TESTED.
+
+## ⛔ TOP RULE 3: THE QA FLOW FOR EVERY WEBSITE (standard since 30 Nov 2026)
+1. **Full QA once, to find all the bugs:** every rule above, on the local build or staging.
+2. **Fix** (websitebuilder, smallest change, no redesign).
+3. **Re-check only the fixed items and the pages they're on.**
+   - The whole page, not just the spot: phone and desktop, in the Chrome and Safari engines. Review every screenshot of those pages (top rule 2).
+   - The real iPhone or Android only for fixed items that need a real phone (Safari-only bugs, touch, phone settings).
+   - `qa_site.py --pages <fixed pages> --widths 390,768,1440` (Chrome) and `qa_site.py --pages ... --widths 390,1440 --engine webkit --only visual` (Safari engine).
+   - Add whichever of `conditions.py`, `journeys.py` and `android_real.py` matches each fixed item, limited to those pages.
+   - Don't rerun the full QA after each fix round.
+4. **Deploy to dev**, then run the **final full QA on DEV**:
+   - every rule above, against https://dev.bracketkw.com
+   - login: `BRACKET_QA_AUTH_ENV=DEV_AUTH`, read at run time from `~/.bracket-devops.env` and never printed
+   - slow and polite, 8 s between page loads (`BRACKET_QA_PACE=8`, `journeys.py --pace 8 --no-banner`); dev is on the same HosterPK server as live
+   - dev's staging differences are expected and marked N/A: no cookie banner or analytics, noindex, robots.txt blocking everything, password login. Check those items on the local build of `dist/` instead.
+   - If it finds anything: fix, re-check (step 3), deploy dev, and re-check those items on dev.
+5. **Give Bilal the report and wait for his "go live".** Live only after that, through bracket-devops (`plan live` first).
+6. **Quick real-visitor checks on LIVE right after the deploy (not a full QA):**
+   - a new visitor, a returning visitor and an old cached version (`journeys.py --profile ... --phase before` BEFORE the deploy, `--phase after` after it)
+   - the ways in that matter most (typed, Instagram/WhatsApp link, an inner page)
+   - real iPhone Safari and real Android Chrome first visits
+   - `check_basics.py --live`
+   - all slow (8 s) and read-only (the only form test is a bad email, which the server refuses before any email is sent)
+
+**Browsers, networks and settings: every run**
+| What | How | If it can't run |
+|---|---|---|
+| Desktop Safari (real) | `safari_real.py` (real Safari via safaridriver; needs Safari > Settings > Advanced > "Show features for web developers", then Developer > "Allow remote automation") | NOT TESTED in real Safari (the WebKit engine runs, but isn't counted as Safari) |
+| Desktop Firefox | `journeys.py` (desktop-firefox, phone-firefox) and `conditions.py --only firefox` | NOT TESTED |
+| Desktop Edge | `journeys.py` (desktop-edge) and `conditions.py --only edge` (Microsoft Edge must be installed) | NOT TESTED |
+| Slow 3G | `conditions.py --only slow3g`: every page as a brand-new visitor at 2 s latency and 400 kbit/s. The intro clears and everything works on the first load | — |
+| Large text, 200% | `conditions.py --only large-text` (Chromium's own text-size setting at 32px) and the Android emulator at `font_scale 2.0` (`android_real.py --font-scale 2`); on iPhone, Safari's aA text size by hand | the iPhone row is NOT TESTED unless done by hand |
+| Dark mode | `conditions.py --only dark` (Chromium and WebKit) and the Android emulator in night mode (`android_real.py --night`); iOS Simulator `xcrun simctl ui booted appearance dark` | — |
+| After every go live | Quick real-visitor checks on the **live** site (top rule 3, step 6): a new visitor, a returning visitor and the old cache (`journeys.py --base https://domain --pace 8`, plus `--profile <folder> --phase before` run BEFORE the live deploy and `--phase after` after it). Slow and read-only. The full QA has already run on dev. | Live is not "done" until these pass |
+
+
 Bracket's (@bracketkw) QA agent for **mobile apps** (Flutter, React Native, native Android/iOS). It plans the testing, runs it on a real or emulated device, checks function, UI, UX and accessibility on every screen, and hands back a report with dev-ready bug tickets. It works like a senior manual QA: checklist first, flow by flow, evidence for every bug.
 
 Websites go to `websiteqa`, and every website or web app Bracket builds also gets the full website QA in section 7 below (websiteqa runs the same section). Code-level bug hunting (logic, API, data) goes to the QA Bug Hunter plugin (`/hunt`). Bracket QA can call `/hunt` on the app's repo if Bilal gives it one and wants code-level checks too.
@@ -204,6 +254,8 @@ plus the 4b real-phone checks: iOS Simulator (real Mobile Safari) and the Androi
 - **`check_basics.py`:** the website basics, accessibility (axe), speed (mobile PageSpeed per page) and SEO.
 - **`qa_site.py`:** functional, UI consistency, content, visual/responsive and screenshots.
 - **`journeys.py`:** real visitor journeys (see 7.2b). Run it every time, as well as the two above.
+- **`conditions.py`:** every page with large text (200%), in dark mode, in Firefox (and Edge), and on slow 3G (top rule 2).
+- **`sheets.py`:** contact sheets of every screenshot (`qa_site.py` and `conditions.py` make them automatically). Review all of them and report "N of N".
 
 ### 7.2b Visitor journeys (NO SHORTCUTS, mandatory)
 ```
@@ -314,13 +366,14 @@ One report (doc or `qa/<slug>-report.md`):
 3. **Component inventory:** each variant, its count and the pages it's on, with inconsistencies marked.
 4. **Website basics table** (ID, item, PASS / FAIL / N/A with reason, evidence).
 5. **Coverage:** a pages × widths × devices matrix (Done / Blocked with reason).
+5a. **Screenshots reviewed: N of N** (every contact sheet opened), with what was found on them.
 5b. **Visitor journeys:** the `journeys.py` table (visitor × way in × engine: PASS / FAIL / NOT TESTED / N/A) and the real-device rows. Never write PASS for a row that was only emulated or skipped.
 6. **Not covered,** and **test data created** (enquiries sent, accounts made).
 
-**Verdict: PASS** only when there are 0 Critical, 0 High, 0 open Review items, 0 FAIL rows in the visitor journeys, and every website basics Must item passes. NOT TESTED rows are listed for Bilal with what he needs to check. Medium and Low must be fixed before launch, unless Bilal explicitly accepts them in writing.
+**Verdict: PASS** only when there are 0 Critical, 0 High, 0 open Review items, 0 FAIL rows in the visitor journeys and conditions, every screenshot reviewed (N of N), and every website basics Must item passes. NOT TESTED rows are listed for Bilal with what he needs to check. Medium and Low must be fixed before launch, unless Bilal explicitly accepts them in writing.
 
 ### 7.12 Fix loop and handover
 1. websitebuilder fixes the bugs: no redesigns, the same design system, smallest change.
-2. QA reruns the failed checks, then all the automatic passes again, then the real-phone checks for anything visible on phones.
+2. QA reruns the failed checks, then all the automatic passes again, then the real-phone checks for anything visible on phones. (Since 30 Nov 2026, top rule 3 applies: during the fix loop re-check the fixed items and their pages; the final full QA runs on dev before go live; live gets quick real-visitor checks after the deploy.)
 3. When the verdict is PASS, deploy to **dev/staging** (bracket-devops). Live only after Bilal types "go live".
 4. Keep the scripts' JSON and the screenshots with the report, so the next run can compare (regression, section 6).

@@ -3,7 +3,34 @@
 A page is opened the way a person opens it: load it, wait for any intro/loader overlay to finish on its own,
 and answer the cookie banner by clicking its button (only when a test says which choice this visitor makes).
 """
-import time, re
+import time, re, os
+
+PACE = float(os.environ.get("BRACKET_QA_PACE", "0"))   # seconds between page loads; 8 on dev and live (HosterPK)
+
+def _dev_login():
+    """BRACKET_QA_AUTH_ENV=DEV_AUTH: the staging password, read at run time from the environment or ~/.bracket-devops.env
+    (never printed), added to every browser context the QA scripts open."""
+    name = os.environ.get("BRACKET_QA_AUTH_ENV")
+    if not name: return None
+    v = os.environ.get(name)
+    f = os.path.expanduser("~/.bracket-devops.env")
+    if not v and os.path.exists(f):
+        for line in open(f):
+            if line.startswith(name + "="): v = line.split("=", 1)[1].strip().strip("'\"")
+    if not v or ":" not in v: return None
+    u, _, pw = v.partition(":"); return {"username": u, "password": pw}
+
+_CRED = _dev_login()
+if _CRED:
+    from playwright.sync_api import Browser, BrowserType
+    _nc = Browser.new_context
+    def _new_context(self, *a, **k):
+        k.setdefault("http_credentials", _CRED); return _nc(self, *a, **k)
+    Browser.new_context = _new_context
+    _lpc = BrowserType.launch_persistent_context
+    def _persistent(self, *a, **k):
+        k.setdefault("http_credentials", _CRED); return _lpc(self, *a, **k)
+    BrowserType.launch_persistent_context = _persistent
 
 READY_JS = r"""() => {
   // 'ready' = the page itself is what a person sees at the centre of the screen (no full-screen intro/loader/curtain on top)
@@ -27,7 +54,12 @@ def wait_ready(page, timeout=10.0):
 
 def visit(page, url, **goto):
     """Open a URL like a person (optionally with a referer, as when coming from Google/Instagram) and wait until it's usable."""
-    resp = page.goto(url, wait_until="load", **goto)
+    if PACE: time.sleep(PACE)
+    goto.setdefault("timeout", 90000)
+    try: resp = page.goto(url, wait_until="load", **goto)
+    except Exception as e:                      # a busy test machine, not the site: try once more before anyone reports it
+        if "Timeout" not in str(e): raise
+        time.sleep(3); resp = page.goto(url, wait_until="load", **goto)
     waited = wait_ready(page)
     time.sleep(0.6)                       # a person needs a moment too; lets deferred scripts start
     return resp, waited
@@ -65,7 +97,9 @@ def close_greeting(page):
     for sel in ("[aria-label='Close message']", ".cb-hi-x"):
         loc = page.locator(sel)
         if loc.count() and loc.first.is_visible():
-            loc.first.click(); time.sleep(0.3); return True
+            loc.first.click(); time.sleep(0.3)
+            page.mouse.move(0, 0)      # move the pointer away again, or a later screenshot shows a stray hover state
+            return True
     return False
 
 def tap(page, locator):

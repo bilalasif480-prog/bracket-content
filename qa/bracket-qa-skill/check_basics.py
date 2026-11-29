@@ -22,7 +22,7 @@ MANUAL = {"A3": "nav labels clear and consistent (auto checks count only)", "C7"
           "D5": "bracket-qa 4b real-phone checks", "G1": "server-side messages per field (submit a bad entry)", "G3": "error state keeps what was typed",
           "G6": "real test enquiry reaches the inbox; SPF/DKIM/DMARC", "I2": "full keyboard walk-through", "I6": "reduced motion respected (check each animation)",
           "J3": "Google Business Profile / Maps link if relevant, else N/A + reason", "K1": "Search Console + Bing verified, sitemap submitted",
-          "K2": "uptime + form monitoring", "K3": "deploy backups + rollback", "K4": "legal pages current"}
+          "K2": "uptime + form monitoring", "D7": "row alignment: qa_site.py row checks + every screenshot reviewed", "K3": "deploy backups + rollback", "K4": "legal pages current"}
 
 def fail(i, note): DONE.add(i); R[i].append(note)
 def ok(i): DONE.add(i)
@@ -69,6 +69,15 @@ def static_checks(dist):
         p = Page(); p.feed(open(os.path.join(dist, rel), encoding="utf-8").read()); pages[rel] = p
     titles, descs = defaultdict(list), defaultdict(list)
     indexable = []
+    # D6: the page's text must follow the visitor's own text size (no fixed px root size; breakpoints in em/rem, not px)
+    for root, _, fs in os.walk(dist):
+        for f in fs:
+            if not f.endswith(".css") or "demo" in root: continue
+            css = open(os.path.join(root, f), encoding="utf-8").read()
+            if re.search(r"(?:^|})\s*html\s*\{[^}]*font-size:\s*\d+(?:\.\d+)?px", css): fail("D6", f"{f}: html font-size is fixed in px (use 100%)")
+            px_mq = re.findall(r"@media[^{]*\((?:max|min)-width:\s*\d+px\)", css)
+            if px_mq: fail("D6", f"{f}: {len(px_mq)} breakpoints in px (use em, so 200% text reflows)")
+    ok("D6")
     # old-cache visitors (NO SHORTCUTS rule): every own CSS/JS file must carry a ?v= version, and one version per file across pages,
     # or a returning visitor keeps an old copy after a deploy (unversioned loader.css caused exactly this)
     vers = defaultdict(set)
@@ -443,7 +452,7 @@ def lighthouse(base, urls):
         os.remove(out)
     ok("E4"); ok("E5"); ok("E8")
 
-ALL = ["A1","A2","A3","A4","A5","A6","B1","B2","B3","B4","C1","C2","C3","C4","C5","C6","C7","D1","D2","D3","D4","D5","E1","E2","E3","E4","E5","E6","E7","E8",
+ALL = ["A1","A2","A3","A4","A5","A6","B1","B2","B3","B4","C1","C2","C3","C4","C5","C6","C7","D1","D2","D3","D4","D5","D6","D7","E1","E2","E3","E4","E5","E6","E7","E8",
        "F1","F2","F3","F4","F5","F6","F7","F8","F9","F10","F11","F12","F13","F14","F15","G1","G2","G3","G4","G5","G6","H1","H2","H3","H4","H5","H6","H7",
        "I1","I2","I3","I4","I5","I6","I7","J1","J2","J3","J4","K1","K2","K3","K4","K5","K6"]
 

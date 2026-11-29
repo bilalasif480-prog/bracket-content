@@ -134,7 +134,8 @@ def consistency(p, base, pages, out):
                 el.scroll_into_view_if_needed(); pg.mouse.move(0, 0); time.sleep(0.5)
                 rest = el.evaluate("e => { const s = getComputedStyle(e); return [s.backgroundColor, s.color, s.borderTopColor].join(' | '); }")
                 el.hover(); time.sleep(0.9)
-                hov = el.evaluate("e => { const s = getComputedStyle(e); return [s.backgroundColor, s.color, s.borderTopColor].join(' | '); }")
+                # sample only after every transition on the button has finished (a mid-animation colour is not the hover style)
+                hov = el.evaluate("async e => { await Promise.all(e.getAnimations({subtree: true}).map(a => a.finished.catch(() => 0))); await new Promise(r => setTimeout(r, 150)); const s = getComputedStyle(e); return [s.backgroundColor, s.color, s.borderTopColor].join(' | '); }")
                 if hov == rest and not el.evaluate("e => e.matches(':hover')"): hov = None   # the pointer never reached it (covered by a sticky header or float)
                 pg.mouse.move(0, 0); time.sleep(0.6); el.focus(); time.sleep(0.6)
                 foc = el.evaluate("e => { const s = getComputedStyle(e); return [s.outlineStyle, s.outlineColor, s.outlineWidth].join(' | '); }")
@@ -242,6 +243,52 @@ def content(p, base, pages):
     return {"ctas": {k: dict(v) for k, v in ctas.items()}, "prices": {k: sorted(v) for k, v in prices.items()}, "emails": dict(emails), "phones": dict(phones)}
 
 # ---------------- visual / responsive ----------------
+
+# Items in the same row must match, like a person would expect: card heights, image heights, and the bottom line
+# (buttons, "Read more" links, prices, labels) at the same height across the row.
+ROW_JS = r"""() => {
+  const vis = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 4 && r.height > 4 && s.visibility !== 'hidden' && parseFloat(s.opacity) > .1 && !e.closest('[hidden],[aria-hidden=true],.cw,.cb,.ck,header,footer,nav'); };
+  const boxy = e => { const s = getComputedStyle(e); return (s.backgroundColor !== 'rgba(0, 0, 0, 0)' && s.backgroundColor !== 'transparent') || parseFloat(s.borderTopWidth) > 0 || s.boxShadow !== 'none'; };
+  const name = e => (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/)[0] : e.tagName.toLowerCase());
+  const label = e => (e.textContent || e.alt || '').trim().replace(/\s+/g, ' ').slice(0, 28);
+  const out = [], seen = new Set();
+  document.querySelectorAll('main *').forEach(p => {
+    const ps = getComputedStyle(p); if (!/(grid|flex)/.test(ps.display) || (ps.display.includes('flex') && ps.flexDirection.startsWith('column'))) return;
+    const kids = [...p.children].filter(vis); if (kids.length < 2) return;
+    const rows = []; kids.forEach(k => { const t = Math.round(k.getBoundingClientRect().top); const r = rows.find(r => Math.abs(r.t - t) <= 3); r ? r.k.push(k) : rows.push({t, k: [k]}); });
+    rows.forEach(({k}) => {
+      if (k.length < 2) return;
+      if (new Set(k.map(name)).size > 1) return;     // only items of the same component (a form next to a side card is a layout, not a row of cards)
+      const key = name(p) + '@' + Math.round(k[0].getBoundingClientRect().top + scrollY); if (seen.has(key)) return; seen.add(key);
+      const spread = a => Math.max(...a) - Math.min(...a);
+      // 1) images of the same kind in a row: same height
+      const imgs = k.map(c => (c.matches('img,video,picture') ? c : c.querySelector('img,video'))).filter(Boolean);
+      if (imgs.length === k.length) { const h = imgs.map(i => i.getBoundingClientRect().height); if (spread(h) > 3) out.push(['uneven-images', name(p), Math.round(spread(h)) + 'px', h.map(Math.round).join('/') + ' ' + imgs.map(i => label(i.closest('figure') || i)).join(' | ')]); }
+      // 2) cards: same height, and the last line (link, button, label) at the same height
+      if (k.every(boxy)) {
+        const ch = k.map(c => c.getBoundingClientRect().height); if (spread(ch) > 3) out.push(['uneven-cards', name(p), Math.round(spread(ch)) + 'px', k.map(label).join(' | ')]);
+        // the card's bottom line: its last button, link, price or short label (long list items or paragraphs may end anywhere)
+        const last = k.map(c => { const l = [...c.querySelectorAll('a, button, .btn, .alink, p, span, small, strong, b, [class*=price]')].filter(e => vis(e) && e.textContent.trim() && !e.querySelector('p, li')).pop();
+          return l && (l.matches('a, button, .btn, .alink, [class*=price]') || l.textContent.trim().length <= 30) ? l : null; });
+        const kind = e => e.tagName + '.' + ((e.className && typeof e.className === 'string') ? e.className.trim().split(/\s+/)[0] : '');
+        if (last.every(Boolean) && new Set(last.map(kind)).size === 1) { const b = last.map(l => l.getBoundingClientRect().bottom), off = k.map((c, i) => c.getBoundingClientRect().bottom - b[i]);
+          if (spread(off) > 4) out.push(['bottoms-not-aligned', name(p), Math.round(spread(off)) + 'px', last.map(label).join(' | ')]); }
+        // prices and buttons inside the cards: the same height across the row
+        // short labels with the same class in every card ("You get", "Good first step if…", tags): the same height across the row
+        const cls = c => new Set([...c.querySelectorAll('[class]')].filter(e => vis(e) && e.textContent.trim().length && e.textContent.trim().length <= 40).map(e => e.classList[0]));
+        const common = [...cls(k[0])].filter(n => k.every(c => c.querySelectorAll('.' + CSS.escape(n)).length === 1));
+        for (const n of common) { const m = k.map(c => c.querySelector('.' + CSS.escape(n))); const t = m.map(e => e.getBoundingClientRect().top); if (Math.max(...t) - Math.min(...t) > 4) out.push(['labels-not-aligned', name(p) + ' .' + n, Math.round(Math.max(...t) - Math.min(...t)) + 'px', m.map(label).join(' | ')]); }
+        for (const sel of ['.btn', '.alink', '[class*=price]']) { const m = k.map(c => c.querySelector(sel)).filter(e => e && vis(e)); if (m.length === k.length) { const t = m.map(e => e.getBoundingClientRect().top); if (spread(t) > 4) out.push(['items-not-aligned', name(p) + ' ' + sel, Math.round(spread(t)) + 'px', m.map(label).join(' | ')]); } }
+      }
+    });
+  });
+  // text with a transparent fill (gradient headings) must not inherit a text-shadow: the shadow shows through and washes the letters out
+  document.querySelectorAll('main h1, main h2, main h1 *, main h2 *').forEach(e => { const s = getComputedStyle(e);
+    if (/rgba\(0, 0, 0, 0\)|transparent/.test(s.webkitTextFillColor) && s.textShadow !== 'none' && e.textContent.trim() && !e.closest('.hl') && !e.matches('.hl, .bk'))
+      out.push(['washed-out-heading', e.tagName.toLowerCase() + '.' + (e.className || '').toString().split(' ')[0], 'text-shadow', label(e)]); });
+  return out.slice(0, 40);
+}"""
+
 VIS_JS = r"""(vw) => {
   const out = []; const vis = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.opacity !== '0' && !e.closest('[hidden],[aria-hidden=true],.mobile-nav:not(.is-open),.cw,.ck'); };
   const clipped = e => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const s = getComputedStyle(p); if (/(hidden|clip|auto|scroll)/.test(s.overflowX)) return true; } return false; };
@@ -259,18 +306,20 @@ VIS_JS = r"""(vw) => {
   return out.slice(0, 40);
 }"""
 
-def visual(p, base, pages, out, shots=True):
-    b = p.chromium.launch()
-    for w in WIDTHS:
+def visual(p, base, pages, out, shots=True, engine="chromium", widths=None):
+    b = getattr(p, engine).launch()
+    for w in (widths or WIDTHS):
         ctx = b.new_context(viewport={"width": w, "height": 900 if w >= 1024 else 800}, is_mobile=w < 768, has_touch=w < 1024, device_scale_factor=1)
         pg = ctx.new_page(); first_visit(pg, base + "/", "reject"); close_greeting(pg)
-        os.makedirs(f"{out}/shots/{w}", exist_ok=True)
+        os.makedirs(f"{out}/shots/{w}", exist_ok=True)   # (shots/<width>; with --engine webkit use a separate --out folder)
         for u, demo in pages:
             visit(pg, base + u)
             # scroll through the page first, so content that animates in on scroll is visible (for the checks and the screenshot)
             pg.evaluate("async () => { const h = () => document.documentElement.scrollHeight; for (let y = 0; y < h(); y += Math.round(innerHeight * .7)) { scrollTo({top: y, behavior: 'instant'}); await new Promise(r => setTimeout(r, 120)); } scrollTo({top: 0, behavior: 'instant'}); await new Promise(r => setTimeout(r, 900)); }")
             name = (u.strip("/") or "home").replace("/", "-")
             if shots: pg.screenshot(path=f"{out}/shots/{w}/{name}.jpg", full_page=True, type="jpeg", quality=55)
+            for kind, what, val, txt in pg.evaluate(ROW_JS):
+                find("medium", "visual", u, f"{kind} at {w}px: {what} ({val})", txt, shot=f"shots/{w}/{name}.jpg", steps=f"Open {u} at {w}px wide and compare the items in that row", expected="Items in the same row match: same image and card heights, buttons/links/prices on one line", actual=f"{kind}: {what} differs by {val}: {txt}")
             for kind, what, val, txt in pg.evaluate(VIS_JS, w):
                 sev = {"overflow-right": "high", "text-cut": "medium", "image-stretched": "medium", "overlap": "high"}[kind]
                 find(sev, "visual", u, f"{kind} at {w}px: {what}", f"{val} {txt}", shot=f"shots/{w}/{name}.jpg", steps=f"Open {u} at {w}px wide", expected="Nothing cut off, overlapping or wider than the screen", actual=f"{kind}: {what} {val} {txt}")
@@ -282,6 +331,8 @@ def visual(p, base, pages, out, shots=True):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--dist", required=True); ap.add_argument("--base", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--pages"); ap.add_argument("--no-shots", action="store_true"); ap.add_argument("--only")
+    ap.add_argument("--engine", default="chromium", help="visual pass browser engine: chromium or webkit (Safari's engine)")
+    ap.add_argument("--widths", help="comma-separated widths for the visual pass (default 320,390,768,1024,1440)")
     a = ap.parse_args(); base = a.base.rstrip("/"); os.makedirs(a.out, exist_ok=True)
     pages = pages_from(a.dist)
     if a.pages: pages = [x for x in pages if x[0] in a.pages.split(",")]
@@ -292,7 +343,9 @@ if __name__ == "__main__":
         if "functional" in only: print("functional ...", flush=True); functional(p, base, pages, a.out)
         if "consistency" in only: print("UI consistency ...", flush=True); extra["inventory"], extra["colours"], extra["fonts"] = consistency(p, base, pages, a.out)
         if "content" in only: print("content ...", flush=True); extra["content"] = content(p, base, pages)
-        if "visual" in only: print("visual / responsive ...", flush=True); visual(p, base, pages, a.out, not a.no_shots)
+        if "visual" in only: print("visual / responsive ...", flush=True); visual(p, base, pages, a.out, not a.no_shots, a.engine, [int(x) for x in a.widths.split(",")] if a.widths else None)
+    if "visual" in only and not a.no_shots:     # every screenshot goes on a contact sheet; a person reviews ALL of them (never a sample)
+        import sheets; print("contact sheets ...", flush=True); extra["contact_sheets"] = len(sheets.make([f"{a.out}/shots"], f"{a.out}/contact-sheets"))
     order = {"critical": 0, "high": 1, "medium": 2, "low": 3, "review": 4}
     F.sort(key=lambda f: (order[f["severity"]], f["area"], f["page"]))
     json.dump({"findings": F, **extra}, open(f"{a.out}/qa-site.json", "w"), indent=1)
