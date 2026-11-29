@@ -1,6 +1,6 @@
 # Salesman brief: UK small businesses, Manchester first (set 25 Nov 2026, widened 26 Nov 2026)
 
-Status: **SET UP, NOT STARTED.** Bilal said: do not run the salesman, find leads, draft or send anything until he says **"start"** in chat.
+Status: **STARTED (Bilal said "start" on 29 Nov 2026), from Monday 30 Nov 2026.** Two scheduled runs each weekday (batch 1 drafted 8:23 UK, batch 2 drafted 14:23 UK). Every batch still waits for Bilal's yes in that run's chat before anything is sent.
 Task: T-20261125-03. Business: `bracket` (read `business/bracket.md` first). Output: `sales/bracket-leads.md`.
 **Widened 26 Nov 2026 (Bilal): all types of UK small business, not only cafés.** Cafés stay one target group. Replaces the Kuwait perfume brief (`pm/briefs/salesman-perfume-leads.md`, retired).
 
@@ -28,6 +28,8 @@ Task: T-20261125-03. Business: `bracket` (read `business/bracket.md` first). Out
 - Signed as **Bilal from Bracket**. Honest: one person, working remotely. Never suggest a UK office or a team.
 - **No links in the first message.** Link only after they reply: cafés → the café page (`cafes.html`); other types → the websites page or the most relevant demo.
 - British English, short, friendly, no hype. Never invent clients, results or reviews.
+- **End every message with one simple yes-or-no question** (Bilal, 29 Nov 2026), so it's easy to reply, e.g. "Want me to show you a free example for your café? Just reply yes or no." Follow-ups end the same way.
+- **The site is live at https://bracketkw.com** (29 Nov 2026). Links go only in replies, never in a first message: cafés → https://bracketkw.com/cafes.html; others → the websites page or the most relevant demo on bracketkw.com. Check a link opens before using it.
 
 ## 5. Demo flow
 - For the best leads, hand them to the **PM**, who has `websitebuilder` make a quick demo for that café, checked by `websiteqa` (and `bracket-hacker` per the PM's build rule), on a **private preview link clearly labelled as a free concept**. The salesman then drafts a message with the demo.
