@@ -110,7 +110,7 @@ business handle · business type · decision-maker role · group (A/B) · proble
 business handle · business type · decision-maker role · group (A/B) · problem found · problem type · service pitched · SEO/GEO finding · score · grade · company type · channel · first sent · follow-up sent · status.
 
 ## 10. Added 29 Nov 2026: features taken from Harvey (marketing agent, now "Sellbird"), adapted to Instagram DMs and UK small businesses
-Harvey is being retired; these are the parts of it the salesman didn't already have. Everything in sections 1–9 still applies: **drafts only, nothing sent without Bilal's yes in that run's chat, max 20 a day, no links in a first message, no cold WhatsApp or texts, and never a DM on Reddit.**
+Harvey was retired on 29 Nov 2026 (Bilal's yes); these are the parts of it the salesman didn't already have. Everything in sections 1–9 still applies: **drafts only, nothing sent without Bilal's yes in that run's chat, max 20 a day, no links in a first message, no cold WhatsApp or texts, and never a DM on Reddit.**
 
 ### 10a. Lead with one signal, not a guess
 Every first message hangs on **one public signal** you actually saw, with the angle it gives:
