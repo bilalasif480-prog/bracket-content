@@ -46,3 +46,6 @@ Trial captions and first comments: see `POSTING-PLAN.md` (one shared caption per
 | Sat 28 Nov 21:16 | day2-trialA / day2-trialB / day2-main-geo (Wed) | ~71–79 h | 1 / 1 / 2 | not shown on web | not shown on web | — | — | **72 h: No result yet** (<200 views) |
 | Sat 28 Nov 21:16 | trial-01 / day3-trialA / day3-trialB / day3-main (Thu) | ~47–57 h | 2 / 0 / 0 / 2 | not shown on web | not shown on web | — | — | No result yet (<200 views); 72 h verdict Sun |
 | Sat 28 Nov 21:16 | trial-04 / day4-trialA / day4-trialB / day4-main (Fri) | ~23–33 h | 0 / 1 / 4 / 3 | not shown on web | avg watch 0:05 (trialB) / 0:02 (main) | 0 / 0 | 0 / 0 | No result yet (<200 views); 100% non-followers |
+| Sun 29 Nov 21:30 | trial-01 / day3-trialA / day3-trialB / day3-main (Thu) | ~73–81 h | 2 / 0 / 0 / 2 | not shown on web | not shown on web | 0 | 0 | **72 h: No result yet** (<200 views) |
+| Sun 29 Nov 21:30 | trial-04 / day4-trialA / day4-trialB / day4-main (Fri) | ~48–57 h | 0 / 1 / 4 / 3 | not shown on web | not shown on web | 0 | 0 | No result yet (<200 views); 72 h verdict Mon |
+| Sun 29 Nov 21:30 | trial-02 / day5-trialA / day5-trialB / day5-main (Sat) | ~23–33 h | 7 / 0 / 30 / 50 | not shown on web | avg watch 0:04 (trialB) / 0:05 (main) | 0 | 0 | No result yet (<200 views); best week-03 numbers so far (SEO "near me" hook B + SEO main), 100% non-followers |
