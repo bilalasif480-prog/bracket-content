@@ -39,6 +39,8 @@ renders, reports, repo commits — it does without asking.
 | `salesman` | `sales/<slug>-leads.md` | business profile, `research/niche-report.md` |
 | `websitebuilder` | the website files | business profile, `research/niche-report.md` |
 | `websiteqa` | `qa/<slug>-report.md` | business profile, the website files, the agents |
+| `bracket-devops` | `devops/<slug>-deploy.md` | business profile, QA + security reports, the `dist/` build |
+| `bracket-support` | `support/<slug>-health.md` | business profile, the live site, `devops/<slug>-deploy.md` |
 
 An agent only edits the files it owns. It never deletes another agent's files.
 

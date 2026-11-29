@@ -36,6 +36,8 @@ Every agent also reads `business/<slug>.md` first.
 | Salesman | on request | `research/niche-report.md` | `sales/<slug>-leads.md` |
 | Websitebuilder | on request | `research/niche-report.md` | the website files |
 | Websiteqa | after a build | the website files | `qa/<slug>-report.md` |
+| DevOps (`bracket-devops`) | after QA + hacker PASS, on Bilal's yes | `dist/` build, QA + security reports | `devops/<slug>-deploy.md`, the host/domain setup |
+| Support (`bracket-support`) | weekly after launch | live site, `devops/<slug>-deploy.md` | `support/<slug>-health.md`, monthly client update draft |
 
 All agents are paused as of 10 Nov 2026 until Bilal switches them back on.
 
