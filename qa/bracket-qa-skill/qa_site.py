@@ -265,7 +265,9 @@ def visual(p, base, pages, out, shots=True):
         ctx.add_init_script("try{localStorage.setItem('bk-consent','denied');sessionStorage.setItem('bk-loaded','1');sessionStorage.setItem('bk-chat-hi','1')}catch(e){}")
         os.makedirs(f"{out}/shots/{w}", exist_ok=True)
         for u, demo in pages:
-            pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(1.0)
+            pg = ctx.new_page(); pg.goto(base + u, wait_until="load"); time.sleep(0.6)
+            # scroll through the page first, so content that animates in on scroll is visible (for the checks and the screenshot)
+            pg.evaluate("async () => { const h = () => document.documentElement.scrollHeight; for (let y = 0; y < h(); y += Math.round(innerHeight * .7)) { scrollTo({top: y, behavior: 'instant'}); await new Promise(r => setTimeout(r, 120)); } scrollTo({top: 0, behavior: 'instant'}); await new Promise(r => setTimeout(r, 900)); }")
             name = (u.strip("/") or "home").replace("/", "-")
             if shots: pg.screenshot(path=f"{out}/shots/{w}/{name}.jpg", full_page=True, type="jpeg", quality=55)
             for kind, what, val, txt in pg.evaluate(VIS_JS, w):
