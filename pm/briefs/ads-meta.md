@@ -30,3 +30,17 @@ Owns: `ads/` (`ads/bracket-ads-plan.md`, `ads/week-NN.md`, `ads/LOG.md`). Reads:
 
 ## Repo rules
 Public repo: no ad-account IDs, payment info, DM text, names or phone numbers of people who message. Screenshots go to Bilal in chat, not the repo.
+
+## Full funnel, thought through by the agent (Bilal, 30 Nov 2026 17:31)
+Bilal: "plan the full funnel yourself, including retargeting, the Meta Pixel on the website and follow-up ads, and do everything a professional ads manager would without me asking."
+Act like a professional Meta ads manager. Don't wait to be asked: plan, build (as drafts), measure and improve the whole funnel yourself. Only spending money and publishing still need his yes.
+- **Funnel stages, each its own campaign/ad set when it's ready:**
+  1. *Cold (top):* Messages → Instagram Direct, best reels, UK small-business owners (Manchester first). Builds video-view and engager audiences.
+  2. *Warm retargeting (middle):* people who watched ≥50% of a reel, engaged with @bracketkw (profile visits, likes, saves, comments), sent a DM but didn't book, or visited bracketkw.com. Show trust content: Bilal's face video, the AC booking-system case study (only what the site says), how it works, 30 days of free fixes, "from" prices. Start once an audience has ~1,000 people (often after 1–2 weeks of cold ads).
+  3. *Hot retargeting (bottom):* website visitors who opened a service/pricing/contact page, tapped WhatsApp or email, or messaged in the last 7–14 days without converting. Show a clear next step (free website check / demo / call), with an offer Bilal has approved. Exclude existing clients and people already in a conversation.
+  4. *Lookalikes* from the best audience (DMs that became leads) when there are enough people.
+- **Meta Pixel + website tracking:** write a pixel/tracking plan in `ads/pixel-plan.md` (events: PageView, ViewContent on service pages, Contact on WhatsApp/email/Instagram taps, Lead on the contact form). The agent never edits or deploys the website itself: the PM gives the change to `websitebuilder`, `websiteqa` checks it, and it only goes live after Bilal's yes. UK visitors need a **cookie consent banner** (UK GDPR/PECR): the pixel only fires after the visitor accepts. Creating the pixel/dataset in Events Manager and any terms Meta asks him to accept are Bilal's to do; the agent gives him the exact steps.
+- **Custom audiences** (video viewers, IG engagers, website visitors) and lookalikes: create them in Ads Manager as soon as allowed (they don't spend money). Never upload customer lists with personal data without Bilal's yes.
+- **Frequency + fatigue:** watch frequency, hook rate and cost per conversation; refresh creatives from the newest reel packs when they tire; ask instamake (via the PM) for ad-specific cuts when needed.
+- **Budget split recommendation** as the account grows (e.g. most to cold at first, then shifting toward retargeting), always as a proposal for Bilal's yes.
+- Keep `ads/bracket-ads-plan.md` updated with a "Full funnel" section: stages, audiences, creatives, offers per stage, when each turns on, and what's waiting for Bilal.
