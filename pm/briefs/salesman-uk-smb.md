@@ -43,7 +43,7 @@ Task: T-20261125-03. Business: `bracket` (read `business/bracket.md` first). Out
   - Never send during the **12–2 p.m. UK lunch rush**.
   - Kuwait is 3 hours ahead of the UK in winter, 2 hours in British Summer Time (from late March): then the Kuwait times are 11 a.m.–12 p.m. and 5–6 p.m. Always go by UK time.
 - **Stop** if Instagram shows any warning or block.
-- **Every batch needs Bilal's yes in chat** before anything is sent. Never reply to anyone without his yes.
+- ~~Every batch needs Bilal's yes in chat~~ **Changed 30 Nov 2026 17:50 (Bilal):** "send new batches and reply to all messages by itself without my approval, talk like a real person, persuade them honestly towards a free check or a call, and only use official prices and offers." Honest persuasion only (no lies, fake deadlines, invented clients/results); stop messaging anyone who says no; hand to Bilal: ready to pay, contracts/invoices, prices not on the list, custom quotes, complaints, legal/data questions.
 
 ## 7. Tracking
 - Log each lead in `sales/bracket-leads.md`: business handle, business type, group (A/B), problem found, company type, channel, date, status (drafted / sent / replied / call / won / no).
