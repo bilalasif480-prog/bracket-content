@@ -46,6 +46,18 @@ All three are week-04 cartoon reels (15 s, 9:16, end card `[ BRACKET ]` + Commen
 - **Welcome message:** "Hi, it's Bilal. Thanks for your message! What's your business, and where are you based? If you have a website, send me the link and I'll take a quick look."
   Quick questions + auto-answers: "Can you check my website?" → asks for the link; "How much is a website?" → "from £655, exact price in a written quote"; "Can you help me show up on Google?" → GBP/SEO + asks for business and area. No reply-time promises.
 
+## 5b. Full funnel (Bilal, 30 Nov 17:31: "plan the full funnel yourself")
+| Stage | Who | Creative / message | Offer | Turns on when | Budget share |
+|---|---|---|---|---|---|
+| **1. Cold** (built, draft) | Greater Manchester 25+, small business owners (suggested), IG only | The 3 cartoon reels above; later the newest week/extra reels and Bilal's face video | Free quick look (A, or B/C) | After Bilal's yes (dated 5 Dec) | 100% in weeks 1–2 |
+| **2. Warm** retargeting | Watched ≥50% of an ad/reel (30 d), engaged with @bracketkw (60 d), bracketkw.com visitors (30 d, needs pixel). Excludes people already messaging | Trust: Bilal's face video, the AC booking-system case study (only what the site says, blurred), "how it works" (scope → build → you approve → launch), 30 days of free fixes, "from" prices | "Send me your website, I'll tell you the first thing I'd fix" | Once an audience reaches ~1,000 people (usually after 1–2 weeks of cold) | ~25–30% |
+| **3. Hot** retargeting | Service-page viewers or WhatsApp/email/Instagram tappers (pixel, 14 d), and people who messaged but didn't book (IG messaging audience, 14 d). Excludes clients and open conversations | Clear next step: "15-minute call this week? Two UK times" / free demo concept | An offer Bilal approves (C demo, or B) | After the pixel is live and the audience has a few hundred people | ~10–15% |
+| **4. Lookalikes** | UK 1% lookalike of DM leads + `Lead` events | Best cold creative | Same as cold | 100+ seed people | Replaces part of cold |
+- **Custom audiences:** created 30 Nov (free, no spend, no terms prompt): "IG engagers @bracketkw 60d" and "IG engagers @bracketkw 365d" in ad account Bracket KW. Still to create once the ads have run: video viewers 50%+ (30 d), and the Instagram "messaged" audience (14 d) for hot/exclusions.
+- **Pixel / website tracking:** plan in `ads/pixel-plan.md` (cookie consent first, then PageView, ViewContent, Contact, Lead). This goes through PM → websitebuilder → QA → devops, and only after Bilal's yes.
+- **Frequency and fatigue:** if frequency goes over ~3 in 7 days for cold, or hook rate drops by a third week on week, rotate in new reels. Ask instamake (via the PM) for ad cuts: hook in frame 0, no "Comment START" end card (use "Tap Send message" instead), 9:16 + a 4:5 version for the feed.
+- **Exclusions:** current clients and anyone already in a DM conversation are kept out of cold and warm once those audiences exist.
+
 ## 6. Budget
 - **$10/day (≈ £8) for 7 days, Sat 5 – Sat 12 Dec 2026** (ad account currency is USD). Meta can spend up to $17.50 on a single day, but no more than **$70 for the week**. End date is set, so it stops by itself.
 - Bid: highest volume (no cost cap) while there's no data.
@@ -72,7 +84,8 @@ Learning phase: Meta wants ~50 results a week to settle. At $10/day we won't get
 3. **Account info:** Ads Manager says "Account info needed" before this account can publish, and suggests "Verify who's behind your ads". Payment method and advertiser verification are yours to do; I don't enter them.
 4. **Old drafts:** this ad account (Bracket KW) also has an old draft campaign, "Bracket | Leads | Messenger | Kuwait" (Ad 1–4: QA/Web build, Kuwait). Another account ("kuwait ads") has "Bracket UK - 1 Top - Reel views London". The top "Review and publish (11)" button would publish **all** drafts, so use the campaign's own Publish, or let me do it, never the bulk button. Do you want those old drafts discarded? (I haven't touched them.)
 5. **Two Meta defaults are still on:** "Relevant comments" and "Add video effects" (Advantage+ essentials). I turned off every AI text/video/image change. Say if you want those two off too.
-6. **Film one face-to-camera ad** (12–15 s), e.g. "I'm Bilal. I build websites for small businesses in Manchester, from Kuwait. Send me your website and I'll tell you the first thing I'd fix."
+6. **Pixel:** create the Meta Pixel in Events Manager (steps in `ads/pixel-plan.md`), then say yes for websitebuilder to add a cookie banner + pixel to bracketkw.com.
+7. **Film one face-to-camera ad** (12–15 s), e.g. "I'm Bilal. I build websites for small businesses in Manchester, from Kuwait. Send me your website and I'll tell you the first thing I'd fix."
 
 ## 10. What's in Ads Manager (draft)
 - Ad account **Bracket KW** (Business portfolio "Bracket KW"), Page "Bracket Kuwait", Instagram **@bracketkw**.
