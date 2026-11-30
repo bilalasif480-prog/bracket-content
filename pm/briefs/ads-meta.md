@@ -1,3 +1,5 @@
+> **⛔ PAUSED (Bilal, 30 Nov 2026 17:46): "pause the ads agent completely: stop the current runs and turn off its weekly task."** Any ads run that reads this must STOP NOW: build nothing more in Ads Manager, publish nothing, leave any draft as it is, commit only what's already written, and send Bilal one line saying it stopped (and whether a draft exists). Weekly task is off until Bilal turns it back on in chat.
+
 # Ads agent brief: Meta ads for Bracket (set 30 Nov 2026)
 
 Bilal, 30 Nov 2026: "make a Meta ads agent: read business/bracket.md, plan the full ad strategy for my new business, build the ads in Ads Manager as drafts, check them weekly, and ask my yes before spending money."

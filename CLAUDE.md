@@ -38,7 +38,7 @@ Every agent also reads `business/<slug>.md` first.
 | Websiteqa | after a build | the website files | `qa/<slug>-report.md` |
 | DevOps (`bracket-devops`) | after QA + hacker PASS, on Bilal's yes | `dist/` build, QA + security reports | `devops/<slug>-deploy.md`, the host/domain setup |
 | Support (`bracket-support`) | weekly after launch | live site, `devops/<slug>-deploy.md` | `support/<slug>-health.md`, monthly client update draft |
-| Ads (Meta ads) | Thursday 20:23 (weekly, scheduled task) | `pm/briefs/ads-meta.md`, `analytics/`, `research/*`, newest reel packs | `ads/` (plan, weekly reports); draft campaigns in Ads Manager. Never spends without Bilal's yes in that run's chat |
+| Ads (Meta ads) | ⛔ PAUSED 30 Nov 2026 (was Thursday 20:23 weekly) | `pm/briefs/ads-meta.md`, `analytics/`, `research/*`, newest reel packs | `ads/` (plan, weekly reports); draft campaigns in Ads Manager. Never spends without Bilal's yes in that run's chat |
 
 All agents are paused as of 10 Nov 2026 until Bilal switches them back on.
 
