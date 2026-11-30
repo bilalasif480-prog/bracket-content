@@ -1,6 +1,6 @@
 # Bracket leads — UK small businesses (Manchester first)
 
-Brief: `pm/briefs/salesman-uk-smb.md`. Status: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
+Brief: `pm/briefs/salesman-uk-smb.md`. Status: **30 Nov 2026 batch 1 sent** (10/10 Instagram DMs from @bracketkw, 09:00–09:14 UK, Bilal approved in chat; follow-ups due Thu 3 Dec if no reply). Earlier: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
 Public repo: business handles only. No phone numbers, personal names, emails or DM text (drafts went to Bilal in chat).
 Checked with public info only: Google listings, Instagram (read-only, Bilal's Chrome), Companies House, directories. Activity = last Instagram post seen 27 Nov 2026.
 
@@ -36,13 +36,32 @@ For today's 3–4 p.m. UK window (18:00–19:00 Kuwait), waiting for Bilal's yes
 | 19 | @befitmassagetherapy | sports massage therapist, Stockport (SK1) | owner / therapist | A | no website; prices, hours and reviews only in IG highlights (booking app already works) | No or weak website | Website linked to existing booking (free offer) | no site | 76 | B | likely sole trader (no Ltd found) | Instagram DM | 2026-11-27 15:47 UK | | sent |
 | 20 | @grand.joinery.services | joiner / fitted furniture, Manchester (travels to jobs) | owner | A | 117 Google reviews but no website (Google points to Instagram), no quote form; IG quiet since Jun 2026 | Quotes & enquiries | Website + quote form with photos (free offer) | no site | 74 | B | unknown (GRAND JOINERY LIMITED is a Hounslow company, not them) | Instagram DM | 2026-11-27 15:52 UK | | sent |
 
+## 30 Nov 2026 batch 1 (sent)
+Sent 09:00–09:14 UK after Bilal's yes in chat. Areas: Urmston, Salford, Withington, Levenshulme, Trafford Park. ~45 businesses checked, 10 picked (7 A, 3 B), all website pitches. No replies to the 27 Nov DMs yet (checked 30 Nov 08:30 UK); @milliondollarnails.urmston sent an automatic "thanks for contacting us" reply (not a real reply).
+
+| # | business handle | business type | decision-maker role | group (A/B) | problem found | problem type | service pitched | SEO/GEO finding | score | grade | company type | channel | first sent | follow-up sent | status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 21 | @milliondollarnails.urmston | nail & beauty salon, Higher Rd, Urmston | unknown (owner) | A | no website; booking by phone from bio; bio link to Facebook; 237 Google reviews; salon just refitted | Bookings & orders | Website + online booking (free offer) | no site | 92 | A | unknown (an older MILLION DOLLAR NAILS LTD is dissolved) | Instagram DM | 2026-11-30 09:00 UK | | sent (auto-reply only) |
+| 22 | @lafromagerie_urmston | wine & cheese bar, Eden Square, Urmston | owners (reply to reviews) | A | no website: Google "website" is a Linktree holding dozens of tastings, jazz and art nights + table booking; 99 Google reviews | No or weak website | Website: events calendar + table booking (free offer) | no site (Linktree) | 88 | A | unknown (LA FROMAGERIE URMSTON LTD dissolved) | Instagram DM | 2026-11-30 09:01 UK | | sent |
+| 23 | @nailstory_urmston | nail salon, Station Rd, Urmston | unknown (owner) | A | no website; price list + "read our policy before booking" only in highlights; 79 Google reviews | Bookings & orders | Website + online booking (free offer) | no site | 88 | A | unknown | Instagram DM | 2026-11-30 09:03 UK | | sent |
+| 24 | @glossybychau | nail studio (3 techs), Higher Rd, Urmston | owner / nail artist | A | no website; "availability on stories", booking by DM; 34 Google reviews | Bookings & orders | Website + online booking (free offer) | no site | 85 | A | unknown | Instagram DM | 2026-11-30 09:04 UK | | sent |
+| 25 | @doubagels | dog-friendly bagel café, Flixton Rd, Urmston (opened ~Sep 2026) | owners | A | new café, no website; bio link to Facebook; menu only in posts; 77 Google reviews | No or weak website | Website: menu, hours, pre-orders (free offer) | no site | 85 | A | unknown | Instagram DM | 2026-11-30 09:06 UK | | sent |
+| 26 | @another_egg_in_the_wall | Japanese-inspired café, Brook Rd, Urmston | unknown (owner) | A | no website; walk-in only, Wed–Sun; 129 Google reviews | No or weak website | Website: menu, opening days, map (free offer) | no site | 84 | A | Ltd (ANOTHER EGG IN THE WALL LTD) | Instagram DM (no public email found) | 2026-11-30 09:07 UK | | sent |
+| 27 | @todds_barber | barber, Broughton Lane, Salford | unknown (owner) | A | Google "website" is Facebook; no online booking; 128 Google reviews; last post 19 Oct | Bookings & orders | Website + online booking (free offer) | no site (Facebook) | 80 | A | unknown | Instagram DM | 2026-11-30 09:09 UK | | sent |
+| 28 | @carburante_cafe | café, Trafford Park | unknown (owner) | A | no website; menu + buffet only in highlights; bio links to Google Maps; active 20 Nov | Bookings & orders | Website: menu + buffet order form (free offer) | no site | 72 | B | unknown | Instagram DM | 2026-11-30 09:10 UK | | sent |
+| 29 | @izzyscafegrill | café & charcoal grill, Wilmslow Rd, Withington | unknown (owner) | A | no website, no bio link; open to 10 pm; Instagram quiet since late summer | No or weak website | Website: menu + ordering for collection (free offer) | no site | 68 | B | unknown | Instagram DM | 2026-11-30 09:12 UK | | sent |
+| 30 | @friend_cafe.manchester | café, Stockport Rd, Levenshulme | unknown (owner) | A | no website; bio links to Google Maps; 205 Google reviews; small Instagram | No or weak website | Website: menu, prices, hours (free offer) | no site | 64 | B | unknown | Instagram DM | 2026-11-30 09:14 UK | | sent |
+
+### Checked 30 Nov, skipped / C
+- Has a website already: Moonbeam Coffee House, Kin Bakehouse, Empire Barbers Urmston, EmmaLou Cakes, Coopers Pantry, Soho41, Hot Doggy's Grooming, Soul Fitness Prestwich, English Rose Bakery (20k followers, workshops site).
+- Booking tool already working: Snip Doggy Dawg (Savvy), Stanley's Barbershop (Resurva), Salford Gents (Booksy), KC Barbers, Glam & Glow by Fatimah (Treatwell).
+- No Message button / inactive / can't verify: JS Nails Urmston, Growling Groomers, Sef Barbers (old posts), woof n tumble (1 post), Gravity Barber (handle unclear).
+- Paw Pad Altrincham — "not accepting new clients". K9 Services MCR Ltd (130 reviews, no site) — no Instagram found, no public email.
+
 ## Reserves (B, not in batch 1)
 - @kioskonlapwing — coffee hatch, West Didsbury — 68 — no website (Linktree), but a takeaway hatch: booking/ordering barely helps.
-- @friend_cafe.manchester — café, Levenshulme — 66 — no website, but small and quiet Instagram.
 
 ## Reserves (batch 2, not used)
-- @izzyscafegrill — café & grill, Withington — ~72 B — no website; small Instagram (17 posts), last post 29 Oct.
-- @carburante_cafe — café, Trafford Park — ~70 B — no website; menu only in a highlight. Left out to limit cafés.
 - @usfour__ — café/bar, Sale — ~66 B — Google points to Facebook.
 - @pinkclubbeauty — nail & beauty, Seymour Grove, Old Trafford — ~66 B — no website, but books via Treatwell.
 - @kirans.glamour.studio — hair & beauty, Altrincham — ~60 — last post Jul 2026; bio may link a site (not checked).
@@ -76,4 +95,4 @@ For today's 3–4 p.m. UK window (18:00–19:00 Kuwait), waiting for Bilal's yes
 | week | sent | replies | calls | wins |
 |---|---|---|---|---|
 | w/c 23 Nov 2026 | 20 | 0 | 0 | 0 |
-| w/c 30 Nov 2026 | 0 | 0 | 0 | 0 |
+| w/c 30 Nov 2026 | 10 | 0 | 0 | 0 |
