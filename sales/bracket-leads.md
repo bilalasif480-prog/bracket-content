@@ -1,6 +1,6 @@
 # Bracket leads — UK small businesses (Manchester first)
 
-Brief: `pm/briefs/salesman-uk-smb.md`. Status: **30 Nov 2026 batch 1 sent** (10/10 Instagram DMs from @bracketkw, 09:00–09:14 UK, Bilal approved in chat; follow-ups due Thu 3 Dec if no reply). Earlier: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
+Brief: `pm/briefs/salesman-uk-smb.md`. Status: **30 Nov 2026 batch 2 drafted** (10, #31–40, waiting for Bilal's yes, for 3–4 p.m. UK). **30 Nov 2026 batch 1 sent** (10/10 Instagram DMs from @bracketkw, 09:00–09:14 UK, Bilal approved in chat; follow-ups due Thu 3 Dec if no reply). Earlier: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
 Public repo: business handles only. No phone numbers, personal names, emails or DM text (drafts went to Bilal in chat).
 Checked with public info only: Google listings, Instagram (read-only, Bilal's Chrome), Companies House, directories. Activity = last Instagram post seen 27 Nov 2026.
 
@@ -57,6 +57,35 @@ Sent 09:00–09:14 UK after Bilal's yes in chat. Areas: Urmston, Salford, Within
 - Booking tool already working: Snip Doggy Dawg (Savvy), Stanley's Barbershop (Resurva), Salford Gents (Booksy), KC Barbers, Glam & Glow by Fatimah (Treatwell).
 - No Message button / inactive / can't verify: JS Nails Urmston, Growling Groomers, Sef Barbers (old posts), woof n tumble (1 post), Gravity Barber (handle unclear).
 - Paw Pad Altrincham — "not accepting new clients". K9 Services MCR Ltd (130 reviews, no site) — no Instagram found, no public email.
+
+## 30 Nov 2026 batch 2 (drafted)
+For today's 3–4 p.m. UK window (18:00–19:00 Kuwait), waiting for Bilal's yes. Areas: Bury, Radcliffe, Whitefield, Bolton, Westhoughton, Eccles. ~45 businesses checked (Google Maps, Instagram read-only, Companies House), 10 picked (7 A, 3 B), all website pitches.
+
+| # | business handle | business type | decision-maker role | group (A/B) | problem found | problem type | service pitched | SEO/GEO finding | score | grade | company type | channel | first sent | follow-up sent | status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 31 | @bravestkidstattoo | tattoo & piercing studio, The Rock, Bury | owner | A | no website: Google "website" is Facebook; appointment prep, shop info, portfolios only in highlights; walk-ins by DM; 142 Google reviews | Quotes & enquiries | Website: portfolios, appointment prep + enquiry form with reference photos (free offer) | no site | 96 | A | Ltd (BRAVEST KIDS LIMITED) | Instagram DM | | | drafted |
+| 32 | @mercurydetailingltd | car detailing studio, Westhoughton (Bolton) | owner | A | no website; packages only in a highlight, bio links to YouTube; 499 Google reviews; active 28 Nov | Bookings & orders | Website: packages + prices + booking request (free offer) | no site | 96 | A | Ltd (MERCURY DETAILING LTD) | Instagram DM | | | drafted |
+| 33 | @the_gatsbysalon | hair & beauty salon (2 salons) + training academy, Eccles | owner/manager | A | no website: Google "website" is Facebook; booking by phone (two numbers); FAQ in highlights | No or weak website | Website: both salons, services, academy, online booking (free offer) | no site | 95 | A | unknown (old Ltd dissolved 2018) | Instagram DM | | | drafted |
+| 34 | @bridgecoffeebol | coffee shop, Bradford St, Bolton | unknown (owner) | A | no website: Google "website" is Instagram; menu and cakes only in posts/highlights; 226 Google reviews | No or weak website | Website: menu, hours, map, cake pre-orders (free offer) | no site | 90 | A | unknown | Instagram DM | | | drafted |
+| 35 | @nailclub.bury | nail, brow & lash salon, The Rock, Bury | owner | A | no website, no online booking; "DM or call"; 137 Google reviews; active 28 Nov | Bookings & orders | Website + online booking (free offer) | no site | 92 | A | unknown | Instagram DM | | | drafted |
+| 36 | @carclinicmobile | mobile valeting & detailing, Bolton | owner | A | no website; quotes by phone only; 50 Google reviews | Quotes & enquiries | Website + quote form with car, postcode, photos (free offer) | no site | 85 | A | likely Ltd (unconfirmed) | Instagram DM | | | drafted |
+| 37 | @apcupping | cupping, massage & pain clinic, Bolton | owner | A | no website: Google "website" is Instagram; price list in highlights; booking app link works; 213 Google reviews | No or weak website | Website linked to existing booking (free offer) | no site | 82 | A | unknown (no matching Ltd) | Instagram DM | | | drafted |
+| 38 | @demianddogs | dog groomer & pet services, Little Lever, Bolton | owner | A | no website (Linktree only); 69 Google reviews; newest post date not confirmed | Bookings & orders | Website + online booking (free offer) | no site | 78 | B | unknown (no matching Ltd) | Instagram DM | | | drafted |
+| 39 | @pawtastic_boutique_ | dog groomer, Radcliffe | owner / groomer | A | no website; services only on Instagram; booking by call/DM; 29 Google reviews; small Instagram | Bookings & orders | Website + online booking (free offer) | no site | 76 | B | unknown | Instagram DM | | | drafted |
+| 40 | @hotdoggysgrooming | dog grooming salon, Whitefield | owner / groomer | B | website in bio didn't load (30 Nov); Google listing unclaimed, no website; 40 Google reviews; last post Apr 2026 | No or weak website | New website + online booking (free offer) | site down | 70 | B | unknown | Instagram DM | | | drafted |
+
+## Reserves (30 Nov batch 2, not used)
+- @happynailsbury — nail salon, The Rock, Bury — ~70 B — Google "website" is Instagram but books via Setmore; next door to Nail Club.
+- Woof Cuts — dog groomer, Eccles — ~60 — no website, 11 reviews; Instagram not checked.
+
+## Skipped / C (checked 30 Nov 2026)
+- Blush Lounge, Bury — C: inactive since 2018, no Message button.
+- Vanity Fur Dog Daycare & Spa, Horwich — C: no Message button.
+- Cliff Barber's, Radcliffe — C: last post Sep 2025.
+- Diligent Ink, Bury — C: last post Feb 2026.
+- Woof N Tumble, Prestwich — C: 1 post, no Message button.
+- Peak Barbers (Radcliffe), Two Souls Tattoo (Bury), Mandys Bakery (Bolton), Oh So Tasty Café (Radcliffe), Saint Georges Bakery (Bury), Brewed Coffee Co (Horwich) — C: no Instagram found.
+- Many others checked already have websites (Prestwich/Whitefield florists and physios, Ramsbottom cafés, Heaton Moor barbers, Bury gyms, Bolton florists and clinics).
 
 ## Reserves (B, not in batch 1)
 - @kioskonlapwing — coffee hatch, West Didsbury — 68 — no website (Linktree), but a takeaway hatch: booking/ordering barely helps.
