@@ -93,6 +93,11 @@ Pick the level at intake and say it in the report. Top rules 1–3 apply at ever
 
 **One test at a time.** Run tests one after another, never in parallel. Parallel runs overloaded this Mac on 29 Nov 2026: the emulator and Simulator timed out, pages failed to load, and the results were false FAILs and blank screenshots. Only the screenshot review (reading finished contact sheets) may be split between helpers.
 
+**Keep the Mac cool and clean (Bilal, 1 Dec 2026):**
+- **Simulators:** open the iOS Simulator or the Android emulator only when a test needs it, and close it as soon as that test is done (`xcrun simctl shutdown all` then quit Simulator; `adb emu kill`). Never leave one running between tests or after the run.
+- **Spotlight:** the first thing every run does is put an empty `.metadata_never_index` file in each QA output folder it creates, so Spotlight never indexes the screenshots. Never switch Spotlight off for the whole Mac.
+- **Never delete** website files, images, `dist/` folders, deploy backups or the repo. Cleanup touches only QA output (see 7.12).
+
 **Browsers, networks and settings: every run**
 | What | How | If it can't run |
 |---|---|---|
@@ -400,4 +405,4 @@ One report (doc or `qa/<slug>-report.md`):
 1. websitebuilder fixes the bugs: no redesigns, the same design system, smallest change.
 2. QA reruns the failed checks, then all the automatic passes again, then the real-phone checks for anything visible on phones. (Since 30 Nov 2026, top rule 3 applies: during the fix loop re-check the fixed items and their pages; the final full QA runs on dev before go live; live gets quick real-visitor checks after the deploy.)
 3. When the verdict is PASS, deploy to **dev/staging** (bracket-devops). Live only after Bilal types "go live".
-4. Keep the scripts' JSON and the screenshots with the report, so the next run can compare (regression, section 6).
+4. After Bilal says "go live" and the live checks (top rule 3, step 6) pass, delete that run's screenshots, contact sheets and temp QA files. Keep `REPORT.md` and every `.json` file, so the next run can still compare (regression, section 6). If Bilal doesn't go live, keep the screenshots until he says so. Never delete website files, images, `dist/` folders, deploy backups or the repo.
