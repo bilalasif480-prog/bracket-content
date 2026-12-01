@@ -35,7 +35,7 @@ Every agent also reads `business/<slug>.md` first.
 | Instaupload | with instamake | `week-NN/POSTING-PLAN.md` | `week-NN/SCHEDULED.md` |
 | Salesman | weekdays 09:47 (scheduled; sends + replies without approval since 30 Nov) | `research/niche-report.md` | `sales/<slug>-leads.md` |
 | Websitebuilder | on request | `research/niche-report.md` | the website files |
-| Websiteqa | after a build | the website files | `qa/<slug>-report.md` |
+| Websiteqa | after a build | the website files, `pm/briefs/qa-playwright-dashboard.md` | `qa/<slug>-report.md`, `qa/<slug>-tests/` (test cases + Playwright pack, since 1 Dec 2026), `qa-dashboard/` (client test dashboard) |
 | DevOps (`bracket-devops`) | after QA + hacker PASS, on Bilal's yes | `dist/` build, QA + security reports | `devops/<slug>-deploy.md`, the host/domain setup |
 | Support (`bracket-support`) | weekly after launch | live site, `devops/<slug>-deploy.md` | `support/<slug>-health.md`, monthly client update draft |
 | Ads (Meta ads) | ⛔ PAUSED 30 Nov 2026 (was Thursday 20:23 weekly) | `pm/briefs/ads-meta.md`, `analytics/`, `research/*`, newest reel packs | `ads/` (plan, weekly reports); draft campaigns in Ads Manager. Never spends without Bilal's yes in that run's chat |
