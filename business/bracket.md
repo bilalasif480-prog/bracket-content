@@ -12,7 +12,7 @@ Last updated: 2026-11-27 by Bilal (via PM): **founding client offer PAUSED** and
 - **Instagram:** @bracketkw
 - **WhatsApp:** +965 9949 4186 (wa.me/96599494186) — Bilal, 18 Nov 2026
 - **Email:** bracketkw@gmail.com (never hello@bracket.studio)
-- **Domain:** not chosen yet — use `https://DOMAIN/` placeholder
+- **Website:** https://bracketkw.com — live since 1 Dec 2026 (use this, never a placeholder)
 
 ## 2. What it sells
 - **What it is (Bilal, 26 Nov 2026):** "Bracket is me, Bilal: a freelance web developer." Use this wording on the website, in sales messages, DMs and emails. Never call Bracket a "studio" or "agency", and no longer "software house".
@@ -28,7 +28,7 @@ Last updated: 2026-11-27 by Bilal (via PM): **founding client offer PAUSED** and
   - **GEO** — getting found and cited in AI answers (ChatGPT, Perplexity, Gemini, Google AI Overviews).
 - **Does NOT sell:** QA / testing as a stand-alone service (PM assumption 18 Nov 2026).
   Every build is still checked before launch — that is part of the job, not a product.
-- **Prices (official, Bilal 23 Nov 2026, GBP):** website Starter £655 · website Business £1,315 · online store from £2,195 · care plan £43/month · AI agent £875 setup + £109/month · mobile app from £3,995 · local SEO £325/month · GEO £215/month (£490/month with SEO) · SEO + GEO audit £215. Payment 50/20/30 via PayPal. (The founding-client exception below is PAUSED.)
+- **Prices (official, Bilal 23 Nov 2026, GBP):** website Starter £655 · website Business £1,315 · online store from £2,195 · care plan £43/month · AI agent £875 setup + £109/month · mobile app from £3,995 · local SEO £325/month · GEO £215/month (£490/month with SEO) · SEO + GEO audit £215. Payment 50/20/30 by bank transfer or PayPal. (The founding-client exception below is PAUSED.)
 - **Prices on the site:** "from" prices only, on each service page (websites from £655, apps from £3,995, AI agents from £875 + £109/month, local SEO from £325/month, GEO from £215/month). Exact price always comes in a written scope and quote. Never say "we don't list prices".
 - **Founding client offer: ⛔ PAUSED (Bilal, 27 Nov 2026).** Hidden on the website (commented out, not deleted). **Agents must not mention it in reels, covers, captions, DMs, emails, comment replies or any other content until Bilal turns it back on in chat.** Don't say "no upfront payment", "pay only when you're happy", "first 5 clients" or "founding place". The text below is kept only so it can be switched back on.
   - *Paused text (was on the site, 26 Nov 2026):* the first 5 website clients pay nothing upfront and pay only when they're happy. Scope agreed in writing; full site built on a preview link; 2 rounds of changes included; domain registered in the client's name from the start; site stays on the preview link until paid; files and logins handed over after payment; extra work quoted separately; a happy client agrees to an honest public review. Reels may use "Your website first. You pay only when you're happy." (first 5 clients).

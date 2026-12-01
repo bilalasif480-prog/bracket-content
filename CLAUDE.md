@@ -23,6 +23,13 @@ This repo replaces the old Mac folder `/Users/bilal/Desktop/bilal copy/instagram
 No Metricool or any other social tool (Bilal, 18 Nov 2026): Instamake and Instapulse go to instagram.com in Bilal's Chrome (Claude in Chrome) to post, read Insights, comments and DMs. That needs his Mac on with Chrome open; if it isn't, they don't post and say what is waiting.
 Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bilal's Chrome to send Instagram DMs from @bracketkw to UK small-business leads, Manchester first, all business types (brief: `pm/briefs/salesman-uk-smb.md`). Email only to limited companies, with an opt-out. No cold WhatsApp messages and no cold texts. Pace: batches of 10, max 20 a day, weekdays only: batch 1 about 9–10 a.m. UK, batch 2 about 3–4 p.m. UK, never in the 12–2 p.m. UK lunch rush or at weekends. It sends only the exact batch Bilal approved in that run's chat, no links in the first message, and stops on any Instagram warning. No phone numbers, personal names, emails or DM text in this repo. **Standing approval (Bilal, 30 Nov 2026 17:50):** the salesman sends new batches, follow-ups and replies to DMs by itself without asking first — like a real person, honest persuasion only, official prices and approved offers only; it hands payment/contract/custom-price/complaint conversations to Bilal and stops on any Instagram warning. Pace limits above still apply.
 
+## Website changes keep the profile current (Bilal, 1 Dec 2026)
+Every time a website change goes live (prices, services, offers, pages, contact details, anything an agent might quote), the PM, in the same job:
+1. updates `business/bracket.md` to match the live site;
+2. adds a short "What changed" note to `pm/TASKBOARD.md` for instamake, instapulse, salesman and bracket-geo;
+3. for a new service or a price change, asks instamake to plan a reel about it for the next pack (Bilal approves as normal).
+No agent may use a price, service or offer that is no longer on the live site.
+
 ## Agents and who owns what
 Every agent also reads `business/<slug>.md` first.
 
