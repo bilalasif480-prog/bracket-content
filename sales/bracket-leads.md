@@ -75,6 +75,7 @@ Sent 10/10 from @bracketkw, 15:02–15:55 UK, after Bilal's yes in chat; none sk
 | 40 | @hotdoggysgrooming | dog grooming salon, Whitefield | owner / groomer | B | website in bio didn't load (30 Nov); Google listing unclaimed, no website; 40 Google reviews; last post Apr 2026 | No or weak website | New website + online booking (free offer) | site down | 70 | B | unknown | Instagram DM | 2026-11-30 15:55 UK | | sent |
 
 ## 1 Dec 2026 batch 2 (drafted #41–50, sending 3–4 p.m. UK)
+BATCH 2 ASSIGNED 2026-12-01 (scheduled batch 2 run, started 14:53 UK)
 Batch 2 plan changed 2026-12-01 (Bilal, 13:15 UK): the two one-off 15:00 UK runs are paused. The 14:23 batch 2 task sends today's batch 2 itself (held-over drafts #41–50 first, minus anyone already messaged today). Batch 1 sent 10 (#51–60), so batch 2 max 10, day max 20.
 Inbox checked 08:30 UK as @bracketkw (Primary, Requests): no replies to the 40 DMs sent 27 + 30 Nov. No follow-ups due today (27 Nov DMs due Wed 2 Dec; 30 Nov DMs due Thu 3 Dec). Areas: Ashton-under-Lyne, Stalybridge, Heywood, Leigh, Swinton, Royton, Middleton. ~60 businesses checked (Google Maps, Instagram read-only, Companies House), 10 picked (8 A, 2 B), all website pitches.
 
