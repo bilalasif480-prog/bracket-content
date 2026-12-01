@@ -32,11 +32,24 @@ const URL_ = process.env.DASH_URL || 'http://127.0.0.1:3000', OUT = process.env.
   await page.getByRole('link', { name: 'See the report' }).click();
   await page.waitForTimeout(800);
   await shot('07-report.png');
-  await page.getByText(/passed checks/).click();
+  await page.locator('#passed-group > summary').click();
   await page.locator('#video').scrollIntoViewIfNeeded();
   await page.waitForTimeout(1500);
   await shot('08-report-video.png');
   await page.screenshot({ path: path.join(OUT, '09-report-full.png'), fullPage: true });
+  // Phone-sized viewer: the live view of a second run, at 390x844.
+  if (process.env.PHONE !== '0') {
+    const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, storageState: await ctx.storageState() });
+    const pp = await phone.newPage();
+    await pp.goto(URL_ + '/sites');
+    await pp.getByRole('button', { name: 'Run tests' }).click();
+    await pp.waitForURL(/\/live$/);
+    await pp.locator('.check-list li.passed').nth(11).waitFor({ timeout: 120000 });
+    await pp.waitForTimeout(700);
+    await pp.screenshot({ path: path.join(OUT, '10-phone-live-view.png') });
+    await pp.locator('#done-card').waitFor({ state: 'visible', timeout: 300000 });
+    await phone.close();
+  }
   const video = page.video();
   await ctx.close();
   fs.renameSync(await video.path(), path.join(OUT, 'walkthrough.webm'));

@@ -1,4 +1,4 @@
-// Tiny static server for the demo site. Usage: node demo-site/serve.js [port]
+// Tiny static server for the Demo Salon site (made-up business). Usage: npm run demo-site  (or node demo-site/serve.js [port])
 const http = require('http'), fs = require('fs'), path = require('path');
 const root = __dirname, port = Number(process.argv[2] || process.env.DEMO_SITE_PORT || 4100);
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml' };

@@ -23,6 +23,7 @@
       c.hidden = (q && c.dataset.search.indexOf(q) < 0) || (f && c.dataset.state !== f);
     });
     document.querySelectorAll('.client-group').forEach(function (g) { g.hidden = !g.querySelector('.site-card:not([hidden])'); });
+    $('no-match').hidden = !!document.querySelector('.client-group:not([hidden])');
   }
   if (find && filter) { find.addEventListener('input', applyFilter); filter.addEventListener('change', applyFilter); }
 
@@ -88,6 +89,8 @@
       return '<li id="row-' + i + '" class="' + c.status + '">' + icon(c.status) + '<span class="mono">' + esc(c.caseId) + '</span><span>' + esc(c.name) +
         ' <span class="dev">· ' + device(c.project) + '</span></span>' + stateText(c.status) + '</li>';
     }).join('');
+    var running = checks.find(function (c) { return c.status === 'running'; });
+    if (running) { $('screen').classList.toggle('phone', running.project === 'phone'); $('device').textContent = device(running.project); }
     progress();
   }
   function updateRow(i) {
@@ -96,6 +99,7 @@
     li.innerHTML = icon(c.status) + '<span class="mono">' + esc(c.caseId) + '</span><span>' + esc(c.name) + ' <span class="dev">· ' + device(c.project) + '</span></span>' + stateText(c.status);
     if (c.status === 'running') {
       $('device').textContent = device(c.project);
+      $('screen').classList.toggle('phone', c.project === 'phone');
       if (!userScrolled) { autoScroll = true; list.scrollTop = Math.max(0, li.offsetTop - 80); }
     }
   }
@@ -114,14 +118,15 @@
   function onState(r) {
     run = r;
     $('queued').hidden = r.state !== 'queued';
-    if (r.state === 'queued') $('queued-text').textContent = 'Another test run is going on this site. Yours is next in line (' + r.queuePosition + ' in the queue). You can stay on this page; it starts by itself.';
+    if (r.state === 'queued') $('queued-text').textContent = 'Other test runs are going on right now. Yours is next in line (' + r.queuePosition + ' in the queue). You can stay on this page; it starts by itself.';
     if (r.checks && r.checks.length && r.checks.length !== checks.length) { checks = r.checks; renderList(); }
     if (r.state === 'done' || r.state === 'stopped') return finish(r);
     if (r.state === 'error') { finished = true; $('error').hidden = false; $('stop-form').hidden = true; note.textContent = 'The test run couldn\'t finish.'; es.close(); }
   }
   function finish(r) {
     finished = true; es.close();
-    $('stop-form').hidden = true;
+    clearTimeout(lostTimer); lostTimer = null;
+    $('live-controls').hidden = true; $('live-dot').hidden = true; $('queued').hidden = true;
     if (r.state === 'stopped' && !r.result) { window.location = '/runs/' + runId; return; }
     var res = r.result || { total: checks.length, failed: 0 };
     checks = r.checks; renderList();
@@ -131,16 +136,28 @@
     $('announce').textContent = title;
   }
 
-  var es = new EventSource('/runs/' + runId + '/events');
+  var es;
+  function connect() {
+    if (finished) return;
+    es = new EventSource('/runs/' + runId + '/events');
+    bind();
+  }
+  function bind() {
   es.addEventListener('open', function () {
-    clearTimeout(lostTimer);
+    clearTimeout(lostTimer); lostTimer = null;
     if (note.dataset.lost) { note.hidden = !shot.src; delete note.dataset.lost; }
   });
   es.addEventListener('error', function () {
     if (finished) return;
-    note.hidden = false; note.dataset.lost = '1'; note.textContent = 'Live view paused. Reconnecting…';
-    clearTimeout(lostTimer);
-    lostTimer = setTimeout(function () { note.textContent = 'The test is still running. You\'ll see the full video when it ends.'; }, 15000);
+    if (!note.dataset.lost) { note.hidden = false; note.dataset.lost = '1'; note.textContent = 'Live view paused. Reconnecting…'; }
+    if (!lostTimer) lostTimer = setTimeout(function () { note.textContent = 'The test is still running. You\'ll see the full video when it ends.'; }, 15000);
+    // The browser gives up for good on a 404/429 (for example after being signed out): check and retry ourselves.
+    if (es.readyState === EventSource.CLOSED) {
+      fetch('/sites', { redirect: 'manual', credentials: 'same-origin' }).then(function (res) {
+        if (res.type === 'opaqueredirect' || res.status === 303) window.location = '/login?expired=1';
+        else setTimeout(connect, 5000);
+      }).catch(function () { setTimeout(connect, 5000); });
+    }
   });
   es.addEventListener('state', function (e) { onState(JSON.parse(e.data)); });
   es.addEventListener('check', function (e) {
@@ -156,4 +173,6 @@
     shot.src = 'data:image/jpeg;base64,' + d.data; shot.hidden = false; note.hidden = true;
     if (d.url) $('addr').textContent = d.url;
   });
+  }
+  connect();
 })();

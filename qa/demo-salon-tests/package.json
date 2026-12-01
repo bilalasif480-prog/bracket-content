@@ -3,6 +3,8 @@
   "private": true,
   "description": "Automated website checks for Demo Salon (a made-up demo business).",
   "scripts": {
+    "postinstall": "playwright install chromium || echo \"Could not download the test browser. Run: npx playwright install chromium\"",
+    "demo-site": "node demo-site/serve.js",
     "test": "playwright test",
     "test:watch": "playwright test --headed",
     "report": "playwright show-report"

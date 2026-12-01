@@ -5,7 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "start": "node server.js",
-    "demo-site": "node demo-site/serve.js"
+    "demo-site": "node ../qa/demo-salon-tests/demo-site/serve.js"
   },
   "dependencies": {
     "@fontsource/archivo": "^5.2.8",

@@ -15,6 +15,8 @@ export default defineConfig({
     ['html', { open: 'never', outputFolder: 'playwright-report' }],
   ],
   use: {
+    // The address the checks open. This demo pack checks the Demo Salon site that comes with it
+    // (start it with `npm run demo-site`). In a real client pack this default is the client's live website.
     baseURL: process.env.BASE_URL || 'http://127.0.0.1:4100',
     video: 'on',
     screenshot: 'on',

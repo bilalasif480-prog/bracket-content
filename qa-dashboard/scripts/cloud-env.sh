@@ -6,4 +6,6 @@ FFREV=$(node -p "require('$QA_DIR/node_modules/playwright-core/browsers.json').b
 export PLAYWRIGHT_BROWSERS_PATH=/tmp/pw-shim
 mkdir -p "$PLAYWRIGHT_BROWSERS_PATH/ffmpeg-$FFREV"
 ln -sf /usr/local/bin/ffmpeg "$PLAYWRIGHT_BROWSERS_PATH/ffmpeg-$FFREV/ffmpeg-linux"
-echo "PW_CHROMIUM=$PW_CHROMIUM PLAYWRIGHT_BROWSERS_PATH=$PLAYWRIGHT_BROWSERS_PATH"
+# The cloud runs as root, where the Chromium sandbox cannot start. On the server it stays on (default).
+export QA_CHROMIUM_SANDBOX=0
+echo "QA_CHROMIUM_SANDBOX=0 PW_CHROMIUM=$PW_CHROMIUM PLAYWRIGHT_BROWSERS_PATH=$PLAYWRIGHT_BROWSERS_PATH"
