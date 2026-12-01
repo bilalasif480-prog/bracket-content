@@ -74,3 +74,5 @@ week-04 CARTOON pack (26 Nov, replaces the week-04 tracks above; 01–14 below).
 | 2026-11-26 | week-04 cartoon 12-price-waiting | ambient | 9220 |
 | 2026-11-26 | week-04 cartoon 13-locksmith-map | piano | 9221 |
 | 2026-11-26 | week-04 cartoon 14-old-website | house | 9203 |
+
+| 9321 | piano | rehook test reel (salon, posted 1 Dec 18:30) | 2026-12-01 |
