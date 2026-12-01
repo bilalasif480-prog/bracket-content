@@ -222,3 +222,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 2026-12-01 pm — Friday research task now checks the LIVE bracketkw.com (sitemap, read-only, 8 s pace) instead of the Mac website folder; flags PROFILE NEEDS UPDATE incl. payment methods.
 2026-12-01 pm — bracket-qa: close simulators after each test, .metadata_never_index in QA folders, delete screenshots/contact sheets after go live + live checks pass (reports and .json kept).
 2026-12-01 pm — new rule (CLAUDE.md + PM skill): every skill change goes to the repo, a claude.ai card and a Claude Code copy prompt in the same job.
+2026-12-01 15:06 UK salesman batch 2: 10 sent (#41–43, #46–50, #61–62), 0 replies handled (auto-replies only); day total 20/20, follow-ups due Fri 4 Dec.
