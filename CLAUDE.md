@@ -30,6 +30,13 @@ Every time a website change goes live (prices, services, offers, pages, contact 
 3. for a new service or a price change, asks instamake to plan a reel about it for the next pack (Bilal approves as normal).
 No agent may use a price, service or offer that is no longer on the live site.
 
+## Skill changes go everywhere (Bilal, 1 Dec 2026)
+Whenever any agent's skill changes, the PM updates it in all three places in the same job:
+1. the repo copy (e.g. `qa/bracket-qa-skill/`), committed and pushed;
+2. a skill card for claude.ai, for Bilal to save;
+3. a ready one-line prompt for Bilal to paste into Claude Code on his Mac, copying it into `~/.claude/skills/<skill>/`.
+Then it tells Bilal which places are done and which wait for him. The copies must never be left different.
+
 ## Agents and who owns what
 Every agent also reads `business/<slug>.md` first.
 
