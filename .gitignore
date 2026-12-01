@@ -8,3 +8,8 @@ clients/**/*.wav
 clients/**/*.jpg
 clients/**/*.jpeg
 clients/**/*.png
+# QA test packs + dashboard (1 Dec 2026)
+qa-dashboard/data/
+qa/**/test-results/
+qa/**/playwright-report/
+*.zip

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment · Demo Salon</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="demo-bar" data-testid="demo-label">DEMO — made-up business. Demo site, not a real business.</div>
+<header><a class="brand" href="index.html">Demo Salon</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="book.html">Book</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+<main><h1>Book an appointment</h1><p>This form is a demo. Nothing is sent anywhere.</p>
+<form id="booking" novalidate>
+<label>Your name<input name="name" id="name" autocomplete="name" aria-describedby="name-err"></label><span class="error" id="name-err"></span>
+<label>Email<input name="email" id="email" type="email" autocomplete="email" aria-describedby="email-err"></label><span class="error" id="email-err"></span>
+<label>Service<select name="service" id="service" aria-describedby="service-err"><option value="">Choose a service</option><option>Women's cut and finish</option><option>Men's cut</option><option>Full colour</option><option>Blow dry</option><option>Gel nails</option></select></label><span class="error" id="service-err"></span>
+<label>Date<input name="date" id="date" type="date" aria-describedby="date-err"></label><span class="error" id="date-err"></span>
+<button class="btn" type="submit">Request booking</button></form>
+<div id="confirm" class="confirm" role="status" hidden></div></main><footer>Demo Salon is a made-up business used to show automated website checks.</footer><script src="book.js"></script></body></html>
