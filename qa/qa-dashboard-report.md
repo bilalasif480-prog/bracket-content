@@ -1,5 +1,59 @@
 # QA report: client test dashboard (`qa-dashboard/`) + `qa/demo-salon-tests/`
 
+## Retest 1 Dec (commit `cf97edf`, "qa-dashboard fixes round 2")
+
+**Verdict: FAIL: 1 new High regression (R1). Of the 23 round-1 findings, 20 PASS, 1 partial (L1) and 2 FAIL (L8, L15, both Low). One new Low (N1).**
+Every High and Medium from round 1 is fixed. The blocker is new: the egress proxy added in this round breaks the "site is offline" case (R1).
+The demo site's move to `qa/demo-salon-tests/demo-site/` is approved by the PM and is not a finding.
+
+How it was run: fresh throwaway accounts and sites in the gitignored data folder (deleted after). Sites were added with `--allow-local`. I ran 9 full runs and 1 queued-then-left run: passing site at desktop 1440 (with queue + leave), phone 390 and 320 live runs, a broken site, an offline site, a stop mid-run, and two server-kill runs. Every live frame was recorded and measured again. axe + target-size + focus + sideways-scroll checks ran at 1440/390/320 with reduced motion. The downloaded zip was run in a clean folder following only its README.
+
+### New finding
+
+**R1 (High, regression). An offline website now takes ~6 minutes, is reported as "18 checks need fixing", and 2 checks falsely pass.**
+- Proof: site `http://127.0.0.1:4999` (nothing listening). Round 1: 25 s, banner "We couldn't open your website. Is it online?", all 20 failed. Now: 374 s (6 min). `unreachable: false`. Banner "18 checks need fixing. 2 of 20 passed." TC-10 "Pages fit the screen" **passed** on computer and phone. The reasons given are wrong ("The "Demo Salon" link wasn't on the page."). Every screenshot is a plain page reading **"Blocked by the test server: upstream error"**, which is tech wording shown to a client.
+- Cause: `lib/egress.js` answers a failed upstream connection (refused, DNS failure, timeout) with an HTTP **403 page** (`deny(res, 'upstream error')`), and the CONNECT path just drops the socket. Chromium therefore loads a normal page instead of getting `net::ERR_…`. `plainError()` never sees an unreachable error, and each check waits its full 30 s timeout.
+- Fix (websitebuilder): for upstream connect/DNS errors, don't send an HTTP page. Destroy the client socket (`res.socket.destroy()` / `sock.destroy()`), or answer **502** with `Connection: close` and no body. That way Chromium raises `net::ERR_TUNNEL_CONNECTION_FAILED` / `ERR_EMPTY_RESPONSE`. Then add `ERR_TUNNEL_CONNECTION_FAILED|ERR_EMPTY_RESPONSE|ERR_PROXY_CONNECTION_FAILED` to the unreachable regex in `plainError()`. Keep the 403 "blocked" page only for real policy blocks (private address), and word it plainly if a client can ever see it. Retest: an offline site must finish in under a minute with the "We couldn't open your website" banner and 0 passes.
+
+**N1 (Low, new). The site page for a site with no pack contradicts itself.** The Run panel shows a disabled "Run tests" with "Your test pack is being prepared…". Right below, "Last result" says "Press Run tests to check your website.", and the "being prepared" line appears a second time in the test pack card. Fix: when `!canRun`, have "Last result" say "No test runs yet." only, and show the "being prepared" line once.
+
+### Round 1 findings
+
+| ID | Result | Proof (this retest) |
+|---|---|---|
+| H1 phone live view too small | **PASS** | At 390×844 the screen gets class `phone` during phone checks and measures **234×506** (60% of the height), picture 234×506. At 320×640 it's 177×384. At 1440 the phone frame is 291×630. Shows "On a phone". Desktop checks keep 16:10 (342×214 at 390). |
+| H2 live page sideways scroll at 390 | **PASS** | `scrollWidth − clientWidth` = **0** at 390 and 320, while running and when done, also with a 98-character staging URL forced into the address bar. No element past the right edge. |
+| M1 Stop lands on "Test running…" | **PASS** | After "Stop it" I landed on the site page showing "Last result: **Stopped**. Stopped after 3 of 20 checks: 3 passed, 0 failed." History: "Stopped · 3/20 passed · 5 sec". |
+| M2 stopped run loses results / "Couldn't finish" / leave queue | **PASS** | Stopped run: `result {passed 3, failed 0}`, screenshots kept (TC-01 1, TC-02 4, TC-03 1), per-check videos + a 93 KB mp4. The unfinished check is "Not run". Badge "Stopped" on My sites and History. Report: "3 checks passed and 0 failed before it stopped." Leaving the queue goes back to the site page and leaves no run record (6 run folders = 6 real runs). |
+| M3 live view lost | **PASS** | Killed the server mid-run. t+1.5 s: "Live view paused. Reconnecting…". t+16.5 s: "The test is still running. You'll see the full video when it ends." After the restart (sessions gone) the page went by itself to `/login?expired=1`. |
+| M4 green text contrast | **PASS** | `--green-text` is now `#147a4c`. axe colour-contrast: 0 violations on all pages at 1440/390/320 (was serious ×20 on reports). |
+| M5 pack only works with demo site running | **PASS** | Clean folder, README only. `npm install` (3 packages, 0 vulnerabilities; the postinstall browser download is blocked in the cloud, which is expected, so the cloud's Chromium was used), `npm run demo-site` → "Demo site on http://127.0.0.1:4100" (served from the zip's own `demo-site/`), second terminal `npm test` → **20 passed (13.7 s)**, report + results made. README now says which site is checked, explains the two terminals, and has an easier Mac terminal step. |
+| M6 Run tests offered with no pack | **PASS** (see N1) | "Run tests" disabled + "Your test pack is being prepared. Bilal will let you know." A forced `POST /sites/client-b-nopack/run` → 303 back to the site page, no run created. |
+| L1 white frame at check start | **PARTIAL (Low, open)** | White frames down from 20 to **6 per run** (desktop TC-02, 04, 05, 08, 09, 10; phone 0), each still the check's first frame, shown **69–96 ms**. "about:blank" in the address bar: 0 (was 13). Cause: `framenavigated` fires on commit, before the new page's first paint. Fix in `tests/live.ts`: set `ready` on the main frame's first `load` (`page.once('load', …)`) or `domcontentloaded`, not on `framenavigated`. Belt and braces: skip a frame that is the same bytes as a blank frame (all 6 were the identical 6,283-byte JPEG). |
+| L2 admin grouped by slug | **PASS** | Headings "Client B Ltd", "Salon A Ltd" (`--client-name`). A site without a name falls back to the slug ("one"). |
+| L3 empty filter blank page | **PASS** | "No sites match." shown when nothing matches. |
+| L4 admin card "Queued" while running | **PASS** | Card shows "Running" while one run is running and one waiting. |
+| L5 "Download video" was an anchor | **PASS** | Top button now `href=/runs/<id>/files/video.mp4`, `download=test-run-<id>.mp4`. |
+| L6 "(show)" never changes | **PASS** | Summary reads "Hide passed checks (20)" when open, "Show passed checks (N)" when closed. |
+| L7 duplicate end screenshot | **PASS** | 28 thumbnails on a passing run (was 48). No "End of the check" next to a named step on passed checks. Failed checks keep it. |
+| L8 "Takes about" understates | **FAIL (Low)** | Still "Takes about 17 sec". run.json `finished − started` = 16.96 s, but the page got `done` **23 s** after Run tests was pressed. `finished` is stamped before `buildVideo` (ffmpeg join ~6 s). Fix: in `execute()`, take `finished` after `await buildVideo(...)`, or show "about N" from `created` to the done event. |
+| L9 small targets | **PASS** | 0 targets under 44 px on site, report, live and admin report pages (History "View", breadcrumbs, "Technical details" fixed). Only site-card title links measure 24 px, and the whole card is the target. |
+| L10 scroll region / heading order | **PASS** | axe: 0 `scrollable-region-focusable` (`#check-list` has `tabindex=0`, `aria-label="Checks"`), 0 `heading-order` (check titles are h2). |
+| L11 peach focus ring on white card | **PASS** | Focused `#done-title`: `3px solid rgb(32,30,29)` (ink). |
+| L12 LIVE dot / Pause stay after the end | **PASS** | When done, `#live-controls` and `#live-dot` are hidden (390, 320, 1440). |
+| L13 header misaligned / logo `]` | **PASS** | Live page: logo x=24 = content x=24 (was 144 vs 24). `]` is peach `rgb(255,131,96)`. |
+| L14 test keeps running after a server crash | **PASS** | Killed the server mid-run and restarted it 0.8 s later: 0 leftover test processes for my runs, and the run was marked error/restart. |
+| L15 console status lines / offline text | **FAIL (Low, optional)** | Offline bar now says "You're offline. Reload this page when you're back." (fixed). Chrome still logs "401 (Unauthorized)" after a wrong sign-in and "404 (Not Found)" on the no-access page. Still 0 JS errors anywhere. Optional, as in round 1. |
+
+### Regression run (desktop 1440 + phone 390): PASS apart from R1
+Sign-in copy, Show/Hide, wrong-details message, expired note, rate limit (unchanged screens). Isolation: another client's site, zip, run, events, files, run/stop POSTs all 404. CSRF and cross-site 403. Sign out. 1-site redirect, empty state, 2-site grid, admin "All clients" + find + filter. Run tests → live view at ~11 frames/s, ticks, "Check N of 20", announcements (21, finished checks only), finish card with focus. Queue message: "Other test runs are going on right now. Yours is next in line (1 in the queue)…". Report: pass and fail banners, plain errors ("The page showed "POA"…", "The "Book now" link wasn't on the page."), viewer keys, video (H.264 1280×800, range 206, chapters), downloads. Reduced motion: 0 spinners. 0 px sideways scroll on every page at 1440/390/320. 0 JS console errors.
+
+Next: websitebuilder fixes R1 (plus L1, L8, N1 if quick), then retest R1 only. After that, ready for Bilal's demo.
+
+---
+
+## Round 1 (commit `0550c50`)
+
 websiteqa · 1 Dec 2026 · build tested: commit `0550c50` (websitebuilder: qa-dashboard + demo-salon test pack)
 Against: `pm/briefs/qa-playwright-dashboard.md`, `design/qa-dashboard-design.md`, `business/bracket.md`, launch-check (parts that fit a local, not-deployed web app).
 Ran in the Claude cloud (`scripts/cloud-env.sh`: preinstalled Chromium headless shell + system ffmpeg), `COOKIE_SECURE=0`, own throwaway accounts and sites in a separate gitignored data folder (not committed, deleted after).
