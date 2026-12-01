@@ -1,5 +1,38 @@
 # QA report: client test dashboard (`qa-dashboard/`) + `qa/demo-salon-tests/`
 
+## Retest 2, 1 Dec (commit `bb99da2`, "qa-dashboard fixes round 3")
+
+**Verdict: PASS: R1, L1, L8 and N1 all pass, the full-flow regression passes on desktop and phone, and the downloaded pack runs on its own. No new findings.** The only open item is L15 (optional console status lines, Low, unchanged).
+QA has nothing blocking. bracket-hacker's last retest (`384aad8`) was on the round-2 build, so it should confirm round 3 (egress/IPv6 changes) before bracket-devops, and then only with Bilal's yes.
+
+| ID | Result | Proof |
+|---|---|---|
+| R1 offline site | **PASS** | `http://127.0.0.1:4999` (nothing listening): finished in **30.7 s** (was 374 s). Banner "We couldn't open your website. Is it online? Check the address … in your browser." **0 passed**, 20 × "We couldn't open the website. It may be offline." `unreachable: true`. Raw error `net::ERR_EMPTY_RESPONSE` (a real network error, no proxy page). Site page: "Not working · 0 of 20 passed, 20 failed". |
+| L1 white frame at check start | **PASS** | Full desktop + phone run: **131 frames, 0 white** (was 6, round 1: 20). Every check still shows frames (3–12 each). "about:blank" in the address bar: 0. |
+| L8 "Takes about" | **PASS** | run.json duration **27.4 s**. The done event reached the viewer 27.3 s after Run tests. The site page and History both say "27 sec" (the next run "22 sec"). It now matches the real wait. |
+| N1 no-pack page contradicts itself | **PASS** | No Pack Yet: disabled "Run tests" + "Your test pack is being prepared. Bilal will let you know." (once). "Last result: No test runs yet." (no "Press Run tests"). Download button disabled with no repeated line. A forced POST → 303 back, no run. |
+
+**Public-style runs (IPv4/IPv6 rules changed).** Sites added **without** `--allow-local`: `https://93.184.215.14/` (public IPv4) and `https://[2606:4700:4700::1111]/` (public IPv6), accepted by admin.js. The cloud has no direct internet, so neither site can load here. What matters is that the egress proxy let them through rather than blocking them:
+- Public IPv4 run: raw error `net::ERR_CERT_AUTHORITY_INVALID`. A TLS connection was actually made through the proxy (the sandbox's own interception answered), so it was **not** policy-blocked. Report: "We couldn't open your website", 40 s, 0 passed.
+- Public IPv6 run: `net::ERR_EMPTY_RESPONSE` (connection attempted, no IPv6 route here, not a 403). 32 s, same correct banner.
+- Direct probe of `lib/egress.js` (CONNECT via curl). `93.184.215.14:443` → **200**, `8.8.8.8:443` → **200**, `[2606:4700:4700::1111]:443` → attempted (dropped, no route). `127.0.0.1`, `169.254.169.254`, `10.0.0.1`, `[::1]`, `[::ffff:7f00:1]`, `[::ffff:a9fe:a9fe]` → **403** blocked.
+- `isPrivate()`: public for 93.184.215.14, 8.8.8.8, 1.1.1.1, 2606:4700:4700::1111, 2a00:1450:…, ::ffff:93.184.215.14, ::ffff:5db8:d70e. Private for 127/8, 10/8, 172.16/12, 192.168/16, 169.254.169.254, 100.64/10, 0.0.0.0, ::, ::1, fe80::, fd00::, ::ffff:127.0.0.1, ::ffff:7f00:1, ::ffff:169.254.169.254, 64:ff9b::7f00:1, 2002:7f00:1::.
+- admin.js refuses `https://169.254.169.254/` (private) and `https://does-not-resolve.example/` (DNS failed).
+- The local demo (added with `--allow-local`) still runs: 20/20.
+
+**Full-flow regression: PASS**
+- Desktop 1440: sign-in, wrong details, expired note. Isolation: another client's site, zip, run, events, run/stop POST all 404. Bad CSRF / cross-site 403. Sign out. 1-site redirect, empty state, admin "All clients" + "No sites match.".
+- Run tests → live view, 20/20 ticks, 21 announcements, finish card with focus. Queue ("Other test runs are going on right now… 1 in the queue") + leave queue → back to the site page, no run kept. Admin card "Running".
+- Report: banner, "Hide passed checks (20)", 28 thumbnails, viewer keys/Esc, mp4 (range 206, 20 chapters), top "Download video" is a real download, pack zip 12.5 KB. Broken site: "4 checks need fixing. 16 of 20 passed." with plain reasons.
+- Stop: lands on "Stopped after 3 of 20 checks: 3 passed, 0 failed", stopped report keeps counts.
+- New 30 s rule: a second Run tests within 30 s → site page with "A test run was just started. Please wait half a minute before starting another one." 0 px sideways scroll at 390.
+- Phone 390: live screen `phone` 234×506 (60% height), desktop checks 342×214. Phone 320: 177×384. Sideways scroll **0 px** while running, with a 98-character URL, and when done. Controls and LIVE dot hidden at the end.
+- 0 JS console errors (the only lines are the known L15 401/404 status lines).
+
+**Downloaded pack, clean folder, README only: PASS.** Zip = 15 files (README, TEST-CASES, config, spec, live.ts, package.json, .gitignore, demo-site ×8; nothing else). `npm install` (0 vulnerabilities; the browser download is blocked in the cloud, so the cloud's Chromium was used). `npm run demo-site` → "Demo site on http://127.0.0.1:4100". Second terminal `npm test` → **20 passed (14.3 s)**, `playwright-report/` + `test-results/` made.
+
+---
+
 ## Retest 1 Dec (commit `cf97edf`, "qa-dashboard fixes round 2")
 
 **Verdict: FAIL: 1 new High regression (R1). Of the 23 round-1 findings, 20 PASS, 1 partial (L1) and 2 FAIL (L8, L15, both Low). One new Low (N1).**
