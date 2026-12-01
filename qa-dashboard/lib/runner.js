@@ -15,6 +15,8 @@ const MAX_ACTIVE = Number(process.env.MAX_ACTIVE_RUNS || 2);          // runs at
 const MAX_OPEN_PER_CLIENT = Number(process.env.MAX_RUNS_PER_CLIENT || 2); // running + waiting, per client
 const MAX_OPEN_TOTAL = Number(process.env.MAX_RUNS_TOTAL || 20);       // running + waiting, everyone
 const KEEP_PER_SITE = Number(process.env.KEEP_RUNS_PER_SITE || 50);
+const RUN_GAP_MS = Number(process.env.RUN_GAP_MS || 30000);             // one new run per user per 30 s
+const lastStart = new Map(); // user name -> time of their last new run
 const findBin = (name) => [process.env[name.toUpperCase()], `/usr/local/bin/${name}`, `/usr/bin/${name}`].find((p) => p && fs.existsSync(p));
 const FFMPEG = findBin('ffmpeg'), FFPROBE = findBin('ffprobe');
 
@@ -36,7 +38,7 @@ function emit(run, type, data) { hub.emit(run.id, type, data); }
 function emitQueue() { for (const q of queue) emit(runs.get(q), 'state', runs.get(q)); }
 function setState(run, state, extra = {}) {
   Object.assign(run, { state }, extra);
-  if (run.finished && run.started) run.duration = Date.parse(run.finished) - Date.parse(run.started);
+  if (run.finished && run.started) run.duration = Date.parse(run.finished) - Date.parse(run.created);
   persist(run);
   emit(run, 'state', run);
   if (!isOpen(run)) emitQueue();
@@ -75,8 +77,9 @@ function runsForSite(site) {
   return [...runs.values()].filter((r) => r.site === site.slug && r.client === site.client).sort((a, b) => b.created.localeCompare(a.created));
 }
 
-// Returns { run } or { busy: 'client' | 'global' }.
+// Returns { run } or { busy: 'rate' | 'client' | 'global' }.
 function startRun(site, user) {
+  if (Date.now() - (lastStart.get(user.name) || 0) < RUN_GAP_MS) return { busy: 'rate' };
   const open = [...runs.values()].filter(isOpen);
   if (open.length >= MAX_OPEN_TOTAL) return { busy: 'global' };
   if (open.filter((r) => r.client === site.client).length >= MAX_OPEN_PER_CLIENT) return { busy: 'client' };
@@ -85,6 +88,7 @@ function startRun(site, user) {
   const run = { id, site: site.slug, client: site.client, by: user.name, created: new Date().toISOString(), state: 'queued', checks: [], token: crypto.randomBytes(24).toString('hex') };
   runs.set(id, run);
   persist(run);
+  lastStart.set(user.name, Date.now());
   queue.push(id);
   setImmediate(pump);
   return { run };
@@ -220,9 +224,11 @@ async function execute(run, site, slot) {
   fs.writeFileSync(path.join(dir, 'pack', '.dashboard.config.ts'), WRAPPER);
   fs.symlinkSync(NODE_MODULES, path.join(dir, 'pack', 'node_modules'), 'dir');
   const target = new URL(site.url);
-  const proxy = await egress.start([{ host: target.hostname.replace(/^\[|\]$/g, '').toLowerCase(), port: target.port || (target.protocol === 'https:' ? 443 : 80) }]);
+  // Only a site added with --allow-local (the local demo) may be on a private address; every other site is checked on every connection.
+  const proxy = await egress.start(site.allowLocal ? [{ host: target.hostname.replace(/^\[|\]$/g, '').toLowerCase(), port: target.port || (target.protocol === 'https:' ? 443 : 80) }] : []);
   try {
     setState(run, 'running', { started: new Date().toISOString() });
+    if (slot.stopped) return setState(run, 'stopped', { finished: new Date().toISOString(), result: tally(run) });
     const list = await playwright(run, site, slot, proxy.url, ['--list', '--reporter=json']);
     if (slot.stopped) return setState(run, 'stopped', { finished: new Date().toISOString(), result: tally(run) });
     let listed;
@@ -232,17 +238,17 @@ async function execute(run, site, slot) {
 
     const res = await playwright(run, site, slot, proxy.url, []);
     fs.writeFileSync(path.join(dir, 'log.txt'), res.log.slice(-200000));
-    const finished = new Date().toISOString();
+    const now = () => new Date().toISOString(); // stamped after the video is joined, so "Takes about" is the real wait
     const ok = finalize(run, dir);
     if (slot.stopped || slot.timedOut) {
       if (!ok) fromLive(run);
       await buildVideo(run, dir);
       if (slot.timedOut) run.adminError = 'Run timed out and was stopped.';
-      return setState(run, slot.stopped ? 'stopped' : 'error', { errorKind: slot.timedOut ? 'timeout' : undefined, finished });
+      return setState(run, slot.stopped ? 'stopped' : 'error', { errorKind: slot.timedOut ? 'timeout' : undefined, finished: now() });
     }
-    if (!ok) { run.adminError = res.log.slice(-4000); return setState(run, 'error', { errorKind: 'crash', finished }); }
+    if (!ok) { run.adminError = res.log.slice(-4000); return setState(run, 'error', { errorKind: 'crash', finished: now() }); }
     await buildVideo(run, dir);
-    setState(run, 'done', { finished });
+    setState(run, 'done', { finished: now() });
   } finally { proxy.close(); }
 }
 
@@ -294,7 +300,7 @@ function stripAnsi(s) { return s.replace(/\u001b\[[0-9;]*m/g, ''); }
 
 // Maps common Playwright errors to words a site owner understands.
 function plainError(msg) {
-  if (/net::ERR_|ECONNREFUSED|ENOTFOUND|Could not resolve host/i.test(msg)) return { text: "We couldn't open the website. It may be offline.", unreachable: true };
+  if (/net::ERR_(?!BLOCKED_BY_CLIENT)|ERR_TUNNEL_CONNECTION_FAILED|ERR_EMPTY_RESPONSE|ERR_PROXY_CONNECTION_FAILED|ECONNREFUSED|ENOTFOUND|Could not resolve host/i.test(msg)) return { text: "We couldn't open the website. It may be offline.", unreachable: true };
   const loc = /getBy(Role|Label|Text|TestId)\('([^']*)'(?:,\s*\{\s*name:\s*'([^']+)')?/.exec(msg);
   const thing = !loc ? 'item' : loc[3] ? `“${loc[3]}” ${loc[2]}` : loc[1] === 'Role' ? loc[2] : `“${loc[2]}”`;
   if (/element\(s\) not found|waiting for (locator|getBy)/i.test(msg) && !/Received/.test(msg)) return { text: `The ${thing} wasn't on the page.` };

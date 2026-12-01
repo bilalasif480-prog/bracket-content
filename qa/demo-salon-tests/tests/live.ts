@@ -33,9 +33,10 @@ export const test = base.extend<{ live: void }>({
     }).catch(() => {});
     const check = { title: testInfo.title, project: testInfo.project.name };
     await post({ type: 'start', ...check });
-    // Don't stream the empty white page a new tab shows before its first navigation.
-    let ready = false;
-    page.on('framenavigated', (f) => { if (f === page.mainFrame() && f.url() !== 'about:blank') ready = true; });
+    // Don't stream the empty white page a new tab shows before its first page has loaded.
+    // Belt and braces: in the first second after that, skip tiny (blank, unpainted) frames until a real one is sent.
+    let ready = false, loadedAt = 0, painted = false;
+    page.on('load', () => { if (page.url() !== 'about:blank' && !ready) { ready = true; loadedAt = Date.now(); } });
     let busy = false;
     const cdp = await page.context().newCDPSession(page).catch(() => null);
     if (cdp) {
@@ -43,6 +44,8 @@ export const test = base.extend<{ live: void }>({
         cdp.send('Page.screencastFrameAck', { sessionId: f.sessionId }).catch(() => {});
         const at = page.url();
         if (busy || !ready || at === 'about:blank') return; // drop frames while one is still being sent
+        if (!painted && f.data.length < 12000 && Date.now() - loadedAt < 1000) return;
+        painted = true;
         busy = true;
         await post({ type: 'frame', data: f.data, url: at });
         busy = false;

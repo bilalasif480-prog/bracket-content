@@ -18,6 +18,20 @@ const SSE_SKIP_BYTES = 512 * 1024, SSE_DROP_BYTES = 4 * 1024 * 1024, SSE_SLOW_MS
 const sessions = new Map(); // sid -> { name, pwv, csrf, exp, created }
 const fails = new Map();    // 'pair:ip|name' / 'ip:ip' / 'acct:name' -> { count, first, last }
 const sse = new Map();      // user name -> open live streams
+
+// Known-device cookie: after a good sign-in the browser gets qa_dev = name + HMAC(name, password version).
+// A sign-in from a known device skips the per-account slow-down, so an attacker spraying wrong passwords
+// from many IPs can't keep the real owner out. A password change makes old device cookies worthless.
+const DEV_KEY_FILE = path.join(store.DATA, 'device.key');
+if (!fs.existsSync(DEV_KEY_FILE)) fs.writeFileSync(DEV_KEY_FILE, crypto.randomBytes(32).toString('hex'), { mode: 0o600 });
+const DEV_KEY = fs.readFileSync(DEV_KEY_FILE, 'utf8').trim();
+const devMac = (name, pwv) => crypto.createHmac('sha256', DEV_KEY).update(`${name}|${pwv}`).digest('base64url');
+const devCookie = (user) => `${Buffer.from(user.name).toString('base64url')}.${devMac(user.name, user.pwVersion || 0)}`;
+function knownDevice(req, name) {
+  const [n, mac] = String(cookies(req).qa_dev || '').split('.');
+  const user = n && Buffer.from(n, 'base64url').toString() === name && store.findUser(name);
+  return !!user && same(mac, devMac(user.name, user.pwVersion || 0));
+}
 let sseTotal = 0;
 
 // ---------- helpers ----------
@@ -69,14 +83,14 @@ function currentUser(req) {
 
 // Hard lock per IP+account (5 tries) and per IP (20 tries, many accounts). Per account from anywhere
 // there is only a slow-down (one try per 10 s after 5 fails), so nobody can lock Bilal or a client out.
-function lockedFor(ip, name) {
+function lockedFor(ip, name, known) {
   const now = Date.now();
   for (const k of [`pair:${ip}|${name}`, `ip:${ip}`, `acct:${name}`]) { const f = fails.get(k); if (f && now - f.first > LOCK_MS) fails.delete(k); }
   const pair = fails.get(`pair:${ip}|${name}`), ipf = fails.get(`ip:${ip}`), acct = fails.get(`acct:${name}`);
   let wait = 0;
   if (pair && pair.count >= MAX_FAILS) wait = Math.max(wait, pair.first + LOCK_MS - now);
   if (ipf && ipf.count >= MAX_IP_FAILS) wait = Math.max(wait, ipf.first + LOCK_MS - now);
-  if (acct && acct.count >= MAX_FAILS && now - acct.last < ACCOUNT_DELAY_MS) wait = Math.max(wait, acct.last + ACCOUNT_DELAY_MS - now);
+  if (!known && acct && acct.count >= MAX_FAILS && now - acct.last < ACCOUNT_DELAY_MS) wait = Math.max(wait, acct.last + ACCOUNT_DELAY_MS - now);
   return wait;
 }
 function addFail(ip, name) {
@@ -186,7 +200,7 @@ async function handle(req, res) {
       if (!same(f._pre, cookies(req).qa_pre)) return html(res, views.login({ pre, error: 'Your sign-in page had expired. Please try again.' }), 400);
       const name = String(f.name || '').trim().toLowerCase().slice(0, 200);
       const ip = clientIp(req);
-      const wait = lockedFor(ip, name);
+      const wait = lockedFor(ip, name, knownDevice(req, name));
       if (wait) return html(res, views.login({ pre, name, error: `Too many tries. Please wait ${waitText(wait)} and try again.` }), 429);
       const user = store.checkLogin(name, String(f.password || '').slice(0, 1000));
       if (!user) { addFail(ip, name); return html(res, views.login({ pre, name, error: "That email or password isn't right. Please try again." }), 401); }
@@ -194,6 +208,7 @@ async function handle(req, res) {
       const sid = rand(32);
       sessions.set(sid, { name: user.name, pwv: user.pwVersion || 0, csrf: rand(32), exp: Date.now() + SESSION_MS, created: Date.now() });
       setCookie(res, 'qa_sid', sid);
+      setCookie(res, 'qa_dev', devCookie(user), 180 * 24 * 3600);
       return redirect(res, '/sites');
     }
   }

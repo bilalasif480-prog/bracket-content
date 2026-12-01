@@ -71,7 +71,8 @@ function sitePage({ user, csrf, site, runs, pack, canRun, busy, all }) {
   const lastLen = runs.find((r) => r.state === 'done' && r.duration);
   const shown = all ? runs : runs.slice(0, 10);
   const crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/sites">Your websites</a> / ${esc(site.name)}</nav>`;
-  const busyText = busy === 'client' ? 'You already have test runs going or waiting. Please wait for them to finish, then try again.'
+  const busyText = busy === 'rate' ? 'A test run was just started. Please wait half a minute before starting another one.'
+    : busy === 'client' ? 'You already have test runs going or waiting. Please wait for them to finish, then try again.'
     : busy === 'global' ? 'The test server is busy right now. Please try again in a few minutes.' : '';
   const runPanel = !canRun
     ? '<button class="btn btn-ink btn-big" disabled>Run tests</button><p class="muted">Your test pack is being prepared. Bilal will let you know.</p>'
@@ -79,7 +80,7 @@ function sitePage({ user, csrf, site, runs, pack, canRun, busy, all }) {
     ? `<button class="btn btn-ink" disabled>Test running…</button> <a href="/runs/${current.id}/live">Watch it live</a>`
     : `${busyText ? `<p class="banner banner-info" role="status">${busyText}</p>` : ''}<form method="post" action="/sites/${esc(site.slug)}/run">${csrfField(csrf)}<button class="btn btn-primary btn-big">Run tests</button></form>
 ${lastLen ? `<p class="muted">Takes about ${mins(lastLen.duration)}. You can watch it live.</p>` : ''}`;
-  const lastCard = !last ? '<p>No test runs yet. Press Run tests to check your website.</p>'
+  const lastCard = !last ? (canRun ? '<p>No test runs yet. Press Run tests to check your website.</p>' : '<p>No test runs yet.</p>')
     : last.state === 'error' ? `<p>${badge(last)}</p><p>The last test run couldn't finish. Please try again.</p><p class="muted">${date(last.created)}</p>`
     : last.state === 'stopped' ? `<p class="big-badge">${badge(last)}</p><p>${last.result ? `Stopped after ${last.result.passed + last.result.failed} of ${last.result.total} checks: ${last.result.passed} passed, ${last.result.failed} failed.` : 'Stopped before any checks ran.'}</p>
 <p class="muted">${date(last.finished)}</p><div class="row"><a class="btn btn-ink" href="/runs/${last.id}">See report</a></div>`
@@ -94,7 +95,7 @@ ${!all && runs.length > 10 ? `<a href="/sites/${esc(site.slug)}?all=1">Show olde
 <section class="card"><h2>Last result</h2>${lastCard}</section>
 ${history}
 <section class="card"><h2>Your test pack</h2><p>The same checks, to run on your own computer. Instructions are inside.</p>
-${pack ? `<a class="btn btn-ink" href="/sites/${esc(site.slug)}/test-pack.zip" download>Download test pack (.zip, ${size(pack)})</a>` : '<button class="btn btn-ink" disabled>Download test pack (.zip)</button><p class="muted">Your test pack is being prepared. Bilal will let you know.</p>'}</section>` });
+${pack && canRun ? `<a class="btn btn-ink" href="/sites/${esc(site.slug)}/test-pack.zip" download>Download test pack (.zip, ${size(pack)})</a>` : '<button class="btn btn-ink" disabled>Download test pack (.zip)</button>'}</section>` });
 }
 
 function livePage({ user, csrf, site, run }) {

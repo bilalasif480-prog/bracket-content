@@ -42,7 +42,12 @@ const URL_ = process.env.DASH_URL || 'http://127.0.0.1:3000', OUT = process.env.
     const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, storageState: await ctx.storageState() });
     const pp = await phone.newPage();
     await pp.goto(URL_ + '/sites');
-    await pp.getByRole('button', { name: 'Run tests' }).click();
+    // One new run per user every 30 s: if the server says "just started", wait and press again.
+    for (let i = 0; i < 10 && !/\/live$/.test(pp.url()); i++) {
+      await pp.getByRole('button', { name: 'Run tests' }).click();
+      await pp.waitForLoadState();
+      if (/busy=rate/.test(pp.url())) await pp.waitForTimeout(5000);
+    }
     await pp.waitForURL(/\/live$/);
     await pp.locator('.check-list li.passed').nth(11).waitFor({ timeout: 120000 });
     await pp.waitForTimeout(700);

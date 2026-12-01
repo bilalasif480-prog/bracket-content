@@ -10,7 +10,7 @@
 //   node admin.js list
 const fs = require('fs'), path = require('path'), readline = require('readline');
 const store = require('./lib/store');
-const { hostIsPrivate } = require('./lib/egress');
+const { hostCheck } = require('./lib/egress');
 
 const [cmd, arg, ...rest] = process.argv.slice(2);
 const opt = (name) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : undefined; };
@@ -72,13 +72,18 @@ async function newPassword() {
       if (/["'<>\s`]/.test(url) || u.username || u.password) die('--url must not contain quotes, spaces, <, > or a username/password.');
       const local = flag('allow-local');
       if (u.protocol !== 'https:' && !(local && u.protocol === 'http:')) die('--url must start with https:// (http:// only with --allow-local, for the demo).');
-      if (!local && await hostIsPrivate(u.hostname)) die('--url points at a private, local or cloud-internal address. Refused (use --allow-local only for the local demo site).');
+      if (!local) {
+        const check = await hostCheck(u.hostname);
+        if (check === 'private') die('--url points at a private, local or cloud-internal address. Refused (use --allow-local only for the local demo site).');
+        if (check === 'unresolved') die(`--url: ${u.hostname} could not be looked up (DNS failed). Refused; check the address and try again.`);
+        if (u.port && u.port !== '443' && !flag('allow-port')) console.warn(`Warning: the site uses port ${u.port}, not 443. Add --allow-port if that is intended.`);
+      }
       const other = sites.find((s) => s.pack === pack && s.client !== client);
       if (other) console.warn(`Warning: pack ${pack} is already used by client "${other.client}". Client "${client}" will be able to download it.`);
       const packs = process.env.QA_PACKS_DIR || path.join(__dirname, '..', 'qa');
       if (!fs.existsSync(path.join(packs, pack, 'playwright.config.ts'))) console.warn(`Warning: ${path.join(packs, pack)} has no playwright.config.ts yet.`);
       if (sites.some((s) => s.slug === slug)) die('That site already exists.');
-      sites.push({ slug, client, clientName: opt('client-name') || client, name: title, url: u.href, pack, demo: flag('demo') });
+      sites.push({ slug, client, clientName: opt('client-name') || client, name: title, url: u.href, pack, demo: flag('demo'), allowLocal: local });
       store.save('sites.json', sites);
       return console.log(`Added site ${slug} for client ${client} -> ${url} (pack qa/${pack})`);
     }

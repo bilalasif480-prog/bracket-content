@@ -5,15 +5,16 @@ const CRC = new Int32Array(256).map((_, n) => { let c = n; for (let k = 0; k < 8
 const crc32 = (buf) => { let c = -1; for (const b of buf) c = CRC[(c ^ b) & 0xff] ^ (c >>> 8); return (c ^ -1) >>> 0; };
 
 const DOS_DATE = ((2026 - 1980) << 9) | (12 << 5) | 1; // fixed date so the zip is reproducible
-const SKIP = new Set(['node_modules', 'test-results', 'playwright-report', 'blob-report', 'auth', 'traces']);
-// Never zip dotfiles (except .gitignore), login state, keys, traces or other zips.
-const skip = (name) => SKIP.has(name) || (name.startsWith('.') && name !== '.gitignore') || /^storageState|\.(pem|key|p12|pfx|zip|har)$/i.test(name);
+// Allowlist: only the files a test pack is made of. Anything else (secrets, login state, results) is never zipped.
+const ALLOW = [/^\.gitignore$/, /^[^/]+\.md$/, /^package(-lock)?\.json$/, /^playwright\.config\.ts$/, /^tests\/[\w./-]+\.ts$/, /^demo-site\/[\w./-]+\.(html|css|js|svg)$/];
+const SKIP_DIRS = new Set(['node_modules', 'test-results', 'playwright-report', 'blob-report']);
 function listFiles(dir, base = dir) {
-  return fs.readdirSync(dir, { withFileTypes: true }).filter((e) => !skip(e.name)).sort((a, b) => a.name.localeCompare(b.name))
+  return fs.readdirSync(dir, { withFileTypes: true }).filter((e) => !SKIP_DIRS.has(e.name)).sort((a, b) => a.name.localeCompare(b.name))
     .flatMap((e) => {
       const full = path.join(dir, e.name);
       if (e.isDirectory()) return listFiles(full, base);
-      return e.isFile() ? [path.relative(base, full).split(path.sep).join('/')] : [];
+      const rel = path.relative(base, full).split(path.sep).join('/');
+      return e.isFile() && ALLOW.some((re) => re.test(rel)) ? [rel] : [];
     });
 }
 
