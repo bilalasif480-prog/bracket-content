@@ -33,7 +33,7 @@ Every agent also reads `business/<slug>.md` first.
 | Instapulse | Friday 17:43 | Instagram (Chrome), `research/niche-report.md`, `week-NN/POSTING-PLAN.md` | `research/strategy-brief.md`, `analytics/week-NN.md` |
 | Instamake | Saturday 14:58 | `research/*`, `content-log.md`, newest `week-NN/`, `audio-kit/` | new `week-NN/` (incl. `trials/`, `TRIALS.md`), `content-log.md`, posts on Instagram (Chrome) after Bilal's yes |
 | Instaupload | with instamake | `week-NN/POSTING-PLAN.md` | `week-NN/SCHEDULED.md` |
-| Salesman | weekdays 09:47 (scheduled; sends + replies without approval since 30 Nov) | `research/niche-report.md` | `sales/<slug>-leads.md` |
+| Salesman | weekdays: batch 1 08:23 UK, batch 2 14:23 UK (scheduled; sends + replies without asking, Bilal 1 Dec 2026; the old 09:47 Kuwait weekday task is off from 2 Dec) | `research/niche-report.md` | `sales/<slug>-leads.md` |
 | Websitebuilder | on request | `research/niche-report.md` | the website files |
 | Websiteqa | after a build | the website files, `pm/briefs/qa-playwright-dashboard.md` | `qa/<slug>-report.md`, `qa/<slug>-tests/` (test cases + Playwright pack, since 1 Dec 2026), `qa-dashboard/` (client test dashboard) |
 | DevOps (`bracket-devops`) | after QA + hacker PASS, on Bilal's yes | `dist/` build, QA + security reports | `devops/<slug>-deploy.md`, the host/domain setup |

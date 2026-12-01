@@ -1,6 +1,6 @@
 # Bracket leads — UK small businesses (Manchester first)
 
-Brief: `pm/briefs/salesman-uk-smb.md`. Status: **1 Dec 2026 batch 1 drafted** (10, #41–50, sent to Bilal in chat for his yes; send window 9:00–11:30 UK). **30 Nov 2026 batch 2 sent** (10/10, #31–40, 15:02–15:55 UK, Bilal approved in chat; follow-ups due Thu 3 Dec). **30 Nov 2026 batch 1 sent** (10/10 Instagram DMs from @bracketkw, 09:00–09:14 UK, Bilal approved in chat; follow-ups due Thu 3 Dec if no reply). Earlier: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
+Brief: `pm/briefs/salesman-uk-smb.md`. Status: **1 Dec 2026: #41–50 drafted, sending as batch 2 at 3–4 p.m. UK** (Bilal's yes; batch 1 sent by the weekday session at 09:00 UK). **30 Nov 2026 batch 2 sent** (10/10, #31–40, 15:02–15:55 UK, Bilal approved in chat; follow-ups due Thu 3 Dec). **30 Nov 2026 batch 1 sent** (10/10 Instagram DMs from @bracketkw, 09:00–09:14 UK, Bilal approved in chat; follow-ups due Thu 3 Dec if no reply). Earlier: **batch 2 drafted 27 Nov 2026** (10, waiting for Bilal's yes, for 3–4 p.m. UK). **Batch 1 sent 27 Nov 2026** (10/10 Instagram DMs from @bracketkw, 08:59–10:02 UK, Bilal approved in chat). Follow-ups due Wed 2 Dec if no reply.
 Public repo: business handles only. No phone numbers, personal names, emails or DM text (drafts went to Bilal in chat).
 Checked with public info only: Google listings, Instagram (read-only, Bilal's Chrome), Companies House, directories. Activity = last Instagram post seen 27 Nov 2026.
 
@@ -74,7 +74,8 @@ Sent 10/10 from @bracketkw, 15:02–15:55 UK, after Bilal's yes in chat; none sk
 | 39 | @pawtastic_boutique_ | dog groomer, Radcliffe | owner / groomer | A | no website; services only on Instagram; booking by call/DM; 29 Google reviews; small Instagram | Bookings & orders | Website + online booking (free offer) | no site | 76 | B | unknown | Instagram DM | 2026-11-30 15:50 UK | | sent |
 | 40 | @hotdoggysgrooming | dog grooming salon, Whitefield | owner / groomer | B | website in bio didn't load (30 Nov); Google listing unclaimed, no website; 40 Google reviews; last post Apr 2026 | No or weak website | New website + online booking (free offer) | site down | 70 | B | unknown | Instagram DM | 2026-11-30 15:55 UK | | sent |
 
-## 1 Dec 2026 batch 1 (drafted, waiting for Bilal's yes)
+## 1 Dec 2026 batch 2 (drafted #41–50, sending 3–4 p.m. UK)
+BATCH 2 ASSIGNED 2026-12-01: Bilal chose (1 Dec, 08:47 UK) to let the weekday session send its own batch 1 at 09:00 UK; #41–50 go out as batch 2 at 3–4 p.m. UK from the session that drafted them, minus any business already messaged today. The 14:23 batch 2 task does replies only today.
 Inbox checked 08:30 UK as @bracketkw (Primary, Requests): no replies to the 40 DMs sent 27 + 30 Nov. No follow-ups due today (27 Nov DMs due Wed 2 Dec; 30 Nov DMs due Thu 3 Dec). Areas: Ashton-under-Lyne, Stalybridge, Heywood, Leigh, Swinton, Royton, Middleton. ~60 businesses checked (Google Maps, Instagram read-only, Companies House), 10 picked (8 A, 2 B), all website pitches.
 
 | # | business handle | business type | decision-maker role | group (A/B) | problem found | problem type | service pitched | SEO/GEO finding | score | grade | company type | channel | first sent | follow-up sent | status |
