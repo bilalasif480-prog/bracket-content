@@ -16,3 +16,8 @@ No action because: the reel gives away the fix (they'll do it themselves); trade
 - Comments stay ~0–1: public comment = admitting a weakness. Make DM the main CTA.
 - Trades keep asking for their own version (missed calls on a job, "plumber near me").
 - Biggest missing piece in every reel: a real face/name and a real local before-and-after.
+
+## Mon 7 Dec — "Phone website" (single-reels/2026-12-07-phone-website)
+**15 / 20 watched to the end → PASS.** Swipes ~5–9 s (5: Fresha salons and trades, when it turned into a website pitch). 1 of 20 would comment SITE.
+Held by: spinner + pinch-zoom on a squashed desktop site; "Back. Next business down."
+No action because: Fresha/Instagram users feel a website doesn't matter; trades want a "Call now" trade site; trust.
