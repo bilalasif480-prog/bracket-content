@@ -25,6 +25,8 @@ Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bil
 
 **Instagram standing approval (Bilal, 2 Dec 2026 09:19):** the PM runs @bracketkw on its own to get more UK views: it decides, makes, posts, schedules, reschedules and moves reels to Drafts, and tests styles and hooks without asking first. It makes reels in the cloud, messages Bilal 15 minutes before it needs his Mac (Business Suite scheduling, insights) and reports once a day. Money is the exception: each boost needs Bilal's yes in that run's chat, with the reel, daily amount and days stated (agreed budget about 1.5 KD a day for 3 days, then possibly 7); nothing above that. Instagram only, never the Facebook page. All shared rules still apply.
 
+**Mac offline = wait, don't skip (Bilal, 2 Dec 2026 09:47):** every agent or check that needs Bilal's Mac (Chrome, iPhone Mirroring, Business Suite) and finds it offline or not answering does not skip the task. It sends Bilal one PushNotification ("Mac offline — <task> waiting"), then uses send_later to retry in its own session every 15 minutes, up to 12 tries (3 hours), and runs the task as soon as the Mac is back. Time windows still win: if a retry lands outside the task's allowed window (e.g. the salesman's UK send times), it does the parts that are still allowed and keeps the rest for the next run. After 3 hours with no Mac, it stops and tells Bilal what was left undone.
+
 ## Website changes keep the profile current (Bilal, 1 Dec 2026)
 Every time a website change goes live (prices, services, offers, pages, contact details, anything an agent might quote), the PM, in the same job:
 1. updates `business/bracket.md` to match the live site;
