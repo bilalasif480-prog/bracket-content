@@ -11,11 +11,17 @@
 | 05 | 3 December 2026 | 14:30 | 05-gym-10-seconds | cartoon | Moved to Drafts 2 Dec 08:41 (Bilal) — one reel a day |
 | 06 | 3 December 2026 | 22:00 | 06-mystery-hidden-cafe | mystery story | Moved to Drafts 2 Dec 14:57 (PM) — breaks the 2 Dec reel rules (cartoon); no tested reel passed for Thu 3 Dec, slot left empty |
 | 06b | 3 December 2026 | 21:00 | single-reels/2026-12-03-stopwatch (stopwatch race v2, Comment SITE) | stopwatch race, real-looking phone screens | Scheduled 2 Dec 15:43 (PM), Instagram only, cover + caption; panel 17/20 watched to end; Bilal chose it for Thursday (intro reel kept for later, not scheduled) |
-| 07 | 4 December 2026 | 14:30 | 07-form-nowhere | cartoon | Scheduled |
-| 08 | 4 December 2026 | 22:00 | 08-juggling-messages | cartoon | Scheduled |
-| 09 | 5 December 2026 | 14:30 | 09-stamp-card-pigeon | cartoon | Scheduled |
-| 10 | 5 December 2026 | 22:00 | 10-groomer-build | cartoon | Scheduled |
-| 11 | 6 December 2026 | 14:30 | 11-florist-ai-pick | cartoon | Scheduled |
-| 12 | 6 December 2026 | 22:00 | 12-price-waiting | cartoon | Scheduled |
-| 13 | 7 December 2026 | 14:30 | 13-locksmith-map | cartoon | Scheduled |
-| 14 | 7 December 2026 | 22:00 | 14-old-website | cartoon | Scheduled |
+| 07 | 4 December 2026 | 14:30 | 07-form-nowhere | cartoon | Unscheduled 2 Dec ~16:05 (PM) — old style; one reel a day at 9 pm |
+| 08 | 4 December 2026 | 22:00 | 08-juggling-messages | cartoon | Unscheduled 2 Dec ~16:04 (PM) |
+| 08b | 4 December 2026 | 21:00 | single-reels/2026-12-04-three-things ("3 things", Comment 3) | countdown list, real-looking screens | Scheduled 2 Dec ~16:12 (PM), Instagram only, cover + caption; panel 16/20 watched to end |
+| 09 | 5 December 2026 | 14:30 | 09-stamp-card-pigeon | cartoon | Unscheduled 2 Dec ~16:04 (PM) |
+| 10 | 5 December 2026 | 22:00 | 10-groomer-build | cartoon | Unscheduled 2 Dec ~16:03 (PM) |
+| 10b | 5 December 2026 | 21:00 | single-reels/2026-12-05-group-chat (Comment REPLY) | phone group chat | Scheduled 2 Dec ~16:14 (PM), Instagram only; panel 19/20 |
+| 11 | 6 December 2026 | 14:30 | 11-florist-ai-pick | cartoon | Unscheduled 2 Dec ~16:03 (PM) |
+| 12 | 6 December 2026 | 22:00 | 12-price-waiting | cartoon | Unscheduled 2 Dec ~16:02 (PM) |
+| 12b | 6 December 2026 | 21:00 | single-reels/2026-12-06-maps-scroll (Comment MAP) | Google Maps search POV | Scheduled 2 Dec ~16:16 (PM), Instagram only; panel 16/20 |
+| 13 | 7 December 2026 | 14:30 | 13-locksmith-map | cartoon | Unscheduled 2 Dec ~16:02 (PM) |
+| 14 | 7 December 2026 | 22:00 | 14-old-website | cartoon | Unscheduled 2 Dec 16:01 (PM) |
+| 14b | 7 December 2026 | 21:00 | single-reels/2026-12-07-phone-website (DM me SITE) | phone browser POV | Scheduled 2 Dec ~16:18 (PM), Instagram only; panel 15/20 |
+
+2 Dec 2026 ~16:00 (Bilal: one reel a day at 9 pm): the 8 old cartoon reels for 4–7 Dec were taken off the schedule (Business Suite shows them as "Failed to publish"; they will not post) and replaced by 4 fresh, panel-tested reels at 21:00 Kuwait (18:00 UK), Instagram only.
