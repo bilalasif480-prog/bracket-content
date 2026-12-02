@@ -160,3 +160,12 @@ Automatic sending, guessing personal email addresses, LinkedIn outreach, and its
 
 ## 11. Check every send (2 Dec 2026)
 A 27 Nov DM (Persian Stop) was logged as sent but never arrived. After pressing Return, a message counts as sent only once it shows as a sent bubble in the thread AND the thread appears at the top of the inbox with "You: …". If not, mark it "not sent", retry once, and tell Bilal.
+
+## 12. Leads that only sent an auto-reply (Bilal, 2 Dec 2026)
+An auto-reply usually means nobody has read our message yet. Every run, after replies:
+1. For each lead whose only answer is an auto-reply, note what it offers: email, website, booking link, phone or WhatsApp.
+2. **Email:** only if Companies House shows a limited company. Send ONE short email (same message rules as §4, plus a clear opt-out line, e.g. "If you'd rather not hear from me, just say so and I won't email again"). If no email tool is connected in the run, draft it and send it to Bilal with SendUserMessage instead. Sole traders and partnerships: no email.
+3. **WhatsApp or "call us":** never cold text, WhatsApp or call. Reply once on Instagram asking if it's okay to message them there, e.g. "Thanks! Your auto-reply mentions WhatsApp. Is it okay if I send you a short message there? Just reply yes or no." Only message on WhatsApp after a clear yes, and hand that conversation to Bilal.
+4. **Website or booking link:** use it for the honest finding (§9b); no extra message.
+5. **Log** in sales/bracket-leads.md: "auto-reply: <email / WhatsApp / phone / booking link / website> given; <action> <date>". The repo is public: write only the TYPE of contact, never the number, email address or DM text.
+Replies and permission asks count towards neither the daily cap nor the 2-message limit; emails count as the one follow-up for that lead.
