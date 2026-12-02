@@ -253,3 +253,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 2026-12-02 14:40 pm — new reel 'AI agent 11:47 pm' (real-looking chat, Your salon, no price, Comment REPLY free check) beat tonight's café reel on the AI panel (1 vs 0 comment, early swipes 3 vs 7). Swapping it into tonight 22:00; café reel to Drafts. single-reels/2026-12-02-ai-agent-1147pm/, pm/reports/2026-12-02-panel-ai-agent-reel.md
 2026-12-02 14:47 pm — Business Suite: café reel (2 Dec 22:00) moved to Drafts; 'AI agent 11:47 pm' reel scheduled 2 Dec 22:00, Instagram only, cover + caption set ('Reel scheduled' confirmed, Planner checked).
 - 2026-12-02 16:30 Kuwait · pm · Salesman now once a day (10 am UK, max 10); batch 2 task off. Thu 10 am check changed to report-only (no reel swaps).
+2026-12-02 19:27 salesman — emails: 0 sent, 0 replies handled (no leads marked 'email due'; no lead replies in hello@bracketkw.com, last 7 days).
