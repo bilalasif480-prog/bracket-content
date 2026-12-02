@@ -11,4 +11,4 @@ Rule 7: posts only if 2+ of 20 would comment AND 11+ of 20 watch to the end. Sam
 Why it worked: a real face and voice (not an ad), short, and a one-word comment instead of posting a business problem in public. Viewers who swiped did so at "Hi, I'm Bilal" (3–5 s) or already use Fresha.
 Still the top objection: no UK proof yet. Next: first real UK result via the salesman.
 Note: on-screen text follows the script given to Bilal (speech-to-text is blocked in the cloud); Bilal to confirm.
-Scheduled: Thu 3 Dec 21:00 Kuwait, Instagram only. Files: single-reels/2026-12-03-bilal-intro/.
+Not scheduled yet: Bilal chose the stopwatch reel for Thu 3 Dec 21:00 instead (2 Dec ~15:35). Intro kept for later.
