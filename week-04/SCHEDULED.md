@@ -7,7 +7,7 @@
 | 01 | 1 December 2026 | 14:30 | 01-slow-shop-site | cartoon | Scheduled |
 | 02 | 1 December 2026 | 22:00 | 02-mystery-button | mystery story | Scheduled |
 | 03 | 2 December 2026 | 14:30 | 03-mystery-plumber | mystery story | Unscheduled 2 Dec 07:52 (Bilal) — in Business Suite Drafts, not posted |
-| 04 | 2 December 2026 | 22:00 | 04-mystery-pigeon | mystery story | Scheduled |
+| 04 | 2 December 2026 | 22:00 | 04-mystery-pigeon | mystery story | Moved to Drafts 2 Dec 08:24 (Bilal); slot taken by single-reels/2026-12-02-all5-cafe-map (all 5 rules), Scheduled |
 | 05 | 3 December 2026 | 14:30 | 05-gym-10-seconds | cartoon | Scheduled |
 | 06 | 3 December 2026 | 22:00 | 06-mystery-hidden-cafe | mystery story | Scheduled |
 | 07 | 4 December 2026 | 14:30 | 07-form-nowhere | cartoon | Scheduled |

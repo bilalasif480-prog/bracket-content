@@ -1,0 +1,4 @@
+{"dur": 15.0, "music": ["lofi", 9322],
+ "lines": [[0.05, "Best coffee on the street. So why is her café empty?"], [3.3, "People walk right past her door. Every single day."], [6.1, "And no. It's not the coffee."], [8.0, "They search coffee near me. And she's not even on the map."], [10.75, "Now she's on the map. With the best coffee on the street."]],
+ "sfx": {"whoosh": [3.2, 7.9, 10.95, 13.95], "pop": [4.9, 8.9, 9.1, 9.3, 11.3], "sting": [5.92], "thud": [6.05], "tap": [8.05, 8.3, 8.55], "ding": [11.4, 12.35], "boing": [9.7]},
+ "gain": {"sting": 1.0, "thud": 0.6}}

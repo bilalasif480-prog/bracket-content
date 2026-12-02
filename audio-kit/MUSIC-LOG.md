@@ -76,3 +76,4 @@ week-04 CARTOON pack (26 Nov, replaces the week-04 tracks above; 01–14 below).
 | 2026-11-26 | week-04 cartoon 14-old-website | house | 9203 |
 
 | 9321 | piano | rehook test reel (salon, posted 1 Dec 18:30) | 2026-12-01 |
+| 9322 | lofi | all-5-rules café reel (2 Dec 22:00) | 2026-12-02 |
