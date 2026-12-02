@@ -36,6 +36,9 @@ Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bil
 6. **Honest examples, no DEMO label (Bilal):** never show a made-up business as a real client or invent results. Example screens use a generic name ("Your salon", "Your café") or Bracket's own real work, so nothing needs a DEMO label.
 7. **Test every reel before posting** with the founder-consumer panel (`founder-skill:founder-consumer`), customer file `pm/panel/customer.json`, `--n 20 --seed 935040` (the same 20 AI viewers every time). Post only reels that beat the current best on: would comment, watched to the end, early swipes. Simulated viewers are a guide; real Instagram numbers decide.
 
+## No shortcuts (Bilal, 2 Dec 2026)
+Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
+
 ## Website changes keep the profile current (Bilal, 1 Dec 2026)
 Every time a website change goes live (prices, services, offers, pages, contact details, anything an agent might quote), the PM, in the same job:
 1. updates `business/bracket.md` to match the live site;
