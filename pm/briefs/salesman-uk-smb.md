@@ -156,3 +156,7 @@ Truthful subject line (no fake "Re:" or "Fwd:"), Bilal's real name and Bracket, 
 
 ### Not taken from Harvey (on purpose)
 Automatic sending, guessing personal email addresses, LinkedIn outreach, and its paid email tool. They break the rules above or aren't needed for Instagram-first outreach.
+
+
+## 11. Check every send (2 Dec 2026)
+A 27 Nov DM (Persian Stop) was logged as sent but never arrived. After pressing Return, a message counts as sent only once it shows as a sent bubble in the thread AND the thread appears at the top of the inbox with "You: …". If not, mark it "not sent", retry once, and tell Bilal.
