@@ -27,6 +27,15 @@ Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bil
 
 **Mac offline = wait, don't skip (Bilal, 2 Dec 2026 09:47):** every agent or check that needs Bilal's Mac (Chrome, iPhone Mirroring, Business Suite) and finds it offline or not answering does not skip the task. It sends Bilal one PushNotification ("Mac offline — <task> waiting"), then uses send_later to retry in its own session every 15 minutes, up to 12 tries (3 hours), and runs the task as soon as the Mac is back. Time windows still win: if a retry lands outside the task's allowed window (e.g. the salesman's UK send times), it does the parts that are still allowed and keeps the rest for the next run. After 3 hours with no Mac, it stops and tells Bilal what was left undone.
 
+## Reel rules (Bilal, 2 Dec 2026, from today's AI panel tests; these override older wording in skills, prompts and the profile)
+1. **No price** on screen, in the voice or in the caption. Prices are only given in DMs, emails and quotes.
+2. **No "Comment START".** End with a concrete free check tied to the reel's problem, e.g. "Comment MAP · Free Google Maps check", "Comment REPLY · Free check of how fast you reply"; the caption says what they get (e.g. a short screenshot report) and "no sales call".
+3. **The story fits the business type it's aimed at** (salon story for salons, trade story for trades) or is a problem every owner feels; never a one-trade story aimed at everyone.
+4. **No cartoon that looks like an ad.** Prefer real-looking screens (phone chats, Google results, a real site) and real proof; cartoons only as a small part.
+5. **No "WAIT…" clickbait.** The rehook at ~6 s is a real story turn.
+6. **Honest examples, no DEMO label (Bilal):** never show a made-up business as a real client or invent results. Example screens use a generic name ("Your salon", "Your café") or Bracket's own real work, so nothing needs a DEMO label.
+7. **Test every reel before posting** with the founder-consumer panel (`founder-skill:founder-consumer`), customer file `pm/panel/customer.json`, `--n 20 --seed 935040` (the same 20 AI viewers every time). Post only reels that beat the current best on: would comment, watched to the end, early swipes. Simulated viewers are a guide; real Instagram numbers decide.
+
 ## Website changes keep the profile current (Bilal, 1 Dec 2026)
 Every time a website change goes live (prices, services, offers, pages, contact details, anything an agent might quote), the PM, in the same job:
 1. updates `business/bracket.md` to match the live site;

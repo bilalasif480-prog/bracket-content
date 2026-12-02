@@ -1,0 +1,35 @@
+{
+  "business": "Bracket (@bracketkw): one person building websites, booking pages, apps, AI agents, SEO and GEO for UK small businesses, working remotely from Kuwait",
+  "target": "Owners of small UK service businesses (salons, barbers, cafés, groomers, PT studios, trades), Greater Manchester first, who scroll Instagram in spare moments",
+  "where": "Greater Manchester, UK",
+  "age": [24, 58],
+  "segments": [
+    {"name": "Solo owner (salon, barber, groomer, PT), runs it alone, income in GBP", "share": 0.40, "income": [18000, 40000]},
+    {"name": "Small shop owner with 2 to 5 staff (café, salon, bakery), income in GBP", "share": 0.35, "income": [30000, 70000]},
+    {"name": "Trades or service owner (plumber, cleaner, joiner) who lives on calls, income in GBP", "share": 0.25, "income": [25000, 60000]}
+  ],
+  "behaviours": [
+    {"name": "Fast scroller", "share": 0.25, "how": "Swipes past anything that looks like an ad within a second or two."},
+    {"name": "Ad-sceptic", "share": 0.15, "how": "Assumes any business offer on Instagram is a scam or a hard sell."},
+    {"name": "Already sorted", "share": 0.15, "how": "Already uses Fresha, Booksy, Setmore or a website and thinks the problem is solved."},
+    {"name": "Curious but busy", "share": 0.20, "how": "Watches things that feel relatable, saves or sends them, rarely acts the same day."},
+    {"name": "Price-first", "share": 0.15, "how": "Checks the price before anything else and compares with cheap DIY options like Wix."},
+    {"name": "Pain-aware", "share": 0.10, "how": "Has actually lost bookings from missed late messages and is looking for a fix."}
+  ],
+  "objections": [
+    "It's a cartoon ad, I scroll past ads",
+    "I already use Fresha or Booksy for bookings",
+    "£655 is a lot for a small shop like mine",
+    "Who is this? No reviews, no real clients shown",
+    "Someone abroad building my website feels risky",
+    "I don't get many late-night messages anyway",
+    "Commenting START feels like a sales trap"
+  ],
+  "habits": [
+    "you scroll Instagram on your break between clients",
+    "you check DMs late at night on the sofa",
+    "you mostly book customers by phone and Instagram DMs",
+    "you follow other local businesses for ideas",
+    "you watch reels with the sound off at work"
+  ]
+}
