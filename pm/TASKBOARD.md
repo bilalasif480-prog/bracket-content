@@ -265,3 +265,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-03 11:10 Kuwait · PM: salesman positioning — 'we solve your business problem', never 'we build websites' (brief §9a, §13c; business/bracket.md §2). (Bilal)
 - 2026-12-03 12:50 Kuwait · PM: hourly Reddit watch from Mon 7 Dec (8am–9pm UK, max 1 reply/hour, 5/day; brief §13g); daily batch now Facebook only. (Bilal)
 - 2026-12-03 12:55 Kuwait · PM: email task (Companies House + Maps/Yell + auto-replies) now runs fully in the cloud, no Mac/Chrome (WebSearch/WebFetch + Gmail). Reddit + Facebook are blocked from the cloud and still need a logged-in browser (Mac or an always-on cloud PC, Bilal to decide). (Bilal)
+- 2026-12-03 10:09 UK · salesman daily: 5 IG sent (0 from Maps/Yell; follow-ups #11–15 to the 27 Nov leads), 0 Bark, 0 FB/Reddit, 0 replies handled (inbox: auto-replies only). Day 5/5 (this week's cap). Follow-ups #16–40 due next, oldest first.
