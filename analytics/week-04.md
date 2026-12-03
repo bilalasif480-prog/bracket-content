@@ -11,3 +11,12 @@ Early-stage mode: 2 followers, 14 posts on the grid. Numbers are too small for t
 Grid view counts at 21:15: rehook "Lost 3 customers. Asleep." (18:30) 0 · slow-shop "Still loading…" (14:30) 3 · day5-main SEO page 3 (Sat) 60 · day5-trialB "near me" (Sat) 30 · trial-02 (Sat) 7. All 0 comments. Week-04 reels <24 h old: first read Wed evening.
 
 Wed 2 Dec 21:15, per-reel Insights (web; avg watch time, 3 s hold and watch-through not shown on web): 02 'Lost by one button' (1 Dec 22:00, ~23 h) 141 views, 114 viewers, 100% non-followers, 0 likes/comments/saves/shares/follows, 2 accounts engaged · rehook 'Lost 3 customers. Asleep.' (1 Dec 18:30, ~27 h) 246 views, 158 viewers, 100% non-followers, all interactions 0 · 01 'Still loading…' (1 Dec 14:30, ~31 h) 3 views, 3 viewers, all interactions 0. 72 h verdicts due Fri 4 Dec. Tonight's 22:00 reel (AI agent 11:47 pm) not posted yet at check time.
+
+## Thu 3 Dec 2026, 10:00 Kuwait — PM check (report only)
+| Reel | Posted | Views | Likes | Comments | Saves | Shares |
+|---|---|---|---|---|---|---|
+| "Booked at 11:48 pm" AI agent (Comment REPLY) | Wed 2 Dec 22:01 | 0 (insights "--" after 12 h) | 0 | 0 | 0 | 0 |
+| "Lost by one button" | Tue 1 Dec 22:00 | 142 | 0 | 0 | 0 | 0 |
+| "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | 249 | 0 | 0 | 0 | 0 |
+| "Still loading…" | Tue 1 Dec 14:31 | 3 | 0 | 0 | 0 | 0 |
+Watch time / 3-second holds: not shown on Instagram web or Business Suite yet. Scheduled list OK: 5 reels at 21:00, 3–7 Dec, Instagram only, UK-keyword captions.

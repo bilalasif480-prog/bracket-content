@@ -258,3 +258,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-03 00:40 Kuwait · pm · Captions of the 5 scheduled reels (3–7 Dec, 9 pm) rewritten to open with UK/Manchester keywords + UK hashtags (Bilal); new reel rule 8 in CLAUDE.md.
 - 2026-12-03 00:35 Kuwait · pm · This week only: next reel batch (week-05, Tue 8 – Mon 14 Dec, 9 pm daily) built Sat 5 Dec 10 pm instead of Fri 7:37 pm (Bilal); weekly Friday task resumes Fri 11 Dec.
 - 2026-12-03 00:40 Kuwait · pm · Salesman this week: max 5 DMs a day, emails task off; back to 10 + emails Mon 7 Dec (reminder set).
+- 2026-12-03 10:05 Kuwait · pm · Thu check: AI agent reel 0 views after 12 h; 1 Dec reels 142/249/3 views, 0 interactions; schedule OK. Report only.
