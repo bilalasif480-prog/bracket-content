@@ -261,3 +261,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-03 10:05 Kuwait · pm · Thu check: AI agent reel 0 views after 12 h; 1 Dec reels 142/249/3 views, 0 interactions; schedule OK. Report only.
 - 2026-12-03 10:35 Kuwait · pm · New salesman lead sources from Mon 7 Dec (brief §13): Companies House emails, Bark, FB groups + Reddit. Bilal to set up Bark/FB/Reddit accounts.
 - 2026-12-03 10:55 Kuwait · PM: added Google Maps + Yell 'no website' businesses as a salesman lead source from Mon 7 Dec (brief §13f; feeds the same 10 DMs + 10 emails, no extra messages). (Bilal)
+- 2026-12-03 11:06 Kuwait · PM: Bilal joined FB groups + subreddits; Reddit warm-up week (helpful replies only, no promo) Mon 7–Fri 11 Dec added to brief §13c. (Bilal)
