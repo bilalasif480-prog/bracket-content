@@ -243,3 +243,12 @@ From Mon 7 Dec, every business the daily batch messages on Instagram gets a **fr
   - Plus a small "Owner view" tab showing how the booking/order would appear on their side (a simple list of today's bookings, made-up generic entries like "Customer 1").
   - A clear note in the flow: "Demo only: nothing is sent or charged." Nothing is saved or sent anywhere.
 - Log "preview made <date>" in the lead's row.
+
+### 14a. Show the preview up front, everywhere (Bilal, 3 Dec 2026 ~14:00; overrides the "link only after they reply" lines in §4, §10i and §14)
+Bilal: "don't wait for a yes; show them the picture, the video and the link with the first message, on every channel."
+- **Instagram first DM:** attach the preview picture and the short video (10–15 s phone-size screen recording of the demo), plus the live link once preview hosting (Cloudflare) is ready. Text stays short, problem first, one yes-or-no question.
+- **First email (limited companies only):** the preview picture inline, the live link once hosting is ready, and a link to the video (hosted next to the preview), with the opt-out line. Plain, short, honest subject.
+- **Facebook groups and Reddit:** only where the group's / subreddit's rules allow links or self-promotion. Reddit warm-up week (Mon 7 – Fri 11 Dec) stays link-free and promo-free. Posters there are often anonymous, so the preview shows the fix for the business type they describe, with no made-up business name.
+- Until hosting is ready, send the picture + video only, and add the link in a follow-up once it works.
+- Risk Bilal accepts: links and videos in first messages are more likely to be filtered as spam. The task stops at once on any Instagram warning, bounce spike or removed post and tells Bilal.
+- Still no cold texts or WhatsApp messages and no automated calls (§13d).
