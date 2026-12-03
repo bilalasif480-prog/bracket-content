@@ -271,3 +271,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-03 14:00 Kuwait · PM: previews shown up front on every channel (picture + video + link once Cloudflare hosting is ready), brief §14a; Reddit/FB only where rules allow, Reddit warm-up week stays link-free. (Bilal)
 - 2026-12-03 14:02 Kuwait · PM: Instagram first DMs back to plain text (preview built, sent only after a reply). Email/FB/Reddit rules from §14a unchanged. (Bilal)
 - 2026-12-03 14:10 Kuwait · PM: preview hosting LIVE on Cloudflare Pages: https://bracket-previews.pages.dev/<slug>/ (auto-deploys previews/ on push; noindex). Links now go out per brief §14a. (Bilal)
+2026-12-03 pm — Bilal: new SEO/GEO plan from Google's own guidance + Ahrefs data: pm/briefs/seo-geo-2026-google.md. Saturday 5 Dec: bracket-geo audits the live site against it (scheduled).
