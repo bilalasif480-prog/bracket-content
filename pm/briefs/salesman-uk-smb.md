@@ -252,3 +252,6 @@ Bilal: "don't wait for a yes; show them the picture, the video and the link with
 - Until hosting is ready, send the picture + video only, and add the link in a follow-up once it works.
 - Risk Bilal accepts: links and videos in first messages are more likely to be filtered as spam. The task stops at once on any Instagram warning, bounce spike or removed post and tells Bilal.
 - Still no cold texts or WhatsApp messages and no automated calls (§13d).
+
+### 14b. Preview hosting is LIVE (3 Dec 2026)
+Cloudflare Pages project `bracket-previews` (Bilal's Cloudflare account) auto-deploys the `previews/` folder of this repo on every push to main. Live address: **https://bracket-previews.pages.dev/<business-slug>/** (video: `.../<business-slug>/preview.mp4`). The whole site is noindex (robots.txt + X-Robots-Tag). After pushing a new preview, wait ~1–2 minutes and open the link once to check it loads before sending it. Keep each preview.mp4 small (a few MB).
