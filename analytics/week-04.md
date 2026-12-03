@@ -20,3 +20,18 @@ Wed 2 Dec 21:15, per-reel Insights (web; avg watch time, 3 s hold and watch-thro
 | "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | 249 | 0 | 0 | 0 | 0 |
 | "Still loading…" | Tue 1 Dec 14:31 | 3 | 0 | 0 | 0 | 0 |
 Watch time / 3-second holds: not shown on Instagram web or Business Suite yet. Scheduled list OK: 5 reels at 21:00, 3–7 Dec, Instagram only, UK-keyword captions.
+
+## Fri 4 Dec 2026, 01:45 Kuwait — instapulse daily check (run fired late; read-only)
+| Date (Kuwait) | Followers | Posts on grid | New comments (3 d) | Keyword comments (START/REPLY/SITE) | New inbound DMs (Primary/General/Requests) | Leads | Trials 24–72 h old |
+|---|---|---|---|---|---|---|---|
+| Fri 4 Dec 01:45 | 2 | 17 | 0 on the 5 posts from the last 3 days | 0 | 0 / 0 / 0 (Primary shows only outgoing salesman DMs + the 2 Dec auto-greeting) | 0 | 0 (no trial reels in week 04) |
+
+Per-reel Insights (web; 3 s hold and watch-through not shown on web):
+| Reel | Posted (Kuwait) | Age | Views | Viewers | Non-followers | Likes | Comments | Saves | Shares | Follows |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stopwatch "5.2s" (Comment SITE) | Thu 3 Dec 21:00 | ~5 h | 1 (grid) | – | – | 0 | 0 | – | – | – |
+| "Booked at 11:48 pm" (Comment REPLY) | Wed 2 Dec 22:01 | ~28 h | 13 | 10 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost by one button" | Tue 1 Dec 22:00 | ~52 h | 142 | 115 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~55 h | 250 | 161 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Still loading…" | Tue 1 Dec 14:31 | ~59 h | 3 (grid) | – | – | 0 | 0 | – | – | – |
+72 h verdicts (Fri evening) for the 1 Dec reels: all have 0 interactions; "Still loading" is under 200 views (no result yet).
