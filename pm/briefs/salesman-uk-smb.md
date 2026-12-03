@@ -246,7 +246,7 @@ From Mon 7 Dec, every business the daily batch messages on Instagram gets a **fr
 
 ### 14a. Show the preview up front, everywhere (Bilal, 3 Dec 2026 ~14:00; overrides the "link only after they reply" lines in §4, §10i and §14)
 Bilal: "don't wait for a yes; show them the picture, the video and the link with the first message, on every channel."
-- **Instagram first DM:** attach the preview picture and the short video (10–15 s phone-size screen recording of the demo), plus the live link once preview hosting (Cloudflare) is ready. Text stays short, problem first, one yes-or-no question.
+- **Instagram first DM: plain text only (Bilal, 3 Dec 2026 14:02, changed his mind to protect the account).** No picture, video or link. The DM says a free preview of the fix has been made for them and asks "Want me to send it?". The preview is still built before sending; the picture, video and link go only after they reply.
 - **First email (limited companies only):** the preview picture inline, the live link once hosting is ready, and a link to the video (hosted next to the preview), with the opt-out line. Plain, short, honest subject.
 - **Facebook groups and Reddit:** only where the group's / subreddit's rules allow links or self-promotion. Reddit warm-up week (Mon 7 – Fri 11 Dec) stays link-free and promo-free. Posters there are often anonymous, so the preview shows the fix for the business type they describe, with no made-up business name.
 - Until hosting is ready, send the picture + video only, and add the link in a follow-up once it works.
