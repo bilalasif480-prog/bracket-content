@@ -264,3 +264,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-03 11:06 Kuwait · PM: Bilal joined FB groups + subreddits; Reddit warm-up week (helpful replies only, no promo) Mon 7–Fri 11 Dec added to brief §13c. (Bilal)
 - 2026-12-03 11:10 Kuwait · PM: salesman positioning — 'we solve your business problem', never 'we build websites' (brief §9a, §13c; business/bracket.md §2). (Bilal)
 - 2026-12-03 12:50 Kuwait · PM: hourly Reddit watch from Mon 7 Dec (8am–9pm UK, max 1 reply/hour, 5/day; brief §13g); daily batch now Facebook only. (Bilal)
+- 2026-12-03 12:55 Kuwait · PM: email task (Companies House + Maps/Yell + auto-replies) now runs fully in the cloud, no Mac/Chrome (WebSearch/WebFetch + Gmail). Reddit + Facebook are blocked from the cloud and still need a logged-in browser (Mac or an always-on cloud PC, Bilal to decide). (Bilal)
