@@ -16,6 +16,7 @@ Last updated: 2026-11-27 by Bilal (via PM): **founding client offer PAUSED** and
 
 ## 2. What it sells
 - **What it is (Bilal, 26 Nov 2026):** "Bracket is me, Bilal: a freelance web developer." Use this wording on the website, in sales messages, DMs and emails. Never call Bracket a "studio" or "agency", and no longer "software house".
+- **Sales positioning (Bilal, 3 Dec 2026):** in DMs, emails and public replies, Bracket solves the business's problem; it is never sold as "we build websites". Lead with their problem and the result, then the fix (website, booking page, app, AI agent, SEO or GEO). When saying who is writing: "I'm Bilal, I help small businesses fix things like missed bookings and not showing up on Google" (honest: one person, working remotely from Kuwait).
 - **Reels (Bilal, 26 Nov 2026):** never say or show "freelance web developer" (or "software house") in reels, on covers, end cards or in reel captions. Reels stay about the customer's problem; the end card is only `[ BRACKET ]` + Comment START.
 - **In one line:** Bracket is Bilal, a freelance web developer working remotely from Kuwait, who builds websites for UK small businesses (ready for Google), plus apps and AI agents, and gets businesses found on Google and in AI answers.
 - **Services (websites first, since 26 Nov 2026; matches the site):**
