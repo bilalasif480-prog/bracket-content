@@ -203,6 +203,15 @@ Daily targets, weekdays (start here; raise slowly only if there are no warnings,
 - Score and pick with §8b; Maps/Yell "no website" leads usually go to the top of the day's list.
 - Log only: business type, area, source ("Maps" / "Yell"), signal ("no website"), status. No names, numbers, emails or addresses in the repo.
 
+### 13g. Reddit watch, every hour (Bilal, 3 Dec 2026: "be the first reply the client sees")
+- From Mon 7 Dec a separate hourly task watches Reddit; the daily batch does Facebook groups only.
+- Every hour, 8 a.m. to 9 p.m. UK, every day: open r/smallbusinessuk, r/manchester and any other subreddit Bilal has joined whose rules allow it, sorted by **New**. Pick posts under 2 hours old where a UK small business owner asks for help that we can genuinely answer (website, bookings, Google listing, reviews, slow replies, app, AI answers).
+- Reply first and well: answer their actual question with something useful they can do today. Same rules as §13c (warm-up week Mon 7–Fri 11 Dec: no mention of Bracket; from Mon 14 Dec the reply may end with who is writing and an offer of a free look). Never DM first on Reddit.
+- Limits so the account isn't flagged as spam: at most 1 reply per hour, at most 5 Reddit replies a day in total, never the same text twice, never reply twice in one thread unless the poster answers us.
+- Replies TO us (comment replies, chat or messages they start): answer them every hour, like a real person (§10c), steering to a free check or a short call; hand-over list as usual.
+- Mac/Chrome offline or Reddit not logged in: skip that hour silently (the next hour is the retry); after 3 missed hours in a row, send Bilal one PushNotification.
+- Log only: subreddit, post link, "replied <date time UK>", and whether the poster replied.
+
 ### 13d. Phone numbers
 No cold texts or WhatsApps and no automated/AI calls (UK rules). Bilal may phone businesses himself; when he asks, the task gives him a short call list (business, public number, TPS-check reminder, one honest opener question). Never an AI caller and never hide that it's a sales call.
 
