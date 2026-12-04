@@ -2,6 +2,24 @@
 
 Full rows: Google Sheet "Bracket — UK problems & searches (weekly research)", tab Findings. Read-only research, with no usernames, copied posts or personal data.
 
+## Week of 4 Dec 2026: 25 new rows (sheet rows 25–49)
+Tools: Google autocomplete + "People also ask" (google.com, &gl=uk, ~25 searches), Google Trends (GB, past 90 days, 10 business terms), AnswerThePublic (UK, 3 of 3 free searches: "no show fee", "online ordering system", "salon booking"), AlsoAsked (UK/London, 3 of 3 free: "how to reduce no shows", "why is my website not getting enquiries", "how to change opening hours on google"). No Reddit. Google Maps reviews not checked.
+**Limits / noise:** ATP "no show fee" was mostly airlines and hotels, and "salon booking" was mostly customers booking; only the business questions were kept. AlsoAsked "opening hours" drifted into Teams/working hours. Trends "ai receptionist" related queries were noise (jobs, laptops).
+**By problem type:** Bookings & orders 11 · No or weak website 6 · Getting found 3 · Missed messages/enquiries 1 · Reviews & trust 1 · Owner time & admin 1 · Repeat customers 1 · Not in AI answers 1. **By service:** Website 17 · SEO 3 · AI agent 3 · App 1 · GEO 1 · None 0.
+**Raised "How often" on existing rows:** salon out-of-hours booking (row 15) Medium → High (customers search for "salons with online booking near me"); gym members' app (row 18) Low → Medium (PAA: gym class booking systems); reply to bad Google reviews (row 20) Medium → High (autocomplete + PAA again).
+**Trends signals (UK, 90 days):** "how much does it cost to build a website for a small business" and "squarespace alternatives" are **Breakout** queries under "website for small business". "google business profile" is still the biggest term (average 36) and "booking system" 23. "ai receptionist" is small (average 2) but has shown 2–4 every day since 20 Nov, after mostly 0 before. "online ordering system": the top related query is "online ordering system for restaurants".
+
+### Top 5
+| # | Business type | Problem (their words) | Problem type | Service | Source type | Reel idea | Article / FAQ idea | Sales angle |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Salon (also barbers, clinics, restaurants) | "salon no show policy", "salon no show fee", "deposit policy", "How to reduce patient no-shows?" | Bookings & orders | Website (clinics: AI agent reminders) | autocomplete + PAA + ATP + AlsoAsked | "Saturday. Empty chair. Again." → booked by DM, no deposit, no reminder | FAQ: How can my salon take a deposit when clients book online? | Bookings on your own site with a deposit and a reminder |
+| 2 | All local businesses | "google business hours wrong", "Why is Google changing my business hours?", "Why does Google say my business is closed?" | Getting found | SEO | autocomplete + PAA + AlsoAsked | Christmas version: "Open Boxing Day!" says Google; the door is locked | FAQ: Why are my opening hours wrong on Google, and how do I fix them? | Hours that match on Google, your site and Instagram |
+| 3 | Takeaway, restaurant, café | "online ordering system for takeaway (free)", "best online ordering systems for small restaurants in the UK" | Bookings & orders | Website | autocomplete + Trends + ATP + PAA | Friday 7 pm, phone ringing; callers on hold order elsewhere | Article: Online ordering for a small takeaway: your own site or the apps? | Orders on your own site, in your name |
+| 4 | All | "contact form not working on website", "Why isn't my contact form sending emails?", "website getting traffic but no leads" | Missed enquiries / weak website | Website | autocomplete + PAA + AlsoAsked | The site says "Sent!". The message went nowhere. | FAQ: How do I know my website's contact form actually works? | I send a test enquiry through your form from a phone |
+| 5 | All | "how much does it cost to build a website for a small business" (Breakout) | No or weak website | Website | Google Trends | (no reel: rule 1, no price) | Link the existing article "What decides the cost of a small business website?" | A written scope and quote before any work starts |
+
+**Website articles/FAQs suggested this week: 25** (column K "Suggested"; wait for Bilal's yes via the PM). Two can just link existing pages: the website-cost article (row 39), and the salon-at-night booking FAQ already on /websites (row 48 matches it).
+
 ## Week of 26 Nov 2026: 23 new rows (sheet rows 2–24, the first week)
 Tools: Google "People also ask" and autocomplete (google.com with &gl=uk), Google Trends (GB, past 90 days), AnswerThePublic (UK) and AlsoAsked (UK, Manchester). No Reddit.
 **Limits hit:** AnswerThePublic had only 2 of its 3 daily searches left, because the 26 Nov test used one (searched: "google business profile", "ai receptionist"). AlsoAsked had 2 of 3 left (searched: "missed calls small business", which gave consumer noise and no rows, and "do i need a website for my small business"). Google Maps reviews weren't checked.

@@ -1,37 +1,41 @@
-# Website facts (research agent) · updated Thu 26 Nov 2026
+# Website facts (research agent) · updated Fri 4 Dec 2026
 
-Source: the site files in Bilal's "bilal copy/Website" folder on his Mac, read-only (files last saved 26 Nov 08:36). Read: index, services, websites, cafes, how-we-work, contact, where-we-work, work, articles, about, careers. Nothing in the folder was changed. The site isn't deployed yet (no domain).
+Source: the LIVE site https://bracketkw.com, read as a visitor (read-only, ~8 s between pages; nothing submitted, chat not used). Pages read: all 25 in sitemap.xml (home, services, websites, cafes, apps, ai-agents, customer-agent, sales-agent, marketing-agent, custom-agent, seo, geo, where-we-work, contact, privacy, terms, about, how-we-work, work, articles index + 5 articles) plus llms.txt. All returned 200. Sitemap last-modified dates: 25–29 Nov (terms is the newest, 29 Nov).
 
-## PROFILE NEEDS UPDATE — DONE 26 Nov 2026 (Bilal: "do it all"; profile and CLAUDE.md updated to "me, Bilal: a freelance web developer", not used in reels)
-1. **Who Bracket is:** the site says "Bracket is me, Bilal: a freelance web developer", written in the first person ("I build…"). The profile says Bracket is a **software house** and never a studio or agency. Bilal or the PM needs to choose one wording, and reels and captions should follow it.
-2. **Websites first:** the site's main service is websites ("Websites first. More when you need it."), with apps, AI agents, SEO and GEO as "more services". The profile says all five services have equal weight.
-3. **Founding client offer** (not in the profile): the first 5 website clients pay nothing upfront and pay only when they're happy. Conditions: the scope is agreed in writing, the full site is built on a preview link, 2 rounds of changes are included, the domain is registered in the client's name from the start, the site stays on the preview link until it's paid for, files and logins are handed over after payment, extra work is quoted separately, and a happy client agrees to an honest public review. This doesn't fit the profile's payment line ("50/20/30 via PayPal"), at least for founding clients.
-4. **30 days of free fixes after launch** for anything not working as agreed, then the optional care plan at £43/month. The free fixes aren't in the profile.
-5. **There is now a case study:** a booking system for an air-conditioning company in Kuwait. The client is anonymous, the screenshots are blurred and use test data, and the build took "under a month". The profile says "Case studies: none". The "under a month" line may also clash with the profile's no-turnaround-promises rule (it describes a past job, not a promise).
-6. **"We write the text"** (page text written from one short call) is now a main selling point and should go in the profile's offer or voice section.
-7. **Based in Kuwait:** the site says "I work remotely from Kuwait… there is no UK office". This matches the profile's rule, but the site uses "UK and internationally" where the profile says "working with clients worldwide".
+## PROFILE NEEDS UPDATE (for the PM; research doesn't edit the profile)
+1. **Email:** the live site uses **hello@bracketkw.com** everywhere (contact, about, terms, privacy, footer, llms.txt). `business/bracket.md` §1 still says bracketkw@gmail.com.
+2. **Hosting isn't included:** the site says each website goes on a hosting account in the client's own name, which the client pays for directly (Bilal can help set it up). The profile doesn't say this.
+3. **Care plan limit:** £43/month covers small fixes and technical updates; **changes to text or photos are quoted separately**. The profile doesn't have the exclusion.
+4. **Payment:** the site says "By bank transfer or PayPal" and that the quote sets when payments are due. The profile's **50/20/30 split isn't on the site** (not a clash, but agents must not quote 50/20/30 publicly unless Bilal confirms it).
+5. **New terms page (29 Nov):** Bracket is Bilal's trading name; terms are governed by the **laws of Kuwait**; Bilal's total responsibility is limited to what the client paid for that project; no promises of Google rank, AI mentions, traffic or sales. Not in the profile.
+6. **Website AI chat:** the site has an AI chat assistant that answers from the site's content (terms + privacy: "can be wrong; your written quote is what counts"; saves no messages). Not in the profile.
+7. Profile §1 still says the website "Not deployed yet" (Mac folder line); it has been live since 1 Dec (the profile's own line 15 says so). Small clean-up.
 
-## Current facts
-- **Services and "from" prices:** websites from £655 · mobile apps from £3,995 · AI agents from £875 setup + £109/month · local SEO from £325/month · GEO from £215/month, or £490/month with SEO · care plan £43/month (optional, cancel any month). These match the profile's prices.
-- **Website includes:** design for phones first; card payments (Stripe/PayPal/Square); a way to edit text and images yourself; contact, WhatsApp or booking built in; ready for Google and for a Google Business Profile; checked on real phones; page text written from one short call.
-- **Café page (cafes.html):** menu, hours, map, table booking or click-and-collect, from £655. A demo café app (labelled "demo, not a real client") has booking, menu, order-ahead with test payments and loyalty points.
-- **AI agents:** customer, sales, marketing and custom agents. They hand over to a person and you approve.
-- **Process:** home page has 4 steps (tell us → written scope and quote → we write and build → launch after your yes). How-we-work has 7 steps (talk → scope and quote → design you approve → build → check before launch → launch and handover → support).
-- **Who it's for:** clinics, salons and gyms, estate agents, trades and home services, cafés and restaurants, shops and online stores, service businesses (UK and international).
-- **"We never" list:** start without a written scope, add paid work without asking, put anything live without your yes, promise Google rankings or AI citations.
-- **CTAs:** "Get a quote", "See the founding offer", "Ask for a founding place", "See a booking system I built".
-- **Contact routes:** a form (Website, Mobile app, AI agent ×5, SEO, GEO, Not sure), bracketkw@gmail.com, WhatsApp +965 9949 4186, Instagram @bracketkw, and video calls at UK-friendly hours.
-- **Articles (5 guides by Bilal):** what decides the cost of a small business website · do you need a website if you sell on Instagram · how long a website takes · WhatsApp auto-reply vs chatbot vs AI agent/AI receptionist · how a small business shows up in ChatGPT and Google AI answers.
-- **Other pages:** about (Meet Bilal), where-we-work (remote and UK-friendly, typical needs per business type, labelled "examples, not client stories"), work (the case study plus the founding offer), careers, privacy, llms.txt.
+Prices, services and offers all **match** the profile. The founding client offer is **not on the live site** (matches "paused").
 
-## Changed since last week
-This file is new (first website check), so there's no earlier version to compare with. Compared with what the profile and the reels have used so far, these are new: the founding client offer (no upfront payment, first 5), 30 days of free fixes, "we write the text", the "freelance web developer, Bilal" wording, the AC booking case study, the demo café app, the articles section and the where-we-work page.
+## Current facts (live)
+- **Who:** "Bracket is me, Bilal: a freelance web developer." First person throughout. Works remotely from Kuwait at UK-friendly hours by WhatsApp, email and video call; "There's no UK office" and no team. Serves "the UK and internationally". Slogan: "Websites that get it done."
+- **Services and "from" prices:** websites from £655 · mobile apps from £3,995 · AI agents from £875 setup + £109/month · local SEO from £325/month (an optional extra) · GEO from £215/month, or £490/month with SEO · care plan £43/month (optional, cancel any month). Exact price always in a written scope and quote before any work starts.
+- **Websites include:** design for phone and desktop (phones first); card payments for the client's customers (e.g. Stripe, PayPal, Square); a way to edit text and images yourself; contact, WhatsApp or booking built in; ready for Google and a Google Business Profile; checked on real phones before launch; page text written from one short call ("I write the text").
+- **After launch:** every website includes **30 days of free fixes** for anything not working as agreed; then the optional care plan. The client owns the domain (in their name from the start), code and accounts; files and logins handed over after payment; can move host/developer any time with handover help. Apps and agents get "a support window" as agreed in the scope.
+- **Payment:** bank transfer or PayPal.
+- **Café page:** menu (owner can update), opening hours incl. holiday changes, location and Google Maps, table booking or click-and-collect, from £655. Links the AC booking case study and the demo café app ("Fernleaf Café", made up, "Demo, not a real client", test payments only).
+- **AI agents:** customer (also called "AI receptionist": WhatsApp + website chat, books, hands over), sales, marketing, custom. Default: anything sent to a customer waits for approval. "I don't claim certifications I don't have."
+- **Process:** home/services/about show 4 steps (tell me → written scope + quote → write and build / design, build, check → launch after your yes). How-we-work shows 7 steps (talk → scope and quote → design you approve → build → check before launch → launch and handover → support).
+- **"I never / I don't" lists:** start without a written scope, add paid work without asking, put anything live without your yes, promise Google rankings or AI citations, buy links, write fake reviews or invent results, show a project publicly without permission, quote a price before understanding the job, pretend to have a UK office or team.
+- **Proof:** one case study (AC booking system, Kuwait, anonymous client, blurred test-data screenshots, "Time taken: Under a month") plus Bracket's own site as a project (static HTML/CSS/JS, Three.js, schema, llms.txt, security headers). Stated honestly: "Bracket is new, so there are no client reviews to show yet."
+- **Who it's for:** clinics, salons and gyms, estate agents, trades and home services, cafés and restaurants, shops and online stores, service businesses. Where-we-work lists typical needs per type, labelled "examples, not client stories".
+- **CTAs:** "Get a quote", "See details", "See a booking system I built", "See the demo café", "Send the brief". (No founding-offer CTAs any more.)
+- **Contact routes:** form (Website, Mobile app, AI agent ×5, SEO, GEO, Not sure yet; country codes incl. UK +44), hello@bracketkw.com, WhatsApp +965 9949 4186, Instagram @bracketkw, video calls at UK-friendly hours.
+- **FAQs now live (from the approved list):** e.g. "Can clients book my salon online at night?", "Why isn't my business showing on Google Maps?", "My Google Business Profile has been suspended", "How do I get more Google reviews?", "Can I pay to appear in ChatGPT answers?", "What does an AI receptionist cost a small business?", "How can my café get regulars to come back?", "Does a small gym need a members' app?".
+- **Articles (5, by Bilal):** website cost UK · do you need a website if you sell on Instagram · how long a website takes · WhatsApp auto-reply vs chatbot vs AI agent/AI receptionist · show up in ChatGPT and Google AI answers. No new articles this week.
+- **Privacy:** Cloudflare Web Analytics (no cookies); Google Analytics only after cookie consent; form messages are emailed to hello@bracketkw.com and not stored; hashed IP kept up to 24 h for spam limits.
 
-## Website changes made 26 Nov 2026 (Bilal: "do it, everything should be the same")
-Edited in the Website folder on Bilal's Mac. The originals are backed up in `_backups/before-freelance-wording-2026-11-26/`. `dist/` was refreshed by copying files; nothing was uploaded.
-- Every page and article now speaks in the first person ("I", "me", "my") instead of "we", "us", "our", to match "Bracket is me, Bilal: a freelance web developer". "We" stays only where it means Bilal and the client together (we agree the scope, we agree a timeline, can we meet?) and inside quoted customer messages.
-- The slogan is now "Websites that get it done" (was "Software that gets it done").
-- The Careers page is unlinked from every menu and footer. It was already `noindex`, and the file is kept.
-- 21 approved FAQs were added, with matching FAQ structured data: seo 5, cafes 4, geo 2, customer-agent 5, custom-agent 1, websites 3, apps 1. Five of them link to existing articles. No new article pages were created.
-- llms.txt: "Where I work" and "How I work".
-- Instagram: no changes. Bilal asked for the bio to be reverted; it was restored to the original text, and the name was never changed.
+## Changed since last week (last week's file was read from the Mac folder on 26 Nov)
+- Founding client offer and its CTAs ("See the founding offer", "Ask for a founding place") are gone from the live site.
+- Contact email is now hello@bracketkw.com (was bracketkw@gmail.com).
+- New Terms page (29 Nov) and an expanded Privacy page (analytics, AI chat, form handling).
+- Hosting now stated as the client's own account, paid by the client; care plan excludes text/photo changes.
+- A website AI chat assistant is mentioned (terms + privacy).
+- The 21 approved FAQs are live on the service pages.
+- Small note for the PM: the footer still lists "Careers" (last week's note said Careers was unlinked from every footer); /careers is not in the sitemap. The demo café page (/demo-cafe) is linked from llms.txt but not in the sitemap.

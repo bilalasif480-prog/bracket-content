@@ -1,6 +1,64 @@
 Hooks bank: see research/hooks-bank.md (added 26 Nov from @theo.vizuals).
 
-# Niche report for instamake (last updated 2026-11-26)
+# Niche report for instamake (last updated 2026-12-04)
+
+## This week (4 Dec): new outliers + trends
+How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views are the numbers on each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels. Accounts checked (11 of the 16): @febtech.in, @makeuforward, @alphaagency1 (Bilal's 3 refs), @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. @saoudalajme's grid didn't load; @linekwt has posted no reels since 2023. **UK/Manchester:** the #manchestersmallbusiness tag shows product photos (bakes, gifts, candles), not reels, and Instagram's keyword search returned nothing, so **no UK small-business reel outliers were found again** (carried to next week). Several videos wouldn't play in the desktop viewer; those rows are caption + first frame only.
+
+| Account | URL | Date | Views (x median) | Likes / comments (shares) | Hook (frame 1 / caption) | Beats | Seen |
+|---|---|---|---|---|---|---|---|
+| honeywavecreative (US web designer) | https://www.instagram.com/reel/DgXu6Wys9Yu/ | 30 Nov | 100K (~20x of ~5K) | 2,021 / 18 (908 shares) | Office skit with a co-worker ("a good sport"), loud and silly | Personality skit, then caption CTA: comment "ONEDAY" for her one-day website "Design Day" details | caption only (video wouldn't play) |
+| aiwithhazim | https://www.instagram.com/reel/DgZLGMDo6Gj/ | 30 Nov | 158K (~40x of ~3.6K) | 3,019 / 34 | "To build an app that holds thousands of users, you need 15 core concepts" | Numbered list of 15 terms; CTA: "save the video and send it to a friend who builds apps with AI" | caption only |
+| aiwithhazim | https://www.instagram.com/reel/DgMMlDZBKSW/ | 26 Nov | 120K (~33x) | – | – | – | not opened |
+| theo.vizuals | https://www.instagram.com/reel/Df-XW6FBOCc/ | 20 Nov | 78K (~4x of ~19K) | 1,237 / 33 (622 shares) | A real home scene already moving at 0 s (person + cat) with a hand-drawn line doodle over it | Text-hook template; lead magnet in bio | first frame |
+| febtech.in | https://www.instagram.com/reel/DgAZWYrJd8n/ | 21 Nov | 1,643 (~3.7x of 444) | 21 / 0 | "GTA 6 is out… 13 years, 212 GB" | News-jack: fans waited 13 years for a game, your customer won't wait 3 s for your site → 3 lessons → **"Comment AUDIT, we'll check it free"** | first frame + caption |
+| febtech.in | https://www.instagram.com/reel/DgaJSe0JoHl/ | 1 Dec | 1,338 (~3x) | 12 / 0 | Mascot robot + a shop owner: "Three questions." (App or website?) | 3 yes/no questions (customers come back often? orders every day? team out in the field?) → most businesses: website first → **"Comment APP, we'll tell you free"** | first frame + caption |
+| trywebsight (Kuwait) | https://www.instagram.com/reel/DgON5c7trSe/ | 26 Nov | 44.4K (~9x) | 25 / 2 | Tech-expo booth walk-through (collab post) | Event recap; very low likes for the views, so likely the collab partner's reach or paid | watched 3 frames; **not a format for Bracket** |
+| makeuforward · alphaagency1 · genesisworks.jo · moujtabakhalifa · codefactorykw · madeinkwt_ · tocaan | – | – | no new reel ≥3x since 20 Nov | – | (genesisworks.jo DgAPHWvRXwb from last week has grown 32.5K → 44K) | – | – |
+
+**Trends this week**
+1. **Small sellers have switched to free-check comment words**, the same move as Bracket's reel rule 2: febtech's two outliers end with "Comment AUDIT, free check" and "Comment APP, free advice". Their views tripled, but likes stayed at 12–21. Views come from the hook, not the CTA.
+2. **The big outliers are made to be shared, not liked:** honeywave's skit got 908 shares on 2K likes; theo.vizuals' reel got 622 shares; aiwithhazim asks "save it and send it to a friend". Bracket has 0 shares in 14 days (strategy brief), so add a plain share line in the caption ("Send this to a salon owner who…").
+3. **News-jacking** (GTA 6 → "your customer won't wait 3 s") lifted febtech to 3.7x. The UK version this month is the **Christmas rush**: holiday opening hours, Christmas party bookings and no-shows, last order dates.
+4. **"Which one do I need?" quiz reels** (app or website, 3 yes/no questions) work for a small account, and Bracket's own site already answers this ("Do I need an app or a website?" on the apps page).
+5. Kuwait sellers still have no repeatable format outlier (trywebsight's 44K is an expo recap collab).
+
+### Format card J: "The big news → your business" (febtech.in DgAZWYrJd8n)
+- **Hook:** a UK moment everyone knows this week, shown at 0 s (no logos, no real brands' artwork): e.g. a December calendar with "Christmas Eve" circled, or a high-street shop window with fairy lights.
+- **Beats:** (1) the moment 0–2 s → (2) the turn: what it means for the viewer's business ("Your Google listing still says open on Boxing Day.") 2–6 s → (3) the real cost shown in one scene 6–10 s → (4) the fix in one line + free-check word 10–15 s.
+- **Bracket version:** idea 2 below (Christmas hours). Website fact: café page lists "opening hours, including holiday changes"; SEO page covers the Google Business Profile.
+
+### Format card K: "3 questions → your answer" (febtech.in DgaJSe0JoHl)
+- **Hook:** an owner and a question at 0 s: "Website or app? Three questions."
+- **Beats:** three yes/no questions, one per 2–3 s, a tick or cross each → the answer for most small businesses → "Comment the word, I'll tell you which you need. Free, no sales call."
+- **Bracket version:** the apps page's own rule: customers book, order or check in often → an app; they mostly look you up once → a website first ("If a website would do the job better, I'll say so."). Illustrated owner with a real-looking phone screen, not a cartoon ad (rule 4).
+
+### Format card L: "Save + send list" (aiwithhazim DgZLGMDo6Gj, theo.vizuals)
+- **Hook:** a number and an outcome at 0 s: "5 things a customer checks before they walk in."
+- **Beats:** one item every ~2.5 s on a real-looking phone (Google hours, photos, reviews answered, menu readable on a phone, a "Book" button) → caption ends with "Save this, and send it to a café owner who…".
+- **Bracket version:** ties to the FAQs now live on the site (Google Maps, reviews, booking at night).
+
+### Answers to the strategy brief's asks (4 Dec)
+1. **UK reels that turn at ~5–7 s:** none found this run (UK tag pages show product photos; Instagram's keyword search returned nothing). The turn in febtech's outlier is a **contrast line** ("13 years' wait vs not even 3 seconds") shown as a second line under the first, not a "WAIT" card. Carried to next week.
+2. **UK searches for the new rule-9 problems** (in the sheet, 4 Dec rows): no-shows: "salon no show policy", "salon no show fee", "barber no show policy", "restaurant no show fee", "How to reduce patient no-shows?", "best booking platform for hair salons that handles deposit protection". Opening hours: "google business hours wrong", "Why is Google changing my business hours?", "How do I change opening hours on Google?", "Why does Google say my business is closed?". Old Instagram: "How often should a business post on Instagram?", "Do I need to post on Instagram every day?". Contact form: "contact form not working on website", "Why isn't my contact form sending emails?".
+3. **Seeing a small reel's viewer countries in public:** no public way found. Country data is only in Insights, which hides it below 100 followers.
+
+### 10 reel ideas for next week (UK, British spelling, no price, a different problem each, free-check word + "no sales call"; facts from research/website-facts.md, problems from the sheet)
+| # | Business type | Problem (rule 9) | Frame 0 → story turn at ~6 s | Card | Service | CTA word | Website fact / sheet row |
+|---|---|---|---|---|---|---|---|
+| 1 | Salon | No-shows | Nail tech at 10 am, empty chair: "Saturday. Empty chair. Again." → turn: the booking came by DM, with no deposit and no reminder | story | Websites | NOSHOW | "Booking built in"; FAQ "Can clients book my salon online at night?"; sheet: salon no-show policy (High) |
+| 2 | Café / shop | Christmas hours wrong on Google | Fairy lights, "Open Boxing Day!" on Google → turn: a family arrives at a locked door | J | SEO | HOURS | Café page: "opening hours, including holiday changes"; sheet: "google business hours wrong" (High) |
+| 3 | Takeaway | No online ordering | Friday 7 pm, phone ringing nonstop → turn: callers on hold hang up and order elsewhere | story | Websites | ORDER | Café page: click-and-collect; sheet: "online ordering system for takeaway" (High) |
+| 4 | Dog groomer | Contact form doesn't send | "Fully booked last spring. Empty diary now." → turn: the site's form says "Sent!" and the message goes nowhere | story | Websites | FORM | "Checked on real phones before launch"; sheet: contact form rows |
+| 5 | Trades | No website, word of mouth only | Electrician with a van full of work, then a quiet week → turn: a new customer googles his name and finds nothing | story | Websites | SITE | "I write the text from one short call"; sheet: "do tradesmen need a website?" |
+| 6 | Estate agent | Site broken on a phone | "Looks perfect." on his laptop → turn: on a buyer's phone the menu covers the call button | story | Websites | PHONE | "Built for phones first"; sheet: "website loads on my computer but not on my phone" |
+| 7 | Salon | Not found nearby | New in town, she searches "nail salon near me" → turn: three salons show; the one on her street isn't one of them | story | SEO | MAP | SEO page: Google Business Profile; sheet: "how to get more clients for my salon" (High) |
+| 8 | Restaurant | Unanswered Google reviews | Two restaurants on one street, one queue → turn: the empty one's reviews sit unanswered | L or story | SEO (an agent can draft replies, you approve) | REVIEWS | SEO FAQ "How do I get more Google reviews?"; sheet: "Does replying to Google reviews help SEO?" |
+| 9 | Physio / clinic | Not in AI answers | A thumb types "best physio near Didsbury" into an AI chat → turn: three clinics named; "Your clinic" isn't one | real screen | GEO | AI | GEO page: "monthly AI visibility check", "nobody can guarantee a citation" |
+| 10 | Café | Old Instagram looks closed | A new customer finds "Your café" on Instagram: last post in March → turn: she walks to the chain café instead | story | AI agents (marketing agent: prepares posts, you approve) | OPEN | Marketing agent page; sheet: "How often should a business post on Instagram?" |
+Spare: K quiz "Website or app? 3 questions" (apps page rule) · card payments ("Cash or bank transfer only.") · menu only a PDF.
+
+---
 
 ## This week (26 Nov): new outliers + trends
 How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views are the numbers on each account's Reels grid today, and dates are decoded from the reel ID. Outlier means 3x or more the account's median for the last ~12 reels. Accounts checked: @makeuforward, @febtech.in, @alphaagency1, @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @theo.vizuals. The Kuwait accounts had no outliers last time and weren't re-checked. **Not done this run:** UK/Manchester web-design accounts with short reels (strategy brief asks 1 and 3) and the 1–2 vs 4 reels a day check (ask 4). They are carried to next week.
