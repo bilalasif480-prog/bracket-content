@@ -1,4 +1,82 @@
-# Strategy brief (Instapulse) · updated Thu 26 Nov 2026
+# Strategy brief (Instapulse) · updated Fri 4 Dec 2026, 18:15 Kuwait
+
+## Next week's plan (Tue 8 – Mon 14 Dec 2026): for instamake, the PM and the research agent
+Follows `business/bracket.md` and the CLAUDE.md reel rules 1–9 (no price, a free-check CTA word per problem with "no sales call", story fits the business type, no ad-looking cartoon, no "WAIT…", honest generic names, AI-panel pass ≥ 11/20, UK-keyword first caption line, every reel a different problem). **Early-stage mode** (2 followers, 17 posts). Full numbers: `analytics/week-04.md` (Friday weekly report).
+
+### What the numbers say (last 14 days, 9 readable reels + ~21 archived week-03 reels)
+- **Worked:** the two story reels. "Lost 3 customers. Asleep." got **250 views at 12 s avg play** (of 15 s) and "Lost by one button." got **142 views at 11 s**. Week 03's best, "You're on Google. Page 3.", got 60 views at 5 s. The own median is 13 views.
+- **Flopped:** the one cartoon-engine reel ("Still loading…", 3 views, 8 s). The stopwatch real-screen reel has 2 views, but it's only 0.9 days old. Week-03 paper-headline reels got 0–7 views each.
+- **Real-screen reels:** they hold well (AI agent chat: 11 s avg) but get little reach so far (13 views at 1.8 days). Not proven either way yet.
+- **Zero actions:** 0 likes, comments, saves, shares, follows or keyword comments on 536 views (99% non-followers). Profile visits went 2 → 4 a week. Leads: 0.
+- **Times:** 18:30 Kuwait (15:30 UK) and 22:00 Kuwait (19:00 UK) gave every reel above 13 views. 12:00 and 14:30 gave 3–7.
+- **UK audience share:** not shown (Instagram needs 100 followers), so it can't be tracked yet.
+
+### Keep / drop / test
+- **Keep:** an illustrated story with a person in trouble at frame 0 and a **real story turn at ~6 s** (what really caused it). 15–17 s long. One problem per reel, tied to its business type. Evening slots. One CTA word per problem for a free check (short screenshot report, no sales call). The first caption line is UK keywords.
+- **Drop:** cartoon-engine gag reels (the week-04 cartoon set stays unposted); the paper headline + UI card template (Quick maths); the "WAIT… that wasn't even the worst part" rehook text (rule 5: the remake keeps the turn and loses the words); the 12:00 and 14:30 Kuwait slots; any price.
+- **Test:** real-looking-screen reels, max 2 a week, until one passes 39 views (3× median). Add one plain share ask to every caption ("Send this to a salon owner who…"), since shares are 0.
+- **Ratio: 0 cartoon : 10 mystery/story : 2 real-screen tests : 2 Bilal films.** Why: story reels averaged 196 views against 3 for cartoon (2 reels vs 1, so "likely", not proven). Cartoons that look like ads are also against reel rule 4.
+
+### Slots: 14 reels, 2 a day, 18:30 + 22:00 Kuwait (15:30 + 19:00 UK)
+**Bilal's 2 Dec rule is one reel a day at 21:00. Going back to 2 a day is his call (via the PM).** If he keeps one a day, post the **18:30 column only** (the best slot in the data) and roll the 22:00 ideas into the following week. If the PM keeps an 8-reel bridge (Tue 8 – Fri 11) and week 06 starts Sat 12, use slots 1–8 for the bridge and 9–14 to open week 06. **Rule 9:** this week already has 2 replies/bookings reels (Fri 4 salon, Sat 5 three owners 11 pm), so next week has only **one** (slot 13, late in the week).
+
+| # | Day | Kuwait / UK | Style | Service | Problem (rule 9) | Frame 0 → story turn at ~6 s (English, British spelling) | CTA word (free check) |
+|---|---|---|---|---|---|---|---|
+| 1 | Tue 8 | 18:30 / 15:30 | mystery story (remake of the "One button" winner, new business) | Websites | Contact form doesn't send | A dog groomer refreshing an empty inbox: "Fully booked last spring. Empty diary now." → turn: the site's form says "Sent!" and the message goes nowhere | FORM: I'll send a test enquiry through your form from a phone |
+| 2 | Tue 8 | 22:00 / 19:00 | mystery story | SEO (local) | Not on Google Maps | Café owner with a full cake counter, empty seats: "Open all day. Nobody came in." → turn: a customer outside searches "café near me", and the pin isn't there | MAP |
+| 3 | Wed 9 | 18:30 / 15:30 | mystery story | Websites | Site broken or slow on a phone | Estate agent proud of the site on his laptop: "Looks perfect." → turn: on a buyer's phone, the menu covers the call button and the page crawls | SITE: phone test with screenshots |
+| 4 | Wed 9 | 22:00 / 19:00 | **real-screen test** (AI chat screen) | GEO | Not in AI answers | Thumb typing "best dentist in Didsbury" into an AI chat → turn: three clinics named; "Your clinic" round the corner isn't one of them | AI: where you show up in AI answers |
+| 5 | Thu 10 | 18:30 / 15:30 | mystery story | Websites | No website, only Instagram | Barber with a busy Instagram and an empty chair: "Great Instagram. Empty chair." → turn: a new customer googles the shop name and finds only an old Facebook page | SITE |
+| 6 | Thu 10 | 22:00 / 19:00 | **Bilal films A** | Websites (remote trust) | Enquiry never lands (Bilal's own site, honest) | See below | FORM |
+| 7 | Fri 11 | 18:30 / 15:30 | mystery story | Websites / apps | No online ordering | Takeaway owner, phone ringing nonstop, Friday 7 pm → turn: callers on hold hang up and order from the place that takes orders online | ORDER |
+| 8 | Fri 11 | 22:00 / 19:00 | illustrated story (remake of the week-03 winner "You're on Google. Page 3.", new look) | SEO | Buried on page 3 | Electrician celebrating "We're on Google!" → turn: a thumb scrolls and scrolls; nobody reaches page 3 | PAGE: where you rank for your main search |
+| 9 | Sat 12 | 18:30 / 15:30 | mystery story | SEO (reviews) | Few or unanswered Google reviews | Two restaurants on one street, both open, one queue → turn: the empty one's Google page has a handful of old reviews and none answered | REVIEWS |
+| 10 | Sat 12 | 22:00 / 19:00 | mystery story | Websites / apps (online booking with deposit + reminder) | No-shows | Nail tech at 10 am with an empty chair: "Saturday. Empty chair. Again." → turn: the booking came by DM, with no reminder and no deposit | NOSHOW: how your bookings take deposits and reminders |
+| 11 | Sun 13 | 18:30 / 15:30 | mystery story | Websites + Google profile | Opening hours / prices hard to find or wrong | A gym-goer arriving at 5:45 to a locked door → turn: Google said open till 6, the website 5:30, Instagram nothing | HOURS: do your hours match everywhere? |
+| 12 | Sun 13 | 22:00 / 19:00 | **Bilal films B** | Websites / Instagram | Old Instagram that looks closed | See below | OPEN |
+| 13 | Mon 14 | 18:30 / 15:30 | illustrated rehook story (remake of the "Asleep" winner; **this week's only replies reel**) | AI agents | Messages at night go unanswered | A physio asleep, phone lighting up on the bedside table → turn (no "WAIT…"): by 9 am all three people had booked somewhere that answered at night | REPLY: how fast you answer a new message |
+| 14 | Mon 14 | 22:00 / 19:00 | **real-screen test** (phone app screen) | Mobile apps | Regulars don't come back | A bakery's regular walks past the shop → turn: nothing reminded her; her stamp card is in a coat pocket in the wash | LOYAL: what an app could do for your regulars |
+Services: websites 7 (incl. Bilal A) · SEO 3 · GEO 1 · AI agents 1 · apps 2 (+1 shared). Spare problems if one fails the panel: can't pay online, no booking page, menu only a PDF.
+
+### Bilal films (2 face-to-camera reels, phone, vertical, 15 s; never "freelance web developer")
+- **A (Thu 10, 22:00):** start mid-action: Bilal at his desk, phone in hand. "It's 10 a.m. in Manchester, 1 p.m. here in Kuwait. I'm sending an enquiry through my own website's form right now…" Cut to his inbox when the enquiry really lands (real time only). Close: "If yours never lands, you'd never know. Comment FORM and I'll test yours for free. No sales call."
+- **B (Sun 13, 22:00):** Bilal scrolls a mock Instagram grid labelled "Your café" whose last post is from long ago: "If this is the first thing a new customer sees, they think you've closed." Close: "Comment OPEN and I'll check what a new customer sees first, on Google and Instagram. Free, no sales call."
+If the clips aren't in by build time, instamake makes illustrated story versions and the face reels move to the next free slot.
+
+### Hooks bank (Bracket's own results, last 14 days + early-Nov keepers)
+**Worked**
+- "Lost 3 customers. Asleep." (illustrated rehook story, 1 Dec 18:30): **250 views, 12 s avg play of 15 s**, 3 days. → remake slot 13 (without "WAIT…").
+- "Lost by one button." (mystery story, 1 Dec 22:00): **142 views, 11 s of 17.4 s**, 2.8 days. → remake slot 1.
+- "You're on Google. Page 3." (week 03, 28 Nov 22:00): **60 views, 5 s**, 5.8 days. → remake slot 8 as a story.
+- Early Nov keepers (1 a day): "Still loading… and they're gone." 110 · "Your customers will find the bug before you do." 87.
+
+**Average / no clear result yet**
+- "Patients search before they call." 30 views, 4 s (6 d) · "Booked at 11:48 pm." (real chat) 13 views, 11 s (**only 1.8 d**) · "I have Instagram. Why do I need a website?" 7, 14 s · "Is your new website ready for Google from day one?" 7, 2 s.
+
+**Flopped**
+- "Still loading…" cartoon remake (1 Dec 14:30): 3 views, 8 s. Likely the cartoon look plus the 11:30 UK slot; the same words did 110 in early Nov as a plain screen reel.
+- Stopwatch "5.2s / No number. No 'Book'. Gone." (3 Dec 21:00): 2 views, 8 s. **Only 0.9 days old; recheck Tue.**
+- ~21 week-03 paper-headline reels: 0–6 views each, 2–5 s (4 a day split the reach; text headline at frame 0).
+
+**To try next** (story hooks: a person in trouble at frame 0, then a real turn)
+- "Fully booked last spring. Empty diary now." · "Open all day. Nobody came in." · "Looks perfect. On his laptop." · "Great Instagram. Empty chair." · "We're on Google!" (then the scroll) · "Saturday. Empty chair. Again." · "He drove there at 5:45." · "Her best customer just walked past."
+
+### Questions, objections, misreads
+- None: 0 comments from others and 0 real inbound DMs in 14 days. Every idea above comes from Bracket's own numbers, `research/uk-problems.md` and reel rule 9's problem list.
+
+### Asks for the research agent
+1. 3–5 UK small-business reels (illustrated or animated) whose story **turns** at ~5–7 s: what the turn is and how it's shown without text like "WAIT".
+2. UK searches and phrases for no-shows, deposits, opening-hours mix-ups and "old Instagram looks closed" (new rule-9 problems), for the slot hooks and caption keywords.
+3. Any public way to see a reel's viewer countries for a small account (Insights hides it below 100 followers), so the UK share can be tracked.
+
+### Needs Bilal
+1. **2 a day (18:30 + 22:00 Kuwait) or keep 1 a day at 21:00?** The data points to 18:30 as the best single slot.
+2. Film the 2 clips (A, B) by Monday if you can.
+3. Nothing is scheduled until instamake builds the reels, each passes the panel, and Bilal says yes.
+
+---
+
+# Earlier brief · Thu 26 Nov 2026 (week 04 plan; superseded above)
 
 ## Week 04 plan (Tue 1 – Mon 7 Dec 2026) — for instamake and the research agent
 Follows `business/bracket.md` (UK small businesses, Manchester first, English only, British spelling, £, five services, no invented results). **Early-stage mode** (2 followers, 17 posts): this plan leans on `research/hooks-bank.md` and the niche report more than on Bracket's own numbers. Full numbers: `analytics/week-03.md`.
