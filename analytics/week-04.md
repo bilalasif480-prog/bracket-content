@@ -117,3 +117,18 @@ Per-reel Insights (web; 3 s hold and watch-through not shown on web):
 | "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~55 h | 250 | 161 | 100% | 0 | 0 | 0 | 0 | 0 |
 | "Still loading…" | Tue 1 Dec 14:31 | ~59 h | 3 (grid) | – | – | 0 | 0 | – | – | – |
 72 h verdicts (Fri evening) for the 1 Dec reels: all have 0 interactions; "Still loading" is under 200 views (no result yet).
+
+## Fri 4 Dec 2026, 21:13 Kuwait — instapulse daily check (read-only)
+| Date (Kuwait) | Followers | Posts on grid | New comments (3 d) | Keyword comments (REPLY/SITE/MAP) | New inbound DMs since last check (Primary/General/Requests) | Leads | Trials 24–72 h old |
+|---|---|---|---|---|---|---|---|
+| Fri 4 Dec 21:13 | 2 | 18 | 0 on the 4 posts from the last 3 days | 0 | 0 / 0 / 0 (Primary: newest inbound is a 2-day-old auto-greeting; rest are older auto-replies to salesman DMs) | 0 | 0 (no TRIALS.md in week 04) |
+
+Per-reel Insights (web; 3 s hold and watch-through not shown on web):
+| Reel | Posted (Kuwait) | Age | Views | Viewers | Non-followers | Likes | Comments | Saves | Shares | Follows |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Salon "hands full" (Comment REPLY) | Fri 4 Dec 21:00 | ~13 min | – (too new) | – | – | 0 | 0 | – | – | – |
+| Stopwatch "5.2s" (Comment SITE) | Thu 3 Dec 21:00 | ~24 h | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Booked at 11:48 pm" (Comment REPLY) | Wed 2 Dec 22:01 | ~47 h | 13 | 10 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost by one button" | Tue 1 Dec 22:00 | ~71 h | 142 | 115 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~75 h | 250 | 161 | 100% | 0 | 0 | 0 | 0 | 0 |
+72 h read: no reel is a Promote (0 shares/saves/follows on all). "Asleep" and "One button" stalled (no new views in ~20 h); "11:48 pm" and "Stopwatch" under 200 views (no result yet, likely low distribution).
