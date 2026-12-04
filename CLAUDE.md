@@ -38,6 +38,8 @@ Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bil
 
 8. **Captions open with UK keywords (Bilal, 3 Dec 2026):** Instagram reads caption words to decide who sees a reel, and our audience is mostly US/Australia/Canada with the UK at ~4%. So the FIRST line of every caption names the place and who it's for in plain words, e.g. "Manchester small business owners: …", "Manchester salons, cafés and shops: …", then the problem, then the free check + "no sales call", then 3–5 UK hashtags (#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness + one topic tag). No price.
 
+9. **Every reel a different problem (Bilal, 4 Dec 2026):** no two reels in a week (and no two reels in a row) may be about the same problem. Missed bookings / slow replies / missed DMs count as ONE topic: at most one reel a week on it. Rotate through different problems, e.g. not found on Google Maps, website broken or slow on a phone, no website at all, no online ordering, unanswered or no Google reviews, no-shows, can't take payments online, hard to find opening hours or prices, old Instagram that looks closed, not showing in AI answers (GEO). Before building a batch, list the last 7 posted/scheduled reels' problems from `content-log.md` and `week-NN/SCHEDULED.md` and pick problems not on that list. The CTA word changes with the problem (REPLY, MAP, SITE, ORDER, REVIEWS…).
+
 ## No shortcuts (Bilal, 2 Dec 2026)
 Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
 
