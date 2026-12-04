@@ -27,3 +27,5 @@
 2 Dec 2026 ~16:00 (Bilal: one reel a day at 9 pm): the 8 old cartoon reels for 4–7 Dec were taken off the schedule (Business Suite shows them as "Failed to publish"; they will not post) and replaced by 4 fresh, panel-tested reels at 21:00 Kuwait (18:00 UK), Instagram only.
 
 **Fri 4 Dec ~16:55 Kuwait (PM, Bilal: "make reels like the 250-view one"):** 08b three-things (4 Dec 21:00) moved to Drafts. Replaced by single-reels/2026-12-04-salon-hands-full (illustrated rehook story, salon, Comment REPLY, panel 12/20), scheduled 4 Dec 21:00, Instagram only, cover + UK-keyword caption. Plumber rehook reel failed the panel (4/20), not posted.
+
+- 4 Dec 2026 (PM): Sat 5 Dec 21:00 group-chat reel moved to Drafts. Replaced by `single-reels/2026-12-05-three-owners-11pm/` (panel 11/20 PASS), Instagram only, scheduled 5 Dec 21:00 Kuwait. Sun 6 (maps) and Mon 7 (phone website) still the old reels until a new one passes.
