@@ -29,3 +29,5 @@
 **Fri 4 Dec ~16:55 Kuwait (PM, Bilal: "make reels like the 250-view one"):** 08b three-things (4 Dec 21:00) moved to Drafts. Replaced by single-reels/2026-12-04-salon-hands-full (illustrated rehook story, salon, Comment REPLY, panel 12/20), scheduled 4 Dec 21:00, Instagram only, cover + UK-keyword caption. Plumber rehook reel failed the panel (4/20), not posted.
 
 - 4 Dec 2026 (PM): Sat 5 Dec 21:00 group-chat reel moved to Drafts. Replaced by `single-reels/2026-12-05-three-owners-11pm/` (panel 11/20 PASS), Instagram only, scheduled 5 Dec 21:00 Kuwait. Sun 6 (maps) and Mon 7 (phone website) still the old reels until a new one passes.
+
+- 5 Dec 2026 (PM): Sun 6 Dec 21:00 old Maps reel moved to Drafts (Business Suite now lists it as "failed to publish", so it won't post). Replaced by `single-reels/2026-12-06-salon-not-on-maps/` (panel 11/20 PASS), scheduled 6 Dec 21:00 Kuwait on **Instagram + the Bracket Facebook page** (Bilal, 5 Dec), caption with "More: bracketkw.com", location Manchester, United Kingdom (Business Suite applies the location to Facebook only).
