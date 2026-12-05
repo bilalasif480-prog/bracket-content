@@ -132,3 +132,19 @@ Per-reel Insights (web; 3 s hold and watch-through not shown on web):
 | "Lost by one button" | Tue 1 Dec 22:00 | ~71 h | 142 | 115 | 100% | 0 | 0 | 0 | 0 | 0 |
 | "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~75 h | 250 | 161 | 100% | 0 | 0 | 0 | 0 | 0 |
 72 h read: no reel is a Promote (0 shares/saves/follows on all). "Asleep" and "One button" stalled (no new views in ~20 h); "11:48 pm" and "Stopwatch" under 200 views (no result yet, likely low distribution).
+
+## Sat 5 Dec 2026, 21:13 Kuwait — instapulse daily check (read-only)
+| Date (Kuwait) | Followers | Posts on grid | New comments (3 d) | Keyword comments (REPLY/SITE/MAP) | New inbound DMs since last check (Primary/General/Requests) | Leads | Trials 24–72 h old |
+|---|---|---|---|---|---|---|---|
+| Sat 5 Dec 21:15 | 3 (+1, a follow from the salon reel) | 19 | 0 on the 4 posts from the last 3 days | 0 | 0 / 0 / 0 (Primary: only outgoing salesman follow-ups + a 3-day-old auto-greeting) | 0 | 0 (no TRIALS.md in week 04) |
+
+Per-reel Insights (web; 3 s hold and watch-through not shown on web):
+| Reel | Posted (Kuwait) | Age | Views | Viewers | Non-followers | Likes | Comments | Saves | Shares | Follows |
+|---|---|---|---|---|---|---|---|---|---|---|
+| "Three new customers. All three missed." (Comment REPLY) | Sat 5 Dec 21:00 | ~15 min | – (too new) | – | – | 0 | 0 | – | – | – |
+| Salon "hands full of hair dye" (Comment REPLY) | Fri 4 Dec 21:00 | ~24 h | **1,693** | 1,117 | 99.9% | 25 | 0 | 0 | 0 | 1 |
+| Stopwatch "5.2s" (Comment SITE) | Thu 3 Dec 21:00 | ~48 h | 6 | 5 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Booked at 11:48 pm" (Comment REPLY) | Wed 2 Dec 22:01 | ~71 h | 16 | 12 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost by one button" | Tue 1 Dec 22:00 | ~95 h | 145 | 117 | 100% | 0 | 0 | 0 | 0 | 0 |
+| "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~99 h | 252 | 162 | 100% | 0 | 0 | 0 | 0 | 0 |
+Own-median read: salon reel ~7× the median of the last 5 reels (145) = **winner** (first reel with likes and a follow). Illustrated rehook story with a salon-specific scene beat the real-screen reels (stopwatch 6, 11:48 pm 16). 0 shares/saves still. Not a trial, so no Promote verdict; it's already on the feed.
