@@ -22,3 +22,4 @@ Panel: founder-consumer, `pm/panel/customer.json`, `--n 20 --seed 935040`. Pass 
 | Salon not on Google Maps (Comment MAP) | 11/20 | PASS, scheduled Sun 6 Dec 21:00, Instagram + Facebook |
 | Salon website on a phone (Comment SITE) | 8/20 | FAIL, not posted; Mon 7 Dec keeps the old phone-website reel |
 Lesson: salon owners on Fresha/Booksy don't see a "Book button on my website" problem (they book through the Fresha link), so a website-booking story loses them; a Google Maps story still lands.
+| Barber Google reviews (Comment REVIEWS), built after the website reel failed | 11/20 | PASS, scheduled Mon 7 Dec 21:00, Instagram + Facebook |
