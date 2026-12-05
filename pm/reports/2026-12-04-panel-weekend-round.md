@@ -15,3 +15,10 @@ Panel: founder-consumer, `pm/panel/customer.json`, `--n 20 --seed 935040`. Pass 
 - Salon owners on Fresha or Booksy drop a "reminders" story: they already have it.
 - Biggest blocker for comments is trust (no face, no real local client) and "free check" read as a sales hook. Not fixable inside a cartoon; needs real proof once we have it.
 - An instant reply for trades should take details, not "book the job" (changed in the posted reel to "Plumber: details taken").
+
+## 5 Dec 2026 (Sun/Mon replacements)
+| Reel | Watched to end | Result |
+|---|---|---|
+| Salon not on Google Maps (Comment MAP) | 11/20 | PASS, scheduled Sun 6 Dec 21:00, Instagram + Facebook |
+| Salon website on a phone (Comment SITE) | 8/20 | FAIL, not posted; Mon 7 Dec keeps the old phone-website reel |
+Lesson: salon owners on Fresha/Booksy don't see a "Book button on my website" problem (they book through the Fresha link), so a website-booking story loses them; a Google Maps story still lands.
