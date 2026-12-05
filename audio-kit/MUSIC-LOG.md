@@ -77,3 +77,12 @@ week-04 CARTOON pack (26 Nov, replaces the week-04 tracks above; 01–14 below).
 
 | 9321 | piano | rehook test reel (salon, posted 1 Dec 18:30) | 2026-12-01 |
 | 9322 | lofi | all-5-rules café reel (2 Dec 22:00) | 2026-12-02 |
+
+week-05 (built 5 Dec 2026, illustrated rehook stories, one a day 8–14 Dec)
+| 2026-12-05 | week-05 01-groomer-only-instagram | pluck | 9501 |
+| 2026-12-05 | week-05 02-bakery-wrong-hours | lofi | 9502 |
+| 2026-12-05 | week-05 03-dentist-not-in-ai | piano | 9503 |
+| 2026-12-05 | week-05 04-takeaway-no-online-orders | house | 9504 |
+| 2026-12-05 | week-05 05-nails-no-show | ambient | 9505 |
+| 2026-12-05 | week-05 06-cafe-stamp-card | pluck | 9506 |
+| 2026-12-05 | week-05 07-electrician-page-3 | lofi | 9507 |

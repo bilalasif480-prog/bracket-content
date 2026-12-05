@@ -84,3 +84,12 @@ Used topics (don't repeat the same angle within 6 weeks):
 - 12 6 Dec 22:00: "She asked your price." (#2 Countdown / clock → payoff; AI agents; Nail bar)
 - 13 7 Dec 14:30: "Next door. Not on the map." (#9 Danger POV; Local SEO; Street at night, locksmith next door)
 - 14 7 Dec 22:00: "Is your website this old?" (#4 Expectation vs reality; Websites; Salon (approved test reel 3))
+
+## Week 5 (8–14 Dec 2026), files in week-05/ (instamake via PM, built 5 Dec; one a day 18:30 Kuwait, IG + FB; illustrated rehook stories, ~17 s, spoken CTA over the end card)
+- 01 Tue 8: "Her dog photos get loads of likes… and her diary's empty." (Websites; no website, only Instagram; groomer; Comment GOOGLE)
+- 02 Wed 9: "He drove across town for her cakes… the door was locked." (SEO/Google profile + websites; opening hours different everywhere; bakery; Comment HOURS)
+- 03 Thu 10: "She asked AI for a dentist… it sent her past his door." (GEO; not in AI answers; dental clinic; Comment AI)
+- 04 Fri 11: "Friday, 7 pm. His phone won't stop… and he's losing orders." (Websites; no online ordering; takeaway; Comment ORDER)
+- 05 Sat 12: "Saturday, 10 a.m. Her best slot… empty. Again." (AI agents; no-shows, reminders; nail tech; Comment REMIND)
+- 06 Sun 13: "Her best regular walked straight past… for three weeks." (Apps; regulars don't come back, stamp card in the wash; café; Comment LOYAL)
+- 07 Mon 14: "He's on Google. Nobody's ever found him there." (SEO; page 3 of Google; electrician; Comment PAGE)

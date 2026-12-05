@@ -1,0 +1,29 @@
+# Week 05 posting plan (Tue 8 – Mon 14 Dec 2026)
+
+Made by instamake (PM run, Sat 5 Dec 2026 ~22:00 Kuwait). **Status: built, waiting for Bilal to watch and say yes. Nothing is scheduled** (Bilal, 5 Dec 21:59).
+
+- One reel a day at **18:30 Kuwait (15:30 UK)** (PM decision 4 Dec), Instagram + the Bracket Facebook page, location Manchester, United Kingdom, cover set.
+- Style: illustrated rehook story like the salon "hands full of hair dye" winner (1,693 views), each reel built in its own layout (split screen, AI chat, racing clock, washing machine, Google scroll…), its own colour set, music and end-card look.
+- No panel test (Bilal, 5 Dec 21:24). Every frame was checked (0, 4, 8, 11, 15 s + end card): no clipped text or overlaps.
+- Every reel ~17 s: hook readable at 0.0 s and moving; real story turn at ~6 s; the fix held back to ~10 s; ending loops back to the opening scene; the voice SAYS the CTA over the end card (rule 10), end card from 13.85 s, music fades out gently, voice ends ≥0.3 s before the end.
+- Rule 9 check (last 7 posted/scheduled, 1–7 Dec): one-button form, replies ×4 (AI agent 11:47, salon hands full, three owners 11 pm, asleep), stopwatch slow site, salon not on Maps, barber reviews. Week 05 uses none of those: no website, opening hours, AI answers, online ordering, no-shows, regulars, page 3.
+- Services: websites 2 (+ hours, shared with SEO) · SEO 2 · GEO 1 · AI agents 1 · apps 1.
+- Honest examples: generic names only ("Your Groomers", "Your Bakery", "Your Dental Clinic", "Your Takeaway", "Your Nail Studio", "Your Café", "Your Electrical"); no prices, no invented results, no DEMO label, never "Bracket" in the voice.
+
+| # | Day | Kuwait / UK | File | Service | Problem | Hook (on screen at 0.0 s) | Turn at ~6 s | CTA word | Music | Cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Tue 8 Dec | 18:30 / 15:30 | 01-groomer-only-instagram.mp4 | Websites | No website, only Instagram | Her dog photos get loads of likes… and her diary’s empty. | Instagram asks the new customer to log in | GOOGLE | pluck 9501 | Loads of likes. / Empty diary. |
+| 2 | Wed 9 Dec | 18:30 / 15:30 | 02-bakery-wrong-hours.mp4 | SEO (Google Business Profile) + websites | Opening hours wrong / different everywhere | He drove across town for her cakes… the door was locked. | Google, website and door sign all show different times | HOURS | lofi 9502 | Google said / “open”. |
+| 3 | Thu 10 Dec | 18:30 / 15:30 | 03-dentist-not-in-ai.mp4 | GEO | Not in AI answers | She asked AI for a dentist… it sent her past his door. | his website said almost nothing, so AI had nothing to go on | AI | piano 9503 | AI sent her / past his door. |
+| 4 | Fri 11 Dec | 18:30 / 15:30 | 04-takeaway-no-online-orders.mp4 | Websites (online ordering) | No online ordering | Friday, 7 pm. His phone won't stop… and he's losing orders. | callers on hold order online from someone else | ORDER | house 9504 | Friday night. / Losing orders. |
+| 5 | Sat 12 Dec | 18:30 / 15:30 | 05-nails-no-show.mp4 | AI agents (reminders and confirmations) | No-shows | Saturday, 10 a.m. Her best slot… empty. Again. | she overslept; nobody reminded her | REMIND | ambient 9505 | Empty chair. / Again. |
+| 6 | Sun 13 Dec | 18:30 / 15:30 | 06-cafe-stamp-card.mp4 | Mobile apps | Regulars don't come back | Her best regular walked straight past… for three weeks. | his paper stamp card went through the wash | LOYAL | pluck 9506 | Stamp card? / In the wash. |
+| 7 | Mon 14 Dec | 18:30 / 15:30 | 07-electrician-page-3.mp4 | SEO | Buried on page 3 of Google | He's on Google. Nobody's ever found him there. | his listing is on page 3, under cobwebs | PAGE | lofi 9507 | On Google. / Page 3. |
+
+Hook check (all 7 pass): frame 0 already moving, the viewer's own kind of business, the biggest element moves from frame 1, something happens before 3 s, works on mute (bold headline), about the viewer's business, voice starts within 0.1 s.
+
+Caption first lines are UK keywords (rule 8); each caption has the free check + "no sales call", one share ask, "More: bracketkw.com" and 4 hashtags. Full text: `CAPTIONS.md`. Machine list: `schedule.json`.
+
+Engine: `_engine/` (week-04 illustrated engine + `w5.js`: end card with the reel's own CTA word, dog, clock, car; `mix.py` now fades music over the last 1.8 s; `covers5.js` makes the covers). Render: see `_engine/README.md`.
+
+After Bilal's yes: schedule each in Meta Business Suite (Instagram + Facebook page ticked, cover, caption, location Manchester, United Kingdom, 18:30 Kuwait), check the Planner, log `SCHEDULED.md`.
