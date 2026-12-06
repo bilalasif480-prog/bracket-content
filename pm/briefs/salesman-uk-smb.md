@@ -255,3 +255,5 @@ Bilal: "don't wait for a yes; show them the picture, the video and the link with
 
 ### 14b. Preview hosting is LIVE (3 Dec 2026)
 Cloudflare Pages project `bracket-previews` (Bilal's Cloudflare account) auto-deploys the `previews/` folder of this repo on every push to main. Live address: **https://bracket-previews.pages.dev/<business-slug>/** (video: `.../<business-slug>/preview.mp4`). The whole site is noindex (robots.txt + X-Robots-Tag). After pushing a new preview, wait ~1–2 minutes and open the link once to check it loads before sending it. Keep each preview.mp4 small (a few MB).
+
+**Email signature (PM, 6 Dec 2026):** hello@ now has a Gmail signature ("Bilal / [ BRACKET ] · Freelance web developer / Websites for UK small businesses / bracketkw.com · Instagram @bracketkw"). Emails sent through the Gmail connector/API do NOT get it added automatically, so put those same 4 lines at the end of every email body.
