@@ -15,3 +15,17 @@ Business Suite applies the location to Facebook only; Instagram posts have no lo
 | 7 | Mon 14 Dec 2026 | 18:30 | 07-electrician-page-3 | IG + FB | Manchester United Kingdom (Manchester) | Scheduled |
 
 Checked in the Business Suite Scheduled list: 14 rows (7 IG + 7 FB), all 18:30 on the right days, covers showing.
+
+## YouTube Shorts (added 6 Dec 2026, PM, Bilal's standing approval)
+
+Channel "Bracket" @bracketkw (bracketkw@gmail.com). All 7 reels uploaded as Shorts and scheduled public at 18:30 Kuwait (GMT+3) on the same days as Instagram/Facebook. Description = the Instagram caption ("or DM me" removed, "More: bracketkw.com" kept as plain text), Not made for kids. Checked in YouTube Studio → Shorts: 7 rows, all "Scheduled", Dec 8–14.
+
+| # | Date | Kuwait time | Reel | Status |
+|---|---|---|---|---|
+| 1 | Tue 8 Dec | 18:30 | 01-groomer-only-instagram | Scheduled (youtube.com/shorts/2KNbR1nZcT4) |
+| 2 | Wed 9 Dec | 18:30 | 02-bakery-wrong-hours | Scheduled |
+| 3 | Thu 10 Dec | 18:30 | 03-dentist-not-in-ai | Scheduled |
+| 4 | Fri 11 Dec | 18:30 | 04-takeaway-no-online-orders | Scheduled |
+| 5 | Sat 12 Dec | 18:30 | 05-nails-no-show | Scheduled |
+| 6 | Sun 13 Dec | 18:30 | 06-cafe-stamp-card | Scheduled |
+| 7 | Mon 14 Dec | 18:30 | 07-electrician-page-3 | Scheduled |
