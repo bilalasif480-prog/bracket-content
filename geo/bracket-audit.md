@@ -1,6 +1,64 @@
 # Bracket — SEO + GEO audit
 
-## Re-audit 22 Nov 2026
+## Re-audit 5 Dec 2026 (live site)
+
+Agent: bracket-geo (one-off audit Bilal asked for on 3 Dec; run 6 Dec 2026). Profile: `business/bracket.md` (Bilal, freelance web developer, UK small businesses, Manchester first, official £ prices). Plan: `pm/briefs/seo-geo-2026-google.md` (Google Search Central first, Ahrefs data second).
+Read-only on https://bracketkw.com: `sitemap.xml` (25 URLs), `robots.txt`, `llms.txt`, all 25 sitemap pages plus `/demo-cafe` and `/careers`, read one at a time with WebFetch. Nothing submitted, chat not used, nothing changed on the site.
+**Tools not available this run:** `claude-seo`, `geo-seo-claude`, `chrome-devtools-mcp` and the Search Console MCP are not installed in the cloud, and the cloud shell can't reach bracketkw.com (proxy 403). WebFetch returns rendered text, so **raw JSON-LD and the og-image could not be checked live**, and speed / Core Web Vitals were **not measured**. The Search Console AI report was not read. Items that depend on these are marked "unverified".
+
+### Score A: bracket-geo 10 points — 15 / 20 (22 Nov: 15 / 20 on the pre-launch copy)
+
+| # | Check | 22 Nov | 5 Dec | Why (live) |
+|---|---|---|---|---|
+| 1 | Indexing | 1 | 1 | Live; GSC + Bing verified and sitemap submitted on 1 Dec (TASKBOARD). Sitemap: 25 URLs, all 200, `lastmod` 25–29 Nov. But web search for "bracketkw" / "bracketkw.com" returns nothing of ours yet, and no Search Console tool here to check what's indexed |
+| 2 | Crawler access | 2 | 2 | `robots.txt` allows all + Googlebot, Bingbot, Google-Extended, GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-SearchBot, Claude-User, Applebot(-Extended); blocks only `/send.php`, `/chat.php`; sitemap line present |
+| 3 | llms.txt | 2 | 2 | Live, accurate (freelance web developer, remote from Kuwait, no UK office, official "from" prices, 30 days of fixes, hello@bracketkw.com). Small gaps: lists `/demo-cafe` (noindex) and leaves out `/sales-agent`, `/marketing-agent`, `/custom-agent` |
+| 4 | Schema | 2 | 1 | **Unverified live** (WebFetch strips scripts). Source had valid JSON-LD on 22 Nov, but that build set `alternateName` "Bracket Software House" (TASKBOARD 22 Nov 23:20), which now contradicts the profile, and `sameAs` was Instagram only |
+| 5 | Answer-first content | 2 | 2 | Every service page opens with a direct answer; articles open with "Quick answer". `/ai-agents` opens with identity before the answer (minor) |
+| 6 | FAQ | 2 | 2 | 3–13 visible Q&As per page (home 10, websites 13, cafes 9, ai-agents 9, customer-agent 8, seo 8, geo 7, where-we-work 7); English only by design since 22 Nov |
+| 7 | Quotable facts | 1 | 2 | Official "from" prices on every service page and in llms.txt, matching the profile (£655 / £3,995 / £875 + £109 / £325 / £215 or £490 / £43 care). Location, ownership, 30 days of fixes, process stated. Missing: typical timelines |
+| 8 | Trust | 1 | 1 | Now: About page with Bilal's name + photo, AC case study with screenshots + video, terms (29 Nov) + privacy, own-domain email, same email/WhatsApp/Instagram everywhere. Still: no reviews, no Google Business Profile, no other profiles |
+| 9 | Speed + server-rendered HTML | 1 | 1 | Full text readable without JS on every page (confirmed by fetch). Speed **not measured** live; last test (22 Nov QA) loader hands over at ~1.9 s for people, bots skip it, 3D loads after |
+| 10 | Freshness | 1 | 1 | Articles carry `published/modified` 2026-11-22 in meta + "By Bilal" byline but no visible date; terms shows "Last updated 29 November 2026"; privacy and service pages show no date |
+
+### Score B: Google-guidance brief points — 7 / 18
+
+| # | Point (brief) | Score | Live finding |
+|---|---|---|---|
+| 1 | Unique first-hand content (AC case study) | 1 | `/work` tells it first-hand: problem ("customers could only book by phone or WhatsApp, every booking handled by hand"), what was built (4-step booking, owner dashboard, technician page, WhatsApp/email messages, parts shop), "Time taken: Under a month", 5 blurred test-data screenshots + a booking video. No outcome and no line saying it is shared with the client's permission. Rest of the site is mostly service copy; no other first-hand stories |
+| 2 | Follow-up answers on each service page | 1 | **Cost:** yes on every page (official prices). **Next steps:** yes (4 steps; 3 on `/ai-agents`; none on `/cafes`). **What the client gives:** yes on most (partial on `/cafes`, `/ai-agents`). **How long:** no page gives a range; "I agree a timeline in the scope" on `/websites` and `/ai-agents`, "months, not days" on `/seo`, nothing on `/apps`, `/cafes`, `/geo` |
+| 3 | Video on key pages | 0 | Only `/work` has a video (AC booking scroll). No video on home or any service page |
+| 4 | Structured data still valid | 1 | Unverified live (see A4); possible "Bracket Software House" leftover |
+| 5 | Internal links | 2 | Strong: every page links to the services, About, How I work, Work, Articles, Contact; service pages cross-link; articles link to the matching service page; `/careers` and `/demo-cafe` noindex, follow (fine) |
+| 6 | Page experience | 1 | No broken pages in the 27 read; no h-scroll at 390 px in the 22 Nov QA; live Core Web Vitals not measured (no tool) |
+| 7 | Off-site mentions (Instagram, YouTube Shorts, directories) | 0 | Instagram @bracketkw linked from every page. No YouTube channel, no Google Business Profile, no LinkedIn, no Clutch/GoodFirms/DesignRush/Yell listing found. Web search finds no third-party page mentioning Bracket or bracketkw.com |
+| 8 | Reviews | 0 | None. Site says honestly "Bracket is new, so there are no client reviews to show yet". Expected: the AC client's review waits for Bilal's go |
+| 9 | Kuwait / Arabic / "software house" vs the profile | 1 | Text is clean: Kuwait only as an honest location (home FAQ, about, where-we-work, cafes, ai-agents, work, terms incl. Kuwait law, privacy) and "no UK office"; no Arabic, no KD, no "software house/studio/agency", no founding offer, guarantees only as "I don't". **But** schema `alternateName` "Bracket Software House" and the og-image ("SOFTWARE HOUSE · BASED IN KUWAIT" on 22 Nov) could not be checked live. **Manchester isn't named anywhere I read**, and `/manchester` (built 22 Nov) returns an error and isn't in the sitemap |
+
+No "GEO hacks" seen (no keyword stuffing, no mass pages, no hidden text). Good.
+
+### Top 5 fixes by impact
+
+| Rank | Fix | Why | Owner | Due | Needs Bilal's yes |
+|---|---|---|---|---|---|
+| 1 | **Get Bracket mentioned off the site:** a YouTube channel "Bracket" (handle bracketkw) posting the approved reels as Shorts with "bracketkw.com" in the description; free listings on Clutch, GoodFirms, DesignRush as "Bracket (bracketkw)", same email/WhatsApp/site/description; LinkedIn page. Google Business Profile only if Bilal can verify it honestly (Kuwait address/service area, never a UK address) | Ahrefs: brand mentions line up most with AI Overviews, YouTube highest. Today zero third-party mentions, so AI can't recommend us | Bilal (accounts) + instamake (Shorts uploads) + PM (listing text) | Fri 11 Dec | Yes (new accounts, posting) |
+| 2 | **Check and clean schema + share image:** view-source / Rich Results Test on home + 3 service pages; change `alternateName` "Bracket Software House" → "bracketkw"; add YouTube/LinkedIn/directory URLs to `sameAs` once they exist; confirm og-image has no "SOFTWARE HOUSE · BASED IN KUWAIT" | Contradicts the profile; entity name must be consistent for AI | websitebuilder (check: websiteqa) | Wed 9 Dec | Yes (site change) |
+| 3 | **Answer the follow-ups on every service page:** an honest "How long?" (typical range per service from Bilal's real jobs, e.g. AC booking "under a month"), a short "What you give me" list and the next steps on `/cafes`, `/apps`, `/geo`, `/seo` | Google: query fan-out; cited pages answer the follow-up questions | websitebuilder (Bilal gives the real time ranges) | Fri 11 Dec | Yes (site change + real numbers) |
+| 4 | **Make "Manchester first" visible:** put the honest Manchester page live (remote from Kuwait, no UK office), add it to sitemap + llms.txt, and name Manchester in home/websites meta and one FAQ | Target market is Manchester, but no live page says it; `/manchester` errors | websitebuilder | Fri 11 Dec | Yes (site change) |
+| 5 | **Video + first-hand proof on key pages:** add the AC booking video (or a short real screen recording) to `/websites`, `/cafes`, `/customer-agent`; add "shared with the client's permission" to the case study once Bilal confirms; publish the AC review when Bilal says | Google: back text with real images/video and first-hand experience; reviews = trust | websitebuilder + instamake (screen recordings) + Bilal (permission, review) | Mon 14 Dec | Yes |
+
+Smaller fixes (websitebuilder, with the next batch, after Bilal's yes): visible "Updated" dates on service pages and articles + a date on privacy; llms.txt add sales/marketing/custom agent pages and drop `/demo-cafe`; `/cafes` repeats the £43 care-plan sentence twice; `/ai-agents` mixes "we" with "I"; `/where-we-work` H1 is about websites, not remote working; same FAQ answers copied word-for-word on home and `/websites`.
+
+For the PM (profile, not the site): `business/bracket.md` still lists bracketkw@gmail.com and "not deployed yet"; the live site uses hello@bracketkw.com (also flagged by research on 4 Dec).
+
+### Due
+Fixes 1–2 this week; 3–5 by Mon 14 Dec. Next: AI visibility check (Mode 4) ~22 Dec with UK prompts; install the SEO tools on Bilal's Mac so the next audit can read Search Console (incl. the AI report), raw schema and live Core Web Vitals.
+
+Sources: https://bracketkw.com/sitemap.xml · https://bracketkw.com/robots.txt · https://bracketkw.com/llms.txt · the 27 pages above · developers.google.com/search/docs/appearance/ai-features (via the brief) · Ahrefs brand-mention study (via the brief).
+
+---
+
+## Re-audit 22 Nov 2026 (pre-launch copy)
 
 > **PM note (22 Nov):** the favicon 404s (`export/` missing) and the missing font files were caused by the PM's partial copy of the site (it skipped `export/` and `fonts/`). Both exist in Bilal's `Website` folder (checked), so they are NOT real issues. Ignore them.
 
