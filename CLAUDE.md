@@ -45,6 +45,14 @@ Salesman sending (Bilal, 25 Nov 2026; replaces 22 Nov): the Salesman may use Bil
 
 9. **Every reel a different problem (Bilal, 4 Dec 2026):** no two reels in a week (and no two reels in a row) may be about the same problem. Missed bookings / slow replies / missed DMs count as ONE topic: at most one reel a week on it. Rotate through different problems, e.g. not found on Google Maps, website broken or slow on a phone, no website at all, no online ordering, unanswered or no Google reviews, no-shows, can't take payments online, hard to find opening hours or prices, old Instagram that looks closed, not showing in AI answers (GEO). Before building a batch, list the last 7 posted/scheduled reels' problems from `content-log.md` and `week-NN/SCHEDULED.md` and pick problems not on that list. The CTA word changes with the problem (REPLY, MAP, SITE, ORDER, REVIEWS…).
 
+## Overrides for older scheduled-task prompts (Bilal, 6 Dec 2026)
+Some scheduled tasks run on Bilal's Mac and their stored prompts can't be edited from the cloud. Where a task prompt disagrees with this section, THIS SECTION WINS:
+- **No START keyword.** Comment words are per reel (MAP, HOURS, ORDER, REMIND, PAGE…; reel rule 2). The daily evening check lists comments that use the current week's CTA words (see week-NN/POSTING-PLAN.md) and drafts the free-check reply for each; never the old START/ابدأ scripts.
+- **Stats via the Meta Graph API, not Chrome** (pm/briefs/meta-api.md; token in Bilal's private Google Doc, read with the Google Drive connector). Instagram: `/{ig-user}/media?fields=caption,timestamp,like_count,comments_count,insights.metric(views,reach,saved,shares)`; Facebook page posts the same way. Use Chrome only for numbers the API doesn't give (e.g. average watch time, audience countries) and read pages as text, screenshots only if needed.
+- **Weekly report (Friday 17:43):** the plan is 7 reels a week, ONE a day at 18:30 Kuwait, on Instagram + Facebook + YouTube Shorts, illustrated story style (reel rules 1–10). No cartoon-vs-mystery comparison, no 14-reel/2-a-day plan, no "Bilal films" ideas (Bilal, 5 Dec: no filming). Judge each reel by real numbers and say which problems/hooks to repeat.
+- **Friday research:** feeds next week's 7 reels (one per problem, rule 9) and the salesman's angles; Reddit stays off for research.
+- **Panel tests are stopped** (rule 7) in every task.
+
 ## No shortcuts (Bilal, 2 Dec 2026)
 Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
 
