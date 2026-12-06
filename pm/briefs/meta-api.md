@@ -6,6 +6,7 @@ Why: posting and stats through the API cost far fewer tokens than Chrome + scree
 - App: "Bracket poster" (Meta developer app, development mode, business portfolio ending 3616).
 - Facebook page id: 1481588185026996 · Instagram user id: 17841476309861979 · Graph version v21.0.
 - Permissions: pages_show_list, pages_read_engagement, pages_manage_posts, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights.
+- **Other keys in the same private Doc:** COMPANIES_HOUSE_KEY, GOOGLE_PLACES_KEY (Places API (New) + YouTube Data API v3 enabled in Google Cloud project bracket-api). Allowed domains: graph.facebook.com, api.company-information.service.gov.uk, places.googleapis.com, www.googleapis.com.
 - **Token: NEVER in this repo, a commit, a log or a message.** Bilal keeps it in a private Google Drive file named `bracket-meta-token (PRIVATE)`; read it with the Drive connector at run time, keep it in a 600-permission file outside the repo, delete it at the end of the run. Long-lived user token, made 6 Dec 2026, expires ~4 Feb 2027: remind Bilal a week before.
 - Tested 6 Dec 2026: `/me/accounts` returns the page + @bracketkw; `/{ig-user}/media?fields=…,insights.metric(views,reach,saved,shares)` returns per-reel stats.
 
