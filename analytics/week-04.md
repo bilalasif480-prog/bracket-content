@@ -148,3 +148,18 @@ Per-reel Insights (web; 3 s hold and watch-through not shown on web):
 | "Lost by one button" | Tue 1 Dec 22:00 | ~95 h | 145 | 117 | 100% | 0 | 0 | 0 | 0 | 0 |
 | "Lost 3 customers. Asleep." | Tue 1 Dec 18:30 | ~99 h | 252 | 162 | 100% | 0 | 0 | 0 | 0 | 0 |
 Own-median read: salon reel ~7× the median of the last 5 reels (145) = **winner** (first reel with likes and a follow). Illustrated rehook story with a salon-specific scene beat the real-screen reels (stopwatch 6, 11:48 pm 16). 0 shares/saves still. Not a trial, so no Promote verdict; it's already on the feed.
+
+## Sun 6 Dec 2026, 21:13 Kuwait — instapulse daily check (read-only)
+Meta API token doc not visible to the Drive connector this run, so numbers were read on instagram.com (Chrome), text only.
+| Date (Kuwait) | Followers | Posts on grid | New comments (3 d) | Keyword comments (MAP/REPLY/SITE) | New inbound DMs (Primary/General/Requests) | Leads | Trials 24–72 h old |
+|---|---|---|---|---|---|---|---|
+| Sun 6 Dec 21:15 | 3 (no change) | 20 | 0 on the 4 posts from the last 3 days | 0 | 1 / 0 / 0 (Primary: an automated promo reply from another creator's comment funnel; not a lead) | 0 | 0 (no TRIALS.md in week 04 or 05) |
+
+Per-reel Insights (web; "0:02" shown is the average watch time; 3 s hold and watch-through not shown on web):
+| Reel | Posted (Kuwait) | Age | Views | Viewers | Non-followers | Likes | Comments | Saves | Shares | Follows | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Salon "not on Maps" (Comment MAP), IG + FB | Sun 6 Dec 21:00 | ~15 min | – (too new) | – | – | 0 | 0 | – | – | – | – |
+| "Three new customers. All three missed." (Comment REPLY) | Sat 5 Dec 21:00 | ~24 h | **1,579** | 1,095 | 100% | 9 | 0 | 0 | 1 | 0 | 0:02 |
+| Salon "hands full of hair dye" (Comment REPLY) | Fri 4 Dec 21:00 | ~48 h | 1,707 | 1,124 | 99.9% | 25 | 0 | 0 | 0 | 1 | 0:02 |
+| Stopwatch "5.2s" (Comment SITE) | Thu 3 Dec 21:00 | ~72 h | 6 | 5 | 100% | 0 | 0 | 0 | 0 | 0 | 0:02 |
+Read: second illustrated rehook story in a row past 1,500 views (both ~10× the real-screen stopwatch/11:48 pm reels) and the first share. Salon reel added only +14 views in 24 h (distribution done). Stopwatch at 72 h: under 200 views, no result. Avg watch 0:02 on a ~17 s reel on all three: the hook is being seen but most viewers leave early. 0 keyword comments so far on any CTA word.
