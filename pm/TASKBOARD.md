@@ -306,3 +306,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-07 13:30 Kuwait · pm · Bilal: Reddit is OFF (Chrome refuses reddit.com, cloud blocked). Reddit watch task disabled. Effort goes to emails (Companies House/Maps), Facebook groups, reels.
 - 2026-12-07 13:40 Kuwait · pm · Bilal: Facebook group replies PAUSED (groups joined from the page, not his profile). Skip the Facebook step in the daily task. Focus: emails + Instagram DMs.
 - 2026-12-07 15:36 Kuwait · pm · Bilal: emails up to 20/day (was 10); owner-run small businesses only (§18); any problem our 5 services fix (§17). Email task prompt updated.
+- 2026-12-07 15:42 Kuwait · pm · Bilal: emails have NO fixed daily number; spam safety first (brief §19).
