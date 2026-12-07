@@ -282,3 +282,7 @@ A business that already has a good website is still a lead if it has one of the 
 
 ## 18. Owner-run small businesses only (Bilal, 7 Dec 2026)
 Every email and DM goes only to small businesses where the OWNER reads and answers the messages: salons, barbers, cafés, takeaways, trades, clinics, gyms, shops and similar, usually one site and roughly 1–10 staff. Skip anything bigger: chains, franchises, multi-site groups, companies with a marketing/IT team, head offices, or a careers page with many roles. On Companies House, prefer companies with one or two directors. Write every email as if the owner opens it: greet the director by first name when Companies House shows one (in the email only, never in the repo), talk about their own shop and their one problem, short and personal, from one person (Bilal) to one owner. No corporate tone, no "Dear Sir/Madam".
+
+
+## 19. Email cap (Bilal, 7 Dec 2026)
+Emails: max 20 a day in total (weekdays), spaced a few minutes apart. Instagram DMs stay max 10 a day. If several emails bounce or Gmail warns, stop and tell Bilal.
