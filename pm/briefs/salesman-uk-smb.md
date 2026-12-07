@@ -285,4 +285,4 @@ Every email and DM goes only to small businesses where the OWNER reads and answe
 
 
 ## 19. Email cap (Bilal, 7 Dec 2026)
-Emails: max 20 a day in total (weekdays), spaced a few minutes apart. Instagram DMs stay max 10 a day. If several emails bounce or Gmail warns, stop and tell Bilal.
+Emails: max 20 a day in total (weekdays), split over TWO runs so they aren't sent in one burst (spam safety): 10:47 UK run max 10, 15:47 UK run max 10 (count today's sent emails in Gmail Sent + sales/bracket-leads.md first; never over 20 for the day). Within a run, space emails 3–5 minutes apart. Spam safety: plain text, no more than one link, no attachments bigger than the preview picture, no spammy words ("free!!!", "guaranteed", all caps), every email personal to that owner, opt-out line always. If 2+ bounce in a run or anyone marks it spam / complains, stop sending for the day and tell Bilal. The first week (until Fri 11 Dec) keep each run to 5–7 so the new address warms up, then go to 10 a run. Instagram DMs stay max 10 a day. If several emails bounce or Gmail warns, stop and tell Bilal.
