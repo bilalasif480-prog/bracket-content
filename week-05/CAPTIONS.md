@@ -1,6 +1,6 @@
 # Week 05 captions (Tue 8 – Mon 14 Dec 2026)
 
-Paste as written. Every post: Instagram + the Bracket Facebook page, location **Manchester, United Kingdom**, 18:30 Kuwait (15:30 UK). No price anywhere.
+Paste as written. Every post: Instagram + the Bracket Facebook page, location **Manchester, United Kingdom**, 21:00 Kuwait (18:00 UK). No price anywhere.
 
 ## 1. Tue 8 Dec · 01-groomer-only-instagram.mp4 · Comment GOOGLE
 

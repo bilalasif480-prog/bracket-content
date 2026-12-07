@@ -309,3 +309,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-07 15:42 Kuwait · pm · Bilal: emails have NO fixed daily number; spam safety first (brief §19).
 - 2026-12-07 19:12 Kuwait · pm · tonight's barber reel replaced with v2 (short hook + spoken fix/CTA ending); IG + FB 21:00.
 - 2026-12-07 16:22 UK · salesman emails 15:47 run: 4 sent (0 auto-reply, 0 Companies House new-company, 4 Maps → Ltd), 4 previews, 0 replies, 0 bounces. First cold emails from hello@ (kept small, §19). Preview links not checkable from the cloud (pages.dev blocked by proxy), so emails had no link, picture attached. 10:47 run sent nothing.
+- 2026-12-07 19:40 Kuwait · pm · Bilal: reel posting time is now 21:00 Kuwait (18:00 UK), like the 4–6 Dec winners. Week-05 moved on IG + FB + YouTube; CLAUDE.md override added.

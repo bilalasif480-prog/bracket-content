@@ -1,6 +1,6 @@
 # Week 05: scheduled posts
 
-Bilal said yes in chat (Sat 5 Dec 2026 22:31 Kuwait: "please schedule the seven reels"). Scheduled by the PM in Meta Business Suite on Sat 5 Dec ~23:40–00:55 Kuwait, after his Mac came back online. Every reel: Instagram @bracketkw + Bracket Kuwait Facebook page, 18:30 Kuwait (15:30 UK), caption from CAPTIONS.md (incl. "More: bracketkw.com"), own cover uploaded, location tag. Endings re-voiced on 5 Dec with "I can fix this for you." before the CTA (rule 10).
+Bilal said yes in chat (Sat 5 Dec 2026 22:31 Kuwait: "please schedule the seven reels"). Scheduled by the PM in Meta Business Suite on Sat 5 Dec ~23:40–00:55 Kuwait, after his Mac came back online. Every reel: Instagram @bracketkw + Bracket Kuwait Facebook page, 21:00 Kuwait (18:00 UK), caption from CAPTIONS.md (incl. "More: bracketkw.com"), own cover uploaded, location tag. Endings re-voiced on 5 Dec with "I can fix this for you." before the CTA (rule 10).
 
 Business Suite applies the location to Facebook only; Instagram posts have no location tag unless edited after publishing (ask Bilal first).
 
@@ -18,7 +18,7 @@ Checked in the Business Suite Scheduled list: 14 rows (7 IG + 7 FB), all 18:30 o
 
 ## YouTube Shorts (added 6 Dec 2026, PM, Bilal's standing approval)
 
-Channel "Bracket" @bracketkw (bracketkw@gmail.com). All 7 reels uploaded as Shorts and scheduled public at 18:30 Kuwait (GMT+3) on the same days as Instagram/Facebook. Description = the Instagram caption ("or DM me" removed, "More: bracketkw.com" kept as plain text), Not made for kids. Checked in YouTube Studio → Shorts: 7 rows, all "Scheduled", Dec 8–14.
+Channel "Bracket" @bracketkw (bracketkw@gmail.com). All 7 reels uploaded as Shorts and scheduled public at 21:00 Kuwait (GMT+3) on the same days as Instagram/Facebook. Description = the Instagram caption ("or DM me" removed, "More: bracketkw.com" kept as plain text), Not made for kids. Checked in YouTube Studio → Shorts: 7 rows, all "Scheduled", Dec 8–14.
 
 | # | Date | Kuwait time | Reel | Status |
 |---|---|---|---|---|
@@ -29,3 +29,5 @@ Channel "Bracket" @bracketkw (bracketkw@gmail.com). All 7 reels uploaded as Shor
 | 5 | Sat 12 Dec | 18:30 | 05-nails-no-show | Scheduled |
 | 6 | Sun 13 Dec | 18:30 | 06-cafe-stamp-card | Scheduled |
 | 7 | Mon 14 Dec | 18:30 | 07-electrician-page-3 | Scheduled |
+
+- 7 Dec 2026 19:40 Kuwait (PM, Bilal: 'do it like the reels that did well'): all 7 moved from 18:30 to **21:00 Kuwait (18:00 UK)** on Instagram + Facebook (Business Suite, Reschedule) and YouTube Shorts (Studio). Verified: Business Suite Scheduled list shows 8–14 Dec 21:00 for all 14 posts; YouTube API shows publishAt 18:00Z for all 7.

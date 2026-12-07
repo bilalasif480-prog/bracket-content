@@ -2,7 +2,7 @@
 
 Made by instamake (PM run, Sat 5 Dec 2026 ~22:00 Kuwait). **Status: built, waiting for Bilal to watch and say yes. Nothing is scheduled** (Bilal, 5 Dec 21:59).
 
-- One reel a day at **18:30 Kuwait (15:30 UK)** (PM decision 4 Dec), Instagram + the Bracket Facebook page, location Manchester, United Kingdom, cover set.
+- One reel a day at **21:00 Kuwait (18:00 UK)** (PM decision 4 Dec), Instagram + the Bracket Facebook page, location Manchester, United Kingdom, cover set.
 - Style: illustrated rehook story like the salon "hands full of hair dye" winner (1,693 views), each reel built in its own layout (split screen, AI chat, racing clock, washing machine, Google scroll…), its own colour set, music and end-card look.
 - No panel test (Bilal, 5 Dec 21:24). Every frame was checked (0, 4, 8, 11, 15 s + end card): no clipped text or overlaps.
 - Every reel ~17 s: hook readable at 0.0 s and moving; real story turn at ~6 s; the fix held back to ~10 s; ending loops back to the opening scene; the voice SAYS the CTA over the end card (rule 10), end card from 13.85 s, music fades out gently, voice ends ≥0.3 s before the end.
@@ -26,4 +26,4 @@ Caption first lines are UK keywords (rule 8); each caption has the free check + 
 
 Engine: `_engine/` (week-04 illustrated engine + `w5.js`: end card with the reel's own CTA word, dog, clock, car; `mix.py` now fades music over the last 1.8 s; `covers5.js` makes the covers). Render: see `_engine/README.md`.
 
-After Bilal's yes: schedule each in Meta Business Suite (Instagram + Facebook page ticked, cover, caption, location Manchester, United Kingdom, 18:30 Kuwait), check the Planner, log `SCHEDULED.md`.
+After Bilal's yes: schedule each in Meta Business Suite (Instagram + Facebook page ticked, cover, caption, location Manchester, United Kingdom, 21:00 Kuwait), check the Planner, log `SCHEDULED.md`.
