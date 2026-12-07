@@ -163,3 +163,22 @@ Per-reel Insights (web; "0:02" shown is the average watch time; 3 s hold and wat
 | Salon "hands full of hair dye" (Comment REPLY) | Fri 4 Dec 21:00 | ~48 h | 1,707 | 1,124 | 99.9% | 25 | 0 | 0 | 0 | 1 | 0:02 |
 | Stopwatch "5.2s" (Comment SITE) | Thu 3 Dec 21:00 | ~72 h | 6 | 5 | 100% | 0 | 0 | 0 | 0 | 0 | 0:02 |
 Read: second illustrated rehook story in a row past 1,500 views (both ~10× the real-screen stopwatch/11:48 pm reels) and the first share. Salon reel added only +14 views in 24 h (distribution done). Stopwatch at 72 h: under 200 views, no result. Avg watch 0:02 on a ~17 s reel on all three: the hook is being seen but most viewers leave early. 0 keyword comments so far on any CTA word.
+
+## Mon 7 Dec 2026, 21:13 Kuwait — instapulse daily check (read-only, Meta Graph API)
+| Date (Kuwait) | Followers | Posts | Comments IG (3 d) | Comments FB reels (3 d) | CTA-word comments | Questions |
+|---|---|---|---|---|---|---|
+| Mon 7 Dec 21:50 | 3 (no change) | 21 | 0 | 0 | 0 | 0 |
+
+Per-reel (API; avg watch = ig_reels_avg_watch_time):
+| Reel | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Barber reviews v2 (Comment REVIEWS) | Mon 7 Dec 21:00 | ~1 h | 18 | 2 | 0 | 0 | 0 | 0 | 5.5 s | too new |
+| Salon not on Maps (Comment MAP) | Sun 6 Dec 21:00 | ~25 h | 222 | 165 | 2 | 0 | 0 | 0 | 8.0 s | – (7–10 s) |
+| Three new customers (Comment REPLY) | Sat 5 Dec 21:00 | ~49 h | 1,579 | 1,091 | 9 | 0 | 0 | 1 | 10.1 s | >10 s: repeat hook/problem |
+| Salon hands full of hair dye (Comment REPLY) | Fri 4 Dec 21:00 | ~73 h | 1,707 | 1,131 | 25 | 0 | 0 | 0 | 10.3 s | (just past 72 h) |
+| Stopwatch 5.2s (Comment SITE) | Thu 3 Dec 21:00 | ~97 h | 6 | 5 | 0 | 0 | 0 | 0 | 7.0 s | |
+| Booked at 11:48 pm | Wed 2 Dec 22:01 | ~120 h | 16 | 12 | 0 | 0 | 0 | 0 | 9.8 s | |
+| Lost by one button | Tue 1 Dec 22:00 | ~144 h | 145 | 118 | 0 | 0 | 0 | 0 | 10.8 s | |
+| Lost 3 customers. Asleep. | Tue 1 Dec 18:30 | ~147 h | 252 | 164 | 0 | 0 | 0 | 0 | 11.7 s | |
+| Phone-site load time | Tue 1 Dec 14:31 | ~151 h | 4 | 3 | 0 | 0 | 0 | 0 | 7.5 s | |
+Note: the API's avg watch time (7–12 s) is much higher than the 0:02 shown on instagram.com yesterday. Facebook `/posts` needs pages_read_user_content (not granted); FB comments read from `/{page}/video_reels` instead (2 reels listed, 0 comments).
