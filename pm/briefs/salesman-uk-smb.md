@@ -268,3 +268,14 @@ Use these instead of browsing whenever possible. Keys are in Bilal's private Goo
 
 ## 16. Try harder to find a business email (Bilal, 7 Dec 2026)
 Emails are the main channel now, so before giving up on a lead, check in this order: the business's own site (contact page, footer, privacy policy, terms), the Google Maps / Yell listing, the Facebook page "About", the Instagram bio and link-in-bio page, the company's Companies House page only for a public registered contact, then one WebSearch for "<business> <town> email". Public BUSINESS addresses only: never guess a pattern, never use a director's personal email, limited companies and LLPs only, opt-out line in every email. Only mark a lead "no email" after all of these. Keep the daily cap of 10; if the cap leaves room, fill it with the next best leads that do have an email.
+
+## 17. Find ANY business problem, not just "no website" (Bilal, 7 Dec 2026)
+Bracket solves business problems with whatever IT fix fits; a website is only one of them. When finding and grading leads (Instagram, Companies House, Maps, Yell, emails), look for ANY of these and pick the one that hurts them most:
+- not found on Google Maps / weak or wrong listing → SEO / listing fix
+- slow or no replies to DMs, calls, enquiries after hours → AI agent (chat/reply assistant)
+- no online booking, ordering, quotes or payments → booking / order page or app
+- unanswered or few Google reviews → review replies + review requests
+- website missing, broken, slow or bad on a phone → website
+- not shown in ChatGPT / Google AI answers → GEO
+- lots of admin by hand (bookings in notebooks, DMs for prices) → app or AI agent
+A business that already has a good website is still a lead if it has one of the other problems. Never open with "I build websites"; open with their problem and the result (§9a), then name the one fix. Mix problems across the day's 10 DMs and 10 emails so they're not all "no website". Log the problem type in sales/bracket-leads.md.
