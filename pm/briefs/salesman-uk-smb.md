@@ -265,3 +265,6 @@ Use these instead of browsing whenever possible. Keys are in Bilal's private Goo
 - Then check the business's Instagram handle by a normal web search (WebSearch), not Chrome.
 - **Chrome only for:** sending Instagram DMs (new leads + replies), Facebook group replies, and the Reddit watch (Reddit blocks cloud requests; no new Reddit apps allowed). Open Chrome once per run, do all browser steps together, read pages as text (get_page_text/find) and take screenshots only to confirm a send.
 - Instagram stats/posting: see `pm/briefs/meta-api.md`.
+
+## 16. Try harder to find a business email (Bilal, 7 Dec 2026)
+Emails are the main channel now, so before giving up on a lead, check in this order: the business's own site (contact page, footer, privacy policy, terms), the Google Maps / Yell listing, the Facebook page "About", the Instagram bio and link-in-bio page, the company's Companies House page only for a public registered contact, then one WebSearch for "<business> <town> email". Public BUSINESS addresses only: never guess a pattern, never use a director's personal email, limited companies and LLPs only, opt-out line in every email. Only mark a lead "no email" after all of these. Keep the daily cap of 10; if the cap leaves room, fill it with the next best leads that do have an email.
