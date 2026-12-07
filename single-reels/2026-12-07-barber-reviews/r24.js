@@ -8,7 +8,7 @@ const S = require('./scene');
 const W = require('./w4');
 const { SKIN, HAIR, INK } = Ch;
 Ch.cfg.scale = 1.25;
-const DUR = 15.0, END = 14.0;
+const DUR = 17.6, END = 14.0;
 const STORY = 3.3, TURN = 6.1, PAY = 10.15;
 const G = 1500;
 
@@ -47,7 +47,7 @@ function hook(t) {
   let inner = `<rect x="402" y="1254" width="596" height="90" fill="#f6f4f2"/>` + W.T('Your Barbers', 440, 1312, 34, INK, { a: 'start', ls: -.5 }) + stars(740, 1312, 2, 30);
   inner += reviewCard(420, 1360, 560, 'A Google user', 1, 'Waited 20 minutes. Rude.', { sub: '2 years ago · no reply', subCol: C.red, stroke: C.red, sw: 4 });
   s += W.phone(380, 1190, 640, 720, inner, { k: eb(seg(t, .3, .6)), demo: false });
-  s += S.head(t, -2, 'His regulars love him… | but one old review | *was* *all* *they* *saw.*', { col: INK, acc: C.red, size: 80, y: 140 });
+  s += S.head(t, -2, 'One bad review. | Two years old. | *Still* *costing* *him* *clients.*', { col: INK, acc: C.red, size: 80, y: 140 });
   return s;
 }
 
@@ -126,7 +126,7 @@ module.exports = {
   frame(t) {
     let s = t < STORY ? hook(t) : t < TURN ? story(t) : t < PAY ? turn(t) : payoff(t);
     s += S.wipe(t, STORY, C.peach, 0.4) + S.wipe(t, TURN, '#ffc94a', 0.45) + S.wipe(t, PAY, '#2f3a4a', 0.45);
-    s += S.endOnly(t, END, 'dark', 'Comment REVIEWS', 'free check · no sales call');
+    s += require('./w5').endCard(t, END, 'dark', 'Comment REVIEWS', 'free check · no sales call');
     return s;
   },
 };
