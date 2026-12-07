@@ -307,3 +307,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-07 13:40 Kuwait · pm · Bilal: Facebook group replies PAUSED (groups joined from the page, not his profile). Skip the Facebook step in the daily task. Focus: emails + Instagram DMs.
 - 2026-12-07 15:36 Kuwait · pm · Bilal: emails up to 20/day (was 10); owner-run small businesses only (§18); any problem our 5 services fix (§17). Email task prompt updated.
 - 2026-12-07 15:42 Kuwait · pm · Bilal: emails have NO fixed daily number; spam safety first (brief §19).
+- 2026-12-07 19:12 Kuwait · pm · tonight's barber reel replaced with v2 (short hook + spoken fix/CTA ending); IG + FB 21:00.
