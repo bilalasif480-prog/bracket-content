@@ -182,3 +182,16 @@ Per-reel (API; avg watch = ig_reels_avg_watch_time):
 | Lost 3 customers. Asleep. | Tue 1 Dec 18:30 | ~147 h | 252 | 164 | 0 | 0 | 0 | 0 | 11.7 s | |
 | Phone-site load time | Tue 1 Dec 14:31 | ~151 h | 4 | 3 | 0 | 0 | 0 | 0 | 7.5 s | |
 Note: the API's avg watch time (7–12 s) is much higher than the 0:02 shown on instagram.com yesterday. Facebook `/posts` needs pages_read_user_content (not granted); FB comments read from `/{page}/video_reels` instead (2 reels listed, 0 comments).
+
+### Mon 7 Dec 2026, 23:55 Kuwait — late refresh (scheduled 21:13 task fired late; read-only, Meta API + Chrome inbox text)
+| Followers | Posts | Comments IG (3 d) | Comments FB reels | CTA-word comments | New inbound DMs (Primary/General/Requests) | Leads |
+|---|---|---|---|---|---|---|
+| 3 | 21 | 0 | 0 | 0 | 1 / 0 / 0 (a salon's automated booking reply to a salesman follow-up; not a lead) | 0 |
+
+| Reel | Age | Views | Reach | Likes | Saves | Shares | Avg watch |
+|---|---|---|---|---|---|---|---|
+| Barber reviews v2 (Comment REVIEWS) | ~3 h | 141 | 132 | 0 | 0 | 0 | 8.0 s |
+| Salon not on Maps (Comment MAP) | ~27 h | 222 | 165 | 2 | 0 | 0 | 8.0 s |
+| Three new customers (Comment REPLY) | ~51 h | 1,579 | 1,091 | 9 | 0 | 1 | 10.1 s |
+| Salon hands full of hair dye (Comment REPLY) | ~75 h | 1,707 | 1,131 | 25 | 0 | 0 | 10.3 s |
+Older reels unchanged. No trials (no TRIALS.md), so no Promote/Remake/Drop verdicts.
