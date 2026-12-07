@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Befit Massage Therapy · Sports massage, Stockport</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ec;--card:#fff;--deep:#123c3a;--teal:#1f6f68;--mint:#cfe7df;--sand:#e9dfd0;--accent:#ff7a45;--ink:#14211f;--muted:#5f6d6a;--line:#e2ddd4;--ok:#1f8a5b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(244,241,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:18px;color:var(--deep);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:22px;height:22px;border-radius:7px;background:var(--teal);display:inline-block;position:relative}
+.logo i:after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--accent)}
+.tabs{display:flex;background:var(--sand);border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;font:700 12px Manrope,sans-serif;color:var(--muted);padding:7px 12px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--deep);color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:30px 20px 30px}
+.hero svg.deco{position:absolute;right:-40px;top:10px;width:220px;opacity:.9}
+.eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+.hero h1{font-size:40px;line-height:1.02;letter-spacing:-.03em;margin-bottom:12px;position:relative;max-width:260px}
+.hero p{font-size:16px;color:#cfe0dc;max-width:290px;position:relative}
+.cta{display:block;width:100%;margin-top:22px;border:0;border-radius:16px;background:var(--accent);color:#fff;font:800 18px Manrope,sans-serif;padding:17px;cursor:pointer;position:relative;box-shadow:0 10px 24px rgba(255,122,69,.35)}
+.cta small{display:block;font-weight:600;font-size:13px;opacity:.9;margin-top:2px}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative}
+.facts span{font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.1);color:#e3efec}
+section{padding:28px 20px}
+h2{font-size:24px;letter-spacing:-.02em;color:var(--deep);margin-bottom:6px}
+.lead{color:var(--muted);font-size:15px;margin-bottom:16px}
+.tr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:10px;display:flex;gap:14px;align-items:flex-start}
+.tr .ic{flex:0 0 44px;height:44px;border-radius:14px;background:var(--mint);display:flex;align-items:center;justify-content:center}
+.tr b{font-size:16px;display:block}.tr small{font-size:13px;color:var(--muted)}
+.help{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.help div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px;font-weight:700}
+.help div small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:4px 16px}
+.info div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
+.info div:last-child{border:0}
+.info span{color:var(--muted)}.info b{text-align:right}
+.ig{color:var(--teal);font-weight:700}
+footer{padding:26px 20px 40px;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--deep);font-weight:700}
+/* booking sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(18,60,58,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--bg);width:100%;max-width:560px;border-radius:22px 22px 0 0;max-height:92vh;overflow:auto;padding:18px 18px 22px}
+.phead{display:flex;justify-content:space-between;align-items:center}
+.phead h3{font-size:21px;color:var(--deep);letter-spacing:-.02em}
+.x{border:0;background:var(--sand);width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;color:var(--ink)}
+.prog{display:flex;gap:5px;margin:10px 0 14px}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.prog i.on{background:var(--teal)}
+.demo{font-size:12px;background:#ffe6da;color:#7a3414;border-radius:10px;padding:8px 10px;margin-bottom:14px;font-weight:700}
+.step{display:none}.step.on{display:block}
+.q{font-weight:800;font-size:16px;margin-bottom:10px}
+.opt{display:flex;width:100%;text-align:left;gap:12px;align-items:center;border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px;margin-bottom:10px;cursor:pointer;font:inherit;color:inherit}
+.opt.sel{border-color:var(--teal);background:#eef7f4}
+.opt b{display:block;font-size:15px}.opt small{color:var(--muted);font-size:12px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.day{flex:0 0 58px;border:2px solid var(--line);background:#fff;border-radius:14px;padding:8px 0;text-align:center;cursor:pointer;font:inherit;color:inherit}
+.day small{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase}.day b{font-size:18px}
+.day.sel,.slot.sel{border-color:var(--teal);background:#eef7f4}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.slot{border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 0;font:700 14px Manrope,sans-serif;cursor:pointer;color:var(--ink)}
+.slot:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.hint{font-size:12px;color:var(--muted);margin-top:8px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}
+input{width:100%;font:16px Manrope,sans-serif;padding:13px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--teal)}
+.next{display:block;width:100%;border:0;border-radius:14px;background:var(--deep);color:#fff;font:800 16px Manrope,sans-serif;padding:15px;margin-top:14px;cursor:pointer}
+.next:disabled{background:#a9bcb8;cursor:not-allowed}
+.summary{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;margin-top:14px}
+.summary div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.summary span{color:var(--muted)}
+.done{text-align:center;padding:8px 0}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--ok);display:flex;align-items:center;justify-content:center;margin:6px auto 14px}
+.done h3{font-size:26px;color:var(--deep)}
+.ghost{background:#fff;color:var(--deep);border:2px solid var(--deep)}
+.app{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+/* owner */
+#owner{display:none;padding:22px 16px 30px}#owner.on{display:block}
+.oh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px}
+.grp{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:14px 0 8px}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.stat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{font-size:26px;color:var(--deep);display:block}.stat small{font-size:12px;color:var(--muted)}
+.bk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;gap:12px;align-items:center}
+.bk .t{flex:0 0 58px;font-weight:800;color:var(--deep);font-size:15px}
+.bk b{font-size:15px;display:block}.bk small{font-size:12px;color:var(--muted)}
+.bk.new{border:2px solid var(--accent);background:#fff4ee}
+.pill{margin-left:auto;font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;background:var(--mint);color:var(--deep);white-space:nowrap}
+.bk.new .pill{background:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo"><i></i>Befit</div>
+  <div class="tabs"><button class="on" id="tSite" onclick="view('site')">Site</button><button id="tOwner" onclick="view('owner')">Owner view</button></div>
+</nav>
+
+<main id="site" class="wrap">
+  <header class="hero">
+    <svg class="deco" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="110" cy="90" r="80" fill="#1f6f68"/>
+      <circle cx="110" cy="90" r="55" fill="none" stroke="#cfe7df" stroke-width="2" stroke-dasharray="4 8"/>
+      <path d="M60 120c20-30 40-45 60-45s30 10 40 25" stroke="#ff7a45" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <circle cx="132" cy="58" r="12" fill="#cfe7df"/>
+    </svg>
+    <span class="eyebrow">Sports massage · Stockport SK1</span>
+    <h1>Befit Massage Therapy</h1>
+    <p>Sports massage in Stockport. See the treatments, pick a time and book in under a minute.</p>
+    <button class="cta" data-step="1" onclick="openBook()">Book a massage<small>Choose treatment, day and time</small></button>
+    <div class="facts"><span>Stockport SK1</span><span>Book online any time</span></div>
+  </header>
+
+  <section>
+    <h2>Treatments</h2>
+    <p class="lead">Everything in one place, not hidden in Instagram highlights.</p>
+    <div class="tr"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 14c3-5 6-7 8-7s5 2 8 7" stroke="#123c3a" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="12" cy="17" r="2" fill="#ff7a45"/></svg></span><div><b>Sports massage</b><small>For tight, sore or overworked muscles, whether you train or not.</small></div></div>
+    <div class="tr"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke="#123c3a" stroke-width="2.4" fill="none"/><path d="M12 8v4l3 2" stroke="#ff7a45" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><b>First visit</b><small>A quick chat about what's bothering you, then your massage.</small></div></div>
+    <div class="tr"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10" stroke="#123c3a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></span><div><b>Follow-up sessions</b><small>Keep on top of it between training blocks or busy weeks.</small></div></div>
+    <p class="hint">Your full treatment list from your Instagram highlights would go here, word for word.</p>
+  </section>
+
+  <section style="padding-top:0">
+    <h2>Good for</h2>
+    <div class="help">
+      <div>Runners<small>and gym-goers</small></div>
+      <div>Desk necks<small>and stiff shoulders</small></div>
+      <div>Match days<small>before and after</small></div>
+      <div>Everyday aches<small>that won't shift</small></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <h2>Hours and where to find us</h2>
+    <div class="info">
+      <div><span>Area</span><b>Stockport, SK1</b></div>
+      <div><span>Opening hours</span><b>As in our Instagram highlights</b></div>
+      <div><span>Instagram</span><b class="ig">@befitmassagetherapy</b></div>
+      <div><span>Booking</span><b>Online, any time</b></div>
+    </div>
+    <button class="cta" onclick="openBook()">Book a massage</button>
+  </section>
+
+  <footer>Free preview made for Befit Massage Therapy by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</main>
+
+<div id="owner" class="wrap">
+  <div class="oh"><div><div class="grp" style="margin:0 0 2px">Owner view</div><h2 style="margin:0">Bookings</h2></div><span class="pill" id="oDate">Upcoming</span></div>
+  <div class="stat"><div><b id="cnt">4</b><small>Booked</small></div><div><b>2</b><small>Free slots left</small></div></div>
+  <div class="grp">Next appointments</div>
+  <div id="list">
+    <div class="bk"><span class="t">9:00</span><div><b>Customer 1</b><small>Sports massage</small></div><span class="pill">Confirmed</span></div>
+    <div class="bk"><span class="t">11:00</span><div><b>Customer 2</b><small>First visit</small></div><span class="pill">Confirmed</span></div>
+    <div class="bk"><span class="t">14:00</span><div><b>Customer 3</b><small>Follow-up session</small></div><span class="pill">Confirmed</span></div>
+    <div class="bk"><span class="t">17:30</span><div><b>Customer 4</b><small>Sports massage</small></div><span class="pill">Reminder sent</span></div>
+  </div>
+  <p class="hint">Demo only: example entries. Each booking arrives with the treatment, time, name and number, and the client gets a reminder text the day before.</p>
+  <footer style="margin-top:20px">Free preview made for Befit Massage Therapy by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="panel">
+    <div class="phead"><h3>Book a massage</h3><button class="x" onclick="closeBook()" aria-label="Close">×</button></div>
+    <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="demo">Demo only: nothing is sent or charged.</div>
+
+    <div class="step on" id="s1">
+      <div class="q">1. Choose a treatment</div>
+      <button class="opt" data-step="2" onclick="pick('Sports massage',this)"><span><b>Sports massage</b><small>Tight or sore muscles</small></span></button>
+      <button class="opt" onclick="pick('First visit',this)"><span><b>First visit</b><small>Chat about the problem, then massage</small></span></button>
+      <button class="opt" onclick="pick('Follow-up session',this)"><span><b>Follow-up session</b><small>For returning clients</small></span></button>
+    </div>
+
+    <div class="step" id="s2">
+      <div class="q">2. Pick a day and time</div>
+      <div class="days" id="days"></div>
+      <div class="slots" id="slots"></div>
+      <p class="hint">Times shown are examples. Real free times would come straight from your booking app.</p>
+    </div>
+
+    <div class="step" id="s3">
+      <div class="q">3. Your details</div>
+      <div class="summary" id="pre"></div>
+      <label for="nm">Name</label>
+      <input id="nm" data-step="5" data-fill="Sam" autocomplete="off" placeholder="First name">
+      <label for="ph">Mobile number</label>
+      <input id="ph" data-step="6" data-fill="07700 900123" inputmode="tel" autocomplete="off" placeholder="For your reminder text">
+      <button class="next" data-step="7" onclick="confirmBook()">Confirm booking</button>
+    </div>
+
+    <div class="step" id="s4">
+      <div class="done">
+        <div class="tick"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Booked ✓</h3>
+        <p class="lead" style="margin:6px 0 0">See you soon. A reminder text comes the day before.</p>
+      </div>
+      <div class="summary" id="sum"></div>
+      <button class="next" data-step="8" onclick="closeBook();view('owner')">See it in the Owner view</button>
+      <button class="next ghost" onclick="closeBook()">Back to the site</button>
+      <p class="app">This page could link straight to your existing booking app, so nothing changes behind the scenes.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+var tr=null,dLabel='',tLabel='';
+var wk=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var times=['9:00','10:30','12:00','14:00','15:30','17:30'],taken=[2,4];
+var dg=document.getElementById('days'),sg=document.getElementById('slots'),t=new Date();
+for(var k=1;k<=7;k++){(function(d,k){var b=document.createElement('button');b.className='day';b.innerHTML='<small>'+wk[d.getDay()]+'</small><b>'+d.getDate()+'</b>';
+if(k===1)b.setAttribute('data-step','3');
+b.onclick=function(){dLabel=wk[d.getDay()]+' '+d.getDate()+' '+mo[d.getMonth()];dg.querySelectorAll('.day').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');};
+dg.appendChild(b);})(new Date(t.getFullYear(),t.getMonth(),t.getDate()+k),k);}
+times.forEach(function(tm,i){var b=document.createElement('button');b.className='slot';b.textContent=tm;b.disabled=taken.indexOf(i)>-1;
+if(i===3)b.setAttribute('data-step','4');
+b.onclick=function(){if(!dLabel)dg.querySelector('.day').click();tLabel=tm;sg.querySelectorAll('.slot').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');
+document.getElementById('pre').innerHTML='<div><span>Treatment</span><b>'+tr+'</b></div><div><span>When</span><b>'+dLabel+', '+tm+'</b></div>';setTimeout(function(){go(3)},300);};
+sg.appendChild(b);});
+function bar(n){document.querySelectorAll('.prog i').forEach(function(e,j){e.classList.toggle('on',j<n)});}
+function go(n){document.querySelectorAll('.step').forEach(function(s){s.classList.remove('on')});document.getElementById('s'+n).classList.add('on');bar(n);document.querySelector('.panel').scrollTop=0;}
+function pick(n,el){tr=n;document.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');setTimeout(function(){go(2)},250);}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function confirmBook(){var n=esc(document.getElementById('nm').value||'Customer');
+document.getElementById('sum').innerHTML='<div><span>Treatment</span><b>'+tr+'</b></div><div><span>When</span><b>'+dLabel+', '+tLabel+'</b></div><div><span>Name</span><b>'+n+'</b></div>';
+var o=document.createElement('div');o.className='bk new';o.innerHTML='<span class="t">'+tLabel+'</span><div><b>'+n+' · new</b><small>'+tr+' · '+dLabel+'</small></div><span class="pill">New</span>';
+var L=document.getElementById('list');L.insertBefore(o,L.firstChild);var c=document.getElementById('cnt');c.textContent=+c.textContent+1;go(4);}
+function openBook(){view('site');go(1);document.getElementById('sheet').classList.add('show');}
+function closeBook(){document.getElementById('sheet').classList.remove('show');}
+function view(v){document.getElementById('site').style.display=v==='site'?'block':'none';document.getElementById('owner').classList.toggle('on',v==='owner');
+document.getElementById('tSite').classList.toggle('on',v==='site');document.getElementById('tOwner').classList.toggle('on',v==='owner');window.scrollTo(0,0);}
+</script>
+</body>
+</html>

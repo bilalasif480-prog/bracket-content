@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Glossy by Chau · Nail studio, Urmston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4a2340;--plum2:#6d3560;--blush:#f7e4e6;--rose:#e7a9b4;--rosedeep:#c9707f;--cream:#fffaf8;--ink:#2b1a26;--muted:#7d6574;--line:#efd9dd;--ok:#3f8a6b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:rgba(255,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:24px;letter-spacing:.5px;color:var(--plum)}
+.logo small{font-family:Manrope;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--rosedeep);margin-left:6px;font-weight:700}
+.top-btn{background:var(--plum);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,#fbeef0 0%,#f3d5da 55%,#ecc3cb 100%);padding:30px 0 30px}
+.hero svg.art{position:absolute;right:-28px;top:18px;width:190px;opacity:.95}
+.eyebrow{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--rosedeep)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:46px;line-height:1;color:var(--plum);margin:10px 0 12px;max-width:230px}
+.hero p.lead{max-width:240px;color:#5a3a50;font-size:15px}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:22px;background:var(--plum);color:#fff;font-weight:700;font-size:17px;padding:17px 20px;border-radius:16px;box-shadow:0 10px 24px rgba(74,35,64,.28)}
+.cta .dot{width:9px;height:9px;border-radius:50%;background:#7fe0b4;box-shadow:0 0 0 4px rgba(127,224,180,.25)}
+.live{margin-top:16px;background:#fff;border-radius:16px;padding:14px 14px 12px;border:1px solid var(--line)}
+.live-h{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--plum)}
+.live-h span{font-weight:600;color:var(--ok);font-size:12px;display:flex;align-items:center;gap:6px}
+.live-h span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:0 0 auto;border:1px solid var(--rose);color:var(--plum);border-radius:10px;padding:7px 11px;font-size:13px;font-weight:600;background:#fff}
+.chip.gone{border-color:#eee;color:#bbb;text-decoration:line-through}
+.live small{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+/* sections */
+section{padding:34px 0 6px}
+h2{font-family:"Cormorant Garamond",serif;font-size:32px;color:var(--plum);line-height:1.1;margin-bottom:6px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.svc{display:grid;gap:10px}
+.svc-i{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.svc-i i{flex:0 0 44px;height:44px;border-radius:12px;background:var(--blush);display:grid;place-items:center}
+.svc-i b{display:block;font-size:15px}
+.svc-i span{font-size:13px;color:var(--muted)}
+.perk{margin-top:12px;background:var(--plum);color:#f7e4e6;border-radius:16px;padding:16px;font-size:14px}
+.perk b{color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row:last-child{border:0}
+.map{height:150px;border-radius:14px;margin-top:12px;background:#f4ecec;position:relative;overflow:hidden}
+.map svg{width:100%;height:100%;display:block}
+.find p{font-size:14px;margin-top:2px}
+.ghost{display:inline-block;margin-top:12px;border:1.5px solid var(--plum);color:var(--plum);font-weight:700;padding:10px 16px;border-radius:12px;font-size:14px}
+footer{margin-top:40px;padding:22px 0 30px;background:var(--plum);color:#e9c9d0;font-size:13px;text-align:center}
+footer a{color:#fff}
+/* booking sheet */
+.sheet{position:fixed;inset:0;z-index:20;display:none;background:rgba(43,26,38,.45)}
+.sheet.open{display:block}
+.panel{position:absolute;left:0;right:0;bottom:0;top:34px;background:var(--cream);border-radius:22px 22px 0 0;display:flex;flex-direction:column;max-width:560px;margin:0 auto}
+.p-head{padding:14px 18px 10px;border-bottom:1px solid var(--line)}
+.p-top{display:flex;justify-content:space-between;align-items:center}
+.p-top b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--plum)}
+.x{width:34px;height:34px;border-radius:50%;background:var(--blush);font-size:18px;color:var(--plum);line-height:34px;text-align:center}
+.tabs{display:flex;background:var(--blush);border-radius:12px;padding:3px;margin-top:10px}
+.tabs button{flex:1;padding:8px;border-radius:10px;font-size:13px;font-weight:700;color:var(--plum2)}
+.tabs button.on{background:#fff;color:var(--plum);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.demo-note{margin-top:10px;font-size:12px;font-weight:600;color:#8a4b5a;background:#fdf0f2;border:1px dashed var(--rose);border-radius:10px;padding:7px 10px}
+.p-body{flex:1;overflow-y:auto;padding:16px 18px 28px}
+.stepper{display:flex;gap:6px;margin-bottom:14px}
+.stepper i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.stepper i.on{background:var(--rosedeep)}
+.view{display:none}.view.on{display:block}
+.q{font-weight:700;font-size:16px;margin-bottom:10px;color:var(--plum)}
+.opt{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin-bottom:9px}
+.opt span{font-size:12px;color:var(--muted);display:block;font-weight:500}
+.opt b{font-size:15px}
+.opt:after{content:"›";font-size:22px;color:var(--rosedeep)}
+.opt.sel{border-color:var(--plum)}
+.days{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.day{flex:0 0 56px;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:8px 0;text-align:center}
+.day small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.day b{font-size:18px}
+.day.on{background:var(--plum);border-color:var(--plum);color:#fff}
+.day.on small{color:#f3cbd3}
+.slots{display:none;grid-template-columns:repeat(3,1fr);gap:8px}
+.slots.on{display:grid}
+.slot{border:1.5px solid var(--rose);background:#fff;border-radius:12px;padding:11px 0;font-weight:700;font-size:14px;color:var(--plum)}
+.slot[disabled]{border-color:#eee;color:#c9c0c4;text-decoration:line-through;cursor:default}
+.legend{font-size:12px;color:var(--muted);margin-top:10px}
+.sum{background:var(--blush);border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:14px}
+.sum b{color:var(--plum)}
+label{display:block;font-size:13px;font-weight:700;margin:10px 0 5px;color:var(--plum)}
+input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--rosedeep)}
+.go{width:100%;margin-top:16px;background:var(--plum);color:#fff;font-weight:700;font-size:16px;padding:15px;border-radius:14px}
+.done{text-align:center;padding-top:20px}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--ok);margin:0 auto 14px;display:grid;place-items:center;animation:pop .4s ease}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+.done h3{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--plum)}
+.done p{color:var(--muted);font-size:14px;margin-top:6px}
+.done .sum{text-align:left;margin-top:16px}
+/* owner view */
+.own-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.own-h b{font-size:16px;color:var(--plum)}
+.own-h span{font-size:12px;color:var(--muted)}
+.bk{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px;margin-bottom:8px}
+.bk time{flex:0 0 52px;font-weight:800;color:var(--plum);font-size:15px}
+.bk div{flex:1;font-size:13px}
+.bk div b{display:block;font-size:14px}
+.bk em{font-style:normal;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--blush);color:var(--plum2)}
+.bk.new{border-color:var(--ok);box-shadow:0 0 0 3px rgba(63,138,107,.14)}
+.bk.new em{background:#dff2ea;color:var(--ok)}
+.techs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.tech{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-size:12px;color:var(--muted)}
+.tech b{display:block;font-size:20px;color:var(--plum)}
+.ownnote{font-size:12px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="logo">Glossy<small>by Chau</small></div>
+  <button class="top-btn" onclick="openBook()">Book</button>
+</div></header>
+
+<div class="hero"><div class="wrap" style="position:relative">
+  <svg class="art" viewBox="0 0 200 220" aria-hidden="true">
+    <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9707f"/><stop offset="1" stop-color="#6d3560"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+    <g transform="rotate(-14 100 110)">
+      <rect x="62" y="70" width="76" height="130" rx="10" fill="url(#g1)"/>
+      <rect x="70" y="80" width="14" height="108" rx="7" fill="url(#g2)"/>
+      <rect x="78" y="34" width="44" height="40" rx="6" fill="#4a2340"/>
+      <rect x="92" y="6" width="16" height="32" rx="5" fill="#2b1a26"/>
+    </g>
+    <circle cx="36" cy="40" r="6" fill="#fff" opacity=".9"/><circle cx="168" cy="196" r="9" fill="#fff" opacity=".7"/><circle cx="24" cy="170" r="4" fill="#c9707f"/>
+  </svg>
+  <div class="eyebrow">Nail studio · Higher Road, Urmston</div>
+  <h1>Glossy by Chau</h1>
+  <p class="lead">Dip powder, Russian manicures, spa pedicures and hand-painted nail art.</p>
+  <button class="cta" data-step="1" onclick="openBook()"><span class="dot"></span>See free slots &amp; book</button>
+  <div class="live">
+    <div class="live-h"><b id="liveDay">Free today</b> <span>Live</span></div>
+    <div class="chips" id="todayChips"></div>
+    <small>No more checking stories or waiting for a DM reply. Slots update as soon as they're booked.</small>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Treatments</h2>
+  <p class="sub">Book any of these online, with any free technician.</p>
+  <div class="svc" id="svcList"></div>
+  <div class="perk"><b>Take a seat.</b> Drinks and biscuits while you're in the chair, and a personal service from a small team.</div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Opening hours</h2>
+  <div class="card">
+    <div class="row"><span>Monday</span><b>Closed</b></div>
+    <div class="row"><span>Tuesday to Sunday</span><b>As on our Google listing</b></div>
+  </div>
+</div></section>
+
+<section class="find"><div class="wrap">
+  <h2>Find us</h2>
+  <div class="card">
+    <b>Glossy by Chau</b>
+    <p>Higher Road, Urmston, Manchester</p>
+    <div class="map"><svg viewBox="0 0 350 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="350" height="150" fill="#f6eeee"/>
+      <path d="M-10 92 C80 80 170 96 360 70" stroke="#fff" stroke-width="16" fill="none"/>
+      <path d="M120 -10 L140 160" stroke="#fff" stroke-width="10" fill="none"/>
+      <path d="M250 -10 L235 160" stroke="#fff" stroke-width="8" fill="none"/>
+      <rect x="20" y="16" width="70" height="44" rx="6" fill="#ecdfe1"/><rect x="160" y="14" width="60" height="38" rx="6" fill="#ecdfe1"/><rect x="265" y="100" width="70" height="40" rx="6" fill="#e3efe6"/>
+      <text x="16" y="116" font-family="Manrope" font-size="10" fill="#9c8792">Higher Road</text>
+      <g transform="translate(186 66)"><path d="M0 -26 C-12 -26 -18 -17 -18 -9 C-18 4 0 18 0 18 C0 18 18 4 18 -9 C18 -17 12 -26 0 -26Z" fill="#4a2340"/><circle cx="0" cy="-9" r="6" fill="#f7e4e6"/></g>
+    </svg></div>
+    <span class="ghost">Get directions</span>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Free preview made for Glossy by Chau by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></div></footer>
+
+<!-- booking sheet -->
+<div class="sheet" id="sheet">
+  <div class="panel">
+    <div class="p-head">
+      <div class="p-top"><b>Book a treatment</b><button class="x" onclick="closeBook()" aria-label="Close">×</button></div>
+      <div class="tabs"><button class="on" id="tabC" onclick="tab('c')">Customer</button><button id="tabO" data-step="9" onclick="tab('o')">Owner view</button></div>
+      <div class="demo-note">Demo only: nothing is sent or charged.</div>
+    </div>
+    <div class="p-body">
+      <div id="cust">
+        <div class="stepper"><i id="st1" class="on"></i><i id="st2"></i><i id="st3"></i><i id="st4"></i></div>
+        <div class="view on" id="v1">
+          <div class="q">1. Choose a treatment</div>
+          <div id="treatOpts"></div>
+        </div>
+        <div class="view" id="v2">
+          <div class="q">2. Who would you like?</div>
+          <button class="opt" data-step="3" onclick="pickTech('Any technician')"><div><b>Any technician</b><span>Most free slots</span></div></button>
+          <button class="opt" onclick="pickTech('Tech 1')"><div><b>Tech 1</b><span>See their free slots</span></div></button>
+          <button class="opt" onclick="pickTech('Tech 2')"><div><b>Tech 2</b><span>See their free slots</span></div></button>
+          <button class="opt" onclick="pickTech('Tech 3')"><div><b>Tech 3</b><span>See their free slots</span></div></button>
+        </div>
+        <div class="view" id="v3">
+          <div class="q">3. Pick a day and a free time</div>
+          <div class="days" id="days"></div>
+          <div id="slotWrap"></div>
+          <div class="legend">Crossed-out times are already booked.</div>
+        </div>
+        <div class="view" id="v4">
+          <div class="q">4. Your details</div>
+          <div class="sum" id="sum"></div>
+          <label for="nm">Name</label><input id="nm" data-step="6" data-fill="Sam" autocomplete="off">
+          <label for="ph">Mobile</label><input id="ph" type="tel" data-step="7" data-fill="07700 900123" autocomplete="off">
+          <button class="go" data-step="8" onclick="confirmBk()">Confirm booking</button>
+        </div>
+        <div class="view" id="v5">
+          <div class="done">
+            <div class="tick"><svg width="40" height="40" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Booked ✓</h3>
+            <p>A confirmation text and a reminder the day before would go to the customer.</p>
+            <div class="sum" id="sum2"></div>
+          </div>
+        </div>
+      </div>
+      <div id="owner" style="display:none">
+        <div class="own-h"><b id="ownDay">Today's bookings</b><span>Owner view</span></div>
+        <div class="techs"><div class="tech"><b id="c1">2</b>Tech 1</div><div class="tech"><b id="c2">2</b>Tech 2</div><div class="tech"><b id="c3">1</b>Tech 3</div></div>
+        <div id="ownList"></div>
+        <p class="ownnote">Every online booking lands here and the slot disappears from the website at once, so stories and DMs no longer need updating by hand.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const treats=[
+ ['Russian manicure','Neat cuticle work, gel finish'],
+ ['Dip powder nails','Strong, long-lasting colour'],
+ ['Hand-painted nail art','Your design, painted by hand'],
+ ['Spa pedicure','Soak, scrub, massage and polish'],
+ ["Men's pedicure",'Tidy, clean and comfortable']];
+const icon='<svg width="22" height="22" viewBox="0 0 24 24"><rect x="7" y="8" width="10" height="13" rx="3" fill="#c9707f"/><rect x="9" y="3" width="6" height="6" rx="1.5" fill="#4a2340"/></svg>';
+document.getElementById('svcList').innerHTML=treats.map(t=>`<div class="svc-i"><i>${icon}</i><div><b>${t[0]}</b><span>${t[1]}</span></div></div>`).join('');
+document.getElementById('treatOpts').innerHTML=treats.map((t,i)=>`<button class="opt" ${i===0?'data-step="2"':''} onclick="pickTreat(${i})"><div><b>${t[0]}</b><span>${t[1]}</span></div></button>`).join('');
+
+const times=['9:30','10:30','11:30','12:30','13:30','14:30','15:30','16:00'];
+const dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const days=[];let d=new Date();
+while(days.length<7){if(d.getDay()!==1)days.push(new Date(d));d.setDate(d.getDate()+1);}
+function isToday(dt){return dt.toDateString()===new Date().toDateString();}
+function busy(di,ti){return ((di*7+ti*5+3)%4===0)||((di+ti)%5===0);}
+let bk={};
+const daysEl=document.getElementById('days'),slotWrap=document.getElementById('slotWrap');
+days.forEach((dt,di)=>{
+  const b=document.createElement('button');b.className='day'+(di===0?' on':'');
+  if(di===1)b.dataset.step='4';
+  b.innerHTML=`<small>${isToday(dt)?'Today':dn[dt.getDay()]}</small><b>${dt.getDate()}</b>`;
+  b.onclick=()=>pickDay(di);daysEl.appendChild(b);
+  const g=document.createElement('div');g.className='slots'+(di===0?' on':'');g.id='sl'+di;
+  let first=true;
+  times.forEach((t,ti)=>{const s=document.createElement('button');s.className='slot';s.textContent=t;
+    if(busy(di,ti))s.disabled=true;else{ if(di===1&&first){s.dataset.step='5';first=false;} s.onclick=()=>pickSlot(di,t);}
+    g.appendChild(s);});
+  slotWrap.appendChild(g);
+});
+document.getElementById('liveDay').textContent=isToday(days[0])?'Free today':'Next free · '+dn[days[0].getDay()]+' '+days[0].getDate();
+document.getElementById('todayChips').innerHTML=times.map((t,ti)=>`<span class="chip${busy(0,ti)?' gone':''}">${t}</span>`).join('');
+function fmt(dt){return dt.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});}
+function show(n){for(let i=1;i<=5;i++){document.getElementById('v'+i).classList.toggle('on',i===n);if(i<5)document.getElementById('st'+i).classList.toggle('on',i<=n);}document.querySelector('.p-body').scrollTop=0;}
+function openBook(){document.getElementById('sheet').classList.add('open');tab('c');}
+function closeBook(){document.getElementById('sheet').classList.remove('open');}
+function tab(w){document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+  document.getElementById('tabC').classList.toggle('on',w==='c');document.getElementById('tabO').classList.toggle('on',w==='o');if(w==='o')renderOwner();}
+function pickTreat(i){bk.treat=treats[i][0];show(2);}
+function pickTech(t){bk.tech=t;show(3);}
+function pickDay(di){document.querySelectorAll('.day').forEach((e,i)=>e.classList.toggle('on',i===di));document.querySelectorAll('.slots').forEach((e,i)=>e.classList.toggle('on',i===di));}
+function pickSlot(di,t){bk.day=days[di];bk.di=di;bk.time=t;
+  const s=`<b>${bk.treat}</b><br>${fmt(bk.day)} at ${t}<br>${bk.tech}`;
+  document.getElementById('sum').innerHTML=s;show(4);}
+function confirmBk(){bk.name=document.getElementById('nm').value.trim()||'Customer';
+  if(bk.tech==='Any technician')bk.tech='Tech 2';
+  document.getElementById('sum2').innerHTML=`<b>${bk.treat}</b><br>${fmt(bk.day)} at ${bk.time}<br>With ${bk.tech} · Name: ${bk.name.replace(/[<>&]/g,'')}`;
+  bk.done=true;show(5);}
+function renderOwner(){
+  const di=bk.done?bk.di:0;
+  document.getElementById('ownDay').textContent=(isToday(days[di])?'Today':dn[days[di].getDay()]+' '+days[di].getDate())+' · bookings';
+  let rows=[];let c=1;
+  times.forEach((t,ti)=>{if(busy(di,ti))rows.push({t,n:'Customer '+(c),s:treats[(ti+c)%5][0],tech:'Tech '+((ti%3)+1),src:c%2?'Online':'Walk-in'}),c++;});
+  if(bk.done)rows.push({t:bk.time,n:bk.name.replace(/[<>&]/g,''),s:bk.treat,tech:bk.tech,src:'New · online',nw:1});
+  rows.sort((a,b)=>parseFloat(a.t.replace(':','.'))-parseFloat(b.t.replace(':','.')));
+  const cnt=[0,0,0];rows.forEach(r=>cnt[+r.tech.slice(-1)-1]++);
+  ['c1','c2','c3'].forEach((id,i)=>document.getElementById(id).textContent=cnt[i]);
+  document.getElementById('ownList').innerHTML=rows.map(r=>`<div class="bk${r.nw?' new':''}"><time>${r.t}</time><div><b>${r.n}</b>${r.s} · ${r.tech}</div><em>${r.src}</em></div>`).join('');
+}
+</script>
+</body>
+</html>

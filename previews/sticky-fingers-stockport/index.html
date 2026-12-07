@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sticky Fingers · Polish bakery, Stockport</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf4ea;--paper:#fffaf3;--plum:#5b1f3a;--plum2:#7d2d52;--berry:#c2416b;--ink:#2a1a22;--muted:#7a6670;--line:#ecdccf;--gold:#e7a94b;--ok:#2f7d55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(251,244,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:Fraunces,serif;font-weight:800;font-size:20px;color:var(--plum)}
+.logo span{color:var(--berry)}
+.tabs{display:flex;background:#f1e4d6;border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;font:600 12px Inter,sans-serif;color:var(--muted);padding:7px 12px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--plum);color:#fff}
+.hero{position:relative;overflow:hidden;padding:28px 20px 30px;background:var(--plum);color:#fff}
+.hero svg.deco{position:absolute;right:-30px;top:-10px;width:230px;opacity:.95}
+.eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);padding:5px 10px;border-radius:999px;margin-bottom:14px}
+.hero h1{font-size:44px;line-height:1;margin-bottom:10px;position:relative;max-width:240px}
+.hero p{font-size:16px;color:#f3dfe7;max-width:290px;position:relative}
+.cta{display:block;width:100%;margin-top:22px;border:0;border-radius:16px;background:var(--gold);color:var(--ink);font:700 18px Inter,sans-serif;padding:17px 18px;cursor:pointer;box-shadow:0 6px 0 #b87d2a;position:relative}
+.cta small{display:block;font-weight:500;font-size:13px;opacity:.75;margin-top:2px}
+.chips{display:flex;gap:8px;margin-top:14px;position:relative;flex-wrap:wrap}
+.chips span{font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+section{padding:28px 20px}
+section h2{font-size:26px;color:var(--plum);margin-bottom:6px}
+.lead{color:var(--muted);font-size:15px;margin-bottom:16px}
+.spots{display:grid;gap:12px}
+.spot{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px}
+.spot h3{font-size:19px;color:var(--ink)}
+.spot .where{font-size:13px;color:var(--muted);margin-bottom:10px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.week div{text-align:center;font-size:11px;font-weight:700;padding:7px 0;border-radius:8px;background:#f1e4d6;color:#b6a39b}
+.week div.open{background:var(--plum);color:#fff}
+.spot .hrs{font-size:13px;margin-top:10px;font-weight:600}
+.spot .note{font-size:13px;margin-top:6px;color:var(--muted)}
+.ig{color:var(--berry);font-weight:600}
+.bakes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bake{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
+.bake .art{height:70px;border-radius:12px;margin-bottom:8px;display:flex;align-items:center;justify-content:center}
+.bake b{font-size:14px;display:block;line-height:1.25}
+.bake i{font-style:normal;font-size:12px;color:var(--muted)}
+.how{counter-reset:s;display:grid;gap:10px}
+.how li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.how li:before{counter-increment:s;content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--berry);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:13px}
+footer{padding:26px 20px 40px;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--plum);font-weight:600}
+/* order sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(42,26,34,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--paper);width:100%;max-width:560px;border-radius:22px 22px 0 0;max-height:92vh;overflow:auto;padding:18px 18px 22px}
+.phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.phead h3{font-size:22px;color:var(--plum)}
+.x{border:0;background:#f1e4d6;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;color:var(--ink)}
+.prog{display:flex;gap:5px;margin:10px 0 14px}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.prog i.on{background:var(--berry)}
+.demo{font-size:12px;background:#fdecc8;color:#6b4a12;border-radius:10px;padding:8px 10px;margin-bottom:14px;font-weight:600}
+.step{display:none}.step.on{display:block}
+.q{font-weight:700;font-size:16px;margin-bottom:10px}
+.opt{display:flex;width:100%;text-align:left;gap:12px;align-items:center;border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px;margin-bottom:10px;cursor:pointer;font:inherit;color:inherit}
+.opt.sel{border-color:var(--berry);background:#fff4f7}
+.opt .pin{flex:0 0 40px;height:40px;border-radius:12px;background:var(--plum);display:flex;align-items:center;justify-content:center}
+.opt b{display:block;font-size:15px}.opt small{color:var(--muted);font-size:12px}
+.item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.item .dot{flex:0 0 46px;height:46px;border-radius:12px}
+.item div{flex:1}.item b{font-size:15px;display:block}.item small{font-size:12px;color:var(--muted)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:0;font-size:18px;font-weight:700;cursor:pointer;background:#f1e4d6;color:var(--plum)}
+.qty button.add{background:var(--plum);color:#fff}
+.qty span{min-width:14px;text-align:center;font-weight:700}
+.next{display:block;width:100%;border:0;border-radius:14px;background:var(--plum);color:#fff;font:700 16px Inter,sans-serif;padding:15px;margin-top:14px;cursor:pointer}
+.next:disabled{background:#cdb9c2;cursor:not-allowed}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.day{border:2px solid var(--line);background:#fff;border-radius:14px;padding:9px 2px;text-align:center;cursor:pointer;font:inherit;color:inherit}
+.day b{display:block;font-size:18px}.day small{font-size:11px;color:var(--muted);text-transform:uppercase;font-weight:700}
+.day:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.day.sel{border-color:var(--berry);background:#fff4f7}
+.hint{font-size:12px;color:var(--muted);margin-top:8px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+input{width:100%;font:16px Inter,sans-serif;padding:13px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--berry)}
+.summary{background:#f8efe5;border-radius:14px;padding:12px 14px;font-size:14px;margin-top:14px}
+.summary div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.summary span{color:var(--muted)}
+.done{text-align:center;padding:10px 0}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--ok);color:#fff;display:flex;align-items:center;justify-content:center;margin:6px auto 14px}
+.done h3{font-size:26px;color:var(--plum)}
+.ghost{background:#fff;color:var(--plum);border:2px solid var(--plum)}
+/* owner */
+#owner{display:none;padding:22px 16px 30px}
+#owner.on{display:block}
+.oh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px}
+.oh h2{font-size:24px;color:var(--plum)}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.stat div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{font-size:24px;font-family:Fraunces,serif;color:var(--plum);display:block}
+.stat small{font-size:12px;color:var(--muted)}
+.grp{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:14px 0 8px}
+.ord{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ord b{font-size:15px}.ord small{display:block;font-size:12px;color:var(--muted)}
+.tag{font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;background:#f1e4d6;color:var(--plum);white-space:nowrap}
+.ord.new{border:2px solid var(--berry);background:#fff4f7}
+.ord.new .tag{background:var(--berry);color:#fff}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Sticky<span>·</span>Fingers</div>
+  <div class="tabs"><button class="on" id="tShop" onclick="view('shop')">Shop</button><button id="tOwner" onclick="view('owner')">Owner view</button></div>
+</nav>
+
+<main id="shop" class="wrap">
+  <header class="hero">
+    <svg class="deco" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="120" cy="80" r="70" fill="#7d2d52"/>
+      <path d="M70 92c0-28 22-46 50-46s50 18 50 46c0 10-8 16-18 16H88c-10 0-18-6-18-16z" fill="#f2c98a"/>
+      <path d="M78 96c10 6 22 8 42 8s32-2 42-8" stroke="#fffaf3" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle cx="100" cy="72" r="3" fill="#2a1a22"/><circle cx="118" cy="64" r="3" fill="#2a1a22"/><circle cx="138" cy="72" r="3" fill="#2a1a22"/><circle cx="126" cy="82" r="3" fill="#2a1a22"/><circle cx="108" cy="84" r="3" fill="#2a1a22"/>
+    </svg>
+    <span class="eyebrow">Polish bakery · Stockport</span>
+    <h1>Sticky Fingers</h1>
+    <p>Polish bakes made fresh: yeast cakes, cream cakes, cheesecake, babka and more. Two spots in Stockport town centre.</p>
+    <button class="cta" data-step="1" onclick="openOrder()">Pre-order for collection<small>Choose your spot, your bakes and your day</small></button>
+    <div class="chips"><span>Great Underbank</span><span>Market Hall</span></div>
+  </header>
+
+  <section id="when">
+    <h2>Which spot is open when</h2>
+    <p class="lead">Two places, different days. Check before you set off.</p>
+    <div class="spots">
+      <div class="spot">
+        <h3>Stockport Market Hall</h3>
+        <div class="where">Market Place, Stockport SK1 · our stall since 2022</div>
+        <div class="week"><div>Mon</div><div class="open">Tue</div><div>Wed</div><div class="open">Thu</div><div class="open">Fri</div><div class="open">Sat</div><div>Sun</div></div>
+        <div class="hrs">Tue, Thu, Fri, Sat · 9am to 4.30pm</div>
+        <div class="note">Sometimes open on Sundays for Market Hall events.</div>
+      </div>
+      <div class="spot">
+        <h3>Great Underbank shop</h3>
+        <div class="where">Great Underbank, Stockport town centre · bakery and café</div>
+        <div class="hrs">Open days: check this week</div>
+        <div class="note">See our Instagram <span class="ig">@stickyfingersstockport</span> for this week's days and times.</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:4px">
+    <h2>Fresh from the oven</h2>
+    <p class="lead">A taste of what we bake. Popular bakes often sell out, so pre-order to be sure.</p>
+    <div class="bakes">
+      <div class="bake"><div class="art" style="background:#f5dccb"><svg width="60" height="44" viewBox="0 0 60 44"><ellipse cx="30" cy="28" rx="26" ry="14" fill="#e9b26a"/><ellipse cx="30" cy="24" rx="18" ry="8" fill="#fffaf3"/></svg></div><b>Yeast cake with vanilla cottage cheese</b><i>Our best-known bake</i></div>
+      <div class="bake"><div class="art" style="background:#e6d6ea"><svg width="60" height="44" viewBox="0 0 60 44"><rect x="6" y="14" width="48" height="22" rx="8" fill="#e9b26a"/><rect x="6" y="20" width="48" height="6" fill="#fffaf3"/></svg></div><b>Cream cakes</b><i>Poppyseed or jam, with vanilla</i></div>
+      <div class="bake"><div class="art" style="background:#f3e6c9"><svg width="60" height="44" viewBox="0 0 60 44"><path d="M8 34h44L44 12H16z" fill="#f6e7c1"/><path d="M8 34h44v4H8z" fill="#c98a45"/></svg></div><b>Cottage cheese cheesecake</b><i>Polish-style</i></div>
+      <div class="bake"><div class="art" style="background:#ead7c4"><svg width="60" height="44" viewBox="0 0 60 44"><path d="M10 34c0-14 9-24 20-24s20 10 20 24z" fill="#b5713a"/><path d="M16 20c6 4 22 4 28 0" stroke="#6b3a1d" stroke-width="3" fill="none"/></svg></div><b>Babka</b><i>Swirled and sliced</i></div>
+      <div class="bake"><div class="art" style="background:#dde3f1"><svg width="60" height="44" viewBox="0 0 60 44"><circle cx="30" cy="24" r="15" fill="#e9b26a"/><circle cx="30" cy="24" r="6" fill="#5b4a8a"/></svg></div><b>Jagodzianka</b><i>Blueberry-filled bun</i></div>
+      <div class="bake"><div class="art" style="background:#f0dccf"><svg width="60" height="44" viewBox="0 0 60 44"><circle cx="30" cy="24" r="15" fill="#e2a25a"/><path d="M30 12a12 12 0 1 1-8 21" stroke="#8a4b22" stroke-width="3" fill="none"/></svg></div><b>Cinnamon buns</b><i>Plus filled brioche</i></div>
+    </div>
+    <p class="hint" style="margin-top:12px">Also eclairs, doughnuts, tiramisu, croissants, coffee and sandwiches. What's on changes daily.</p>
+  </section>
+
+  <section style="padding-top:4px">
+    <h2>How pre-order works</h2>
+    <ol class="how">
+      <li>Pick Great Underbank or the Market Hall.</li>
+      <li>Add your bakes to the basket.</li>
+      <li>Choose a day that spot is open, then collect and pay in person.</li>
+    </ol>
+    <button class="cta" style="box-shadow:0 6px 0 #b87d2a" onclick="openOrder()">Start a pre-order</button>
+  </section>
+
+  <footer>Free preview made for Sticky Fingers by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</main>
+
+<div id="owner" class="wrap">
+  <div class="oh"><div><div class="grp" style="margin:0 0 2px">Owner view</div><h2>Pre-orders to collect</h2></div><span class="tag" id="todayTag">This week</span></div>
+  <div class="stat"><div><b id="cntMH">3</b><small>Market Hall</small></div><div><b id="cntUB">2</b><small>Great Underbank</small></div></div>
+  <div class="grp">Market Hall</div>
+  <div id="listMH">
+    <div class="ord"><div><b>Customer 1</b><small>2 × cream cake · 1 × babka</small></div><span class="tag">9.30am</span></div>
+    <div class="ord"><div><b>Customer 2</b><small>4 × yeast cake (cottage cheese)</small></div><span class="tag">11am</span></div>
+    <div class="ord"><div><b>Customer 3</b><small>1 × cheesecake</small></div><span class="tag">2pm</span></div>
+  </div>
+  <div class="grp">Great Underbank</div>
+  <div id="listUB">
+    <div class="ord"><div><b>Customer 4</b><small>6 × jagodzianka</small></div><span class="tag">10am</span></div>
+    <div class="ord"><div><b>Customer 5</b><small>2 × cinnamon bun · 2 × cream cake</small></div><span class="tag">1pm</span></div>
+  </div>
+  <p class="hint">Demo only: example entries. New pre-orders land here with the spot, bakes and day, so you bake the right amount for each place.</p>
+  <footer style="margin-top:20px">Free preview made for Sticky Fingers by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="panel">
+    <div class="phead"><h3>Pre-order</h3><button class="x" onclick="closeOrder()" aria-label="Close">×</button></div>
+    <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="demo">Demo only: nothing is sent or charged.</div>
+
+    <div class="step on" id="s1">
+      <div class="q">1. Where will you collect?</div>
+      <button class="opt" data-step="2" onclick="pickLoc('mh',this)"><span class="pin"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1a6 6 0 0 0-6 6c0 5 6 12 6 12s6-7 6-12a6 6 0 0 0-6-6z" fill="#e7a94b"/><circle cx="10" cy="7" r="2.3" fill="#5b1f3a"/></svg></span><span><b>Stockport Market Hall</b><small>Open Tue, Thu, Fri, Sat · 9am–4.30pm</small></span></button>
+      <button class="opt" onclick="pickLoc('ub',this)"><span class="pin"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1a6 6 0 0 0-6 6c0 5 6 12 6 12s6-7 6-12a6 6 0 0 0-6-6z" fill="#e7a94b"/><circle cx="10" cy="7" r="2.3" fill="#5b1f3a"/></svg></span><span><b>Great Underbank shop</b><small>Check this week's days on our Instagram</small></span></button>
+    </div>
+
+    <div class="step" id="s2">
+      <div class="q">2. Add your bakes</div>
+      <div id="items"></div>
+      <button class="next" id="toDay" data-step="4" disabled onclick="go(3)">Choose collection day</button>
+    </div>
+
+    <div class="step" id="s3">
+      <div class="q">3. Collection day</div>
+      <div class="days" id="days"></div>
+      <p class="hint" id="dayHint">Only days this spot is open can be picked.</p>
+      <label for="nm">Your name</label>
+      <input id="nm" data-step="6" data-fill="Sam" autocomplete="off" placeholder="First name">
+      <label for="ph">Mobile number</label>
+      <input id="ph" data-step="7" data-fill="07700 900123" inputmode="tel" autocomplete="off" placeholder="So we can text if anything changes">
+      <button class="next" data-step="8" onclick="confirmOrder()">Place pre-order</button>
+    </div>
+
+    <div class="step" id="s4">
+      <div class="done">
+        <div class="tick"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Pre-order placed ✓</h3>
+        <p class="lead" style="margin:6px 0 0">We'll have it ready. Pay when you collect.</p>
+      </div>
+      <div class="summary" id="sum"></div>
+      <button class="next" data-step="9" onclick="closeOrder();view('owner')">See it in the Owner view</button>
+      <button class="next ghost" onclick="closeOrder()">Back to the shop</button>
+    </div>
+  </div>
+</div>
+
+<script>
+var bakes=[["Yeast cake, vanilla cottage cheese","#e9b26a"],["Cream cake, poppyseed & vanilla","#d7b4c4"],["Cream cake, jam & vanilla","#e9a3a3"],["Cottage cheese cheesecake","#f3e0a8"],["Babka","#b5713a"],["Jagodzianka (blueberry bun)","#7a6bb0"]];
+var basket={},loc=null,day=null,dayLabel='';
+var open={mh:[2,4,5,6],ub:[0,1,2,3,4,5,6]};
+var names={mh:'Stockport Market Hall',ub:'Great Underbank shop'};
+var wk=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var items=document.getElementById('items');
+bakes.forEach(function(b,i){var d=document.createElement('div');d.className='item';
+d.innerHTML='<span class="dot" style="background:'+b[1]+'"></span><div><b>'+b[0]+'</b><small>Baked fresh that morning</small></div><div class="qty"><button onclick="chg('+i+',-1)" aria-label="Less">−</button><span id="q'+i+'">0</span><button class="add" '+(i===1?'data-step="3"':'')+' onclick="chg('+i+',1)" aria-label="Add">+</button></div>';
+items.appendChild(d);});
+function chg(i,n){basket[i]=Math.max(0,(basket[i]||0)+n);document.getElementById('q'+i).textContent=basket[i];
+document.getElementById('toDay').disabled=!Object.keys(basket).some(function(k){return basket[k]>0});}
+function bar(n){document.querySelectorAll('.prog i').forEach(function(e,j){e.classList.toggle('on',j<n)});}
+function go(n){document.querySelectorAll('.step').forEach(function(s){s.classList.remove('on')});document.getElementById('s'+n).classList.add('on');bar(n);document.querySelector('.panel').scrollTop=0;}
+function pickLoc(l,el){loc=l;document.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');buildDays();setTimeout(function(){go(2)},250);}
+function buildDays(){var g=document.getElementById('days');g.innerHTML='';day=null;var t=new Date(),first=true;
+for(var k=1;k<=8;k++){var d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+k);var ok=open[loc].indexOf(d.getDay())>-1;
+var b=document.createElement('button');b.className='day';b.disabled=!ok;b.innerHTML='<small>'+wk[d.getDay()]+'</small><b>'+d.getDate()+'</b>';
+(function(d,b){b.onclick=function(){day=d;dayLabel=wk[d.getDay()]+' '+d.getDate()+' '+mo[d.getMonth()];g.querySelectorAll('.day').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');}})(d,b);
+if(ok&&first&&loc==='mh'){b.setAttribute('data-step','5');first=false;}
+g.appendChild(b);}
+document.getElementById('dayHint').textContent=loc==='mh'?'Market Hall is open Tue, Thu, Fri and Sat, so only those days can be picked.':'The owner sets the shop\'s days each week; this demo shows every day.';}
+// placeholder so the video script finds step 5 at load
+(function(){var g=document.getElementById('days');var b=document.createElement('button');b.className='day';b.setAttribute('data-step','5');g.appendChild(b);})();
+function confirmOrder(){if(!day){var f=document.querySelector('#days .day:not([disabled])');if(f)f.click();}
+var n=document.getElementById('nm').value||'Customer';var lines=[];Object.keys(basket).forEach(function(k){if(basket[k])lines.push(basket[k]+' × '+bakes[k][0].split(',')[0].toLowerCase())});
+document.getElementById('sum').innerHTML='<div><span>Spot</span><b>'+names[loc]+'</b></div><div><span>Collect</span><b>'+dayLabel+'</b></div><div><span>Bakes</span><b style="text-align:right">'+lines.join(', ')+'</b></div><div><span>Name</span><b>'+esc(n)+'</b></div>';
+var o=document.createElement('div');o.className='ord new';o.innerHTML='<div><b>'+esc(n)+' · new</b><small>'+lines.join(' · ')+'</small></div><span class="tag">'+dayLabel+'</span>';
+var L=document.getElementById(loc==='mh'?'listMH':'listUB');L.insertBefore(o,L.firstChild);var c=document.getElementById(loc==='mh'?'cntMH':'cntUB');c.textContent=+c.textContent+1;
+go(4);}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function openOrder(){view('shop');document.getElementById('sheet').classList.add('show');}
+function closeOrder(){document.getElementById('sheet').classList.remove('show');}
+function view(v){document.getElementById('shop').style.display=v==='shop'?'block':'none';document.getElementById('owner').classList.toggle('on',v==='owner');
+document.getElementById('tShop').classList.toggle('on',v==='shop');document.getElementById('tOwner').classList.toggle('on',v==='owner');window.scrollTo(0,0);}
+</script>
+</body>
+</html>

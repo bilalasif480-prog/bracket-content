@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Million Dollar Nails · Urmston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1418;--muted:#7a6870;--blush:#f8ebee;--rose:#c9557a;--rose-d:#a33d60;--gold:#c8a15a;--card:#fffafb;--line:#efd9df;--night:#21161b;--ok:#2f7a55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--blush);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
+.wrap{max-width:520px;margin:0 auto}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:13px 18px;background:var(--night);color:#f6e6ea}
+.logo{font-family:"Playfair Display",serif;font-weight:700;font-size:17px;display:flex;align-items:center;gap:9px}
+.logo i{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:13px}
+.tabs{display:flex;background:#3a2a31;border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;color:#d9bfc7;font:600 12px "DM Sans";padding:6px 11px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--rose);color:#fff}
+.hero{position:relative;overflow:hidden;padding:30px 20px 28px;background:radial-gradient(120% 90% at 100% 0%,#f3c9d5 0%,#f8ebee 55%);}
+.hero svg.art{position:absolute;right:-18px;top:14px;width:150px;opacity:.55}
+.hero>*:not(.art){position:relative}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);font-weight:700}
+.hero h1{font-size:38px;line-height:1.05;margin:10px 0;max-width:260px}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero p{font-size:15.5px;color:#4d3b43;max-width:270px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:700 16px "DM Sans";cursor:pointer;text-align:center}
+.btn.primary{background:var(--rose);color:#fff;box-shadow:0 8px 20px rgba(201,85,122,.3);margin-top:22px}
+.btn.primary:disabled{opacity:.45;box-shadow:none}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);margin-top:10px}
+.pill{display:inline-flex;gap:6px;align-items:center;margin-top:14px;font-size:13px;background:#fff;border:1px solid var(--line);padding:6px 11px;border-radius:999px;color:#4d3b43}
+.pill b{color:var(--ok)}
+section{padding:26px 20px}
+section h2{font-size:24px;margin-bottom:12px}
+.tr{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:9px}
+.tr .ic{width:42px;height:42px;border-radius:12px;background:#fbe0e7;display:grid;place-items:center;flex:0 0 42px}
+.tr b{display:block;font-size:15px}
+.tr span{font-size:13px;color:var(--muted)}
+.info{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14.5px}
+.hrs div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line)}
+.hrs div:last-child{border:0}
+.muted{color:var(--muted)}
+.band{margin:0 20px;border-radius:18px;background:var(--night);color:#f6e6ea;padding:20px}
+.band h3{font-size:20px;margin-bottom:6px}
+.band p{font-size:14px;color:#d9bfc7}
+footer{padding:26px 20px 40px;text-align:center;font-size:12.5px;color:var(--muted)}
+footer a{color:var(--rose-d)}
+.sheet{position:fixed;inset:0;background:rgba(33,22,27,.5);display:none;align-items:flex-end;z-index:20}
+.sheet.open{display:flex}
+.panel{background:var(--blush);width:100%;max-width:520px;margin:0 auto;border-radius:22px 22px 0 0;max-height:92vh;overflow:auto;padding:18px 18px 22px}
+.phead{display:flex;justify-content:space-between;align-items:center}
+.phead h3{font-size:21px}
+.x{border:0;background:var(--line);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer}
+.demo{background:#fff4dd;border:1px solid #efd7a6;color:#7a5414;font-size:12.5px;padding:8px 10px;border-radius:10px;margin:10px 0 12px}
+.bar{display:flex;gap:5px;margin-bottom:14px}
+.bar i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.bar i.on{background:var(--rose)}
+.q{font-weight:700;margin:4px 0 10px}
+.opt{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px;margin-bottom:8px;font:600 15px "DM Sans";color:var(--ink);cursor:pointer}
+.opt small{font-weight:500;color:var(--muted);font-size:12.5px}
+.opt.sel{border-color:var(--rose);background:#fde9ef}
+.cal{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.cal .mh{display:flex;justify-content:space-between;font-weight:700;margin-bottom:8px;font-size:14px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.days .dn{font-size:11px;color:var(--muted);font-weight:600}
+.days button{border:0;background:#f7eef1;border-radius:10px;padding:8px 0;font:600 14px "DM Sans";cursor:pointer;color:var(--ink)}
+.days button.sel{background:var(--rose);color:#fff}
+.days button:disabled{background:none;color:#cbb9bf;cursor:default}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.times button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 0;font:600 13.5px "DM Sans";cursor:pointer}
+.times button.sel{border-color:var(--rose);background:#fde9ef}
+.times button.gone{text-decoration:line-through;color:#cbb9bf;cursor:default}
+label{display:block;font-size:13px;font-weight:700;margin:10px 0 5px}
+input{width:100%;font:15px "DM Sans";padding:12px;border:1.5px solid var(--line);border-radius:11px;background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--rose)}
+.recap{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;margin-bottom:6px}
+.recap div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.recap div span:first-child{color:var(--muted)}
+.done{text-align:center;padding:22px 4px 6px}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-size:38px;font-weight:700}
+.done h3{font-size:26px;margin-bottom:6px}
+#owner{display:none;padding:20px}
+.ohead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.ohead h2{font-size:24px}
+.slot{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:8px}
+.slot .t{font-weight:700;width:52px;font-size:15px;color:var(--rose-d)}
+.slot b{display:block;font-size:15px}
+.slot span{font-size:13px;color:var(--muted)}
+.slot.fresh{border-color:var(--ok);box-shadow:0 0 0 3px rgba(47,122,85,.13)}
+.badge{margin-left:auto;font-size:11.5px;font-weight:700;background:#e2f1e8;color:var(--ok);padding:3px 8px;border-radius:999px;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="logo"><i>M</i>Million Dollar Nails</div>
+  <div class="tabs"><button class="on" id="tSite" onclick="view('site')">Site</button><button id="tOwner" onclick="view('owner')">Owner view</button></div>
+</header>
+
+<main id="site">
+<div class="hero">
+  <svg class="art" viewBox="0 0 150 170" fill="none">
+    <path d="M40 160V70c0-18 14-30 30-30s30 12 30 30v90" fill="#f6c4d2" stroke="#c9557a" stroke-width="2"/>
+    <path d="M52 60c0-12 8-20 18-20s18 8 18 20v14H52z" fill="#c9557a"/>
+    <path d="M58 52c2-5 6-8 10-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="118" cy="30" r="5" fill="#c8a15a"/><circle cx="128" cy="56" r="3" fill="#c8a15a"/><circle cx="104" cy="14" r="3" fill="#c8a15a"/>
+  </svg>
+  <div class="eyebrow">Higher Road · Urmston</div>
+  <h1>Million Dollar <em>Nails</em></h1>
+  <p>Nail and beauty salon, freshly refitted. BIAB, nail designs and colour, done properly.</p>
+  <button class="btn primary" data-step="1" onclick="openFlow()">Book online</button>
+  <div class="pill"><b>●</b> Book any time, day or night</div>
+</div>
+
+<section>
+  <h2>Treatments</h2>
+  <div class="tr"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9557a" stroke-width="2"><path d="M8 22V10a4 4 0 0 1 8 0v12"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0v3h-5z" fill="#c9557a"/></svg></div><div><b>BIAB nails</b><span>Builder gel for strong, natural-looking nails</span></div></div>
+  <div class="tr"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9557a" stroke-width="2"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><div><b>Nail designs</b><span>From simple detail to full nail art</span></div></div>
+  <div class="tr"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9557a" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><circle cx="12" cy="16" r="3"/></svg></div><div><b>Nail colour</b><span>Choose the shade that suits you</span></div></div>
+  <div class="tr"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9557a" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><div><b>Beauty treatments</b><span>Ask in the salon for what's on offer</span></div></div>
+</section>
+
+<div class="band">
+  <h3>Last-minute appointment?</h3>
+  <p>See the free times and book in a few taps, without waiting for someone to pick up the phone.</p>
+  <button class="btn primary" style="margin-top:14px" onclick="openFlow()">See free times</button>
+</div>
+
+<section>
+  <h2>Opening hours</h2>
+  <div class="info hrs">
+    <div><span>Monday</span><span>9:30am – 6pm</span></div>
+    <div><span>Tuesday</span><span>9:30am – 6pm</span></div>
+    <div><span>Wednesday</span><span>9:30am – 6pm</span></div>
+    <div><span>Thursday to Sunday</span><span class="muted">as on our Google listing</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Find us</h2>
+  <div class="info">
+    <p><b>Higher Road, Urmston, Manchester</b></p>
+    <p class="muted" style="margin-top:6px">Instagram: @milliondollarnails.urmston</p>
+  </div>
+</section>
+</main>
+
+<div id="owner">
+  <div class="ohead"><h2>Your bookings</h2><span class="muted" style="font-size:13px" id="oDate"></span></div>
+  <div id="olist">
+    <div class="slot"><div class="t">10:00</div><div><b>Customer 1</b><span>BIAB nails</span></div><span class="badge">Confirmed</span></div>
+    <div class="slot"><div class="t">11:30</div><div><b>Customer 2</b><span>Nail designs</span></div><span class="badge">Confirmed</span></div>
+    <div class="slot"><div class="t">14:00</div><div><b>Customer 3</b><span>Nail colour</span></div><span class="badge">Confirmed</span></div>
+  </div>
+  <p class="muted" style="font-size:12.5px;margin-top:10px">Example entries. Online bookings drop straight into your diary with the client's name and number, and that time is taken off the booking page.</p>
+  <button class="btn ghost" onclick="view('site')">Back to site</button>
+</div>
+
+<footer>Free preview made for Million Dollar Nails by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="sheet" id="sheet">
+ <div class="panel">
+  <div class="phead"><h3>Book an appointment</h3><button class="x" onclick="closeFlow()" aria-label="Close">×</button></div>
+  <div class="demo">Demo only: nothing is sent or charged.</div>
+  <div class="bar" id="bar"><i class="on"></i><i></i><i></i></div>
+
+  <div id="s1">
+    <p class="q">Choose a treatment</p>
+    <button class="opt" data-step="2" onclick="pickT(this,'BIAB nails')">BIAB nails <small>Builder gel</small></button>
+    <button class="opt" onclick="pickT(this,'Nail designs')">Nail designs <small>Nail art</small></button>
+    <button class="opt" onclick="pickT(this,'Nail colour')">Nail colour <small>Your shade</small></button>
+    <button class="opt" onclick="pickT(this,'Beauty treatment')">Beauty treatment <small>Ask us</small></button>
+  </div>
+
+  <div id="s2" hidden>
+    <p class="q">Pick a day and time</p>
+    <div class="cal"><div class="mh"><span id="mname"></span><span class="muted" style="font-weight:500">Next 2 weeks</span></div><div class="days" id="days"></div></div>
+    <div class="times" id="times"></div>
+    <button class="btn primary" id="next2" data-step="5" disabled onclick="go(3)">Next</button>
+  </div>
+
+  <div id="s3" hidden>
+    <div class="recap" id="recap"></div>
+    <label for="nm">Your name</label>
+    <input id="nm" data-step="6" data-fill="Sam" placeholder="First name" autocomplete="off">
+    <label for="ph">Mobile number</label>
+    <input id="ph" type="tel" data-step="7" data-fill="07700 900123" placeholder="For your reminder text" autocomplete="off">
+    <button class="btn primary" data-step="8" onclick="confirmB()">Confirm booking</button>
+  </div>
+
+  <div id="s4" hidden class="done">
+    <div class="tick">✓</div>
+    <h3>Booked</h3>
+    <p class="muted" id="doneTxt"></p>
+    <button class="btn primary" data-step="9" onclick="view('owner')">See it in Owner view</button>
+  </div>
+ </div>
+</div>
+
+<script>
+var tr='BIAB nails',day=null,time=null;
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function $(i){return document.getElementById(i)}
+function view(v){$('site').style.display=v==='site'?'':'none';$('owner').style.display=v==='owner'?'block':'none';$('tSite').classList.toggle('on',v==='site');$('tOwner').classList.toggle('on',v==='owner');closeFlow();window.scrollTo(0,0)}
+function openFlow(){go(1);$('sheet').classList.add('open')}
+function closeFlow(){$('sheet').classList.remove('open')}
+function go(n){for(var i=1;i<=4;i++)$('s'+i).hidden=i!==n;var b=$('bar').children;for(var j=0;j<3;j++)b[j].classList.toggle('on',j<Math.min(n,3));$('bar').style.display=n===4?'none':'flex';if(n===3)recap()}
+function pickT(el,v){tr=v;document.querySelectorAll('#s1 .opt').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');setTimeout(function(){go(2)},250)}
+function fmt(d){return DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()].slice(0,3)}
+(function build(){
+  var t=new Date();t.setHours(0,0,0,0);$('mname').textContent=MN[t.getMonth()]+' '+t.getFullYear();
+  var g=$('days'),start=new Date(t);start.setDate(t.getDate()-((t.getDay()+6)%7));
+  ['M','T','W','T','F','S','S'].forEach(function(x){var s=document.createElement('div');s.className='dn';s.textContent=x;g.appendChild(s)});
+  var first=true;
+  for(var i=0;i<14;i++){var d=new Date(start);d.setDate(start.getDate()+i);var b=document.createElement('button');b.textContent=d.getDate();
+    if(d<=t){b.disabled=true}else{(function(dd,bb){bb.onclick=function(){pickD(bb,dd)}})(d,b);if(first){b.setAttribute('data-step','3');first=false}}
+    g.appendChild(b)}
+  var ts=['9:30','10:30','11:00','12:00','13:30','14:30','15:30','16:30'],gone={1:1,3:1,6:1},tt=$('times');
+  ts.forEach(function(x,k){var b=document.createElement('button');b.textContent=x;if(gone[k]){b.className='gone';b.disabled=true}else{b.onclick=function(){pickTime(b,x)};if(k===4)b.setAttribute('data-step','4')}tt.appendChild(b)});
+  $('oDate').textContent=fmt(t);
+})();
+function pickD(el,d){day=d;document.querySelectorAll('#days button').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');chk()}
+function pickTime(el,x){time=x;document.querySelectorAll('#times button').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');chk()}
+function chk(){$('next2').disabled=!(day&&time)}
+function recap(){$('recap').innerHTML='<div><span>Treatment</span><span>'+tr+'</span></div><div><span>When</span><span>'+(day?fmt(day):'')+', '+(time||'')+'</span></div>'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function confirmB(){
+  var name=$('nm').value.trim()||'Customer';
+  $('doneTxt').textContent=tr+' · '+fmt(day)+' at '+time+'. See you at Million Dollar Nails, Higher Road.';
+  go(4);
+  var s=document.createElement('div');s.className='slot fresh';
+  s.innerHTML='<div class="t">'+time+'</div><div><b>'+esc(name)+'</b><span>'+esc(tr)+' · '+fmt(day)+'</span></div><span class="badge">New online</span>';
+  $('olist').insertBefore(s,$('olist').firstChild);
+}
+</script>
+</body>
+</html>

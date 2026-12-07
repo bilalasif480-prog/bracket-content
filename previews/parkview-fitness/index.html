@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Parkview Fitness · Burnage</title>
+<style>
+:root{
+  --navy:#0f1d2e; --navy2:#172a40; --lime:#c6f04a; --lime2:#a9d42c; --ink:#14202d; --muted:#5b6876;
+  --bg:#f2f5f7; --card:#fff; --line:#dbe2e8; --ok:#1f9d5a; --warn:#e2702f;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.45}
+.wrap{max-width:520px;margin:0 auto}
+h1,h2,h3{margin:0;letter-spacing:-.02em;font-weight:900}
+button{font:inherit;cursor:pointer}
+.top{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+.logo{font-weight:900;font-size:19px;letter-spacing:.01em;line-height:1}
+.logo span{color:var(--lime)}
+.logo small{display:block;font-size:10px;letter-spacing:.2em;font-weight:700;opacity:.7;margin-top:4px}
+.tabs{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;color:#fff;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px}
+.tabs button.on{background:var(--lime);color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:14px 16px 28px;position:relative;overflow:hidden}
+.hero svg.art{display:block;width:100%;height:132px;margin-bottom:12px}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:800}
+.hero h1{font-size:36px;line-height:1.04;margin:8px 0 10px;text-transform:uppercase}
+.hero p{margin:0 0 18px;color:#c9d4df}
+.cta{display:block;width:100%;border:0;background:var(--lime);color:var(--navy);font-weight:900;font-size:18px;padding:16px;border-radius:12px;text-transform:uppercase;letter-spacing:.03em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{font-size:13px;color:#dfe7ef;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px}
+section{padding:26px 16px 4px}
+section h2{font-size:24px;margin-bottom:6px}
+.lead{color:var(--muted);margin:0 0 14px}
+.svc{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}
+.svc .ic{flex:0 0 44px;height:44px;border-radius:12px;background:var(--navy);display:grid;place-items:center}
+.svc b{display:block;font-size:17px}
+.svc p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.tt{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tt .r{display:flex;justify-content:space-between;padding:11px 14px;border-top:1px solid var(--line);font-size:15px}
+.tt .r:first-child{border-top:0}
+.tt .r span:last-child{font-weight:700}
+.note{font-size:13px;color:var(--muted);margin:8px 2px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:12px}
+.card p{margin:0}
+footer{margin-top:28px;padding:22px 16px 30px;background:var(--navy);color:#b9c6d3;font-size:14px;text-align:center}
+footer a{color:var(--lime)}
+/* booking */
+.sheet{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto;padding-top:62px;display:none}
+.sheet.open{display:block}
+.sheet .in{max-width:520px;margin:0 auto;padding:10px 16px 130px}
+.close{border:0;background:none;color:var(--muted);font-size:14px;padding:4px 0;margin-bottom:6px}
+.demo{background:#fff6d8;border:1px dashed #cfa733;color:#6a5310;border-radius:10px;padding:8px 10px;font-size:13px;font-weight:700;margin:0 0 12px}
+.sheet h3{font-size:20px;margin:16px 0 8px}
+.sheet h3 em{font-style:normal;color:var(--muted);font-weight:600;font-size:14px;margin-left:4px}
+.types{display:grid;gap:8px}
+.type{display:flex;align-items:center;gap:12px;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:11px 12px}
+.type b{display:block}
+.type span{color:var(--muted);font-size:13px}
+.type.on{border-color:var(--navy);background:#eef7d9}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.day{flex:0 0 auto;width:52px;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:7px 0;text-align:center}
+.day small{display:block;font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase}
+.day b{font-size:19px}
+.day.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.day.on small{color:var(--lime)}
+.day:disabled{opacity:.4;cursor:not-allowed}
+.sess{display:grid;gap:8px}
+.ses{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;text-align:left}
+.ses b{font-size:17px}
+.ses .sp{font-size:13px;font-weight:800;color:var(--ok)}
+.ses .sp.low{color:var(--warn)}
+.ses.on{border-color:var(--navy);background:#eef7d9}
+.hint{color:var(--muted);font-size:14px;margin:0}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input{width:100%;font:inherit;padding:13px 12px;border:1px solid #c4cfd9;border-radius:10px;background:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--line);padding:12px 16px 16px;display:none}
+.bar.show{display:block}
+.bar .in2{max-width:520px;margin:0 auto}
+.bar button{width:100%;border:0;background:var(--navy);color:var(--lime);font-weight:900;font-size:17px;padding:14px;border-radius:12px;text-transform:uppercase;letter-spacing:.03em}
+.bar button:disabled{opacity:.4}
+.done{text-align:center;padding-top:28px}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--ok);margin:0 auto 14px;display:grid;place-items:center}
+.done h3{font-size:26px}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;margin:14px 0}
+.sum div{display:flex;justify-content:space-between;padding:3px 0;gap:10px}
+.sum div span:first-child{color:var(--muted)}
+.sum div span:last-child{font-weight:700;text-align:right}
+/* owner */
+.owner{display:none;padding:16px 16px 40px}
+.owner.show{display:block}
+.owner h2{font-size:24px}
+.cls{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}
+.cls .h{display:flex;justify-content:space-between;align-items:center}
+.cls .h b{font-size:16px}
+.cls .h span{font-size:12px;font-weight:800;background:var(--navy);color:var(--lime);border-radius:999px;padding:3px 9px}
+.cls ul{list-style:none;margin:8px 0 0;padding:0;font-size:14px;color:var(--muted)}
+.cls li{padding:5px 0;border-top:1px solid var(--line)}
+.cls li.new{color:var(--ink);font-weight:700}
+.pill{font-size:11px;font-weight:900;color:var(--navy);background:var(--lime);border-radius:999px;padding:2px 8px;margin-left:6px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">PARKVIEW<span>.</span><small>FITNESS · BURNAGE</small></div>
+  <div class="tabs">
+    <button id="tabC" class="on" onclick="view('c')">Members</button>
+    <button id="tabO" data-step="8" onclick="view('o')">Owner view</button>
+  </div>
+</div>
+
+<main id="site" class="wrap">
+  <div class="hero">
+    <svg class="art" viewBox="0 0 358 132" aria-hidden="true">
+      <path d="M0 120 C60 96 120 104 180 92 S300 70 358 80 V132 H0z" fill="#172a40"/>
+      <g fill="#203852"><circle cx="40" cy="70" r="24"/><rect x="37" y="86" width="6" height="30"/><circle cx="318" cy="56" r="30"/><rect x="315" y="78" width="6" height="40"/><circle cx="282" cy="76" r="18"/><rect x="279" y="88" width="6" height="26"/></g>
+      <g transform="translate(108 18)">
+        <rect x="0" y="34" width="14" height="52" rx="4" fill="#c6f04a"/>
+        <rect x="16" y="24" width="16" height="72" rx="4" fill="#c6f04a"/>
+        <rect x="32" y="54" width="78" height="12" rx="6" fill="#e6edf3"/>
+        <rect x="110" y="24" width="16" height="72" rx="4" fill="#c6f04a"/>
+        <rect x="128" y="34" width="14" height="52" rx="4" fill="#c6f04a"/>
+      </g>
+    </svg>
+    <div class="kicker">PT · Small groups · Bootcamps</div>
+    <h1>Train by the park. Book in seconds.</h1>
+    <p>Personal training, small-group sessions and bootcamps on Woodland Road, Burnage, by Cringle Park. See the timetable and grab your place online.</p>
+    <button class="cta" data-step="1" onclick="openBook()">Book a place</button>
+    <div class="chips"><span>Group classes</span><span>Personal training</span><span>Free weights</span></div>
+  </div>
+
+  <section>
+    <h2>How we train</h2>
+    <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4" fill="#c6f04a"/><path d="M4 22c0-5 4-8 8-8s8 3 8 8" fill="#c6f04a"/></svg></div><div><b>Personal training</b><p>One-to-one sessions built around your goals.</p></div></div>
+    <div class="svc"><div class="ic"><svg width="26" height="24" viewBox="0 0 26 24"><circle cx="7" cy="8" r="3" fill="#c6f04a"/><circle cx="19" cy="8" r="3" fill="#c6f04a"/><circle cx="13" cy="6" r="3.5" fill="#fff"/><path d="M1 21c0-4 3-6 6-6s6 2 6 6M13 21c0-4 3-6 6-6s6 2 6 6" fill="#c6f04a"/></svg></div><div><b>Small-group training</b><p>Coached sessions with a few people, so you still get attention.</p></div></div>
+    <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="#c6f04a"/></svg></div><div><b>Bootcamps</b><p>High-energy group workouts with cardio kit and free weights.</p></div></div>
+  </section>
+
+  <section>
+    <h2>Opening hours</h2>
+    <div class="tt">
+      <div class="r"><span>Monday – Friday</span><span>6:30am – 8pm</span></div>
+      <div class="r"><span>Saturday</span><span>7am – 12pm</span></div>
+      <div class="r"><span>Sunday</span><span>Closed</span></div>
+    </div>
+    <p class="note">As listed publicly. Please check our Google listing before your first visit.</p>
+  </section>
+
+  <section>
+    <h2>Find us</h2>
+    <div class="card"><svg width="28" height="28" viewBox="0 0 22 22" style="flex:0 0 28px"><path d="M11 20s7-6.5 7-11a7 7 0 0 0-14 0c0 4.5 7 11 7 11z" fill="none" stroke="#0f1d2e" stroke-width="2"/><circle cx="11" cy="9" r="2.5" fill="#0f1d2e"/></svg>
+      <p><b>Parkview Fitness</b><br>Woodland Road, Burnage, Manchester M19<br>Right by Cringle Park.</p></div>
+  </section>
+
+  <footer>Free preview made for Parkview Fitness by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</main>
+
+<div class="sheet" id="sheet">
+  <div class="in">
+    <div id="form">
+      <button class="close" onclick="closeBook()">&larr; Back to the site</button>
+      <p class="demo">Demo only: nothing is sent or charged. Spaces left are example numbers.</p>
+      <h3>1. Pick your session type</h3>
+      <div class="types">
+        <button class="type" data-t="Bootcamp" data-step="2"><div><b>Bootcamp</b><span>Group workout, all levels</span></div></button>
+        <button class="type" data-t="Small-group training"><div><b>Small-group training</b><span>Coached, small numbers</span></div></button>
+        <button class="type" data-t="Personal training"><div><b>Personal training</b><span>One-to-one with a coach</span></div></button>
+      </div>
+      <h3>2. Pick a day <em id="mon"></em></h3>
+      <div class="days" id="days"></div>
+      <h3>3. Pick a session</h3>
+      <div class="sess" id="sess"><p class="hint" id="hint">Choose a session type and day to see times.</p></div>
+      <h3>4. Your details</h3>
+      <label for="nm">Name</label>
+      <input id="nm" autocomplete="off" placeholder="First name is fine" data-step="5" data-fill="Sam">
+      <label for="ph">Mobile</label>
+      <input id="ph" autocomplete="off" inputmode="tel" placeholder="For a reminder text" data-step="6" data-fill="07700 900123">
+    </div>
+    <div id="done" class="done" hidden>
+      <div class="tick"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M10 23l8 8 16-18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Place booked ✓</h3>
+      <p class="lead" id="doneTxt"></p>
+      <div class="sum" id="sum"></div>
+      <p class="demo">Demo only: nothing is sent or charged. Tap <b>Owner view</b> at the top to see the class list.</p>
+      <button class="close" onclick="closeBook()">&larr; Back to the site</button>
+    </div>
+  </div>
+</div>
+<div class="bar" id="bar"><div class="in2"><button id="go" data-step="7" disabled onclick="book()">Book my place</button></div></div>
+
+<div class="owner wrap" id="owner">
+  <h2>Class lists</h2>
+  <p class="lead">What the coach sees: who's coming to each session. Example entries.</p>
+  <div id="newCls"></div>
+  <div class="cls"><div class="h"><b>Today 06:30 · Bootcamp</b><span>3 booked</span></div><ul><li>Customer 1</li><li>Customer 2</li><li>Customer 3</li></ul></div>
+  <div class="cls"><div class="h"><b>Today 09:30 · Small groups</b><span>2 booked</span></div><ul><li>Customer 4</li><li>Customer 5</li></ul></div>
+  <div class="cls"><div class="h"><b>Today 18:00 · PT</b><span>1 booked</span></div><ul><li>Customer 6</li></ul></div>
+  <p class="demo" style="margin-top:16px">Demo only: nothing is sent or charged.</p>
+  <footer style="border-radius:14px;margin-top:16px">Free preview made for Parkview Fitness by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<script>
+function $(id){return document.getElementById(id)}
+var type=null, day=null, ses=null;
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var times={
+  'Bootcamp':{wk:[['06:30',4],['18:00',2],['19:00',7]],sat:[['08:00',5],['09:30',3],['10:30',6]]},
+  'Small-group training':{wk:[['07:30',2],['09:30',3],['17:30',1]],sat:[['08:30',2],['09:30',4],['11:00',3]]},
+  'Personal training':{wk:[['07:00',1],['12:00',1],['19:00',1]],sat:[['07:30',1],['09:00',1],['11:00',1]]}
+};
+function openBook(){view('c');$('sheet').classList.add('open');$('bar').classList.add('show');$('form').hidden=false;$('done').hidden=true;window.scrollTo(0,0)}
+function closeBook(){$('sheet').classList.remove('open');$('bar').classList.remove('show')}
+function view(v){
+  $('tabC').classList.toggle('on',v==='c');$('tabO').classList.toggle('on',v==='o');
+  $('site').style.display=v==='c'?'':'none';$('owner').classList.toggle('show',v==='o');
+  if(v==='o')closeBook();
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.type').forEach(function(b){b.onclick=function(){
+  type=b.dataset.t;document.querySelectorAll('.type').forEach(function(x){x.classList.toggle('on',x===b)});ses=null;renderSess();check();}});
+// days: next 7 days from tomorrow
+var now=new Date(), firstOpen=null;
+for(var i=1;i<=7;i++){
+  var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);
+  var b=document.createElement('button');b.className='day';
+  b.innerHTML='<small>'+DN[d.getDay()]+'</small><b>'+d.getDate()+'</b>';
+  b.dataset.dow=d.getDay();b.dataset.label=DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];
+  if(d.getDay()===0){b.disabled=true;b.title='Closed on Sundays'}
+  else if(!firstOpen){firstOpen=b;b.setAttribute('data-step','3');}
+  b.onclick=(function(b){return function(){day=b;document.querySelectorAll('.day').forEach(function(x){x.classList.toggle('on',x===b)});ses=null;renderSess();check();}})(b);
+  $('days').appendChild(b);
+}
+$('mon').textContent=MN[now.getMonth()];
+// three session buttons, always on the page, filled in once a type and day are picked
+var slots=[];
+for(var k=0;k<3;k++){var sb=document.createElement('button');sb.className='ses';sb.hidden=true;if(k===2)sb.setAttribute('data-step','4');
+  sb.onclick=(function(sb){return function(){if(!sb.dataset.t)return;ses=sb.dataset.t;slots.forEach(function(x){x.classList.toggle('on',x===sb)});check()}})(sb);
+  slots.push(sb);$('sess').appendChild(sb);}
+function renderSess(){
+  var hint=$('hint');
+  slots.forEach(function(x){x.classList.remove('on')});
+  if(!type||!day){hint.hidden=false;slots.forEach(function(x){x.hidden=true;x.dataset.t=''});return}
+  hint.hidden=true;
+  var list=times[type][day.dataset.dow==='6'?'sat':'wk'];
+  list.forEach(function(s,idx){
+    var b=slots[idx];b.hidden=false;b.dataset.t=s[0];
+    var lab=type==='Personal training'?'1-to-1 slot free':(s[1]+' spaces left');
+    b.innerHTML='<b>'+s[0]+'</b><span class="sp'+(s[1]<=2&&type!=='Personal training'?' low':'')+'">'+lab+' (example)</span>';
+  });
+}
+function check(){$('go').disabled=!(type&&day&&ses&&$('nm').value.trim())}
+$('nm').addEventListener('input',check);
+function book(){
+  var nm=$('nm').value.trim().replace(/</g,'');
+  $('form').hidden=true;$('done').hidden=false;$('bar').classList.remove('show');$('sheet').scrollTop=0;
+  $('doneTxt').textContent='See you there, '+nm+'. A reminder would be texted the day before.';
+  $('sum').innerHTML='<div><span>Session</span><span>'+type+'</span></div><div><span>Day</span><span>'+day.dataset.label+'</span></div><div><span>Time</span><span>'+ses+'</span></div><div><span>Where</span><span>Woodland Road, Burnage</span></div>';
+  $('newCls').innerHTML='<div class="cls" style="border:2px solid #0f1d2e"><div class="h"><b>'+day.dataset.label.split(' ').slice(0,2).join(' ')+' '+ses+' · '+type+'</b><span>NEW</span></div><ul><li class="new">'+nm+' <span class="pill">JUST BOOKED</span></li></ul></div>';
+}
+</script>
+</body>
+</html>

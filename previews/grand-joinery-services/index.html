@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Grand Joinery Services · Fitted furniture in Manchester</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f1a16;--muted:#6b6058;--paper:#f7f2ea;--card:#fffdf9;--oak:#b7864f;--oak-d:#8a5f30;--walnut:#3b2a1e;--line:#e6dccd;--green:#2f6b4a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em}
+.wrap{max-width:520px;margin:0 auto}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:var(--walnut);color:#f3e6d3}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:700;font-size:17px}
+.mark{width:30px;height:30px;border:2px solid var(--oak);border-radius:6px;display:grid;place-items:center}
+.mark svg{width:18px;height:18px}
+.tabs{display:flex;background:#2a1e15;border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;color:#cdb9a0;font:600 12px Inter;padding:6px 11px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--oak);color:#fff}
+.hero{position:relative;background:linear-gradient(160deg,#4a3526,#2b1f16);color:#fbf3e8;padding:28px 20px 26px;overflow:hidden}
+.hero svg.art{position:absolute;right:-30px;top:30px;width:170px;opacity:.22}
+.hero>*:not(.art){position:relative}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e0b987;font-weight:600}
+.hero h1{font-size:34px;line-height:1.08;margin:10px 0 10px;max-width:250px}
+.hero p{color:#e9dccb;font-size:15px;max-width:255px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:700 16px Inter;cursor:pointer;text-align:center}
+.btn.primary{background:var(--oak);color:#fff;box-shadow:0 6px 18px rgba(183,134,79,.35);margin-top:22px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-top:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-size:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 10px;border-radius:999px;color:#f3e6d3}
+section{padding:26px 20px}
+section h2{font-size:23px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.svc svg{width:34px;height:34px;margin-bottom:8px}
+.svc b{display:block;font-size:14px}
+.svc span{font-size:12.5px;color:var(--muted)}
+.steps li{list-style:none;display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.steps li:last-child{border:0}
+.num{flex:0 0 26px;height:26px;border-radius:50%;background:var(--oak);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.info{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14.5px}
+.info p+p{margin-top:8px}
+.muted{color:var(--muted)}
+footer{padding:24px 20px 40px;text-align:center;font-size:12.5px;color:var(--muted)}
+footer a{color:var(--oak-d)}
+/* flow */
+.sheet{position:fixed;inset:0;background:rgba(25,18,12,.55);display:none;align-items:flex-end;z-index:20}
+.sheet.open{display:flex}
+.panel{background:var(--paper);width:100%;max-width:520px;margin:0 auto;border-radius:22px 22px 0 0;max-height:92vh;overflow:auto;padding:18px 18px 22px}
+.phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.phead h3{font-size:20px}
+.x{border:0;background:var(--line);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer}
+.demo{background:#fff4dd;border:1px solid #efd7a6;color:#7a5414;font-size:12.5px;padding:8px 10px;border-radius:10px;margin:8px 0 12px}
+.bar{display:flex;gap:5px;margin-bottom:14px}
+.bar i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.bar i.on{background:var(--oak)}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;font:600 15px Inter;color:var(--ink);cursor:pointer}
+.opt svg{width:28px;height:28px;flex:0 0 28px}
+.opt.sel{border-color:var(--oak);background:#fbf1e4}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 5px}
+input,textarea,select{width:100%;font:15px Inter;padding:12px;border:1.5px solid var(--line);border-radius:11px;background:#fff;color:var(--ink)}
+textarea{min-height:74px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--oak)}
+.sizes{display:flex;gap:6px}
+.sizes button{flex:1;padding:10px 4px;border:1.5px solid var(--line);background:#fff;border-radius:10px;font:600 13px Inter;cursor:pointer}
+.sizes button.sel{border-color:var(--oak);background:#fbf1e4}
+.drop{display:flex;align-items:center;gap:12px;border:1.5px dashed #cdb89c;border-radius:12px;padding:12px;background:#fff;cursor:pointer;font-size:14px}
+.drop .thumb{width:54px;height:54px;border-radius:8px;background:#efe5d6 center/cover;flex:0 0 54px;display:grid;place-items:center;color:var(--oak-d)}
+.done{text-align:center;padding:26px 6px 8px}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-size:38px;font-weight:700}
+.done h3{font-size:24px;margin-bottom:8px}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;font-size:14px;margin:14px 0}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.sum div span:first-child{color:var(--muted)}
+/* owner */
+#owner{display:none;padding:20px}
+.ohead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.ohead h2{font-size:24px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.stat div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:20px;font-family:Fraunces,serif}
+.stat span{font-size:11.5px;color:var(--muted)}
+.enq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:9px}
+.enq .r{display:flex;justify-content:space-between;align-items:center}
+.enq b{font-size:15px}
+.tag{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px}
+.tag.new{background:#e2efe7;color:var(--green)}
+.tag.call{background:#fbefdc;color:var(--oak-d)}
+.enq p{font-size:13.5px;color:var(--muted);margin-top:4px}
+.enq.fresh{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,107,74,.12)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="logo"><div class="mark"><svg viewBox="0 0 20 20" fill="none" stroke="#e0b987" stroke-width="2"><rect x="3" y="3" width="14" height="14" rx="1"/><path d="M10 3v14M7 10h1M12 10h1"/></svg></div>Grand Joinery</div>
+  <div class="tabs"><button class="on" id="tSite" onclick="view('site')">Site</button><button id="tOwner" onclick="view('owner')">Owner view</button></div>
+</header>
+
+<main id="site">
+<div class="hero">
+  <svg class="art" viewBox="0 0 200 220" fill="none">
+    <rect x="20" y="10" width="160" height="200" rx="6" fill="#6b4b33" stroke="#b7864f" stroke-width="3"/>
+    <rect x="32" y="22" width="64" height="176" rx="3" fill="#7e5a3d"/><rect x="104" y="22" width="64" height="176" rx="3" fill="#7e5a3d"/>
+    <rect x="84" y="96" width="4" height="28" rx="2" fill="#e0b987"/><rect x="112" y="96" width="4" height="28" rx="2" fill="#e0b987"/>
+    <path d="M40 40h48M40 60h48M112 40h48M112 60h48" stroke="#8d6849" stroke-width="2"/>
+  </svg>
+  <div class="eyebrow">Manchester · We come to you</div>
+  <h1>Grand Joinery Services</h1>
+  <p>Made-to-measure fitted furniture: wardrobes, alcove units and media walls, built and fitted in your home.</p>
+  <button class="btn primary" data-step="1" onclick="openFlow()">Get a free quote</button>
+  <div class="chips"><span class="chip">Fitted wardrobes</span><span class="chip">Alcoves</span><span class="chip">Media walls</span></div>
+</div>
+
+<section>
+  <h2>What we build</h2>
+  <div class="grid">
+    <div class="svc"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="5" y="3" width="24" height="28" rx="2"/><path d="M17 3v28M14 17h1M19 17h1"/></svg><b>Fitted wardrobes</b><span>Built to your walls, floor to ceiling</span></div>
+    <div class="svc"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="4" y="4" width="26" height="26" rx="2"/><path d="M4 14h26M4 22h26M17 22v8"/></svg><b>Alcove units</b><span>Cupboards and shelves either side</span></div>
+    <div class="svc"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="3" y="4" width="28" height="26" rx="2"/><rect x="9" y="9" width="16" height="10" rx="1"/><path d="M9 24h16"/></svg><b>Media walls</b><span>A home for the TV, neat and built in</span></div>
+    <div class="svc"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><path d="M5 29h24M8 29V12l9-7 9 7v17"/><path d="M14 29v-8h6v8"/></svg><b>Other joinery</b><span>Tell us what you have in mind</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>How it works</h2>
+  <ul class="steps">
+    <li><span class="num">1</span><span>Send a quick quote request with a photo of the space.</span></li>
+    <li><span class="num">2</span><span>We call you back to talk it through and arrange a visit.</span></li>
+    <li><span class="num">3</span><span>We measure, build and fit it in your home.</span></li>
+  </ul>
+  <button class="btn ghost" onclick="openFlow()">Start a quote request</button>
+</section>
+
+<section style="padding-top:0">
+  <h2>Where we work</h2>
+  <div class="info">
+    <p><b>Manchester and nearby.</b> We travel to you; there's no showroom to visit.</p>
+    <p class="muted">Opening hours: as on our Google listing.</p>
+    <p class="muted">Follow our latest work on Instagram: @grand.joinery.services</p>
+  </div>
+</section>
+</main>
+
+<div id="owner">
+  <div class="ohead"><h2>Quote requests</h2><span class="muted" style="font-size:13px">Today</span></div>
+  <div class="stat"><div><b id="cNew">1</b><span>New</span></div><div><b>1</b><span>To call</span></div><div><b>1</b><span>Visit booked</span></div></div>
+  <div id="list">
+    <div class="enq"><div class="r"><b>Customer 1</b><span class="tag new">New</span></div><p>Alcove units · two alcoves · M20 · photo attached</p></div>
+    <div class="enq"><div class="r"><b>Customer 2</b><span class="tag call">Call back</span></div><p>Media wall · living room · M33 · photo attached</p></div>
+    <div class="enq"><div class="r"><b>Customer 3</b><span class="tag" style="background:#e9e4f3;color:#4b3f72">Visit booked</span></div><p>Fitted wardrobes · large · M41 · photo attached</p></div>
+  </div>
+  <p class="muted" style="font-size:12.5px;margin-top:10px">Example entries. Every request lands here with the photo, size and postcode, so you can price it before you call.</p>
+  <button class="btn ghost" onclick="view('site')">Back to site</button>
+</div>
+
+<footer>Free preview made for Grand Joinery Services by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="sheet" id="sheet">
+ <div class="panel">
+  <div class="phead"><h3 id="ptitle">Free quote</h3><button class="x" onclick="closeFlow()" aria-label="Close">×</button></div>
+  <div class="demo">Demo only: nothing is sent or charged.</div>
+  <div class="bar" id="bar"><i class="on"></i><i></i><i></i></div>
+
+  <div id="s1">
+    <p style="font-weight:600;margin-bottom:10px">What would you like made?</p>
+    <button class="opt" data-step="2" onclick="pick(this,'Fitted wardrobes')"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="5" y="3" width="24" height="28" rx="2"/><path d="M17 3v28"/></svg>Fitted wardrobes</button>
+    <button class="opt" onclick="pick(this,'Alcove units')"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="4" y="4" width="26" height="26" rx="2"/><path d="M4 14h26M4 22h26"/></svg>Alcove units</button>
+    <button class="opt" onclick="pick(this,'Media wall')"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><rect x="3" y="4" width="28" height="26" rx="2"/><rect x="9" y="9" width="16" height="10"/></svg>Media wall</button>
+    <button class="opt" onclick="pick(this,'Something else')"><svg viewBox="0 0 34 34" fill="none" stroke="#8a5f30" stroke-width="2"><circle cx="17" cy="17" r="12"/><path d="M17 11v12M11 17h12"/></svg>Something else</button>
+  </div>
+
+  <div id="s2" hidden>
+    <label for="desc">Tell us a little about it</label>
+    <textarea id="desc" data-step="3" data-fill="Wardrobes along one bedroom wall" placeholder="e.g. sliding doors, shelves inside"></textarea>
+    <label>Rough size</label>
+    <div class="sizes" id="sizes">
+      <button onclick="size(this)">Small</button><button data-step="4" onclick="size(this)">Medium</button><button onclick="size(this)">Large</button>
+    </div>
+    <label>Photo of the space</label>
+    <label class="drop" for="photo" style="margin:0;font-weight:500"><span class="thumb" id="thumb"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l2-3h4l2 3"/></svg></span><span id="ptext">Add a photo (stays on your phone in this demo)</span></label>
+    <input type="file" id="photo" accept="image/*" hidden onchange="showPhoto(this)">
+    <label for="pc">Postcode</label>
+    <input id="pc" data-step="5" data-fill="M41 0AB" placeholder="e.g. M20" autocomplete="off">
+    <button class="btn primary" data-step="6" onclick="go(3)">Next</button>
+  </div>
+
+  <div id="s3" hidden>
+    <label for="nm">Your name</label>
+    <input id="nm" data-step="7" data-fill="Sam" placeholder="First name" autocomplete="off">
+    <label for="ph">Phone number</label>
+    <input id="ph" type="tel" data-step="8" data-fill="07700 900123" placeholder="So we can call you back" autocomplete="off">
+    <button class="btn primary" data-step="9" onclick="submitQ()">Send quote request</button>
+  </div>
+
+  <div id="s4" hidden class="done">
+    <div class="tick">✓</div>
+    <h3>Thanks, we'll call you back</h3>
+    <p class="muted">Your request is with Grand Joinery Services.</p>
+    <div class="sum" id="sum"></div>
+    <button class="btn primary" data-step="10" onclick="view('owner')">See it in Owner view</button>
+  </div>
+ </div>
+</div>
+
+<script>
+var job='Fitted wardrobes',sz='Medium',hasPhoto=false;
+function $(i){return document.getElementById(i)}
+function view(v){$('site').style.display=v==='site'?'':'none';$('owner').style.display=v==='owner'?'block':'none';$('tSite').classList.toggle('on',v==='site');$('tOwner').classList.toggle('on',v==='owner');closeFlow();window.scrollTo(0,0)}
+function openFlow(){go(1);$('sheet').classList.add('open')}
+function closeFlow(){$('sheet').classList.remove('open')}
+function go(n){for(var i=1;i<=4;i++)$('s'+i).hidden=i!==n;var b=$('bar').children;for(var j=0;j<3;j++)b[j].classList.toggle('on',j<Math.min(n,3));$('bar').style.display=n===4?'none':'flex'}
+function pick(el,v){job=v;document.querySelectorAll('#s1 .opt').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel');setTimeout(function(){go(2)},250)}
+function size(el){sz=el.textContent;document.querySelectorAll('#sizes button').forEach(function(o){o.classList.remove('sel')});el.classList.add('sel')}
+function showPhoto(inp){var f=inp.files&&inp.files[0];if(!f)return;hasPhoto=true;var r=new FileReader();r.onload=function(e){$('thumb').style.backgroundImage='url('+e.target.result+')';$('thumb').innerHTML=''};r.readAsDataURL(f);$('ptext').textContent=f.name+' (preview only)'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function submitQ(){
+  var name=$('nm').value.trim()||'Customer',pc=$('pc').value.trim()||'—';
+  $('sum').innerHTML='<div><span>Job</span><span>'+esc(job)+'</span></div><div><span>Size</span><span>'+esc(sz)+'</span></div><div><span>Postcode</span><span>'+esc(pc)+'</span></div><div><span>Photo</span><span>'+(hasPhoto?'Added':'Optional, skipped')+'</span></div>';
+  go(4);
+  var d=document.createElement('div');d.className='enq fresh';
+  d.innerHTML='<div class="r"><b>'+esc(name)+' (just now)</b><span class="tag new">New</span></div><p>'+esc(job)+' · '+esc(sz.toLowerCase())+' · '+esc(pc)+(hasPhoto?' · photo attached':'')+'</p>';
+  $('list').insertBefore(d,$('list').firstChild);$('cNew').textContent='2';
+}
+</script>
+</body>
+</html>

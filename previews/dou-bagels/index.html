@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dou Bagels · Café, Urmston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf3e4;--paper:#fffaf1;--brown:#3b2418;--brown2:#5c3a28;--crust:#d89a4b;--crust2:#b8732c;--mustard:#f2c14e;--sage:#7d9a6f;--ink:#2a1a12;--muted:#7a6656;--line:#ecdcc2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.disp{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+nav{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:24px;color:var(--brown);letter-spacing:-.5px;display:flex;align-items:center;gap:8px}
+.brand svg{width:28px;height:28px}
+.pill{font-size:12px;font-weight:800;background:var(--brown);color:var(--mustard);padding:7px 12px;border-radius:999px}
+.hero{background:var(--brown);color:#f8ead3;border-radius:26px;padding:24px 20px 22px;position:relative;overflow:hidden}
+.hero .bagel{position:absolute;right:-56px;top:-46px;width:170px;transform:rotate(12deg)}
+.tag{display:inline-block;background:var(--mustard);color:var(--brown);font-weight:800;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;padding:5px 10px;border-radius:8px}
+.hero h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:44px;line-height:.98;letter-spacing:-1.5px;margin:16px 0 10px;color:#fff;max-width:210px}
+.hero p{max-width:250px;color:#ead6b8;font-size:15px}
+.cta{display:block;width:100%;margin-top:20px;background:var(--mustard);color:var(--brown);font-weight:800;font-size:18px;padding:17px;border-radius:16px;text-align:center;box-shadow:0 6px 0 #c9962a}
+.cta small{display:block;font-size:12px;font-weight:700;opacity:.75}
+.facts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.facts span{font-size:12px;font-weight:700;border:1px solid rgba(248,234,211,.35);padding:5px 10px;border-radius:999px}
+section{padding:30px 0 4px}
+h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:30px;letter-spacing:-.8px;color:var(--brown);line-height:1.05}
+.sub{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.cat{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--crust2);margin:16px 0 8px}
+.mi{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.mi b{font-size:16px}
+.mi span{display:block;font-size:13px;color:var(--muted)}
+.dog{display:flex;gap:14px;align-items:center;background:var(--sage);color:#fff;border-radius:20px;padding:16px;margin-top:18px}
+.dog svg{flex:0 0 54px}
+.dog b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:20px;display:block}
+.dog span{font-size:13px;opacity:.95}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px}
+.hours{display:flex;gap:12px;align-items:center}
+.hours i{flex:0 0 46px;height:46px;border-radius:14px;background:var(--mustard);display:grid;place-items:center}
+.map{height:140px;border-radius:14px;margin-top:12px;overflow:hidden}
+.map svg{display:block;width:100%;height:100%}
+footer{margin-top:36px;background:var(--brown);color:#d9c2a0;text-align:center;font-size:13px;padding:22px 0 30px}
+footer a{color:var(--mustard)}
+/* order app */
+.app{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;flex-direction:column}
+.app.open{display:flex}
+.a-head{background:var(--brown);color:#fff;padding:12px 16px 12px}
+.a-top{display:flex;align-items:center;justify-content:space-between}
+.a-top b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:21px}
+.back{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:18px}
+.seg{display:flex;gap:6px;margin-top:10px}
+.seg button{flex:1;border-radius:10px;padding:8px;font-weight:800;font-size:13px;background:rgba(255,255,255,.1);color:#ead6b8}
+.seg button.on{background:var(--mustard);color:var(--brown)}
+.note{background:#fff3cd;color:#6b4f12;border-bottom:1px solid #f0d68a;font-size:12px;font-weight:800;text-align:center;padding:7px}
+.a-body{flex:1;overflow-y:auto;padding:14px 16px 110px}
+.vw{display:none}.vw.on{display:block}
+.oi{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:9px}
+.oi .th{flex:0 0 48px;height:48px;border-radius:12px;background:#f3e3c7;display:grid;place-items:center}
+.oi div.t{flex:1}
+.oi b{font-size:15px;display:block}
+.oi span{font-size:12px;color:var(--muted)}
+.add{flex:0 0 38px;height:38px;border-radius:12px;background:var(--brown);color:var(--mustard);font-size:22px;font-weight:800;line-height:38px}
+.qty{flex:0 0 auto;font-weight:800;color:var(--crust2);font-size:14px;min-width:22px;text-align:center}
+.bar{position:absolute;left:12px;right:12px;bottom:14px;background:var(--brown);color:#fff;border-radius:16px;padding:14px 16px;display:none;align-items:center;justify-content:space-between;font-weight:800;box-shadow:0 8px 20px rgba(59,36,24,.3)}
+.bar.on{display:flex}
+.bar em{font-style:normal;background:var(--mustard);color:var(--brown);border-radius:10px;padding:7px 12px;font-size:14px}
+.q{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:22px;color:var(--brown);margin:4px 0 10px}
+.bk{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.bk div{display:flex;justify-content:space-between;font-size:14px;padding:4px 0}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tm{border:1.5px solid var(--crust);border-radius:12px;padding:10px 0;font-weight:800;font-size:14px;background:#fff;color:var(--brown)}
+.tm.on{background:var(--brown);color:var(--mustard);border-color:var(--brown)}
+.tm[disabled]{opacity:.35;text-decoration:line-through;cursor:default}
+label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px;color:var(--brown)}
+input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+input:focus{outline:none;border-color:var(--crust)}
+.go{width:100%;margin-top:16px;background:var(--mustard);color:var(--brown);font-weight:800;font-size:17px;padding:15px;border-radius:14px;box-shadow:0 5px 0 #c9962a}
+.ok{text-align:center;padding-top:18px}
+.ok .c{width:86px;height:86px;border-radius:50%;background:var(--sage);display:grid;place-items:center;margin:0 auto 12px;animation:pop .4s}
+@keyframes pop{from{transform:scale(.4)}to{transform:scale(1)}}
+.ok h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:34px;color:var(--brown);letter-spacing:-1px}
+.ok p{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.ok .bk{text-align:left}
+.oh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.oh b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:22px;color:var(--brown)}
+.oh span{font-size:12px;color:var(--muted);font-weight:700}
+.ord{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:9px;display:flex;gap:12px}
+.ord time{flex:0 0 50px;font-weight:800;font-size:16px;color:var(--crust2)}
+.ord div{flex:1;font-size:13px;color:var(--muted)}
+.ord div b{display:block;color:var(--ink);font-size:14px}
+.ord em{align-self:center;font-style:normal;font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;background:#f3e3c7;color:var(--brown2)}
+.ord.new{border:2px solid var(--sage)}
+.ord.new em{background:var(--sage);color:#fff}
+.small{font-size:12px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <radialGradient id="bg1" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#e9b16a"/><stop offset=".7" stop-color="#c98436"/><stop offset="1" stop-color="#9a5b1f"/></radialGradient>
+    <symbol id="bagel" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="44" fill="url(#bg1)"/>
+      <circle cx="50" cy="50" r="13" fill="#3b2418"/>
+      <g fill="#fff6e0"><ellipse cx="30" cy="28" rx="2.6" ry="1.4" transform="rotate(30 30 28)"/><ellipse cx="62" cy="22" rx="2.6" ry="1.4" transform="rotate(-20 62 22)"/><ellipse cx="74" cy="40" rx="2.6" ry="1.4" transform="rotate(60 74 40)"/><ellipse cx="24" cy="54" rx="2.6" ry="1.4" transform="rotate(80 24 54)"/><ellipse cx="44" cy="20" rx="2.6" ry="1.4"/><ellipse cx="70" cy="66" rx="2.6" ry="1.4" transform="rotate(-40 70 66)"/><ellipse cx="38" cy="76" rx="2.6" ry="1.4" transform="rotate(20 38 76)"/><ellipse cx="56" cy="80" rx="2.6" ry="1.4" transform="rotate(-70 56 80)"/><ellipse cx="80" cy="54" rx="2.6" ry="1.4" transform="rotate(10 80 54)"/><ellipse cx="26" cy="40" rx="2.6" ry="1.4" transform="rotate(-30 26 40)"/></g>
+    </symbol>
+    <symbol id="cup" viewBox="0 0 100 100"><path d="M24 34h46l-5 50a6 6 0 0 1-6 5H35a6 6 0 0 1-6-5z" fill="#fff"/><path d="M70 44h6a10 10 0 0 1 0 20h-8" stroke="#fff" stroke-width="6" fill="none"/><rect x="20" y="28" width="54" height="9" rx="4" fill="#d89a4b"/><path d="M40 20c0-6 6-6 6-12M52 20c0-6 6-6 6-12" stroke="#d89a4b" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="pastry" viewBox="0 0 100 100"><path d="M14 64c6-24 26-36 36-36s30 12 36 36c-10 8-62 8-72 0z" fill="#d89a4b"/><path d="M34 40l6 28M50 32v38M66 40l-6 28" stroke="#9a5b1f" stroke-width="4"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <nav><div class="brand"><svg><use href="#bagel"/></svg>Dou Bagels</div><span class="pill">Urmston</span></nav>
+
+  <div class="hero">
+    <svg class="bagel" viewBox="0 0 100 100"><use href="#bagel"/></svg>
+    <span class="tag">Dog-friendly café</span>
+    <h1>Bagels on Flixton Road.</h1>
+    <p>Filled bagels, hash browns, pastries, lattes and smoothies. Now with order ahead.</p>
+    <button class="cta" data-step="1" onclick="openApp()">Order ahead for collection<small>Skip the queue, pick it up warm</small></button>
+    <div class="facts"><span>Flixton Road, Urmston</span><span>Dogs welcome</span><span>Eat in or take away</span></div>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <h2>On the menu</h2>
+  <p class="sub">A taste of what's on. Full menu and today's specials in the café.</p>
+  <div class="cat">Bagels</div>
+  <div class="mi"><div><b>Salt beef bagel</b></div></div>
+  <div class="mi"><div><b>Chicken caesar bagel</b></div></div>
+  <div class="mi"><div><b>Salmon bagel</b></div></div>
+  <div class="cat">Sides &amp; bakes</div>
+  <div class="mi"><div><b>Hash browns</b></div></div>
+  <div class="mi"><div><b>Pain au chocolat</b><span>And other fresh pastries</span></div></div>
+  <div class="cat">Drinks</div>
+  <div class="mi"><div><b>Lattes</b><span>Including matcha and vanilla</span></div></div>
+  <div class="mi"><div><b>Smoothies</b></div></div>
+  <div class="mi"><div><b>Iced tea</b></div></div>
+  <div class="dog">
+    <svg viewBox="0 0 60 60" width="54" height="54"><circle cx="30" cy="30" r="30" fill="rgba(255,255,255,.18)"/><g fill="#fff"><ellipse cx="30" cy="38" rx="10" ry="8"/><ellipse cx="18" cy="26" rx="4.5" ry="5.5"/><ellipse cx="26" cy="19" rx="4.5" ry="5.5"/><ellipse cx="34" cy="19" rx="4.5" ry="5.5"/><ellipse cx="42" cy="26" rx="4.5" ry="5.5"/></g></svg>
+    <div><b>Bring the dog</b><span>We're a dog-friendly café, so walkers are welcome to come in with them.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Opening hours</h2>
+  <div class="card hours" style="margin-top:12px">
+    <i><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="#3b2418" stroke-width="2.2" fill="none"/><path d="M12 7v5l3 2" stroke="#3b2418" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></i>
+    <div><b>Daytime café</b><br><span style="color:var(--muted);font-size:14px">Opening hours: as on our Google listing</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Find us</h2>
+  <div class="card" style="margin-top:12px">
+    <b>Dou Bagels</b><br><span style="font-size:14px">Flixton Road, Urmston, Manchester</span>
+    <div class="map"><svg viewBox="0 0 350 140" preserveAspectRatio="xMidYMid slice">
+      <rect width="350" height="140" fill="#efe3cc"/>
+      <path d="M-10 60 C90 70 220 50 360 64" stroke="#fffaf1" stroke-width="16" fill="none"/>
+      <path d="M90 -10 L110 150" stroke="#fffaf1" stroke-width="8" fill="none"/><path d="M270 -10 L255 150" stroke="#fffaf1" stroke-width="8" fill="none"/>
+      <rect x="140" y="92" width="80" height="36" rx="6" fill="#d7e3cf"/><rect x="14" y="88" width="60" height="40" rx="6" fill="#e6d6bb"/>
+      <text x="290" y="54" font-family="Nunito Sans" font-size="10" fill="#9a8668">Flixton Rd</text>
+      <g transform="translate(182 50)"><circle r="17" fill="#3b2418"/><use href="#bagel" x="-11" y="-11" width="22" height="22"/></g>
+    </svg></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Free preview made for Dou Bagels by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></div></footer>
+
+<!-- order app -->
+<div class="app" id="app">
+  <div class="a-head">
+    <div class="a-top"><button class="back" onclick="closeApp()" aria-label="Back">←</button><b>Order ahead</b><span style="width:34px"></span></div>
+    <div class="seg"><button class="on" id="tC" onclick="tab('c')">Customer</button><button id="tO" data-step="9" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="note">Demo only: nothing is sent or charged.</div>
+  <div class="a-body" id="body">
+    <div id="cust">
+      <div class="vw on" id="v1">
+        <div class="q">What can we get you?</div>
+        <div id="olist"></div>
+      </div>
+      <div class="vw" id="v2">
+        <div class="q">Your basket</div>
+        <div class="bk" id="basket"></div>
+        <div class="q" style="font-size:18px">Collection time</div>
+        <div class="times" id="times"></div>
+        <p class="small">Times fill up as orders come in, so the kitchen is never swamped.</p>
+        <label for="nm">Name for the order</label><input id="nm" data-step="6" data-fill="Sam" autocomplete="off">
+        <label for="ph">Mobile (for a "ready" text)</label><input id="ph" type="tel" data-step="7" data-fill="07700 900123" autocomplete="off">
+        <button class="go" data-step="8" onclick="place()">Place order · pay in café</button>
+      </div>
+      <div class="vw" id="v3">
+        <div class="ok">
+          <div class="c"><svg width="42" height="42" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Order placed ✓</h3>
+          <p>It goes straight to the café's screen. A text would say when it's ready.</p>
+          <div class="bk" id="receipt"></div>
+        </div>
+      </div>
+    </div>
+    <div id="owner" style="display:none">
+      <div class="oh"><b>Collection orders</b><span>Owner view</span></div>
+      <div id="olist2"></div>
+      <p class="small">Orders arrive in time order, with names, so they're bagged and ready when people walk in.</p>
+    </div>
+  </div>
+  <button class="bar" id="bar" data-step="4" onclick="toBasket()"><span id="barTxt">1 item</span><em>Choose a time →</em></button>
+</div>
+
+<script>
+const items=[
+ ['Salt beef bagel','Bagels','bagel'],['Chicken caesar bagel','Bagels','bagel'],['Salmon bagel','Bagels','bagel'],
+ ['Hash browns','Sides','pastry'],['Pain au chocolat','Bakes','pastry'],
+ ['Latte','Drinks','cup'],['Matcha latte','Drinks','cup'],['Vanilla latte','Drinks','cup'],['Smoothie','Drinks','cup'],['Iced tea','Drinks','cup']];
+const steps={0:2,5:3};
+const q=items.map(()=>0);
+document.getElementById('olist').innerHTML=items.map((it,i)=>`<div class="oi"><div class="th"><svg width="34" height="34" viewBox="0 0 100 100" style="${it[2]==='cup'?'background:#5c3a28;border-radius:8px':''}"><use href="#${it[2]}"/></svg></div><div class="t"><b>${it[0]}</b><span>${it[1]}</span></div><span class="qty" id="q${i}"></span><button class="add" ${steps[i]?`data-step="${steps[i]}"`:''} onclick="add(${i})" aria-label="Add ${it[0]}">+</button></div>`).join('');
+const slots=['10:15','10:30','10:45','11:00','11:15','11:30','11:45','12:00','12:15','12:30','12:45','13:00'];
+const full=[1,3,7];
+document.getElementById('times').innerHTML=slots.map((t,i)=>`<button class="tm" ${full.includes(i)?'disabled':''} ${i===4?'data-step="5"':''} onclick="pick(this,'${t}')">${t}</button>`).join('');
+let time=null,placed=null;
+function openApp(){document.getElementById('app').classList.add('open');tab('c');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function show(n){[1,2,3].forEach(i=>document.getElementById('v'+i).classList.toggle('on',i===n));document.getElementById('body').scrollTop=0;bar();}
+function count(){return q.reduce((a,b)=>a+b,0);}
+function bar(){const c=count();const v1=document.getElementById('v1').classList.contains('on')&&document.getElementById('cust').style.display!=='none';
+  document.getElementById('bar').classList.toggle('on',c>0&&v1);document.getElementById('barTxt').textContent=c+(c===1?' item':' items')+' in basket';}
+function add(i){q[i]++;document.getElementById('q'+i).textContent='×'+q[i];bar();}
+function lines(){return items.map((it,i)=>q[i]?`<div><span>${q[i]} × ${it[0]}</span></div>`:'').join('');}
+function toBasket(){document.getElementById('basket').innerHTML=lines()+`<div style="color:var(--muted);font-size:12px">Collect from Flixton Road, Urmston</div>`;show(2);}
+function pick(el,t){document.querySelectorAll('.tm').forEach(e=>e.classList.remove('on'));el.classList.add('on');time=t;}
+function place(){const n=(document.getElementById('nm').value.trim()||'Customer').replace(/[<>&]/g,'');
+  placed={n,t:time||'11:15',l:items.filter((_,i)=>q[i]).map(it=>{const i=items.indexOf(it);return q[i]+' × '+it[0];}).join(', ')};
+  document.getElementById('receipt').innerHTML=`<div><span>Name</span><b>${n}</b></div><div><span>Collect at</span><b>${placed.t}</b></div>`+lines();show(3);}
+function tab(w){document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+  document.getElementById('tC').classList.toggle('on',w==='c');document.getElementById('tO').classList.toggle('on',w==='o');if(w==='o')owner();bar();}
+function owner(){let rows=[{t:'10:30',n:'Customer 1',l:'2 × Salt beef bagel, 2 × Latte'},{t:'11:00',n:'Customer 2',l:'1 × Salmon bagel, 1 × Iced tea'},{t:'11:45',n:'Customer 3',l:'1 × Hash browns, 1 × Matcha latte'},{t:'12:00',n:'Customer 4',l:'3 × Chicken caesar bagel'}];
+  if(placed)rows.push({...placed,nw:1});
+  rows.sort((a,b)=>a.t.localeCompare(b.t));
+  document.getElementById('olist2').innerHTML=rows.map(r=>`<div class="ord${r.nw?' new':''}"><time>${r.t}</time><div><b>${r.n}</b>${r.l}</div><em>${r.nw?'New':'To make'}</em></div>`).join('');}
+</script>
+</body>
+</html>

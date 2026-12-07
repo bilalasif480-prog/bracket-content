@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Swig Coffee · Stretford</title>
+<style>
+:root{
+  --cream:#f6efe4; --paper:#fffaf2; --ink:#2b211b; --muted:#6f6157;
+  --green:#24493c; --green2:#2f5d4d; --clay:#c8643b; --line:#e4d8c6; --ok:#2e7d4f;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--cream);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.45}
+.wrap{max-width:520px;margin:0 auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.01em}
+button{font:inherit;cursor:pointer}
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+.logo{font-family:Georgia,serif;font-size:22px;font-weight:700;letter-spacing:.02em}
+.logo small{display:block;font-family:-apple-system,Segoe UI,sans-serif;font-size:10px;letter-spacing:.18em;font-weight:600;opacity:.75;text-transform:uppercase}
+.tabs{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;color:#fff;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px}
+.tabs button.on{background:var(--paper);color:var(--green)}
+/* hero */
+.hero{background:var(--green);color:#fff;padding:18px 16px 28px;position:relative;overflow:hidden}
+.hero .art{display:block;margin:4px auto 10px;width:210px;height:150px}
+.hero .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#f2c9a8;font-weight:700}
+.hero h1{font-size:34px;line-height:1.08;margin:6px 0 8px}
+.hero p{margin:0 0 18px;color:#e7efe9}
+.cta{display:block;width:100%;border:0;background:var(--clay);color:#fff;font-weight:700;font-size:18px;padding:16px;border-radius:14px;box-shadow:0 6px 0 #9c4a28}
+.cta:active{transform:translateY(2px);box-shadow:0 4px 0 #9c4a28}
+.sub{display:flex;gap:8px;margin-top:14px;font-size:13px;color:#d5e2db;flex-wrap:wrap}
+.sub span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px}
+section{padding:26px 16px 6px}
+section h2{font-size:24px;margin-bottom:6px}
+.lead{color:var(--muted);margin:0 0 14px}
+.menu{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.menu .row{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border-top:1px solid var(--line)}
+.menu .row:first-child{border-top:0}
+.menu .row b{display:block}
+.menu .row em{font-style:normal;color:var(--muted);font-size:14px}
+.tag{align-self:center;font-size:12px;font-weight:700;color:var(--green);background:#e3ece6;border-radius:999px;padding:4px 9px;white-space:nowrap}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card p{margin:0}
+.card + .card{margin-top:10px}
+.story{display:flex;gap:14px;align-items:center}
+.story svg{flex:0 0 74px}
+.hours{display:flex;gap:14px;align-items:flex-start}
+.dot{flex:0 0 40px;height:40px;border-radius:50%;background:#e3ece6;display:grid;place-items:center}
+footer{margin-top:28px;padding:22px 16px 30px;background:var(--ink);color:#d9cfc4;font-size:14px;text-align:center}
+footer a{color:#f2c9a8}
+/* order sheet */
+.sheet{position:fixed;inset:0;z-index:40;background:var(--cream);overflow:auto;padding-top:62px;display:none}
+.sheet.open{display:block}
+.sheet .in{max-width:520px;margin:0 auto;padding:12px 16px 120px}
+.demo{background:#fff3d6;border:1px dashed #c9a24a;color:#6b5414;border-radius:10px;padding:8px 10px;font-size:13px;font-weight:600;margin:0 0 12px}
+.steps{display:flex;gap:6px;margin:0 0 12px}
+.steps i{flex:1;height:5px;border-radius:9px;background:var(--line)}
+.steps i.on{background:var(--clay)}
+.sheet h3{font-size:24px;margin:0 0 4px}
+.close{border:0;background:none;color:var(--muted);font-size:14px;padding:4px 0;margin-bottom:6px}
+.item{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:8px}
+.item .t{flex:1}
+.item .t b{display:block}
+.item .t em{font-style:normal;color:var(--muted);font-size:13px}
+.add{border:0;background:var(--green);color:#fff;font-weight:700;border-radius:10px;padding:9px 14px;min-width:74px}
+.add.got{background:var(--ok)}
+.cat{margin:16px 0 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--paper);border-top:1px solid var(--line);padding:12px 16px 16px;display:none}
+.bar.show{display:block}
+.bar .in2{max-width:520px;margin:0 auto}
+.bar button{width:100%;border:0;background:var(--clay);color:#fff;font-weight:700;font-size:17px;padding:14px;border-radius:12px}
+.bar button:disabled{opacity:.45}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.slots button{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:11px 0;font-weight:600}
+.slots button.on{background:var(--green);color:#fff;border-color:var(--green)}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input{width:100%;font:inherit;padding:13px 12px;border:1px solid #cdbfac;border-radius:10px;background:#fff}
+.basket{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px;font-size:15px}
+.basket div{display:flex;justify-content:space-between;padding:3px 0}
+.done{text-align:center;padding-top:30px}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--ok);margin:0 auto 14px;display:grid;place-items:center}
+.done .basket{text-align:left;margin-top:16px}
+/* owner */
+.owner{display:none;padding:16px 16px 40px}
+.owner.show{display:block}
+.owner h2{font-size:24px}
+.ostat{display:flex;gap:8px;margin:12px 0}
+.ostat div{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.ostat b{display:block;font-size:22px;font-family:Georgia,serif}
+.ostat span{font-size:12px;color:var(--muted)}
+.order{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:8px;display:flex;gap:12px}
+.order .when{font-weight:800;color:var(--green);min-width:48px}
+.order .what{flex:1;font-size:14px;color:var(--muted)}
+.order .what b{color:var(--ink);font-size:15px}
+.order.new{border:2px solid var(--clay);background:#fff4ec}
+.pill{font-size:11px;font-weight:800;color:#fff;background:var(--clay);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">swig<small>Coffee · Stretford</small></div>
+  <div class="tabs" role="tablist">
+    <button id="tabC" class="on" onclick="view('c')">Customer</button>
+    <button id="tabO" data-step="9" onclick="view('o')">Owner view</button>
+  </div>
+</div>
+
+<main id="site" class="wrap">
+  <div class="hero">
+    <svg class="art" viewBox="0 0 210 150" aria-hidden="true">
+      <circle cx="105" cy="78" r="66" fill="#2f5d4d"/>
+      <path d="M86 40c-6 8 6 12 0 20M105 34c-6 8 6 12 0 20M124 40c-6 8 6 12 0 20" stroke="#f2c9a8" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M62 70h86l-8 52a10 10 0 0 1-10 8H80a10 10 0 0 1-10-8z" fill="#fffaf2"/>
+      <rect x="58" y="64" width="94" height="10" rx="5" fill="#e4d8c6"/>
+      <path d="M150 82h8a14 14 0 0 1 0 28h-12" stroke="#fffaf2" stroke-width="7" fill="none"/>
+      <path d="M78 92h54" stroke="#c8643b" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="40" cy="128" r="14" fill="none" stroke="#f2c9a8" stroke-width="3"/>
+      <circle cx="78" cy="128" r="14" fill="none" stroke="#f2c9a8" stroke-width="3"/>
+      <path d="M40 128l12-20h18l8 20M52 108l-4-6h-6M70 108l-4-8" stroke="#f2c9a8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="kicker">Speciality coffee · Edge Lane, Stretford</div>
+    <h1>Good coffee, ready when you walk in.</h1>
+    <p>Espresso, flat whites, matcha and local bakes at Swig HQ, by the tram stop. Order ahead and skip the queue.</p>
+    <button class="cta" data-step="1" onclick="openOrder()">Order ahead for collection</button>
+    <div class="sub"><span>Bike friendly</span><span>Near the tram stop</span><span>Click &amp; collect</span></div>
+  </div>
+
+  <section>
+    <h2>On the counter</h2>
+    <p class="lead">Speciality coffee and bakes to go with it.</p>
+    <div class="menu">
+      <div class="row"><div><b>Espresso</b><em>Single, double, or go big</em></div><span class="tag">Coffee</span></div>
+      <div class="row"><div><b>Flat white</b><em>Espresso with silky milk</em></div><span class="tag">Coffee</span></div>
+      <div class="row"><div><b>Latte</b><em>With proper latte art</em></div><span class="tag">Coffee</span></div>
+      <div class="row"><div><b>Matcha</b><em>Hot or iced</em></div><span class="tag">Not coffee</span></div>
+      <div class="row"><div><b>Banana bread</b><em>Homemade</em></div><span class="tag">Bakes</span></div>
+      <div class="row"><div><b>Bakes of the day</b><em>Local bakes, changing daily</em></div><span class="tag">Bakes</span></div>
+      <div class="row"><div><b>Swig merch</b><em>See what's in at the counter</em></div><span class="tag">Merch</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our beans</h2>
+    <div class="card"><p>We brew with beans from independent roasters, including <b>Kickback Coffee</b>. Ask at the counter what's on the grinder this week.</p></div>
+  </section>
+
+  <section>
+    <h2>From van to HQ</h2>
+    <div class="card story">
+      <svg viewBox="0 0 74 50" width="74" height="50" aria-hidden="true"><rect x="2" y="10" width="52" height="28" rx="6" fill="#2f5d4d"/><path d="M54 18h10l8 10v10H54z" fill="#24493c"/><rect x="10" y="16" width="20" height="12" rx="2" fill="#f2c9a8"/><circle cx="16" cy="42" r="6" fill="#2b211b"/><circle cx="58" cy="42" r="6" fill="#2b211b"/></svg>
+      <p>Swig started life as a coffee van called Betsy, parked by Chorlton Ees. Swig HQ on Edge Lane is our first permanent shop.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Opening hours</h2>
+    <div class="card hours">
+      <div class="dot"><svg width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="9" fill="none" stroke="#24493c" stroke-width="2"/><path d="M11 6v5l3 3" stroke="#24493c" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+      <p>Opening hours: as on our Google listing and Instagram. This box would show the week's hours at a glance, plus any changes for bank holidays.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Find us</h2>
+    <div class="card hours">
+      <div class="dot"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M11 20s7-6.5 7-11a7 7 0 0 0-14 0c0 4.5 7 11 7 11z" fill="none" stroke="#24493c" stroke-width="2"/><circle cx="11" cy="9" r="2.5" fill="#24493c"/></svg></div>
+      <p><b>Swig HQ</b><br>Edge Lane, Stretford, Manchester M32<br>A short walk from the tram stop. Bikes welcome.</p>
+    </div>
+  </section>
+
+  <footer>Free preview made for Swig Coffee by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</main>
+
+<!-- Order flow -->
+<div class="sheet" id="sheet">
+  <div class="in">
+    <button class="close" onclick="closeOrder()">&larr; Back to the site</button>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+    <div class="steps"><i id="s1" class="on"></i><i id="s2"></i><i id="s3"></i></div>
+
+    <div id="p1">
+      <h3>What can we get you?</h3>
+      <p class="lead">Add to your basket, then pick a time.</p>
+      <div class="cat">Coffee</div>
+      <div class="item"><div class="t"><b>Flat white</b><em>Oat or whole milk</em></div><button class="add" data-step="2" data-name="Flat white">Add</button></div>
+      <div class="item"><div class="t"><b>Latte</b><em>Hot or iced</em></div><button class="add" data-name="Latte">Add</button></div>
+      <div class="item"><div class="t"><b>Double espresso</b><em>Straight up</em></div><button class="add" data-name="Double espresso">Add</button></div>
+      <div class="item"><div class="t"><b>Matcha</b><em>Hot or iced</em></div><button class="add" data-name="Matcha">Add</button></div>
+      <div class="cat">Bakes</div>
+      <div class="item"><div class="t"><b>Banana bread</b><em>Homemade slice</em></div><button class="add" data-step="3" data-name="Banana bread">Add</button></div>
+      <div class="item"><div class="t"><b>Bake of the day</b><em>Whatever's fresh</em></div><button class="add" data-name="Bake of the day">Add</button></div>
+      <div class="cat">Merch</div>
+      <div class="item"><div class="t"><b>Swig merch</b><em>Reserve it, pick it up with your coffee</em></div><button class="add" data-name="Swig merch">Add</button></div>
+    </div>
+
+    <div id="p2" hidden>
+      <h3>When will you collect?</h3>
+      <p class="lead">We'll have it ready on the counter.</p>
+      <div class="basket" id="bk2"></div>
+      <label>Collection time today</label>
+      <div class="slots" id="slots"></div>
+      <label for="nm">Your name</label>
+      <input id="nm" autocomplete="off" placeholder="So we know whose cup it is" data-step="6" data-fill="Sam">
+      <label for="ph">Mobile</label>
+      <input id="ph" autocomplete="off" inputmode="tel" placeholder="For a text when it's ready" data-step="7" data-fill="07700 900123">
+    </div>
+
+    <div id="p3" hidden class="done">
+      <div class="tick"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M10 23l8 8 16-18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Order placed ✓</h3>
+      <p class="lead" id="doneTxt"></p>
+      <div class="basket" id="bk3"></div>
+      <p class="demo" style="margin-top:14px">Demo only: nothing is sent or charged. Tap <b>Owner view</b> at the top to see it on Swig's side.</p>
+    </div>
+  </div>
+</div>
+<div class="bar" id="bar"><div class="in2"><button id="next" data-step="4" disabled onclick="next()">Choose collection time</button><button id="place" data-step="8" disabled onclick="next()" style="display:none">Place order</button></div></div>
+
+<!-- Owner view -->
+<div class="owner wrap" id="owner">
+  <h2>Today's pre-orders</h2>
+  <p class="lead">What Swig would see on the counter tablet. Example entries.</p>
+  <div class="ostat"><div><b id="cnt">3</b><span>orders today</span></div><div><b>2</b><span>ready soon</span></div><div><b>0</b><span>queue to wait in</span></div></div>
+  <div id="newOrder"></div>
+  <div class="order"><div class="when">08:15</div><div class="what"><b>Customer 1</b><br>2 × Flat white, Banana bread</div></div>
+  <div class="order"><div class="when">08:40</div><div class="what"><b>Customer 2</b><br>Iced latte, Bake of the day</div></div>
+  <div class="order"><div class="when">09:10</div><div class="what"><b>Customer 3</b><br>Double espresso, Swig merch (reserved)</div></div>
+  <p class="demo" style="margin-top:16px">Demo only: nothing is sent or charged.</p>
+  <footer style="margin-top:18px;border-radius:14px">Free preview made for Swig Coffee by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<script>
+var basket=[], slot=null, step=1, placed=null;
+function $(id){return document.getElementById(id)}
+function openOrder(){view('c');$('sheet').classList.add('open');$('bar').classList.add('show');window.scrollTo(0,0)}
+function closeOrder(){$('sheet').classList.remove('open');$('bar').classList.remove('show')}
+function view(v){
+  $('tabC').classList.toggle('on',v==='c');$('tabO').classList.toggle('on',v==='o');
+  $('site').style.display=v==='c'?'':'none';
+  $('owner').classList.toggle('show',v==='o');
+  if(v==='o'){$('sheet').classList.remove('open');$('bar').classList.remove('show')}
+  else if(step>1||$('sheet').dataset.was){}
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.add').forEach(function(b){
+  b.addEventListener('click',function(){
+    var n=b.dataset.name, i=basket.indexOf(n);
+    if(i<0){basket.push(n);b.textContent='Added';b.classList.add('got')}
+    else{basket.splice(i,1);b.textContent='Add';b.classList.remove('got')}
+    $('next').disabled=!basket.length;
+    $('next').textContent=basket.length?'Choose collection time ('+basket.length+')':'Choose collection time';
+  });
+});
+function bkHtml(){return basket.map(function(n){return '<div><span>1 × '+n+'</span></div>'}).join('')}
+var times=['08:30','08:45','09:00','09:15','09:30','09:45'];
+times.forEach(function(t,i){
+  var b=document.createElement('button');b.textContent=t;
+  if(i===2)b.setAttribute('data-step','5');
+  b.onclick=function(){slot=t;document.querySelectorAll('.slots button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');check()};
+  $('slots').appendChild(b);
+});
+function check(){if(step===2)$('place').disabled=!(slot&&$('nm').value.trim())}
+$('nm').addEventListener('input',check);
+function show(n){step=n;[1,2,3].forEach(function(k){$('p'+k).hidden=k!==n;$('s'+k).classList.toggle('on',k<=n)});$('sheet').scrollTop=0}
+function next(){
+  if(step===1){show(2);$('bk2').innerHTML=bkHtml();$('next').style.display='none';$('place').style.display='block';}
+  else if(step===2){
+    show(3);$('bar').classList.remove('show');
+    var nm=$('nm').value.trim()||'Customer';
+    $('doneTxt').textContent='Thanks '+nm+'. It will be ready at '+slot+' at Swig HQ, Edge Lane.';
+    $('bk3').innerHTML=bkHtml();
+    $('newOrder').innerHTML='<div class="order new"><div class="when">'+slot+'</div><div class="what"><b>'+nm.replace(/</g,'')+'</b><span class="pill">NEW</span><br>'+basket.join(', ')+'</div></div>';
+    $('cnt').textContent='4';
+  }
+}
+</script>
+</body>
+</html>
