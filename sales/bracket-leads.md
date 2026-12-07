@@ -172,9 +172,20 @@ Sent 10/10 from @bracketkw, 09:08–10:19 UK, by the weekday session under Bilal
 - Café Blah, Withington — skip for now: evening bar/venue, Linktree; booking/ordering barely helps.
 - NJH Detailing, Stockport — C: Google Sites page exists, Instagram inactive since May 2025.
 
+## Emails 7 Dec 2026, 15:47 UK run (email task, brief §13a/§13f/§16–§19)
+First cold emails from hello@bracketkw.com: 4 sent, 16:07–16:18 UK, 3–4 min apart, plain text, no link (preview links not checkable from the cloud this run), small preview picture attached, opt-out line. Kept small on purpose: new sending address (§19). 0 replies, 0 bounces at 16:20 UK. The 10:47 run sent nothing (no log, nothing in Sent).
+Sources: Companies House new companies (last 30 days, Greater Manchester, small-business SIC codes: ~650 checked by API) gave no usable business email (brand new, no web presence), so all 4 came from Google Maps (Places API) → own website → Companies House (Ltd confirmed, 1–2 directors).
+| # | business | type, area | source | problem type | finding (public) | fix pitched | company | status |
+|---|---|---|---|---|---|---|---|---|
+| E1 | The HairBank | hair salon, Urmston | Maps | Bookings | site mentions booking online but has no booking button; theme placeholder message on home + contact pages | Website + online booking (free rebuild offer) | Ltd 08777480 | CH email sent 2026-12-07 16:07 UK · preview made 2026-12-07 (previews/the-hairbank-urmston) |
+| E2 | The Retreat Urmston | beauty salon, Urmston | Maps | Google / listing | opening hours differ between home page and contact page (3 different sets) | SEO: hours kept in one place on site + Google | Ltd 15261283 | CH email sent 2026-12-07 16:11 UK · preview made 2026-12-07 (previews/the-retreat-urmston) |
+| E3 | Express City Cleaning | carpet & home cleaning, Salford/Leigh | Maps | Enquiries / quotes | coverage "please call for details"; contact footer © 2016; empty "Proud to work for" section | Website: postcode check + quote form with photos (free rebuild offer) | Ltd 15538475 | CH email sent 2026-12-07 16:15 UK · preview made 2026-12-07 (previews/express-city-cleaning) |
+| E4 | Bury Electrics | electrician, Bury | Maps | Weak website | theme sample text shown 4× under services; placeholder social icons | Website: clean service text + quote form with photo (free rebuild offer) | Ltd 13342227 | CH email sent 2026-12-07 16:18 UK · preview made 2026-12-07 (previews/bury-electrics) |
+Checked and skipped this run: A&M Plumbing & Heating, Urmston (no Ltd found at Companies House); S Farnell Plumbing, Urmston (personal-looking address, no Ltd); A Ford Plumbing, Sale (sole trader, personal address; note: its home page carries injected spam links); Outwood Electrical Ltd and Steve Duckworth Electrical, Bury (no public email, form only); Flower Potts, Blackley (Ltd name on site doesn't match Companies House record); Glow Beauty, Stockport (no email); LUNA Beauty Lounge, Stockport (shown address and mailto differ; no Ltd found); Hair & Beauty Lounge Stockport (email hidden); Serene Clean (shown address and mailto differ). Not reachable from the cloud: Nikki & Co, Bealeys Florist, Flowers in Bloom, Daisy Chain Salford.
+
 ## Weekly totals
 | week | sent | replies | calls | wins |
 |---|---|---|---|---|
 | w/c 23 Nov 2026 | 20 | 0 | 0 | 0 |
-| w/c 7 Dec 2026 | 10 so far (Mon 7 Dec: 10 IG follow-ups, 10 previews made, 0 previews sent, 0 from Maps/Yell; Email 0 in this task, Bark off, Facebook 0, Reddit: see hourly task) | 0 | 0 | 0 |
+| w/c 7 Dec 2026 | 10 so far (Mon 7 Dec: 10 IG follow-ups, 10 previews made, 0 previews sent, 0 from Maps/Yell; Email: 4 sent in the 15:47 run (all Maps → Ltd), 4 previews; Bark off, Facebook 0, Reddit: see hourly task) | 0 | 0 | 0 |
 | w/c 30 Nov 2026 | 56 (all Instagram DMs: 30 Nov 20, 1 Dec 20, 2 Dec 11, 3 Dec 5, 4 Dec 0; Email 0, Bark 0, Facebook 0, Reddit 0, Maps/Yell 0) | 1 (#2: no, already has a website) + 7 auto-replies | 0 | 0 |
