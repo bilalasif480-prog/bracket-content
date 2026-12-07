@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bury Electrics · free preview</title>
+<style>
+:root{--coal:#16181d;--slate:#232731;--volt:#ffcc00;--txt:#eef0f4;--mute:#9aa2b1;--line:#343a47;--ok:#1fa86b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--coal);color:var(--txt)}
+.wrap{max-width:480px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;font-size:18px;letter-spacing:.02em}.brand em{font-style:normal;color:var(--volt)}
+.tg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tg button{border:0;background:none;color:var(--mute);font-size:12px;padding:7px 10px;font-weight:700}
+.tg button.on{background:var(--volt);color:var(--coal)}
+.hero{padding:30px 18px 26px;background:repeating-linear-gradient(135deg,#1b1e25 0 14px,#191c22 14px 28px)}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--volt);border:1px solid var(--volt);border-radius:4px;padding:4px 7px}
+.hero h1{font-size:32px;line-height:1.08;margin:14px 0 10px;font-weight:900}
+.hero h1 span{color:var(--volt)}
+.hero p{color:#c9ced8;font-size:15px}
+.qb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:20px;padding:16px;border:0;border-radius:10px;background:var(--volt);color:var(--coal);font-weight:900;font-size:17px}
+.sub{margin-top:9px;font-size:12px;color:var(--mute);text-align:center}
+.sec{padding:24px 18px;border-top:1px solid var(--line)}
+.sec h2{font-size:19px;margin-bottom:12px}
+.sv{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sv div{background:var(--slate);border:1px solid var(--line);border-radius:10px;padding:13px;font-size:14px;font-weight:700}
+.sv small{display:block;font-weight:400;color:var(--mute);margin-top:4px;font-size:12px}
+.fx{display:grid;gap:8px}
+.fx div{border-radius:10px;padding:12px;font-size:13px;line-height:1.45}
+.bad{background:#2a1f1f;border:1px solid #5a3434}
+.bad code{display:block;margin-top:6px;color:#f2a3a3;font-size:12px;font-family:Menlo,monospace}
+.good{background:#17281f;border:1px solid #2f5a42}
+.fx b{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.bad b{color:#f28b8b}.good b{color:#6fd39f}
+.fam{background:var(--slate);border-left:4px solid var(--volt);border-radius:8px;padding:14px;font-size:14px;color:#d6dae2}
+footer{text-align:center;font-size:12px;color:var(--mute);padding:22px 18px 30px;border-top:1px solid var(--line)}
+/* form */
+.ov{display:none;position:fixed;inset:0;background:rgba(10,11,14,.8);z-index:40;align-items:flex-end}
+.ov.on{display:flex}
+.fm{width:100%;max-width:480px;margin:0 auto;background:var(--slate);border-radius:18px 18px 0 0;padding:18px 18px 26px;max-height:92vh;overflow:auto}
+.dots{display:flex;gap:5px;margin-bottom:14px}.dots i{flex:1;height:4px;background:var(--line);border-radius:3px}.dots i.on{background:var(--volt)}
+.fm h3{font-size:21px;margin-bottom:12px}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.ch button{border:1.5px solid var(--line);background:var(--coal);color:var(--txt);border-radius:10px;padding:14px 8px;font-size:14px;font-weight:700}
+.ch button.sel{border-color:var(--volt);color:var(--volt)}
+.rw{display:flex;gap:8px;margin-bottom:10px}
+.rw button{flex:1;border:1.5px solid var(--line);background:var(--coal);color:var(--txt);border-radius:10px;padding:12px 0;font-size:14px}
+.rw button.sel{border-color:var(--volt);color:var(--volt)}
+.ph{border:2px dashed var(--line);border-radius:12px;padding:20px;text-align:center;color:var(--mute);font-size:14px;margin-bottom:10px}
+.ph.got{border-color:var(--ok);color:#6fd39f}
+.fm input{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;background:var(--coal);color:var(--txt);font-size:16px;margin-bottom:8px}
+.gb{width:100%;padding:15px;border:0;border-radius:10px;background:var(--volt);color:var(--coal);font-weight:900;font-size:16px;margin-top:4px}
+.dm{text-align:center;font-size:12px;color:var(--mute);margin-top:10px}
+.p{display:none}.p.on{display:block}
+.tick{width:70px;height:70px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;line-height:70px;text-align:center;margin:14px auto 12px}
+/* owner */
+#ow{display:none;padding:18px}
+.job{background:var(--slate);border:1px solid var(--line);border-radius:10px;padding:13px;margin-bottom:8px;font-size:14px}
+.job b{font-size:15px}.job .s{float:right;font-size:11px;font-weight:800;padding:3px 8px;border-radius:12px;background:#2d3340;color:var(--mute)}
+.job .s.n{background:var(--volt);color:var(--coal)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">BURY <em>ELECTRICS</em></div><div class="tg"><button class="on" onclick="v('site',this)">Customer</button><button onclick="v('ow',this)">Owner view</button></div></nav>
+
+<div id="site">
+ <div class="hero">
+  <span class="badge">BURY &amp; GREATER MANCHESTER</span>
+  <h1>Electrical work done <span>properly</span>, by a family firm.</h1>
+  <p>Three generations and 30+ years in the trade. EICRs, consumer units, EV chargers, lighting, ventilation and fire alarms.</p>
+  <button class="qb" data-step="1" onclick="op()">⚡ Get a free quote</button>
+  <div class="sub">Pick the job, add a photo, and we'll come back to you</div>
+ </div>
+
+ <div class="sec">
+  <h2>What we do</h2>
+  <div class="sv">
+   <div>Safety reports<small>EICRs for homes and landlords</small></div>
+   <div>Consumer units<small>upgrades and replacements</small></div>
+   <div>EV chargers<small>home charge points</small></div>
+   <div>Lighting<small>indoor and outdoor</small></div>
+   <div>PIV &amp; ventilation<small>damp and condensation</small></div>
+   <div>Fire alarms<small>systems and testing</small></div>
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>What this preview fixes</h2>
+  <div class="fx">
+   <div class="bad"><b>Now, on your home page</b><br>Under your list of services, the theme's sample text still shows four times:<code>"Describe the item or answer the question so that site visitors who are interested get more information…"</code>The social icons also point to the plain Facebook, Twitter and Instagram home pages.</div>
+   <div class="good"><b>Fixed</b><br>Every service has a real line of text, the quote form asks for the job type and a photo, and the social icons go to your own pages (or are removed).</div>
+  </div>
+ </div>
+
+ <div class="sec">
+  <div class="fam">"Allan and the team": keep the family story front and centre. It is what people remember when they choose an electrician.</div>
+ </div>
+
+ <footer>Free preview made for Bury Electrics by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</div>
+
+<div id="ow">
+ <h2 style="margin-bottom:6px">Quote requests</h2>
+ <p style="font-size:14px;color:var(--mute);margin-bottom:14px">Each request lands here and in your inbox, with the job type and a photo of the board or the area. Example entries only.</p>
+ <div id="nj"></div>
+ <div class="job"><span class="s">Quoted</span><b>Customer 1 · BL9</b><br>EICR · landlord, 2 bed house</div>
+ <div class="job"><span class="s">Booked</span><b>Customer 2 · BL8</b><br>EV charger · driveway · 1 photo</div>
+ <div class="job"><span class="s">Booked</span><b>Customer 3 · M45</b><br>Consumer unit · old fuse box · 2 photos</div>
+</div>
+</div>
+
+<div class="ov" id="ov">
+ <div class="fm">
+  <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="p on" id="f1"><h3>What's the job?</h3>
+   <div class="ch">
+    <button data-step="2" onclick="pick(this,'Consumer unit')">Consumer unit</button>
+    <button onclick="pick(this,'EICR / safety report')">EICR</button>
+    <button onclick="pick(this,'EV charger')">EV charger</button>
+    <button onclick="pick(this,'Lighting')">Lighting</button>
+    <button onclick="pick(this,'PIV / ventilation')">PIV / ventilation</button>
+    <button onclick="pick(this,'Fire alarm')">Fire alarm</button>
+   </div>
+   <button class="gb" data-step="3" onclick="go(2)">Next</button></div>
+  <div class="p" id="f2"><h3>Where is it?</h3>
+   <div class="rw"><button data-step="4" onclick="pr(this,'House')">House</button><button onclick="pr(this,'Flat')">Flat</button><button onclick="pr(this,'Business')">Business</button></div>
+   <input placeholder="Postcode" data-step="5" data-fill="BL9">
+   <button class="gb" data-step="6" onclick="go(3)">Next</button></div>
+  <div class="p" id="f3"><h3>Add a photo</h3>
+   <div class="ph" id="ph" data-step="7" onclick="this.classList.add('got');this.textContent='✓ Photo of the fuse board added (demo)'">📷 Tap to add a photo of the board or the area</div>
+   <button class="gb" data-step="8" onclick="go(4)">Next</button></div>
+  <div class="p" id="f4"><h3>Your details</h3>
+   <input placeholder="Your name" data-step="9" data-fill="Chris">
+   <input placeholder="Mobile number" inputmode="tel" data-step="10" data-fill="07000 000000">
+   <button class="gb" data-step="11" onclick="go(5)">Send quote request</button>
+   <div class="dm">Demo only: nothing is sent or charged.</div></div>
+  <div class="p" id="f5" style="text-align:center"><div class="tick">✓</div><h3>Thanks, we'll call you back ✓</h3><p id="sm" style="color:#c9ced8;font-size:14px;margin-bottom:14px"></p>
+   <button class="gb" data-step="12" onclick="cl()">Done</button></div>
+ </div>
+</div>
+
+<script>
+let job='Consumer unit',prop='House',done=false;
+function v(id,b){document.querySelectorAll('.tg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');site.style.display=id=='site'?'block':'none';ow.style.display=id=='ow'?'block':'none'}
+function op(){ov.classList.add('on');go(1)}
+function cl(){ov.classList.remove('on');if(done)nj.innerHTML='<div class="job"><span class="s n">New</span><b>New request · BL9</b><br>'+job+' · '+prop.toLowerCase()+' · 1 photo</div>'}
+function pick(b,x){job=x;document.querySelectorAll('.ch button').forEach(y=>y.classList.remove('sel'));b.classList.add('sel')}
+function pr(b,x){prop=x;document.querySelectorAll('.rw button').forEach(y=>y.classList.remove('sel'));b.classList.add('sel')}
+function go(n){document.querySelectorAll('.p').forEach((p,i)=>p.classList.toggle('on',i==n-1));document.querySelectorAll('.dots i').forEach((d,i)=>d.classList.toggle('on',i<n));if(n==5){done=true;sm.textContent=job+' · '+prop+'. In the real version this arrives with the photo.'}}
+</script>
+</body>
+</html>

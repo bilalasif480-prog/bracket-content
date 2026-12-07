@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Retreat Urmston · free preview</title>
+<style>
+:root{--sage:#5f7a68;--deep:#24352b;--mist:#eef3ef;--sand:#f7f3ec;--line:#d9e2db;--ok:#1fa86b;--warn:#c0573d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Avenir Next","Segoe UI",Roboto,Arial,sans-serif;background:var(--sand);color:var(--deep)}
+.wrap{max-width:480px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--deep);color:#e7efe9}
+.top b{letter-spacing:.2em;font-size:13px}
+.seg{display:flex;background:#3a4d41;border-radius:20px;padding:3px}
+.seg button{border:0;background:none;color:#cfe0d4;font-size:12px;padding:6px 10px;border-radius:16px}
+.seg button.on{background:#e7efe9;color:var(--deep);font-weight:700}
+.hero{padding:30px 20px 24px;background:linear-gradient(180deg,var(--mist),var(--sand))}
+.hero h1{font-weight:300;font-size:34px;line-height:1.1;letter-spacing:-.01em}
+.hero p{margin-top:8px;font-size:15px;color:#4b5f52}
+.status{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 5px rgba(31,168,107,.15)}
+.status b{font-size:16px}.status small{display:block;color:#6b7d71;font-size:13px}
+.big{display:block;width:100%;margin-top:14px;padding:16px;border:0;border-radius:14px;background:var(--sage);color:#fff;font-size:17px;font-weight:700}
+.card{margin:16px 20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h2{font-size:18px;margin-bottom:10px}
+.hrs div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--mist);font-size:15px}
+.hrs div.today{font-weight:700;color:var(--sage)}
+.src{font-size:12px;color:#6b7d71;margin-top:10px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}
+.cmp div{border-radius:12px;padding:12px}
+.now{background:#fbeeea;border:1px solid #f0cfc6}.fixed{background:#e8f5ee;border:1px solid #c7e6d4}
+.cmp b{display:block;margin-bottom:6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.now b{color:var(--warn)}.fixed b{color:#137a4c}
+.cmp ul{padding-left:16px}.cmp li{margin-bottom:5px}
+.tr{display:flex;flex-wrap:wrap;gap:6px}.tr span{background:var(--mist);border-radius:20px;padding:7px 12px;font-size:13px}
+footer{text-align:center;font-size:12px;color:#6b7d71;padding:22px 20px 30px}
+/* planner */
+.modal{display:none;position:fixed;inset:0;background:rgba(36,53,43,.6);z-index:20;align-items:center;justify-content:center;padding:14px}
+.modal.open{display:flex}
+.box{background:var(--sand);border-radius:20px;width:100%;max-width:440px;padding:20px;max-height:92vh;overflow:auto}
+.box h3{font-weight:400;font-size:24px;margin-bottom:12px}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:14px}
+.wk button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 0;font-size:12px}
+.wk button.x{opacity:.4}
+.wk button.sel{border-color:var(--sage);background:var(--mist);font-weight:700}
+.info{background:#fff;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px;border:1px solid var(--line)}
+.ch{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:13px;margin-bottom:7px;font-size:15px}
+.ch.sel{border-color:var(--sage);background:var(--mist)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 12px}
+.slots button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 0;font-size:14px}
+.slots button.sel{background:var(--sage);color:#fff;border-color:var(--sage)}
+input{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;margin-bottom:8px}
+.ok{width:100%;padding:15px;border:0;border-radius:14px;background:var(--deep);color:#fff;font-weight:700;font-size:16px}
+.demo{text-align:center;font-size:12px;color:#6b7d71;margin-top:10px}
+.pg{display:none}.pg.on{display:block}
+.tick{width:70px;height:70px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;line-height:70px;text-align:center;margin:10px auto 12px}
+/* owner */
+#owner{display:none;padding:18px 20px}
+.ed{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:6px;font-size:14px}
+.ed select{font-size:14px;padding:4px;border-radius:8px;border:1px solid var(--line)}
+.sync{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}
+.sync div{display:flex;justify-content:space-between;padding:6px 0}
+.g{color:#137a4c;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><b>THE RETREAT</b><div class="seg"><button class="on" onclick="view('site',this)">Customer</button><button onclick="view('owner',this)">Owner view</button></div></div>
+
+<div id="site">
+ <div class="hero">
+  <h1>Time out, on Station Road, Urmston.</h1>
+  <p>Massage, facials, brows and lashes, nails, waxing, spray tans and male grooming.</p>
+  <div class="status"><span class="dot"></span><div><b id="openTxt">Open today</b><small id="openSub">10:00 – 20:00</small></div></div>
+  <button class="big" data-step="1" onclick="openPlan()">Find a time that suits me</button>
+ </div>
+
+ <div class="card">
+  <h2>Opening hours</h2>
+  <div class="hrs" id="hrs"></div>
+  <div class="src">One set of hours, kept in one place, shown the same on every page and on Google. (Taken from your current home page.)</div>
+ </div>
+
+ <div class="card">
+  <h2>What this preview fixes</h2>
+  <div class="cmp">
+   <div class="now"><b>Now</b><ul><li>Home page shows one set of hours</li><li>Contact page shows two other sets</li><li>Header social icons point to a different name</li></ul></div>
+   <div class="fixed"><b>Fixed</b><ul><li>Hours entered once, shown everywhere</li><li>"Open now" so clients don't guess</li><li>Same hours on your Google listing</li></ul></div>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>Treatments</h2>
+  <div class="tr"><span>Hot stone massage</span><span>Indian head massage</span><span>Facials</span><span>HD brows</span><span>LVL lashes</span><span>Nails &amp; BIAB</span><span>Waxing</span><span>Spray tan</span><span>Male grooming</span><span>Gift vouchers</span></div>
+ </div>
+
+ <footer>Free preview made for The Retreat by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</div>
+
+<div id="owner">
+ <h2 style="font-weight:400;font-size:24px;margin-bottom:6px">Your hours, in one place</h2>
+ <p style="font-size:14px;color:#6b7d71;margin-bottom:14px">Change a day here and the website, footer, contact page and Google listing all update together. Example only.</p>
+ <div id="edits"></div>
+ <div class="sync"><b>Shown the same on</b>
+  <div><span>Home page</span><span class="g">✓ in sync</span></div>
+  <div><span>Contact page</span><span class="g">✓ in sync</span></div>
+  <div><span>Footer</span><span class="g">✓ in sync</span></div>
+  <div><span>Google listing</span><span class="g">✓ in sync</span></div>
+ </div>
+ <div class="sync"><b>Bookings today</b>
+  <div><span>10:00 Customer 1 · Facial</span><span class="g">Confirmed</span></div>
+  <div><span>13:30 Customer 2 · LVL lashes</span><span class="g">Confirmed</span></div>
+  <div id="nb" style="display:none"><span id="nbt"></span><span style="color:var(--warn);font-weight:700">New</span></div>
+ </div>
+</div>
+</div>
+
+<div class="modal" id="m">
+ <div class="box">
+  <div class="pg on" id="p1">
+   <h3>Pick a day</h3>
+   <div class="wk" id="wk"></div>
+   <div class="info" id="dayInfo">Choose a day to see the hours.</div>
+   <button class="ok" data-step="3" onclick="pg(2)">See treatments</button>
+  </div>
+  <div class="pg" id="p2">
+   <h3>Choose a treatment</h3>
+   <button class="ch" data-step="4" onclick="tr(this,'Facial')">Facial</button>
+   <button class="ch" onclick="tr(this,'Hot stone massage')">Hot stone massage</button>
+   <button class="ch" onclick="tr(this,'LVL lashes')">LVL lashes</button>
+   <button class="ch" onclick="tr(this,'Nails / BIAB')">Nails / BIAB</button>
+   <div class="slots" id="slots"></div>
+   <button class="ok" data-step="6" onclick="pg(3)">Next</button>
+  </div>
+  <div class="pg" id="p3">
+   <h3>Your details</h3>
+   <input placeholder="Your name" data-step="7" data-fill="Alex">
+   <input placeholder="Mobile number" inputmode="tel" data-step="8" data-fill="07000 000000">
+   <button class="ok" data-step="9" onclick="pg(4)">Book it</button>
+   <div class="demo">Demo only: nothing is sent or charged.</div>
+  </div>
+  <div class="pg" id="p4" style="text-align:center">
+   <div class="tick">✓</div><h3>Booked ✓</h3><p id="sum" style="font-size:15px;margin-bottom:14px"></p>
+   <button class="ok" data-step="10" onclick="closePlan()">Done</button>
+  </div>
+ </div>
+</div>
+
+<script>
+const H=[['Monday','10:00','17:00'],['Tuesday','10:00','20:00'],['Wednesday','10:00','20:00'],['Thursday','10:00','20:00'],['Friday','10:00','18:00'],['Saturday','10:00','16:00'],['Sunday','','']];
+let day='',t='Facial',slot='';
+function draw(){hrs.innerHTML=H.map((h,i)=>`<div class="${i==1?'today':''}"><span>${h[0]}</span><span>${h[1]?h[1]+' – '+h[2]:'Closed'}</span></div>`).join('');
+ edits.innerHTML=H.map((h,i)=>`<div class="ed"><span>${h[0]}</span><select onchange="H[${i}][2]=this.value;draw()">${['','16:00','17:00','18:00','20:00'].map(v=>`<option ${v==h[2]?'selected':''} value="${v}">${v?h[1]+' – '+v:'Closed'}</option>`).join('')}</select></div>`).join('');
+ openSub.textContent=H[1][1]+' – '+H[1][2]+' (Tuesday)'}
+draw();
+function view(id,b){document.querySelectorAll('.seg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');site.style.display=id=='site'?'block':'none';owner.style.display=id=='owner'?'block':'none'}
+function openPlan(){m.classList.add('open');pg(1)}
+function closePlan(){m.classList.remove('open');nb.style.display='flex';nbt.textContent=slot+' New booking · '+t}
+function pg(n){document.querySelectorAll('.pg').forEach((p,i)=>p.classList.toggle('on',i==n-1));if(n==4)sum.textContent=t+' · '+day+' at '+slot}
+const short=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+H.forEach((h,i)=>{const b=document.createElement('button');b.innerHTML=short[i]+'<br>'+(8+i);if(!h[1])b.classList.add('x');if(i==3)b.dataset.step='2';
+ b.onclick=()=>{if(!h[1]){dayInfo.textContent='Closed on '+h[0]+'s.';return}day=h[0]+' '+(8+i)+' Dec';document.querySelectorAll('.wk button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');dayInfo.innerHTML='<b>'+h[0]+':</b> open '+h[1]+' – '+h[2]+'. Free times are shown on the next step.';mk(h)};wk.appendChild(b)});
+function mk(h){const s=+h[1].slice(0,2),e=+h[2].slice(0,2),out=[];for(let x=s;x<e-1;x+=2)out.push(String(x).padStart(2,'0')+':'+(x%4?'30':'00'));slots.innerHTML='';out.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v;if(i==1)b.dataset.step='5';b.onclick=()=>{slot=v;document.querySelectorAll('.slots button').forEach(y=>y.classList.remove('sel'));b.classList.add('sel')};slots.appendChild(b)})}
+function tr(b,v){t=v;document.querySelectorAll('.ch').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}
+mk(H[3]);
+</script>
+</body>
+</html>

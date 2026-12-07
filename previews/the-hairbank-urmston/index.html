@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The HairBank, Urmston · free preview</title>
+<style>
+:root{--ink:#2a2320;--rose:#b5525b;--blush:#f6e7e4;--cream:#fffaf6;--line:#e8d9d4;--ok:#1fa86b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--ink);line-height:1.45}
+.sans{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:480px;margin:0 auto}
+.tabs{display:flex;position:sticky;top:0;z-index:5;background:var(--ink)}
+.tabs button{flex:1;padding:12px 0;border:0;background:none;color:#f6e7e4;font:600 13px -apple-system,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
+.tabs button.on{opacity:1;border-bottom:3px solid var(--rose)}
+.hero{padding:34px 22px 28px;background:radial-gradient(circle at 85% 10%,#f2c9c4 0,transparent 55%),linear-gradient(160deg,#fbeeea,#fffaf6)}
+.kicker{font:600 11px -apple-system,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:38px;line-height:1.05;margin:10px 0 10px;font-weight:400}
+h1 i{color:var(--rose)}
+.hero p{font-size:16px;max-width:320px}
+.cta{display:block;width:100%;margin-top:22px;padding:16px;border:0;border-radius:40px;background:var(--rose);color:#fff;font:700 17px -apple-system,Arial,sans-serif;box-shadow:0 8px 20px rgba(181,82,91,.3)}
+.mini{font:13px -apple-system,Arial,sans-serif;color:#7a6a66;margin-top:10px;text-align:center}
+section{padding:26px 22px;border-top:1px solid var(--line)}
+h2{font-size:23px;font-weight:400;margin-bottom:12px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font:600 14px -apple-system,Arial,sans-serif}
+.svc small{display:block;font-weight:400;color:#7a6a66;margin-top:3px}
+table{width:100%;font:15px -apple-system,Arial,sans-serif;border-collapse:collapse}
+td{padding:7px 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right}
+.closed{color:#a19490}
+.note{background:var(--blush);border-radius:12px;padding:12px 14px;font:14px -apple-system,Arial,sans-serif}
+footer{padding:22px;text-align:center;font:12px -apple-system,Arial,sans-serif;color:#7a6a66;border-top:1px solid var(--line)}
+/* booking sheet */
+.sheet{display:none;position:fixed;inset:0;background:rgba(42,35,32,.55);z-index:10;align-items:flex-end}
+.sheet.open{display:flex}
+.panel{background:var(--cream);width:100%;max-width:480px;margin:0 auto;border-radius:22px 22px 0 0;padding:20px 20px 26px;max-height:92vh;overflow:auto;font-family:-apple-system,Arial,sans-serif}
+.bar{display:flex;gap:6px;margin-bottom:16px}.bar i{flex:1;height:4px;border-radius:3px;background:var(--line)}.bar i.on{background:var(--rose)}
+.panel h3{font:400 24px Georgia,serif;margin-bottom:12px}
+.opt{display:block;width:100%;text-align:left;padding:14px;margin-bottom:8px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:15px}
+.opt.sel{border-color:var(--rose);background:#fff3f2}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}
+.days button{padding:10px 0;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:13px}
+.days button b{display:block;font-size:17px}
+.days button.sel{border-color:var(--rose);background:#fff3f2}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.times button{padding:11px 0;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:14px}
+.times button.sel{background:var(--rose);color:#fff;border-color:var(--rose)}
+input{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;margin-bottom:10px;background:#fff}
+.go{width:100%;padding:15px;border:0;border-radius:40px;background:var(--ink);color:#fff;font-weight:700;font-size:16px;margin-top:8px}
+.demo{font-size:12px;color:#7a6a66;text-align:center;margin-top:10px}
+.done{text-align:center;padding:18px 0}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--ok);color:#fff;font-size:40px;line-height:74px;margin:0 auto 14px}
+.step{display:none}.step.on{display:block}
+/* owner */
+#owner{display:none;padding:22px;font-family:-apple-system,Arial,sans-serif}
+#owner h2{font-family:Georgia,serif}
+.row{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:14px}
+.row b{font-size:15px}.pill{font-size:11px;padding:4px 8px;border-radius:20px;background:#e7f6ee;color:#137a4c;font-weight:700}
+.pill.new{background:#fde8e6;color:var(--rose)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="tabs"><button class="on" onclick="tab('site',this)">Customer view</button><button onclick="tab('owner',this)">Owner view</button></div>
+
+<div id="site">
+  <div class="hero">
+    <div class="kicker">Station Road · Urmston</div>
+    <h1>The <i>HairBank</i></h1>
+    <p>Colour, cuts, treatments, extensions, bridal and prom hair. Book your chair in under a minute, day or night.</p>
+    <button class="cta" data-step="1" onclick="openBook()">Book an appointment</button>
+    <div class="mini">No phone call needed · you get a confirmation straight away</div>
+  </div>
+
+  <section>
+    <h2>What we do</h2>
+    <div class="svc">
+      <div>Colour<small>full head, roots, toners</small></div>
+      <div>Cut &amp; style<small>ladies, gents, children</small></div>
+      <div>Treatments<small>for tired or dry hair</small></div>
+      <div>Extensions<small>consultation first</small></div>
+      <div>Bridal &amp; prom<small>trials and on the day</small></div>
+      <div>Blow dry<small>for a night out</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Opening hours</h2>
+    <table>
+      <tr><td>Monday</td><td class="closed">Closed</td></tr>
+      <tr><td>Tuesday</td><td>10:00 – 19:00</td></tr>
+      <tr><td>Wednesday</td><td>09:30 – 15:00</td></tr>
+      <tr><td>Thursday</td><td>10:00 – 19:00</td></tr>
+      <tr><td>Friday</td><td>10:00 – 17:00</td></tr>
+      <tr><td>Saturday</td><td>08:30 – 16:30</td></tr>
+      <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="note"><b>Why this page:</b> your current site mentions booking online, but there is no booking button on it, and a theme message ("Please select a page for the Contact Slideout…") shows on the home and contact pages. This preview fixes both: one clean page with a real Book button.</div>
+  </section>
+
+  <footer>Free preview made for The HairBank by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</div>
+
+<div id="owner">
+  <h2>Today's bookings</h2>
+  <p style="font-size:14px;color:#7a6a66;margin:4px 0 14px">Every online booking lands here and on your phone. Example entries only.</p>
+  <div class="row"><div><b>09:30</b> Customer 1<br>Colour, roots</div><span class="pill">Confirmed</span></div>
+  <div class="row"><div><b>11:00</b> Customer 2<br>Cut &amp; style</div><span class="pill">Confirmed</span></div>
+  <div class="row"><div><b>13:15</b> Customer 3<br>Treatment</div><span class="pill">Confirmed</span></div>
+  <div class="row" id="newRow" style="display:none"><div><b id="nrT">15:30</b> New online booking<br><span id="nrS">Cut &amp; style</span></div><span class="pill new">New</span></div>
+  <p style="font-size:13px;color:#7a6a66;margin-top:14px">You choose which days and times open up online, and block out breaks or holidays in one tap.</p>
+</div>
+</div>
+
+<div class="sheet" id="sheet">
+ <div class="panel">
+  <div class="bar"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="step on" id="s1">
+    <h3>What would you like?</h3>
+    <button class="opt" data-step="2" onclick="pick(this,'Cut & style')">Cut &amp; style</button>
+    <button class="opt" onclick="pick(this,'Colour')">Colour</button>
+    <button class="opt" onclick="pick(this,'Treatment')">Treatment</button>
+    <button class="opt" onclick="pick(this,'Bridal or prom trial')">Bridal or prom trial</button>
+    <button class="go" data-step="3" onclick="go(2)">Next</button>
+  </div>
+  <div class="step" id="s2">
+    <h3>Pick a day and time</h3>
+    <div class="days" id="days"></div>
+    <div class="times" id="times"></div>
+    <button class="go" data-step="6" onclick="go(3)">Next</button>
+  </div>
+  <div class="step" id="s3">
+    <h3>Your details</h3>
+    <input placeholder="Your name" data-step="7" data-fill="Sam">
+    <input placeholder="Mobile number" inputmode="tel" data-step="8" data-fill="07000 000000">
+    <button class="go" data-step="9" onclick="go(4)">Confirm booking</button>
+    <div class="demo">Demo only: nothing is sent or charged.</div>
+  </div>
+  <div class="step" id="s4">
+    <div class="done"><div class="tick">✓</div><h3>Booked ✓</h3><p id="summary" style="font-size:15px"></p><p class="demo">In the real version you'd get a text and an email, and the salon sees it in the Owner view.</p>
+    <button class="go" data-step="10" onclick="closeBook()">Done</button></div>
+  </div>
+ </div>
+</div>
+
+<script>
+let svc='Cut & style',day='',time='';
+function tab(id,b){document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');site.style.display=id=='site'?'block':'none';owner.style.display=id=='owner'?'block':'none'}
+function openBook(){sheet.classList.add('open');go(1)}
+function closeBook(){sheet.classList.remove('open');document.getElementById('newRow').style.display='flex';nrT.textContent=time;nrS.textContent=svc}
+function pick(b,v){svc=v;document.querySelectorAll('#s1 .opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}
+function go(n){document.querySelectorAll('.step').forEach((s,i)=>s.classList.toggle('on',i==n-1));document.querySelectorAll('.bar i').forEach((x,i)=>x.classList.toggle('on',i<n));
+ if(n==4)summary.textContent=svc+' · '+day+' at '+time}
+// next five open days (Tue–Sat)
+const open={2:['10:00','11:30','13:00','15:30','17:00','18:00'],3:['09:30','11:00','12:30','13:30'],4:['10:00','12:00','14:30','16:00','17:30','18:15'],5:['10:00','11:15','13:00','14:45','16:00'],6:['08:30','10:00','11:30','13:00','14:30','15:30']};
+const d=new Date(2026,11,8),names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];let k=0;
+while(k<5){if(open[d.getDay()]){const dd=new Date(d),b=document.createElement('button');b.innerHTML=names[dd.getDay()]+'<b>'+dd.getDate()+'</b>';if(k==0)b.dataset.step='4';b.onclick=()=>{day=names[dd.getDay()]+' '+dd.getDate()+' Dec';document.querySelectorAll('.days button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');showTimes(open[dd.getDay()])};days.appendChild(b);k++}d.setDate(d.getDate()+1)}
+function showTimes(t){times.innerHTML='';t.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x;if(i==1)b.dataset.step='5';b.onclick=()=>{time=x;document.querySelectorAll('.times button').forEach(y=>y.classList.remove('sel'));b.classList.add('sel')};times.appendChild(b)})}
+showTimes(open[2]);
+</script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Express City Cleaning · free preview</title>
+<style>
+:root{--blue:#1565c0;--navy:#0d2546;--sky:#e8f1fc;--aqua:#16b3c4;--line:#d5e2f2;--ok:#1fa86b;--bg:#f6f9fd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy)}
+.wrap{max-width:480px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:17px}.logo span{color:var(--aqua)}
+.sw{font-size:12px;border:1.5px solid var(--blue);color:var(--blue);background:#fff;border-radius:20px;padding:6px 12px;font-weight:700}
+.hero{padding:26px 18px;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(22,179,196,.35)}
+.hero h1{font-size:29px;line-height:1.12;position:relative;z-index:1}
+.hero p{margin-top:8px;font-size:15px;opacity:.9;position:relative;z-index:1}
+.pc{margin-top:18px;background:#fff;border-radius:16px;padding:14px;position:relative;z-index:1;color:var(--navy)}
+.pc label{font-size:13px;font-weight:700}
+.pcr{display:flex;gap:8px;margin-top:8px}
+.pcr input{flex:1;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;text-transform:uppercase}
+.pcr button{padding:0 16px;border:0;border-radius:10px;background:var(--aqua);color:#fff;font-weight:800;font-size:15px}
+.res{margin-top:10px;font-size:14px;display:none}
+.res.on{display:block}
+.yes{color:#137a4c;font-weight:700}
+.q{display:block;width:100%;margin-top:10px;padding:14px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;font-size:16px}
+.blk{padding:22px 18px}
+.blk h2{font-size:20px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.it{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;font-weight:700}
+.it i{display:block;width:30px;height:30px;border-radius:9px;background:var(--sky);margin-bottom:8px;position:relative}
+.it i:after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--aqua)}
+.areas{display:flex;flex-wrap:wrap;gap:6px}.areas span{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 11px;font-size:13px}
+.why{background:#fff;border:1px dashed #9db8da;border-radius:14px;padding:14px;font-size:14px;line-height:1.5}
+.hours{font-size:15px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+footer{text-align:center;font-size:12px;color:#5a6f8c;padding:22px 18px 30px}
+/* quote wizard */
+.wiz{display:none;position:fixed;inset:0;background:#fff;z-index:30;overflow:auto}
+.wiz.on{display:block}
+.wh{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);font-weight:800}
+.wh button{border:0;background:var(--sky);border-radius:50%;width:32px;height:32px;font-size:16px}
+.prog{height:5px;background:var(--sky)}.prog b{display:block;height:5px;background:var(--aqua);width:25%;transition:width .3s}
+.wb{padding:20px 18px;max-width:480px;margin:0 auto}
+.wb h3{font-size:22px;margin-bottom:14px}
+.op{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:14px;margin-bottom:8px;font-size:15px}
+.op.sel{border-color:var(--blue);background:var(--sky)}
+.cnt{display:flex;align-items:center;justify-content:space-between;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:15px}
+.cnt button{width:34px;height:34px;border-radius:50%;border:0;background:var(--sky);font-size:18px;font-weight:800}
+.cnt b{display:inline-block;width:30px;text-align:center}
+.up{border:2px dashed #9db8da;border-radius:14px;padding:22px;text-align:center;font-size:14px;color:#5a6f8c;margin-bottom:12px;background:var(--bg)}
+.up.got{border-color:var(--ok);color:#137a4c;background:#eefaf3}
+.wb input,.wb textarea{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;margin-bottom:8px;font-family:inherit}
+.nx{width:100%;padding:15px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:800;font-size:16px;margin-top:6px}
+.dm{text-align:center;font-size:12px;color:#5a6f8c;margin-top:10px}
+.st{display:none}.st.on{display:block}
+.tk{width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;line-height:72px;text-align:center;margin:20px auto 12px}
+/* owner */
+#own{display:none;padding:18px}
+.lead{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;font-size:14px}
+.lead b{font-size:15px}.lead .tg{float:right;font-size:11px;font-weight:800;background:var(--sky);color:var(--blue);border-radius:20px;padding:4px 9px}
+.lead .tg.n{background:#e7f6ee;color:#137a4c}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">Express City <span>Cleaning</span></div><button class="sw" id="swb" onclick="sw()">Owner view</button></header>
+
+<div id="site">
+ <div class="hero">
+  <h1>Carpets, sofas and end of tenancy cleans across Manchester.</h1>
+  <p>Check we cover your area and ask for a quote in one minute. No phone call needed.</p>
+  <div class="pc">
+   <label for="pcode">Do we cover you?</label>
+   <div class="pcr"><input id="pcode" placeholder="Your postcode" data-step="1" data-fill="M30 0"><button data-step="2" onclick="check()">Check</button></div>
+   <div class="res" id="res"><span class="yes">✓ Yes, we cover your area.</span> Usually within our 15 mile radius of Salford and Leigh.</div>
+   <button class="q" data-step="3" onclick="openW()">Get my quote</button>
+  </div>
+ </div>
+
+ <div class="blk">
+  <h2>What we clean</h2>
+  <div class="grid">
+   <div class="it"><i></i>Carpets &amp; rugs</div>
+   <div class="it"><i></i>Sofas &amp; upholstery</div>
+   <div class="it"><i></i>Mattresses</div>
+   <div class="it"><i></i>End of tenancy</div>
+   <div class="it"><i></i>Homes &amp; offices</div>
+   <div class="it"><i></i>Odour treatment</div>
+  </div>
+ </div>
+
+ <div class="blk" style="padding-top:0">
+  <h2>Areas we cover</h2>
+  <div class="areas"><span>Salford</span><span>Eccles</span><span>Manchester</span><span>Leigh</span><span>Worsley</span><span>Swinton</span><span>Urmston</span><span>Wigan</span><span>Atherton</span><span>+ more</span></div>
+ </div>
+
+ <div class="blk" style="padding-top:0">
+  <h2>Office hours</h2>
+  <div class="hours">Monday to Saturday, 9:00 – 18:00</div>
+ </div>
+
+ <div class="blk" style="padding-top:0">
+  <div class="why"><b>Why this preview:</b> on your current site, people who want to know if you cover them are asked to "please call for details", the contact page footer still says 2016, and the "Proud to work for" section is empty. Here, the postcode check and quote form answer that straight away, so you get the job details and photos before you call back.</div>
+ </div>
+
+ <footer>Free preview made for Express City Cleaning by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</div>
+
+<div id="own">
+ <h2 style="margin-bottom:6px">Quote requests</h2>
+ <p style="font-size:14px;color:#5a6f8c;margin-bottom:14px">Each request arrives with the job, the size and photos, so you can price it before you ring. Example entries only.</p>
+ <div id="newLead"></div>
+ <div class="lead"><span class="tg">Called back</span><b>Customer 1 · M6</b><br>End of tenancy, 2 bed flat · 4 photos</div>
+ <div class="lead"><span class="tg">Booked</span><b>Customer 2 · WN7</b><br>Sofa, 3 seater, fabric · 2 photos</div>
+ <div class="lead"><span class="tg">Booked</span><b>Customer 3 · M30</b><br>Carpets, 3 rooms and stairs · 5 photos</div>
+</div>
+</div>
+
+<div class="wiz" id="wiz">
+ <div class="wh"><button onclick="closeW()">✕</button>Your quote</div>
+ <div class="prog"><b id="pb"></b></div>
+ <div class="wb">
+  <div class="st on" id="w1"><h3>What needs cleaning?</h3>
+   <button class="op" data-step="4" onclick="sel(this,'Carpets')">🧽 Carpets &amp; stairs</button>
+   <button class="op" onclick="sel(this,'Sofa / upholstery')">🛋️ Sofa / upholstery</button>
+   <button class="op" onclick="sel(this,'End of tenancy')">🔑 End of tenancy</button>
+   <button class="op" onclick="sel(this,'Mattress')">🛏️ Mattress</button>
+   <button class="nx" data-step="5" onclick="st(2)">Next</button></div>
+  <div class="st" id="w2"><h3>How big is the job?</h3>
+   <div class="cnt">Rooms<span><button onclick="c('r',-1)">−</button><b id="r">2</b><button data-step="6" onclick="c('r',1)">+</button></span></div>
+   <div class="cnt">Stairs and landing<span><button onclick="c('s',-1)">−</button><b id="s">0</b><button data-step="7" onclick="c('s',1)">+</button></span></div>
+   <button class="nx" data-step="8" onclick="st(3)">Next</button></div>
+  <div class="st" id="w3"><h3>Add a photo or two</h3>
+   <div class="up" id="up" data-step="9" onclick="this.classList.add('got');this.textContent='✓ 2 photos added (demo)'">📷 Tap to add photos of the stains or rooms</div>
+   <textarea rows="3" placeholder="Anything we should know? (pets, parking, stains)"></textarea>
+   <button class="nx" data-step="10" onclick="st(4)">Next</button></div>
+  <div class="st" id="w4"><h3>Where shall we send it?</h3>
+   <input placeholder="Your name" data-step="11" data-fill="Jo">
+   <input placeholder="Mobile number" inputmode="tel" data-step="12" data-fill="07000 000000">
+   <button class="nx" data-step="13" onclick="st(5)">Send my quote request</button>
+   <div class="dm">Demo only: nothing is sent or charged.</div></div>
+  <div class="st" id="w5" style="text-align:center"><div class="tk">✓</div><h3>Thanks, we'll call you back ✓</h3><p id="sm" style="font-size:15px;margin-bottom:16px"></p>
+   <button class="nx" data-step="14" onclick="closeW()">Back to the site</button></div>
+ </div>
+</div>
+
+<script>
+let job='Carpets',cnt={r:2,s:0},sent=false;
+function sw(){const o=own.style.display!='block';own.style.display=o?'block':'none';site.style.display=o?'none':'block';swb.textContent=o?'Customer view':'Owner view'}
+function check(){res.classList.add('on')}
+function openW(){wiz.classList.add('on');st(1)}
+function closeW(){wiz.classList.remove('on');if(sent){newLead.innerHTML='<div class="lead"><span class="tg n">New</span><b>New request · '+(pcode.value||'M30').toUpperCase()+'</b><br>'+job+', '+cnt.r+' rooms'+(cnt.s?' + stairs':'')+' · 2 photos</div>'}}
+function sel(b,v){job=v;document.querySelectorAll('.op').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}
+function c(k,d){cnt[k]=Math.max(0,cnt[k]+d);document.getElementById(k).textContent=cnt[k]}
+function st(n){document.querySelectorAll('.st').forEach((x,i)=>x.classList.toggle('on',i==n-1));pb.style.width=(n*20)+'%';if(n==5){sent=true;sm.textContent=job+', '+cnt.r+' rooms'+(cnt.s?' and stairs':'')+'. In the real version you get this with the photos.'}}
+</script>
+</body>
+</html>
