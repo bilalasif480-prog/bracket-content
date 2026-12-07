@@ -23,3 +23,12 @@ Why: posting and stats through the API cost far fewer tokens than Chrome + scree
 - Secrets live only in Bilal's private Doc (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN). Access token: `POST https://oauth2.googleapis.com/token` (grant_type=refresh_token).
 - Upload a Short: resumable `POST https://www.googleapis.com/upload/youtube/v3/videos?part=snippet,status`, title ≤100 chars ending "#Shorts", description = caption + "More: bracketkw.com", selfDeclaredMadeForKids=false, privacyStatus=private + publishAt (18:30 Kuwait) to schedule. ~1,600 of 10,000 daily quota units per upload.
 - Allowed domains: oauth2.googleapis.com, www.googleapis.com.
+
+## Daily API posting (Bilal, 7 Dec 2026: "do it with the API, it's better")
+From week-06 on, reels are NOT scheduled in Business Suite. After Bilal's yes, the weekly reel task sets each entry in `week-NN/schedule.json` to `"status": "approved"`, `"post_via": "api"`, `"time": "21:00"` (Kuwait). A cloud scheduled task runs every day at 20:58 Kuwait and publishes that day's approved entries at ~21:00:
+1. Token: read META_USER_TOKEN from Bilal's private Doc "bracket-meta-token (PRIVATE)" with the Google Drive connector. Never print or commit it.
+2. Instagram (tested 7 Dec, works): `POST /17841476309861979/media` media_type=REELS, video_url + cover_url = raw.githubusercontent.com links to the mp4 and cover in this repo (repo must be pushed first), caption, share_to_feed=true → poll `?fields=status_code` until FINISHED (~30 s) → `POST /17841476309861979/media_publish` creation_id=<id>.
+3. Facebook page: page token from `/1481588185026996?fields=access_token`; `POST /1481588185026996/video_reels` upload_phase=start → `POST https://rupload.facebook.com/video-upload/v21.0/<video_id>` with headers `Authorization: OAuth <page token>` and `file_url: <raw mp4 link>` → `POST /1481588185026996/video_reels` upload_phase=finish, video_id, video_state=PUBLISHED, description=<caption>. **Needs `rupload.facebook.com` in the cloud's allowed websites (blocked as of 7 Dec).** Until then, post the Facebook copy in Business Suite (Bilal's Mac) or tell Bilal.
+4. Location tag: the API has no "Manchester" text field; skip it unless a Facebook place id is known.
+5. YouTube Shorts: scheduled once a week with the upload API (publishAt 18:00 UTC) when a valid YouTube token is available; otherwise YouTube Studio in Chrome.
+6. Log in `week-NN/SCHEDULED.md` (time + permalink per platform), commit, push. Never post an entry twice (check SCHEDULED.md first). Never post anything not marked approved.
