@@ -38,49 +38,51 @@ const slide = (label, inner, dark) =>
 
 const sets = {
   'free-check': [
-    slide('Free check', `<h1>Not sure what's <em>costing you customers?</em></h1><p>I'll check it for free and show you what I find.</p>`, true),
-    slide('Free check', `<h1>What I can <em>check</em></h1><ul>
-      <li><i>01</i><div>Your Google Maps listing</div></li>
-      <li><i>02</i><div>Your website on a phone</div></li>
-      <li><i>03</i><div>How fast enquiries get a reply</div></li>
-      <li><i>04</i><div>Your Google reviews</div></li>
-      <li><i>05</i><div>Whether AI answers mention you</div></li></ul>`),
-    slide('Free check', `<h1>How to <em>ask</em></h1><p>Comment the word from any reel, or DM me the word CHECK.</p>
-      <div class="cta">You get a short screenshot report.<small>Free. No sales call.</small></div>`),
+    slide('Free check', `<h1>Customers searching for you… <em>and finding someone else?</em></h1><p>It's often one small thing. I'll find it for free.</p>`, true),
+    slide('Free check', `<h1>What I <em>check for free</em></h1><ul>
+      <li><i>01</i><div>Can people find you on Google Maps?</div></li>
+      <li><i>02</i><div>Does your website work on a phone?</div></li>
+      <li><i>03</i><div>Can customers book or order online?</div></li>
+      <li><i>04</i><div>Do messages get a quick reply?</div></li>
+      <li><i>05</i><div>Do your Google reviews get answers?</div></li></ul>`),
+    slide('Free check', `<h1>How to <em>get it</em></h1><p>Send me a DM with your business name.</p>
+      <div class="cta">You get a short report with screenshots.<small>Free. No sales call.</small></div>`),
   ],
   'services': [
-    slide('Services', `<h1>Five ways I <em>fix it</em></h1><ul>
-      <li><i>01</i><div>Websites</div></li><li><i>02</i><div>Mobile apps</div></li>
-      <li><i>03</i><div>AI agents</div></li><li><i>04</i><div>SEO</div></li><li><i>05</i><div>GEO</div></li></ul>`, true),
-    slide('Websites', `<h1>A website that <em>brings enquiries</em></h1><ul>
-      <li><i>→</i><div>Built for phones first</div></li>
+    slide('Services', `<h1>Your problem. <em>My fix.</em></h1><ul>
+      <li><i>→</i><div>Not showing on Google<small>SEO</small></div></li>
+      <li><i>→</i><div>No website, or an old one<small>A new website</small></div></li>
+      <li><i>→</i><div>Missed calls and messages<small>An AI agent</small></div></li>
+      <li><i>→</i><div>Customers want an app<small>A mobile app</small></div></li>
+      <li><i>→</i><div>Not in ChatGPT's answers<small>GEO</small></div></li></ul>`, true),
+    slide('Websites', `<h1>A website that <em>gets you enquiries</em></h1><ul>
+      <li><i>→</i><div>Works well on a phone</div></li>
       <li><i>→</i><div>Ready for Google</div></li>
-      <li><i>→</i><div>I write the text<small>from one short call</small></div></li></ul>`),
-    slide('Apps + AI agents', `<h1>Apps and <em>AI agents</em></h1><ul>
-      <li><i>→</i><div>iOS and Android apps<small>for your customers or your staff</small></div></li>
-      <li><i>→</i><div>An AI agent that answers and books<small>on WhatsApp and your website, then hands over to you</small></div></li></ul>`),
-    slide('SEO + GEO', `<h1>Get <em>found</em></h1><ul>
+      <li><i>→</i><div>I write the words for you<small>from one short call</small></div></li></ul>`),
+    slide('AI agents', `<h1>Never miss a <em>customer message</em></h1><p>An AI agent answers customers on WhatsApp and your website, takes bookings, and passes anything tricky to you.</p>`),
+    slide('Apps', `<h1>An app for your <em>customers or staff</em></h1><p>iPhone and Android. Bookings, orders, loyalty, or the jobs your team does every day.</p>`),
+    slide('SEO + GEO', `<h1>Get found when <em>people search</em></h1><ul>
       <li><i>SEO</i><div>On Google and Google Maps</div></li>
-      <li><i>GEO</i><div>In AI answers<small>ChatGPT, Gemini, Perplexity, Google AI Overviews</small></div></li></ul>`),
+      <li><i>GEO</i><div>In AI answers<small>like ChatGPT and Gemini</small></div></li></ul>`),
   ],
   'how-it-works': [
-    slide('How it works', `<div class="step">STEP 1 / 4</div><h1>Free <em>check</em></h1><p>I look at the problem and send you what I found.</p>`, true),
-    slide('How it works', `<div class="step">STEP 2 / 4</div><h1>Free <em>preview</em></h1><p>A one-page preview of the fix, made for your business.</p>`),
-    slide('How it works', `<div class="step">STEP 3 / 4</div><h1><em>Build</em></h1><p>Scope and price agreed in writing first. You follow it on a preview link and approve it.</p>`),
-    slide('How it works', `<div class="step">STEP 4 / 4</div><h1><em>Launch</em></h1><p>Checked before launch. 30 days of free fixes. You own it.</p>`),
+    slide('How it works', `<div class="step">STEP 1 / 4</div><h1>Free <em>check</em></h1><p>Tell me your business. I send you what's losing you customers.</p>`, true),
+    slide('How it works', `<div class="step">STEP 2 / 4</div><h1>Free <em>preview</em></h1><p>I show you the fix, made for your business, so you can see it first.</p>`),
+    slide('How it works', `<div class="step">STEP 3 / 4</div><h1><em>Build</em></h1><p>Price agreed in writing first. You see it as it's built and approve it.</p>`),
+    slide('How it works', `<div class="step">STEP 4 / 4</div><h1><em>Launch</em></h1><p>Checked before it goes live. 30 days of free fixes. It's yours.</p>`),
   ],
   'work': [
-    slide('Work', `<h1>Booking system for an <em>AC company</em></h1><ul>
-      <li><i>→</i><div>Online booking in 4 steps</div></li>
-      <li><i>→</i><div>Owner dashboard</div></li>
-      <li><i>→</i><div>Technician page</div></li>
-      <li><i>→</i><div>WhatsApp and email messages</div></li>
-      <li><i>→</i><div>Parts shop</div></li></ul><p style="font-size:34px">Client kept anonymous.</p>`, true),
-    slide('Work', `<h1><em>bracketkw.com</em></h1><p>Designed, written and built by me. Phone first, ready for Google.</p>`),
+    slide('Work', `<h1 style="font-size:86px">A booking system for an <em>AC company</em></h1><ul>
+      <li><i>→</i><div>Customers book in 4 steps</div></li>
+      <li><i>→</i><div>The owner sees every job on one screen</div></li>
+      <li><i>→</i><div>Technicians get their own page</div></li>
+      <li><i>→</i><div>Automatic WhatsApp and email updates</div></li>
+      <li><i>→</i><div>A parts shop</div></li></ul><p style="font-size:34px">Client name kept private.</p>`, true),
+    slide('Work', `<h1><em>bracketkw.com</em></h1><p>Designed, written and built by me. Works on any phone, ready for Google.</p>`),
   ],
   'about': [
-    slide('About', `<h1>Hi, I'm <em>Bilal.</em></h1><p>I help small businesses fix things like missed bookings and not showing up on Google.</p>`, true),
-    slide('About', `<h1>Based in Kuwait, <em>working with UK businesses</em></h1><p>Remotely, on WhatsApp and video calls, at UK-friendly hours. Manchester first.</p>`),
+    slide('About', `<h1>Hi, I'm <em>Bilal.</em></h1><p>I fix the things that cost small businesses customers: not showing on Google, missed messages and old websites.</p>`, true),
+    slide('About', `<h1>Based in Kuwait, <em>working with UK businesses</em></h1><p>All online: WhatsApp and video calls, at UK-friendly hours. Manchester first.</p>`),
     slide('About', `<h1>Say <em>hi</em></h1><div class="cta">DM @bracketkw<small>or visit bracketkw.com</small></div>`),
   ],
 };
