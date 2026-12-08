@@ -331,3 +331,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 12:15 Kuwait · pm: §22 — comment → DM → one inbox message (email for Ltd, website contact form for others); slow start ~5/day.
 - 2026-12-08 12:18 Kuwait · pm: §23 — sole traders with a public business email now get one email too (Bilal's decision, PECR risk explained).
 - 2026-12-08 12:20 Kuwait · pm: §24 — free preview shown bold in emails, in subject, and in capitals on contact forms.
+- 2026-12-08 12:20 Kuwait · pm: updated 3 scheduled tasks to the new flow (comments = warm-up, no follow/like; salesman queues next-day warm-ups, marks email/form due, sends contact forms max 5/day; email task emails DM'd leads 1–2 days later incl. sole traders, bold free preview, no-doubling check).
