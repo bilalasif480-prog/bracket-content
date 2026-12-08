@@ -317,3 +317,9 @@ In every email and contact-form message the free preview must be impossible to m
 - Subject names it, e.g. "Free preview for <Business name>: your new website".
 - Emails (HTML): right after the first line, a bold line on its own, e.g. **"I've made you a FREE preview of the fix. No cost, no obligation."**, then the preview picture/link. Contact forms (plain text): the same line in capitals on its own line: "FREE PREVIEW, NO COST: <what it is>".
 - Keep it honest: the preview really is free; no price, no fake urgency. Opt-out line stays at the end.
+
+## 25. More UK directories as lead sources (Bilal, 8 Dec 2026: "as many as possible, only authentic ones")
+Besides Google Maps, Yell, Companies House and Instagram, also find owner-run small businesses (Greater Manchester first) on these established UK directories: **Checkatrade, TrustATrader, FreeIndex, Thomson Local, Scoot, Cylex UK, Treatwell (salons/beauty), Fresha (salons/beauty), Hitched (wedding suppliers), Manchester's own business directories (e.g. Marketing Manchester / local council business directories)**.
+- Look at listings by hand like a person would; no bulk scraping or downloading lists; follow each site's terms; skip any site that blocks access or needs payment.
+- Use a directory only to FIND the business and spot its problem (no website, broken site, no booking, weak reviews). Take the email only from the business's OWN website, Instagram Contact button, Facebook page or the email it chose to publish on its listing; never a directory's relay/contact form for selling, never a guessed address.
+- Same flow and limits as everything else (§20–§24): comment → DM → one email/form; no doubling; slow, spam-safe pace (§19). Log the source name in sales/bracket-leads.md.
