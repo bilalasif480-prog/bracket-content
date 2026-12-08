@@ -358,3 +358,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 22:10 Kuwait · pm: groomer reel remade with plain wording and reposted via API (IG + FB); old IG one to be archived by Bilal.
 - 2026-12-08 22:20 Kuwait · pm: week-05 reels 2,3,5,6,7 fixed now (plain wording, re-voiced, re-rendered). YouTube Shorts still old: replace in Studio when Mac Chrome is back.
 - 2026-12-08 22:30 Kuwait · pm: bakery reel rebuilt (no-deposit cake, Comment DEPOSIT); nails payoff clarified; checklist items 14–15 (problem owner can't fix alone; show it happening).
+- 2026-12-08 22:35 Kuwait · pm: checklist item 16 — every reel's problem must come from a sourced row in the research sheet; bakery deposit problem added as row 50.
