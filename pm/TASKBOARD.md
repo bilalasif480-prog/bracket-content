@@ -357,3 +357,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 22:12 Kuwait · pm: week-05 clarity check after the groomer reel confused Bilal; fixes for r52, r53, r55, r56, r57 in pm/reports/2026-12-08-week05-clarity-fixes.md, applied by each day's 16:47 review.
 - 2026-12-08 22:10 Kuwait · pm: groomer reel remade with plain wording and reposted via API (IG + FB); old IG one to be archived by Bilal.
 - 2026-12-08 22:20 Kuwait · pm: week-05 reels 2,3,5,6,7 fixed now (plain wording, re-voiced, re-rendered). YouTube Shorts still old: replace in Studio when Mac Chrome is back.
+- 2026-12-08 22:30 Kuwait · pm: bakery reel rebuilt (no-deposit cake, Comment DEPOSIT); nails payoff clarified; checklist items 14–15 (problem owner can't fix alone; show it happening).

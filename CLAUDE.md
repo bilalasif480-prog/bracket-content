@@ -78,6 +78,8 @@ Content now posts without Bilal checking first, so every reel, carousel and stor
 11. Posting must be checked after it happens: at 21:05 Kuwait confirm via the API that today's reel is live on IG + FB; if not, post it via the API at once (8 Dec: a Business Suite backup failed silently and the reel went out 18 min late).
 12. Never switch a reel from the API to Business Suite (or back) without re-checking both before 21:00, so it can't be missed or doubled.
 13. The problem must make sense to a non-tech owner in one look, with no step they have to work out (8 Dec groomer reel: "Instagram asked him to log in" confused Bilal himself). Show the plain loss ("couldn't see her prices, so he booked elsewhere"), not the technical reason.
+14. The problem must be one the owner CAN'T easily fix alone in two minutes, and the fix must show what Bracket builds doing the work by itself (8 Dec: the bakery "wrong hours" reel was dropped because owners just change their hours; the nails reel now shows the reminder text going out automatically). Ask: "Would the owner say 'I can do that myself'?" If yes, pick another problem.
+15. Show it happening, not a box that says it (8 Dec groomer turn was a flat grey "No prices" box; better: the customer taps around, messages, gets no reply, books elsewhere in one tap).
 **New mistakes are added here (Bilal, 8 Dec 2026):** whenever the daily review, a report or Bilal finds a new mistake, the PM/daily review adds it as a new numbered item in this list in the same run (one short line: what to check + the date and what went wrong), commits it, and every later reel is checked against it.
 If any item fails, fix it or drop that piece. Never post "nearly right".
 

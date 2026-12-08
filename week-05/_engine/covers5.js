@@ -2,7 +2,7 @@
 const { C } = require('./lib');
 const SET = {
   51: { r: 'r51', t: 1.6, l1: 'Loads of likes.', l2: 'Empty diary.', bg: C.ink, c1: '#fff', c2: C.peach, s: 128 },
-  52: { r: 'r52', t: 2.9, l1: 'Google said', l2: '“open”.', bg: C.red, c1: '#fff', c2: C.ink, s: 140 },
+  52: { r: 'r52', t: 1.2, l1: 'Cake baked.', l2: 'Never collected.', bg: C.red, c1: '#fff', c2: C.ink, s: 108 },
   53: { r: 'r53', t: 2.7, l1: 'ChatGPT never', l2: 'named his clinic.', bg: '#2a9d8f', c1: '#fff', c2: '#ffe28a', s: 106 },
   54: { r: 'r54', t: 1.1, l1: 'Friday night.', l2: 'Losing orders.', bg: C.ink, c1: '#fff', c2: C.red, s: 124 },
   55: { r: 'r55', t: 1.3, l1: 'Empty chair.', l2: 'Again.', bg: '#8e7cc3', c1: '#fff', c2: C.ink, s: 140 },

@@ -105,7 +105,7 @@ function payoff(t) {
     if (t > 11.3) inner += W.pop(820, 1020, eb(seg(t, 11.3, 11.6)), `<rect x="700" y="975" width="230" height="90" rx="36" fill="#e4e0dc"/>` + W.T('YES ✓', 815, 1035, 40, INK, { ls: 0 }));
     if (t > 11.8) inner += W.pop(620, 1180, eb(seg(t, 11.8, 12.05)), `<rect x="352" y="1130" width="536" height="96" rx="48" fill="${C.green}"/>` + W.T('Confirmed · Sat 10:00', 620, 1192, 36, '#fff', { ls: 0 }));
     s += W.phone(270, 410, 700, 1100, inner, { k: eb(seg(t, PAY + .05, PAY + .35)), demo: false });
-    s += S.head(t, PAY + .1, 'Now a reminder goes | *the* *day* *before.*', { col: '#fff', acc: C.peach, size: 86, y: 150 });
+    s += S.head(t, PAY + .1, 'A reminder now goes | *by* *itself,* *a* *day* *before.*', { col: '#fff', acc: C.peach, size: 86, y: 150 });
   } else {
     // the chair is full: client sitting, hand on the cushion, tech painting
     s += Ch.person(180, G + 30, t, { ...tech, pose: 'reach', mood: 'happy', s: .95 });

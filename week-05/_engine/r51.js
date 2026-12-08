@@ -98,16 +98,22 @@ function turn(t) {
   // blurred grid of her photos behind
   for (let i = 0; i < 9; i++) inner += `<rect x="${330 + (i % 3) * 216}" y="${700 + Math.floor(i / 3) * 216}" width="208" height="208" fill="${['#e9d3b0', '#cfe9f5', '#f2b8cc'][i % 3]}" opacity=".7"/>`;
   inner += `<rect x="322" y="494" width="656" height="1000" fill="#fff" opacity=".55"/>`;
-  const k = eb(seg(lt, .15, .45));
-  inner += W.pop(650, 1050, k, `<rect x="360" y="840" width="580" height="420" rx="30" fill="#fff" stroke="#dbdbdb" stroke-width="4"/>` +
-    W.T('No prices', 650, 930, 44, INK, { ls: -.5 }) + W.T('No opening hours', 650, 985, 34, '#737373', { w: 800, ls: 0 }) +
-    `<rect x="400" y="1030" width="500" height="86" rx="16" fill="#cfcfcf"/>` + W.T('Book now', 650, 1086, 38, '#8a8a8a', { ls: 0 }) + `<line x1="430" y1="1073" x2="870" y2="1073" stroke="#e0463a" stroke-width="7"/>` + W.T('No way to book', 650, 1190, 34, '#e0463a', { ls: 0 }));
+  // her page: lovely photos, but no prices and no book button; he messages, no reply
+  inner = `<rect x="322" y="494" width="656" height="1000" fill="#fff"/>` +
+    `<circle cx="400" cy="560" r="44" fill="#f2b8cc"/>` + W.T('yourgroomers', 470, 572, 30, INK, { a: 'start', ls: 0 }) +
+    `<rect x="340" y="630" width="620" height="54" rx="12" fill="#efefef"/>` + W.T('Bio: Dog grooming · Stockport · DM me', 650, 666, 24, '#555', { ls: 0 });
+  for (let i = 0; i < 6; i++) inner += `<rect x="${336 + (i % 3) * 212}" y="${700 + Math.floor(i / 3) * 212}" width="204" height="204" rx="6" fill="${['#e9d3b0', '#cfe9f5', '#f2b8cc'][i % 3]}"/>` + `<circle cx="${438 + (i % 3) * 212}" cy="${790 + Math.floor(i / 3) * 212}" r="40" fill="#fff" opacity=".6"/>`;
+  const k = eb(seg(lt, .25, .55));
+  inner += W.pop(650, 1250, k, `<rect x="350" y="1140" width="600" height="230" rx="24" fill="#fff" stroke="#dbdbdb" stroke-width="4"/>` +
+    `<rect x="440" y="1165" width="480" height="70" rx="35" fill="#3797f0"/>` + W.T('How much for a wash and cut?', 680, 1210, 26, '#fff', { ls: 0 }) +
+    W.T(lt > 1.0 ? 'Sent · no reply' : 'Sent', 870, 1275, 24, '#8a8a8a', { ls: 0 }) +
+    (lt > 1.0 ? W.T('No prices · No Book button', 650, 1335, 28, '#e0463a', { ls: 0 }) : ''));
   let s = `<rect width="1080" height="1920" fill="${INK}"/>`;
   for (let i = 0; i < 20; i++) s += `<circle cx="${(i * 197) % 1080}" cy="${(i * 331) % 1920}" r="${4 + i % 3 * 3}" fill="#3a3634"/>`;
   s += W.phone(300, 430, 700, 1080, inner, { k: 1, demo: false });
   s += `<circle cx="180" cy="1640" r="130" fill="#fff" stroke="${C.peach}" stroke-width="8"/>` + Ch.head(180, 1650, t, { ...cust, mood: lt > .6 ? 'shock' : 'tired', s: 1 });
-  if (lt > .9) s += Ch.bubble(250, 1400, 'How do I|book her?', seg(lt, .9, 1.1), { tail: -40, size: 42 });
-  s += S.head(t, TURN + .05, 'No prices. | *No* *way* *to* *book.*', { col: '#fff', acc: C.peach, size: 88, y: 150 });
+  if (lt > .9) s += Ch.bubble(250, 1400, 'How much|is it?', seg(lt, .9, 1.1), { tail: -40, size: 42 });
+  s += S.head(t, TURN + .05, 'No prices. | *No* *reply.*', { col: '#fff', acc: C.peach, size: 88, y: 150 });
   return s;
 }
 
