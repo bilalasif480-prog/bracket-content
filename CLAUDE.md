@@ -73,6 +73,10 @@ Content now posts without Bilal checking first, so every reel, carousel and stor
 7. No clipped or overlapping text on any frame; check 0, ~4, ~8, ~11, ~15 s and the last frame.
 8. Caption: Manchester first line, the free check + "no sales call", "More: bracketkw.com", UK hashtags; posting time 21:00 Kuwait.
 9. Never post the same item twice; check SCHEDULED.md first.
+10. Open on the loss the owner feels TODAY, not an old cause; something must visibly move in the first 3 s (8 Dec lesson: barber "One bad review. Two years old." held 8 s).
+11. Posting must be checked after it happens: at 21:05 Kuwait confirm via the API that today's reel is live on IG + FB; if not, post it via the API at once (8 Dec: a Business Suite backup failed silently and the reel went out 18 min late).
+12. Never switch a reel from the API to Business Suite (or back) without re-checking both before 21:00, so it can't be missed or doubled.
+**New mistakes are added here (Bilal, 8 Dec 2026):** whenever the daily review, a report or Bilal finds a new mistake, the PM/daily review adds it as a new numbered item in this list in the same run (one short line: what to check + the date and what went wrong), commits it, and every later reel is checked against it.
 If any item fails, fix it or drop that piece. Never post "nearly right".
 
 ## No shortcuts (Bilal, 2 Dec 2026)
