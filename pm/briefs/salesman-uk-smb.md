@@ -311,3 +311,9 @@ Cold DMs mostly sit unseen in "Message requests". So each lead gets every allowe
 
 ## 23. Sole traders get email too (Bilal, 8 Dec 2026; overrides "limited companies only" in §6, §10i, §12, §13a, §13f, §20, §22)
 Bilal decided in chat that sole traders and partnerships with a **public business email** (Instagram Contact button, website, Google/Facebook page) also get ONE email, same timing as §20 (1–2 weekdays after the DM). He was told UK PECR treats sole traders as individuals and accepts that risk. Extra care for these: plain honest B2B message about their business only, never a personal address or a guessed one, clear opt-out line, stop instantly on any "no"/"unsubscribe"/complaint and mark "no". If they have no email, use the website contact form (§22). Same no-doubling check, same slow pace (§19).
+
+## 24. Make the free preview stand out (Bilal, 8 Dec 2026)
+In every email and contact-form message the free preview must be impossible to miss:
+- Subject names it, e.g. "Free preview for <Business name>: your new website".
+- Emails (HTML): right after the first line, a bold line on its own, e.g. **"I've made you a FREE preview of the fix. No cost, no obligation."**, then the preview picture/link. Contact forms (plain text): the same line in capitals on its own line: "FREE PREVIEW, NO COST: <what it is>".
+- Keep it honest: the preview really is free; no price, no fake urgency. Opt-out line stays at the end.
