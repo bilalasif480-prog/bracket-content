@@ -349,3 +349,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 18:30 Kuwait · pm: spam check every weekday before emails (Postmaster, morning Chrome run logs result; email runs gate on it). spam check 2026-12-08: not enough data (domain just added).
 - 2026-12-08 18:50 Kuwait · pm: comments only on checked prospects with a real problem (no random hashtag businesses); 8 Dec comments went to businesses that already had sites, fixed going forward.
 - 2026-12-08 18:55 Kuwait · pm: §29 — every channel only to businesses with a checked problem; honest convincing steps. CLAUDE.md override.
+- 2026-12-08 16:20 UK · salesman emails 15:47 run: 3 sent (0 after DM, 0 Companies House, 3 Maps/Yell: tailor Manchester M4, locksmith Rochdale, dry cleaner Prestwich; all Ltd), 3 previews (premium, live), 0 replies, 0 bounces. Day total 5. Devine Plumbing (E5) Ltd confirmed 08945663.
