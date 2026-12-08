@@ -97,7 +97,7 @@ function turn(t) {
       W.T(n, 200, y + 80, 40, '#5f6368', { a: 'start', mono: 1, w: 700, ls: 0 }) + W.T('Closes ' + v, 200, y + 170, 76, INK, { a: 'start', ls: -2 }) + `</g>`);
   });
   if (lt > 1.4) s += M.stamp(540, 1520, t, TURN + 1.4, 'WHICH ONE?', { w: 600, size: 72, rot: -6 });
-  s += S.head(t, TURN + .05, 'Three places. | *Three* *different* *times.*', { col: '#fff', acc: C.peach, size: 88, y: 170 });
+  s += S.head(t, TURN + .05, 'Google, site and door: | *three* *different* *times.*', { col: '#fff', acc: C.peach, size: 88, y: 170 });
   return s;
 }
 

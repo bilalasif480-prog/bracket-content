@@ -71,7 +71,7 @@ function turn(t) {
   s += `</g></g>`;
   for (let i = 0; i < 8; i++) { const p = (lt * .8 + i / 8) % 1; s += `<circle cx="${f(380 + i * 45 + Math.sin(p * 9) * 20)}" cy="${f(1250 - p * 360)}" r="${f(10 + i % 3 * 5)}" fill="#fff" opacity="${f(1 - p)}"/>`; }
   if (lt > .9) s += M.stamp(540, 1520, t, TURN + .9, '9 OF 10 STAMPS', { w: 640, size: 60, rot: -5 });
-  s += S.head(t, TURN + .05, 'And his stamp card? | *In* *the* *wash.*', { col: INK, acc: C.red, size: 92, y: 150 });
+  s += S.head(t, TURN + .05, 'Her stamp card | for his café? | *In* *the* *wash.*', { col: INK, acc: C.red, size: 92, y: 150 });
   return s;
 }
 
@@ -84,7 +84,7 @@ function cons(t) {
   s += `<rect x="170" y="1060" width="120" height="16" rx="6" fill="#7a4b2f"/><rect x="360" y="1060" width="120" height="16" rx="6" fill="#7a4b2f"/>`;
   const lt = t - CONS;
   s += W.pop(830, 1000, eb(seg(lt, .3, .6)), `<rect x="700" y="900" width="260" height="200" rx="28" fill="#fff" stroke="${INK}" stroke-width="6"/>` + W.T('No app.', 830, 970, 40, INK, { ls: -.5 }) + W.T('No nudge.', 830, 1025, 40, INK, { ls: -.5 }) + W.T('No reason.', 830, 1080, 40, C.red, { ls: -.5 }));
-  s += S.head(t, CONS + .05, 'Nothing reminded her | *about* *his* *café.*', { col: INK, acc: C.red, size: 86, y: 150 });
+  s += S.head(t, CONS + .05, 'Nothing reminded her | *to* *come* *back.*', { col: INK, acc: C.red, size: 86, y: 150 });
   return s;
 }
 

@@ -45,7 +45,7 @@ function hook(t) {
   let s = chat(t, 1.3, 560, { list: LIST });
   // small reaction window: the dentist, looking at the screen
   s += `<rect x="740" y="1240" width="280" height="280" rx="40" fill="#cfe9f5" stroke="#fff" stroke-width="6"/>` + Ch.head(880, 1400, t, { ...doc, mood: t > 2.4 ? 'shock' : 'smile', s: .95 });
-  s += S.head(t, -2, 'She asked AI | for a dentist… it sent | her *past* *his* *door.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
+  s += S.head(t, -2, 'She asked ChatGPT | for a dentist… it | *never* *named* *him.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
   return s;
 }
 
@@ -87,7 +87,7 @@ function turn(t) {
     const y = 1140 + i * 90;
     s += W.pop(540, y, eb(seg(lt, a, a + .25)), `<rect x="190" y="${y - 38}" width="700" height="76" rx="38" fill="#fde3df"/>` + W.T(m, 250, y + 14, 38, INK, { a: 'start', w: 800, ls: -.5 }) + `<circle cx="840" cy="${y}" r="26" fill="${C.red}"/><path d="M829 ${y - 11} l22 22 M851 ${y - 11} l-22 22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`);
   });
-  s += S.head(t, TURN + .05, 'His website said | *almost* *nothing.*', { col: INK, acc: C.red, size: 96, y: 170 });
+  s += S.head(t, TURN + .05, 'His website didn’t say | *what* *he* *does.*', { col: INK, acc: C.red, size: 96, y: 170 });
   return s;
 }
 
@@ -97,7 +97,7 @@ function cons(t) {
   let s = chat(t, -1, 380, { list: LIST.map((x, i) => [x[0], i === 2 && lt > .9]) });
   if (lt > 1.0) s += W.pop(540, 1360, eb(seg(lt, 1.0, 1.3)), `<rect x="260" y="1300" width="560" height="110" rx="55" fill="${C.green}"/>` + W.T('Booked ✓ Withington', 540, 1372, 42, '#fff', { ls: -.5 }));
   s += `<circle cx="150" cy="1480" r="100" fill="#cfe9f5" stroke="#fff" stroke-width="6"/>` + Ch.head(150, 1490, t, { ...doc, mood: 'sad', s: .8 });
-  s += S.head(t, CONS + .05, 'So AI had *nothing* | *to* *go* *on.*', { col: '#fff', acc: C.peach, size: 88, y: 130 });
+  s += S.head(t, CONS + .05, 'So ChatGPT picked | *a* *clinic* *that* *did.*', { col: '#fff', acc: C.peach, size: 88, y: 130 });
   return s;
 }
 
@@ -117,7 +117,7 @@ function payoff(t) {
     s += Ch.person(S.tw(t, 12.5, 13.3, 1150, 760, k => k), G + 30, t, { ...her, pose: t < 13.3 ? 'walk' : 'wave', mood: 'happy', s: .95, dir: -1 });
     s += Ch.head(320, 1010, t, { ...doc, mood: 'happy', s: .75 });
     s += confetti(600, 900, 12.9, t, 16);
-    s += S.head(t, 12.5, 'So AI has something | *to* *go* *on.*', { col: INK, acc: C.red, size: 88, y: 160 });
+    s += S.head(t, 12.5, 'Now ChatGPT can | *name* *his* *clinic.*', { col: INK, acc: C.red, size: 88, y: 160 });
   }
   return s;
 }

@@ -95,7 +95,7 @@ function cons(t) {
   miss.forEach(([m, a], i) => { if (lt < a) return; const yy = 980 + i * 90;
     s += W.pop(540, yy, eb(seg(lt, a, a + .25)), `<rect x="170" y="${yy - 38}" width="740" height="76" rx="38" fill="#fde3df"/>` + W.T('Never says ' + m, 220, yy + 14, 36, INK, { a: 'start', w: 800, ls: -.5 }) + `<circle cx="860" cy="${yy}" r="26" fill="${C.red}"/><path d="M849 ${yy - 11} l22 22 M871 ${yy - 11} l-22 22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`); });
   s += `<circle cx="170" cy="1430" r="110" fill="#fff" stroke="${C.peach}" stroke-width="7"/>` + Ch.head(170, 1440, t, { ...spark, mood: 'shock', s: .9 });
-  s += S.head(t, CONS + .05, 'His website never said | *what* *or* *where.*', { col: '#fff', acc: C.peach, size: 84, y: 150 });
+  s += S.head(t, CONS + .05, 'His site never said | *“electrician”.*', { col: '#fff', acc: C.peach, size: 84, y: 150 });
   return s;
 }
 

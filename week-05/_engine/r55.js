@@ -59,7 +59,7 @@ function story(t) {
   if (lt > 1.7) inner += W.T('…nothing.', 620, 1060, 60, '#cfcac5', { ls: -1, op: clamp((lt - 1.7) / .3) });
   s += W.phone(270, 410, 700, 1100, inner, { k: eb(seg(lt, 0, .3)), demo: false });
   s += `<circle cx="170" cy="1560" r="120" fill="#fff" stroke="${INK}" stroke-width="6"/>` + Ch.head(170, 1570, t, { ...tech, mood: 'tired', s: .95 });
-  s += S.head(t, STORY + .05, 'Booked by DM | *on* *Tuesday.*', { col: INK, acc: C.red, size: 96, y: 160 });
+  s += S.head(t, STORY + .05, 'Customer booked | *on* *Tuesday.*', { col: INK, acc: C.red, size: 96, y: 160 });
   return s;
 }
 
@@ -77,7 +77,7 @@ function turn(t) {
   // bedside phone: no reminder
   s += `<rect x="960" y="1180" width="100" height="200" fill="#5b4a3a"/><rect x="975" y="1140" width="70" height="40" rx="8" fill="${INK}"/><rect x="981" y="1146" width="58" height="28" rx="5" fill="#5a6470"/>`;
   if (up) s += Ch.bubble(420, 860, 'It’s TODAY?!', seg(lt, 1.0, 1.2), { tail: -60, size: 50 });
-  s += S.head(t, TURN + .05, 'She didn’t mean | to miss it. | *Nobody* *reminded* *her.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
+  s += S.head(t, TURN + .05, 'No reminder. | *The* *customer* | *forgot.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
   return s;
 }
 
