@@ -355,3 +355,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 22:05 Kuwait · pm: Past-mistakes checklist now grows: items 10–12 added (today's lessons); new mistakes get added by the daily review/PM in the same run.
 - 2026-12-08 22:08 Kuwait · pm: checklist item 13 — the problem must be clear to a non-tech owner in one look (groomer 'log in' reel confused Bilal).
 - 2026-12-08 22:12 Kuwait · pm: week-05 clarity check after the groomer reel confused Bilal; fixes for r52, r53, r55, r56, r57 in pm/reports/2026-12-08-week05-clarity-fixes.md, applied by each day's 16:47 review.
+- 2026-12-08 22:10 Kuwait · pm: groomer reel remade with plain wording and reposted via API (IG + FB); old IG one to be archived by Bilal.
