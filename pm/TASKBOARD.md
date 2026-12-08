@@ -340,3 +340,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 14:25 UK · salesman · forum (first run): 0 replies, 0 answered. Rules read and saved in pm/forum-log.md; profile website + about filled. No thread from the last 3 days fit our services.
 - 2026-12-08 12:33 UK · pm · engagement: 6 comments, 0 warm-ups (no leads marked "warm-up due" yet; 6 other Greater Manchester businesses from hashtags). No warnings. pm/engagement-log.md
 - 2026-12-08 17:50 Kuwait · pm · daily review (scheduled): barber reviews 145 / 8.0 s (12:50 figures; Meta API now blocked, code 200/5258005); lesson unchanged: open on a loss felt today, break the hair/beauty run; today's reel changed: no. Groomer reel IG scheduled 21:00 in Business Suite (API can't post); FB draft needs Bilal's click; schedule.json entry 1 → business_suite. week-05/SCHEDULED.md
+- 2026-12-08 17:55 Kuwait · pm: §26 — emails show a visible 'Open your free preview: <link>' line under the picture.

@@ -53,6 +53,7 @@ Some scheduled tasks run on Bilal's Mac and their stored prompts can't be edited
 - **Weekly report (Friday 17:43):** the plan is 7 reels a week, ONE a day at 21:00 Kuwait, on Instagram + Facebook + YouTube Shorts, illustrated story style (reel rules 1–10). No cartoon-vs-mystery comparison, no 14-reel/2-a-day plan, no "Bilal films" ideas (Bilal, 5 Dec: no filming). Judge each reel by real numbers and say which problems/hooks to repeat.
 - **Friday research:** feeds next week's 7 reels (one per problem, rule 9) and the salesman's angles; Reddit stays off for research.
 - **Panel tests are stopped** (rule 7) in every task.
+- **Visible preview link in emails (Bilal, 8 Dec 2026):** under the clickable preview picture, always add a visible line "Open your free preview: <full live link>". Brief §26.
 - **More lead sources (Bilal, 8 Dec 2026):** the salesman and the email task may also find businesses on established UK directories (Checkatrade, TrustATrader, FreeIndex, Thomson Local, Scoot, Cylex UK, Treatwell, Fresha, Hitched, local Manchester directories), by hand, emails only from the business's own published contact. Brief §25.
 - **Daily comments = warm-up for DMs (Bilal, 8 Dec 2026):** the daily comments task first picks businesses due an Instagram DM in the next 1–2 weekdays (from `sales/bracket-leads.md`), leaves one helpful comment on a recent post (no follow); the salesman then DMs warmed leads first. Details: `pm/briefs/salesman-uk-smb.md` §21. Emails to limited companies go 1–2 days after the DM, never twice (§20).
 

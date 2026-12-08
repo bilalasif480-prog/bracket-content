@@ -323,3 +323,6 @@ Besides Google Maps, Yell, Companies House and Instagram, also find owner-run sm
 - Look at listings by hand like a person would; no bulk scraping or downloading lists; follow each site's terms; skip any site that blocks access or needs payment.
 - Use a directory only to FIND the business and spot its problem (no website, broken site, no booking, weak reviews). Take the email only from the business's OWN website, Instagram Contact button, Facebook page or the email it chose to publish on its listing; never a directory's relay/contact form for selling, never a guessed address.
 - Same flow and limits as everything else (§20–§24): comment → DM → one email/form; no doubling; slow, spam-safe pace (§19). Log the source name in sales/bracket-leads.md.
+
+## 26. Visible preview link (Bilal, 8 Dec 2026: "I can see the preview, but no link")
+In every email the preview picture stays clickable, AND right under it there is a plain visible link line: "Open your free preview: <full live preview address>" (e.g. https://bracket-previews.pages.dev/<slug>/). Write the real address as the link text so the owner sees exactly where it goes; never hide it behind the picture only.
