@@ -64,6 +64,14 @@ Some scheduled tasks run on Bilal's Mac and their stored prompts can't be edited
 - **More lead sources (Bilal, 8 Dec 2026):** the salesman and the email task may also find businesses on established UK directories (Checkatrade, TrustATrader, FreeIndex, Thomson Local, Scoot, Cylex UK, Treatwell, Fresha, Hitched, local Manchester directories), by hand, emails only from the business's own published contact. Brief §25.
 - **Daily comments = warm-up for DMs (Bilal, 8 Dec 2026):** the daily comments task first picks businesses due an Instagram DM in the next 1–2 weekdays (from `sales/bracket-leads.md`), leaves one helpful comment on a recent post (no follow); the salesman then DMs warmed leads first. Details: `pm/briefs/salesman-uk-smb.md` §21. Emails to limited companies go 1–2 days after the DM, never twice (§20).
 
+## 🔒 The winning shape: every reel, never changed (Bilal, 9 Dec 2026 01:08: "keep this, don't change it")
+From the two winners (4 Dec salon hair dye ~1,700 views; 5 Dec "11 pm" 1,579 views). The problem changes every reel (rule 9); this shape never does. No agent or task may change it without Bilal's yes in chat.
+1. **0–1 s:** a loss happening right now, in a short painful line (e.g. "She lost five bookings today.").
+2. **Feeling:** show how the owner feels (stressed, panicking, watching money walk away).
+3. **~6 s:** a real twist: why it's happening, shown happening.
+4. **The fix:** shown working on screen by itself, simple and clear.
+5. **Spoken ending:** "I can fix this for you." + one easy action ("Comment REPLY…").
+
 ## Past mistakes: check every item before anything posts (Bilal, 8 Dec 2026: "no more mistakes like before")
 Content now posts without Bilal checking first, so every reel, carousel and story must pass ALL of these, checked by looking at the actual frames/slides:
 1. End card shows THIS reel's own "Comment WORD" (never "Comment START"; week-05's fx.endOnly ignores the CTA, so use w5.endCard).
