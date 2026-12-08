@@ -85,6 +85,12 @@ Content now posts without Bilal checking first, so every reel, carousel and stor
 If any item fails, fix it or drop that piece. Never post "nearly right".
 
 ## No shortcuts (Bilal, 2 Dec 2026)
+**Repeated 8 Dec 2026 (Bilal, angry: "no shortcuts in making videos or anything else, ever"):** speed is never a reason. Every reel is made in full, in this order, and no step is skipped even when Bilal is waiting or a fix is "urgent":
+1. Problem: a sourced row from the research sheet (item 16) that the owner can't fix alone (item 14).
+2. Feeling: write in one line what the owner FEELS in this moment (embarrassed, panicking, gutted, tired, losing money) and what the customer feels; the hook and the turn must make the viewer feel it, not just read it.
+3. Story on paper first: 5 beats (hook loss today → how it happened → the turn, shown happening → what it cost → the fix working by itself), each one plain enough for a non-tech owner (items 13, 15).
+4. Build fresh, then watch the WHOLE reel frame by frame (every second, not 5 frames), read every word as a busy owner, and run the full Past-mistakes list.
+5. Only then post. If there is no time to do all five properly, keep the old reel or skip the slot: never post a rushed one.
 Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
 
 ## Website changes keep the profile current (Bilal, 1 Dec 2026)
