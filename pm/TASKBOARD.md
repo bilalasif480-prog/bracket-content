@@ -345,3 +345,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 18:06 Kuwait · pm: §27 — app-style browser previews for app-fit businesses (bookings, loyalty, memberships); website previews for the rest.
 - 2026-12-08 18:12 Kuwait · pm: art-of-tea preview: party form now takes name, mobile and email; owner view shows them with Call/Text/Email; full A–Z flow check rule added to §27.
 - 2026-12-08 18:20 Kuwait · pm: §28 — emails only to limited companies/LLPs (no sole traders; they get contact forms); more Ltd emails, ~10/day rising +5/week while clean. CLAUDE.md updated + override.
+- 2026-12-08 18:25 Kuwait · pm: bracketkw.com added + verified in Google Postmaster Tools; Monday spam-rate check added to §28.
