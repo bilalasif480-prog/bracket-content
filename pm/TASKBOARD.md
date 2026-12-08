@@ -353,3 +353,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 21:16 Kuwait · instapulse · evening check (read-only, Meta API, working again): 3 followers, 21 posts; 0 comments IG/FB (3 d), 0 CTA words. Tonight's groomer reel NOT live on IG/FB at 21:16 (Business Suite schedule didn't publish). Barber reviews 148 views/8.2 s at 24 h (stalled); views flat on older reels. analytics/week-05.md
 - 2026-12-08 21:20 Kuwait · pm: groomer reel failed in Business Suite at 21:00; posted via API at ~21:20 on IG + FB. Reels 2–7 post via API as planned.
 - 2026-12-08 22:05 Kuwait · pm: Past-mistakes checklist now grows: items 10–12 added (today's lessons); new mistakes get added by the daily review/PM in the same run.
+- 2026-12-08 22:08 Kuwait · pm: checklist item 13 — the problem must be clear to a non-tech owner in one look (groomer 'log in' reel confused Bilal).
