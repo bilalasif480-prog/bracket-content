@@ -1,0 +1,17 @@
+# UK Business Forums log (salesman)
+
+Account: Bilal's own (registered 8 Dec 2026). Public repo: no usernames, names, emails or reply text here.
+
+## Forum rules (read 8 Dec 2026; follow every run)
+1. Terms of Membership: no spam or unsolicited promotion; posts must be accurate, honestly held, and must not deceive or misrepresent who you are.
+2. Self promotion (founder's pinned post "What Constitutes Self Promotion"): answer the poster's question properly FIRST; a short mention of your business after a real answer is tolerated.
+3. Never reply with only "I do this, DM me"; no sales brochures, multiple links, images or blog-style pitches. New accounts that do this are banned on sight.
+4. Pitching your service directly is fine only when the poster asks for a supplier (that belongs in "I'm Looking For A..."), and still keep it short.
+5. Accounts using the forum "excessively" can be suspended (fair use), so keep a low, human pace. No signature setting is offered to this account; our own two-week rule (no selling, no links until 22 Dec 2026) is stricter anyway.
+
+Profile (8 Dec 2026): website field set to bracketkw.com and About set to "Websites, apps and AI for small businesses" (both were empty). Company name was already "Bracket". Nothing else changed.
+
+## Runs
+| Date | Thread | Action | Reply to us |
+|---|---|---|---|
+| 2026-12-08 | none | 0 replies: no thread from 5 to 8 Dec fit (only a competitor's site review, vendor research posts, intros and off-topic advice); inbox had only the forum's welcome message | no |
