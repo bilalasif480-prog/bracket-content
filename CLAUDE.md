@@ -54,6 +54,19 @@ Some scheduled tasks run on Bilal's Mac and their stored prompts can't be edited
 - **Friday research:** feeds next week's 7 reels (one per problem, rule 9) and the salesman's angles; Reddit stays off for research.
 - **Panel tests are stopped** (rule 7) in every task.
 
+## Past mistakes: check every item before anything posts (Bilal, 8 Dec 2026: "no more mistakes like before")
+Content now posts without Bilal checking first, so every reel, carousel and story must pass ALL of these, checked by looking at the actual frames/slides:
+1. End card shows THIS reel's own "Comment WORD" (never "Comment START"; week-05's fx.endOnly ignores the CTA, so use w5.endCard).
+2. First line is short (6–11 words) and painful; no long or puzzling hooks (6 Dec salon reel, 16 words, held only 8 s).
+3. Plain words only: no vague lines like "Not sure what's costing you customers?" (8 Dec highlights had to be remade). Name the concrete problem.
+4. Not the same business type or problem as the last reels (three salon reels in a row hurt views, 4–6 Dec).
+5. Voice says "I can fix this for you." then the CTA; no silent or abrupt ending; reel ~17–17.6 s.
+6. No price, no "WAIT…", no made-up clients/results/stats, no DEMO label needed (generic names only).
+7. No clipped or overlapping text on any frame; check 0, ~4, ~8, ~11, ~15 s and the last frame.
+8. Caption: Manchester first line, the free check + "no sales call", "More: bracketkw.com", UK hashtags; posting time 21:00 Kuwait.
+9. Never post the same item twice; check SCHEDULED.md first.
+If any item fails, fix it or drop that piece. Never post "nearly right".
+
 ## No shortcuts (Bilal, 2 Dec 2026)
 Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
 
