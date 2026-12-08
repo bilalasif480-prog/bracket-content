@@ -297,3 +297,14 @@ Cold DMs land in "Message requests", which owners rarely open. So every lead is 
 - The daily comments run (12:07 UK) picks its businesses from the leads due a DM in the next 1–2 weekdays first (then other Manchester businesses if there are fewer than 6). For each: leave ONE genuinely helpful, specific comment on a recent post (Bilal, 8 Dec 2026: do NOT follow them; comment only) (no selling, no link, never the same text twice). Log "warmed <date>".
 - The DM batch prefers leads marked "warmed" 1+ day earlier. If a warmed lead follows back or replies to the comment, DM it first (it is no longer cold).
 - Limits stay: max 6 comments a day, max 10 DMs a day, stop on any Instagram warning. Never follow leads from @bracketkw.
+
+## 22. Reach them where they actually look (Bilal, 8 Dec 2026)
+Cold DMs mostly sit unseen in "Message requests". So each lead gets every allowed channel, spaced out, until one reaches them:
+1. Day 1: one helpful comment on a recent post (§21). Comments send a notification, so they see the name.
+2. Day 2–3: the Instagram DM (§1–§12).
+3. Day 3–5: ONE message that lands in their inbox:
+   - **Limited company / LLP:** one email to their public business email (§20).
+   - **Sole trader / partnership, or no email found:** their website's own "Contact us" form, if it has one (found via Google Maps / Yell). Same honest message as the email: short, their real problem, the free preview offer, signed "Bilal, Bracket · bracketkw.com", opt-out line. Skip any form that says no sales/marketing/solicitation, and never fill a form that needs a login or payment.
+- One message per channel per business, ever. The no-doubling check (§20) covers forms too: log "form sent <date>" only.
+- Still no cold WhatsApp, no cold texts, no calls by the agents.
+- Email and form pace: start around 5 a day in total and raise slowly only while nothing bounces or goes to spam (§19).
