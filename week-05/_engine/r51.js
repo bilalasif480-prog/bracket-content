@@ -87,7 +87,7 @@ function story(t) {
   if (t > 5.3) s += M.ripple(560, 760, t, 5.35);
   s += Ch.person(165, 1590, t, { ...cust, pose: 'phoneIdle', mood: 'smile', s: .85, acc: { ...cust.acc, phone: '#bfe3f2' } });
   s += V.dog(150, 1600, t, { s: .4, col: '#8a5a3c', dark: '#6b4329', happy: 1 });
-  s += S.head(t, STORY + .05, 'A new customer | *searched* *for* *her.*', { col: INK, acc: C.red, size: 92, y: 150 });
+  s += S.head(t, STORY + .05, 'A new customer | *found* *her* *page.*', { col: INK, acc: C.red, size: 92, y: 150 });
   return s;
 }
 
@@ -100,14 +100,14 @@ function turn(t) {
   inner += `<rect x="322" y="494" width="656" height="1000" fill="#fff" opacity=".55"/>`;
   const k = eb(seg(lt, .15, .45));
   inner += W.pop(650, 1050, k, `<rect x="360" y="840" width="580" height="420" rx="30" fill="#fff" stroke="#dbdbdb" stroke-width="4"/>` +
-    W.T('Log in to see more', 650, 930, 40, INK, { ls: -.5 }) + W.T('from yourgroomers', 650, 980, 30, '#737373', { w: 800, ls: 0 }) +
-    `<rect x="400" y="1030" width="500" height="86" rx="16" fill="#0095f6"/>` + W.T('Log in', 650, 1086, 38, '#fff', { ls: 0 }) + W.T('Sign up', 650, 1190, 34, '#0095f6', { ls: 0 }));
+    W.T('No prices', 650, 930, 44, INK, { ls: -.5 }) + W.T('No opening hours', 650, 985, 34, '#737373', { w: 800, ls: 0 }) +
+    `<rect x="400" y="1030" width="500" height="86" rx="16" fill="#cfcfcf"/>` + W.T('Book now', 650, 1086, 38, '#8a8a8a', { ls: 0 }) + `<line x1="430" y1="1073" x2="870" y2="1073" stroke="#e0463a" stroke-width="7"/>` + W.T('No way to book', 650, 1190, 34, '#e0463a', { ls: 0 }));
   let s = `<rect width="1080" height="1920" fill="${INK}"/>`;
   for (let i = 0; i < 20; i++) s += `<circle cx="${(i * 197) % 1080}" cy="${(i * 331) % 1920}" r="${4 + i % 3 * 3}" fill="#3a3634"/>`;
   s += W.phone(300, 430, 700, 1080, inner, { k: 1, demo: false });
   s += `<circle cx="180" cy="1640" r="130" fill="#fff" stroke="${C.peach}" stroke-width="8"/>` + Ch.head(180, 1650, t, { ...cust, mood: lt > .6 ? 'shock' : 'tired', s: 1 });
-  if (lt > .9) s += Ch.bubble(250, 1400, 'I don’t use|Instagram!', seg(lt, .9, 1.1), { tail: -40, size: 42 });
-  s += S.head(t, TURN + .05, 'Instagram asked him | *to* *log* *in.*', { col: '#fff', acc: C.peach, size: 88, y: 150 });
+  if (lt > .9) s += Ch.bubble(250, 1400, 'How do I|book her?', seg(lt, .9, 1.1), { tail: -40, size: 42 });
+  s += S.head(t, TURN + .05, 'No prices. | *No* *way* *to* *book.*', { col: '#fff', acc: C.peach, size: 88, y: 150 });
   return s;
 }
 
