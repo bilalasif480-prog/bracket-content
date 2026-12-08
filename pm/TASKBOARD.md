@@ -326,3 +326,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 12:00 Kuwait · pm: salesman brief §19-ish email sources now names the Instagram Contact/Email button (limited companies only, opt-out). Calendar cleaned: old Open Chrome series removed; kept weekday 1–3:30 pm Mac + Fri 6:47 pm research.
 - 2026-12-08 12:00 Kuwait · pm: brief §20 added — every DM'd limited company with a business email also gets one email the same day (15:47 UK run).
 - 2026-12-08 12:05 Kuwait · pm: §20 changed — email 1–2 weekdays after the DM, skipped if they replied; no-doubling check across all sources before every email.
+- 2026-12-08 12:10 Kuwait · pm: §21 warm-up — comments task follows/likes/comments on leads due a DM 1–2 days later; CLAUDE.md override added so the Mac comments task follows it.
