@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Friend Café · Levenshulme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf5ec;--paper:#fffdf8;--clay:#c4552f;--clay2:#a3421f;--leaf:#2f5d46;--leaf2:#e3eee6;--ink:#2b211c;--muted:#7b6a5f;--line:#eadfce;--gblue:#1a73e8;--ggrey:#5f6368;--gline:#e2e5e9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.serif{font-family:"Fraunces",Georgia,serif}
+.wrap{max-width:540px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 0 10px}
+.logo{display:flex;align-items:center;gap:9px;font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:22px;color:var(--leaf)}
+.logo svg{width:32px;height:32px}
+.badge{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--clay2);border:1.5px solid var(--clay);border-radius:999px;padding:5px 10px}
+.intro{padding:4px 0 14px}
+.intro h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:30px;line-height:1.08;letter-spacing:-.5px}
+.intro h1 em{font-style:normal;color:var(--clay)}
+.intro p{color:var(--muted);margin-top:8px;font-size:15px}
+.seg{display:flex;background:#efe5d6;border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;padding:10px 0;border-radius:11px;font-weight:700;font-size:14px;color:var(--muted)}
+.seg button.on{background:var(--leaf);color:#fff;box-shadow:0 2px 6px rgba(47,93,70,.3)}
+/* phone demo */
+.phone{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 10px 30px rgba(80,50,30,.12);height:540px;position:relative}
+.scr{position:absolute;inset:0;display:none;flex-direction:column;overflow:hidden}
+.scr.on{display:flex;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.gbar{display:flex;align-items:center;gap:10px;margin:16px 14px 10px;border:1px solid var(--gline);border-radius:999px;padding:11px 14px;box-shadow:0 1px 5px rgba(0,0,0,.08);font-size:15px;color:#202124}
+.gbar svg{flex:0 0 18px}
+.gsearch{margin:6px 14px 0;background:var(--gblue);color:#fff;font-weight:700;border-radius:999px;padding:12px;font-size:15px}
+.gtabs{display:flex;gap:18px;font-size:13px;color:var(--ggrey);padding:0 16px;border-bottom:1px solid var(--gline)}
+.gtabs span{padding:8px 0}
+.gtabs span.on{color:var(--gblue);border-bottom:3px solid var(--gblue);font-weight:700}
+.hint{font-size:12px;color:var(--ggrey);padding:10px 16px 2px}
+.mapbox{height:120px;margin:8px 14px;border-radius:14px;overflow:hidden;background:#e8efe6}
+.res{display:flex;gap:12px;margin:8px 14px;padding:12px;border:1px solid var(--gline);border-radius:14px;text-align:left;width:calc(100% - 28px)}
+.res.top{border:2px solid var(--gblue);background:#f6f9ff}
+.res .th{flex:0 0 62px;height:62px;border-radius:10px;overflow:hidden}
+.res b{display:block;font-size:15px;color:#202124}
+.res small{display:block;color:var(--ggrey);font-size:12.5px}
+.res .tag{display:inline-block;margin-top:5px;font-size:11px;font-weight:700;color:var(--leaf);background:var(--leaf2);border-radius:6px;padding:2px 7px}
+.res.dim{opacity:.55}
+.lst-hd{height:120px;position:relative}
+.lst-body{padding:12px 16px}
+.lst-body h3{font-size:21px;color:#202124;font-weight:700}
+.lst-body .sub{color:var(--ggrey);font-size:13px}
+.acts{display:flex;gap:8px;margin:12px 0 10px}
+.acts button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--gblue);font-weight:700}
+.acts i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#e8f0fe}
+.acts button.hl i{background:var(--gblue)}
+.acts button.hl i svg path,.acts button.hl i svg circle{stroke:#fff}
+.row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--gline);font-size:13.5px;color:#3c4043}
+.row svg{flex:0 0 18px;margin-top:2px}
+.thumbs{display:flex;gap:6px;margin-top:8px}
+.thumbs div{flex:1;height:56px;border-radius:8px;overflow:hidden}
+/* site */
+.site-top{background:var(--leaf);color:#fff;padding:14px 16px 16px}
+.site-top .url{font-size:11px;background:rgba(255,255,255,.15);border-radius:999px;padding:4px 10px;display:inline-block;margin-bottom:10px}
+.site-top h3{font-family:"Fraunces",Georgia,serif;font-size:25px;font-weight:800;line-height:1.1}
+.site-top p{font-size:13px;opacity:.85;margin-top:4px}
+.site-art{height:130px}
+.site-in{padding:12px 16px}
+.bigbtn{display:block;width:100%;background:var(--clay);color:#fff;font-weight:700;font-size:16px;padding:14px;border-radius:14px;text-align:center;box-shadow:0 4px 0 var(--clay2)}
+.ghost{display:block;width:100%;border:1.5px solid var(--leaf);color:var(--leaf);font-weight:700;padding:12px;border-radius:14px;margin-top:10px;text-align:center}
+.menu-tabs{display:flex;gap:6px;padding:12px 16px 6px}
+.menu-tabs button{padding:7px 13px;border-radius:999px;background:#f3ece1;font-size:13px;font-weight:700;color:var(--muted)}
+.menu-tabs button.on{background:var(--ink);color:#fff}
+.mlist{padding:4px 16px;flex:1;overflow:hidden}
+.mi{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
+.mi .ico{flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#fbefe4}
+.mi b{display:block;font-size:15px}
+.mi small{color:var(--muted);font-size:12.5px}
+.mfoot{padding:10px 16px 14px;display:flex;gap:8px}
+.mfoot button{flex:1}
+.done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;margin-bottom:16px;animation:pop .45s ease}
+@keyframes pop{0%{transform:scale(.4)}80%{transform:scale(1.08)}100%{transform:scale(1)}}
+.done h3{font-family:"Fraunces",Georgia,serif;font-size:26px;font-weight:800}
+.done p{color:var(--muted);margin-top:6px}
+.route{margin-top:16px;width:100%;height:120px;border-radius:14px;overflow:hidden}
+.note{font-size:12px;color:var(--clay2);background:#fbebe2;border-radius:10px;padding:8px 10px;margin-top:14px;font-weight:600}
+.back{position:absolute;top:10px;left:10px;font-size:12px;color:var(--ggrey);z-index:5}
+/* owner */
+.own{padding:16px}
+.own h3{font-family:"Fraunces",Georgia,serif;font-size:22px;font-weight:800}
+.own .sub{color:var(--muted);font-size:13px;margin:2px 0 12px}
+.bar{height:10px;border-radius:999px;background:#f0e7da;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:40%;background:var(--leaf);transition:width .3s}
+.prog{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.chk{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 12px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:var(--paper)}
+.chk .bx{flex:0 0 24px;height:24px;border-radius:8px;border:2px solid #cbbba6;display:grid;place-items:center}
+.chk.ok .bx{background:var(--leaf);border-color:var(--leaf)}
+.chk.ok .bx::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk b{display:block;font-size:14.5px}
+.chk small{color:var(--muted);font-size:12px}
+/* now vs fixed */
+section{padding:30px 0 0}
+section h2{font-family:"Fraunces",Georgia,serif;font-size:26px;font-weight:800;line-height:1.1}
+section .lead{color:var(--muted);margin:6px 0 14px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;border:1px solid var(--gline);border-radius:16px;padding:12px;font-size:12.5px;color:#3c4043}
+.card .lbl{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:6px;padding:3px 7px;margin-bottom:8px}
+.card.now .lbl{background:#f1e4df;color:var(--clay2)}
+.card.fix{border:2px solid var(--leaf)}
+.card.fix .lbl{background:var(--leaf2);color:var(--leaf)}
+.card h4{font-size:14px;color:#202124;margin-bottom:6px}
+.li{display:flex;gap:6px;align-items:flex-start;padding:4px 0;border-top:1px solid #f0f1f3;line-height:1.3}
+.li:first-of-type{border-top:0}
+.x{color:#c5221f;font-weight:800}
+.y{color:var(--leaf);font-weight:800}
+.mini-ph{display:flex;gap:4px;margin:6px 0}
+.mini-ph div{flex:1;height:34px;border-radius:6px}
+.menu-grid{display:grid;gap:10px}
+.mcard{display:flex;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
+.mcard .ico{font-size:26px;flex:0 0 52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#fbefe4}
+.mcard b{display:block;font-size:16px}
+.mcard small{color:var(--muted)}
+.find{background:var(--leaf);color:#e7f1ea;border-radius:20px;padding:18px;margin-top:4px}
+.find h3{font-family:"Fraunces",Georgia,serif;color:#fff;font-size:21px}
+.find p{font-size:14px;margin-top:4px}
+footer{margin-top:34px;padding:22px 16px 30px;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--clay2);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#2f5d46"/><path d="M9 13h12v5a6 6 0 0 1-12 0z" fill="#fbf5ec"/><path d="M21 14h2a2.5 2.5 0 0 1 0 5h-2" fill="none" stroke="#fbf5ec" stroke-width="1.8"/><path d="M12 7c0 2 2 2 2 4M16 7c0 2 2 2 2 4" stroke="#e7a37f" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+    Friend Café
+  </div>
+  <span class="badge">Free preview</span>
+</header>
+
+<div class="intro">
+  <h1 class="serif">Be the café people find when they search <em>“breakfast near me”</em>.</h1>
+  <p>A fuller Google listing plus a simple site with your menu. Tap through how a hungry local finds you in Levenshulme.</p>
+</div>
+
+<div class="seg" role="tablist">
+  <button id="tTry" class="on" onclick="tab('try')">Try it as a customer</button>
+  <button id="tOwn" onclick="tab('own')" data-step="9">Owner view</button>
+</div>
+
+<!-- CUSTOMER DEMO -->
+<div class="phone" id="pTry">
+  <!-- 1: search -->
+  <div class="scr on" id="s1">
+    <div class="gbar">
+      <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10" cy="10" r="6.5" fill="none" stroke="#5f6368" stroke-width="2"/><path d="M15 15l5 5" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>breakfast near me Levenshulme</span>
+    </div>
+    <button class="gsearch" data-step="1" onclick="go('s2')">Search</button>
+    <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:20px">
+      <svg viewBox="0 0 260 200" width="240" aria-hidden="true">
+        <ellipse cx="130" cy="176" rx="100" ry="12" fill="#f3ece1"/>
+        <circle cx="130" cy="110" r="62" fill="#fff" stroke="#eadfce" stroke-width="3"/>
+        <circle cx="130" cy="110" r="46" fill="#fbf5ec"/>
+        <ellipse cx="112" cy="100" rx="15" ry="13" fill="#fff" stroke="#f0e2c8" stroke-width="2"/><circle cx="112" cy="100" r="7" fill="#f2b632"/>
+        <rect x="128" y="88" width="34" height="11" rx="5" fill="#b4513a"/><rect x="128" y="104" width="34" height="11" rx="5" fill="#c26247"/>
+        <circle cx="120" cy="128" r="6" fill="#7a3d2a"/><circle cx="132" cy="132" r="6" fill="#7a3d2a"/><circle cx="144" cy="126" r="6" fill="#d9573b"/>
+        <path d="M198 60h26v34a13 13 0 0 1-26 0z" fill="#f3e6d3" stroke="#c4552f" stroke-width="2.5"/><path d="M201 72h20" stroke="#2f5d46" stroke-width="5"/>
+        <path d="M206 40c0 6 6 6 6 12M214 38c0 6 6 6 6 12" stroke="#c4552f" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <p class="hint" style="padding-bottom:16px;text-align:center">A local searching on their phone, any morning.</p>
+  </div>
+
+  <!-- 2: results -->
+  <div class="scr" id="s2">
+    <div class="gbar" style="margin-bottom:6px"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10" cy="10" r="6.5" fill="none" stroke="#5f6368" stroke-width="2"/><path d="M15 15l5 5" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/></svg><span>breakfast near me Levenshulme</span></div>
+    <div class="gtabs"><span class="on">All</span><span>Maps</span><span>Images</span><span>Places</span></div>
+    <div class="mapbox">
+      <svg viewBox="0 0 360 120" width="100%" height="120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="360" height="120" fill="#e9efe6"/><path d="M0 70 L360 52" stroke="#fff" stroke-width="14"/><path d="M0 70 L360 52" stroke="#f6d57a" stroke-width="4"/>
+        <path d="M120 0 L150 120" stroke="#fff" stroke-width="8"/><path d="M250 0 L235 120" stroke="#fff" stroke-width="6"/>
+        <rect x="20" y="10" width="70" height="36" rx="4" fill="#d7e4d2"/><rect x="270" y="78" width="70" height="30" rx="4" fill="#d7e4d2"/>
+        <circle cx="70" cy="95" r="6" fill="#9aa0a6"/><circle cx="300" cy="25" r="6" fill="#9aa0a6"/>
+        <path d="M186 58c0-10 8-16 16-16s16 6 16 16c0 12-16 26-16 26s-16-14-16-26z" fill="#c5221f"/><circle cx="202" cy="58" r="6" fill="#fff"/>
+      </svg>
+    </div>
+    <button class="res top" data-step="2" onclick="go('s3')">
+      <div class="th"><svg viewBox="0 0 62 62" width="62" height="62"><rect width="62" height="62" fill="#2f5d46"/><circle cx="31" cy="34" r="17" fill="#fbf5ec"/><circle cx="25" cy="31" r="5" fill="#f2b632"/><rect x="31" y="28" width="10" height="5" rx="2.5" fill="#b4513a"/><rect x="29" y="36" width="10" height="5" rx="2.5" fill="#c26247"/></svg></div>
+      <div><b>Friend Café</b><small>Café · 891 Stockport Rd, Levenshulme</small><small>Halal breakfast platters · coffee · cakes</small><span class="tag">Website · Menu · Photos</span></div>
+    </button>
+    <div class="res dim"><div class="th" style="background:#e8eaed"></div><div><b>Another café</b><small>Café · nearby</small></div></div>
+    <div class="res dim"><div class="th" style="background:#e8eaed"></div><div><b>Another café</b><small>Café · nearby</small></div></div>
+  </div>
+
+  <!-- 3: fixed listing -->
+  <div class="scr" id="s3">
+    <div class="lst-hd">
+      <svg viewBox="0 0 360 120" width="100%" height="120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="360" height="120" fill="#c4552f"/><rect x="0" y="0" width="120" height="120" fill="#2f5d46"/><rect x="240" y="0" width="120" height="120" fill="#e7b98f"/>
+        <circle cx="60" cy="62" r="34" fill="#fbf5ec"/><circle cx="50" cy="56" r="9" fill="#f2b632"/><rect x="60" y="50" width="20" height="8" rx="4" fill="#b4513a"/><circle cx="64" cy="74" r="5" fill="#7a3d2a"/>
+        <path d="M160 34h40v46a20 20 0 0 1-40 0z" fill="#fff"/><path d="M164 48h32v30a16 16 0 0 1-32 0z" fill="#d9b48c"/><circle cx="174" cy="60" r="3" fill="#fff"/><circle cx="184" cy="66" r="3" fill="#fff"/>
+        <path d="M272 40h50v44h-50z" fill="#fff"/><path d="M276 60h42v20h-42z" fill="#8ab66b"/><path d="M276 44h42v16h-42z" fill="#f3ead8"/>
+      </svg>
+    </div>
+    <div class="lst-body">
+      <h3>Friend Café</h3>
+      <div class="sub">Café in Levenshulme · “Where friends, food, and coffee come together”</div>
+      <div class="acts">
+        <button class="hl" data-step="3" onclick="go('s4')"><i><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="#1a73e8" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="#1a73e8" stroke-width="1.6"/></svg></i>Website</button>
+        <button><i><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l8 8-8 8-8-8z" fill="none" stroke="#1a73e8" stroke-width="2"/><path d="M9 13v-2h5M12 9l2 2-2 2" fill="none" stroke="#1a73e8" stroke-width="1.6"/></svg></i>Directions</button>
+        <button><i><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="#1a73e8" stroke-width="1.8"/></svg></i>Call</button>
+        <button><i><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 3h12v18H6z M9 8h6M9 12h6M9 16h4" fill="none" stroke="#1a73e8" stroke-width="1.8"/></svg></i>Menu</button>
+      </div>
+      <div class="row"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2c4 0 7 3 7 7 0 5-7 13-7 13S5 14 5 9c0-4 3-7 7-7z" fill="none" stroke="#5f6368" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="#5f6368"/></svg>891 Stockport Road, Levenshulme, Manchester M19 3PG</div>
+      <div class="row"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9" fill="none" stroke="#5f6368" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#5f6368" stroke-width="2" fill="none"/></svg>Opening hours shown for every day</div>
+      <div class="row"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="#5f6368" stroke-width="2"/><circle cx="9" cy="11" r="2" fill="#5f6368"/><path d="M4 18l6-5 4 3 3-2 4 3" fill="none" stroke="#5f6368" stroke-width="1.6"/></svg>
+        <div style="flex:1">Fresh photos of food and drinks
+          <div class="thumbs"><div style="background:#f2b632"></div><div style="background:#8ab66b"></div><div style="background:#b4513a"></div><div style="background:#d9b48c"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4: site home -->
+  <div class="scr" id="s4">
+    <div class="site-top">
+      <span class="url">friendcafe · your new site</span>
+      <h3>Friends, food and coffee in Levenshulme</h3>
+      <p>Halal breakfast platters, Irish breakfast made your way, iced lattes, matcha and cakes.</p>
+    </div>
+    <div class="site-art">
+      <svg viewBox="0 0 360 130" width="100%" height="130" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="360" height="130" fill="#fbf5ec"/><rect y="96" width="360" height="34" fill="#efe2cf"/>
+        <circle cx="96" cy="78" r="40" fill="#fff" stroke="#eadfce" stroke-width="3"/><circle cx="84" cy="72" r="10" fill="#f2b632"/><rect x="96" y="62" width="24" height="8" rx="4" fill="#b4513a"/><rect x="96" y="76" width="24" height="8" rx="4" fill="#c26247"/><circle cx="92" cy="96" r="5" fill="#7a3d2a"/><circle cx="104" cy="94" r="5" fill="#d9573b"/>
+        <path d="M188 46h34v52a17 17 0 0 1-34 0z" fill="#fff" stroke="#c4552f" stroke-width="2.5"/><path d="M192 64h26v30a13 13 0 0 1-26 0z" fill="#d9b48c"/><path d="M220 48l10-22" stroke="#2f5d46" stroke-width="4" stroke-linecap="round"/>
+        <path d="M252 56h34v42a10 10 0 0 1-10 10h-14a10 10 0 0 1-10-10z" fill="#9cc07e"/><path d="M286 66h6a7 7 0 0 1 0 14h-6" fill="none" stroke="#9cc07e" stroke-width="4"/>
+        <path d="M300 104l22-30 22 30z" fill="#f3d8c2"/><path d="M300 104h44v8h-44z" fill="#c4552f"/>
+      </svg>
+    </div>
+    <div class="site-in">
+      <button class="bigbtn" data-step="4" onclick="go('s5')">See the menu</button>
+      <button class="ghost" onclick="go('s6')">Find us on Stockport Road</button>
+    </div>
+  </div>
+
+  <!-- 5: menu -->
+  <div class="scr" id="s5">
+    <div class="site-top" style="padding:12px 16px"><h3 style="font-size:21px">Our menu</h3><p>Made fresh at Friend Café</p></div>
+    <div class="menu-tabs">
+      <button class="on" id="mB" onclick="menu('b')">Breakfast</button>
+      <button id="mD" data-step="5" onclick="menu('d')">Drinks</button>
+      <button id="mC" data-step="6" onclick="menu('c')">Cakes</button>
+    </div>
+    <div class="mlist" id="mlist"></div>
+    <div class="mfoot"><button class="bigbtn" data-step="7" onclick="go('s6')">Get directions</button></div>
+  </div>
+
+  <!-- 6: done -->
+  <div class="scr" id="s6">
+    <div class="done">
+      <div class="tick"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M5 12l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>On the way ✓</h3>
+      <p>Directions to Friend Café,<br>891 Stockport Road, M19 3PG</p>
+      <div class="route">
+        <svg viewBox="0 0 320 120" width="100%" height="120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="120" fill="#e9efe6"/><path d="M0 80 L320 60" stroke="#fff" stroke-width="14"/><path d="M40 20 C90 30 110 90 170 74 S 250 50 262 66" fill="none" stroke="#1a73e8" stroke-width="5" stroke-dasharray="2 0"/><circle cx="40" cy="20" r="7" fill="#1a73e8" stroke="#fff" stroke-width="3"/><path d="M250 56c0-8 6-13 12-13s12 5 12 13c0 9-12 20-12 20s-12-11-12-20z" fill="#c5221f"/><circle cx="262" cy="56" r="4" fill="#fff"/></svg>
+      </div>
+      <div class="note">Demo only: nothing is sent or charged.</div>
+      <button class="ghost" style="margin-top:12px" onclick="go('s1')">Start again</button>
+    </div>
+  </div>
+</div>
+
+<!-- OWNER VIEW -->
+<div class="phone" id="pOwn" style="display:none;height:auto;min-height:540px">
+  <div class="own">
+    <h3>This week’s listing checklist</h3>
+    <p class="sub">Five small jobs that keep Friend Café near the top when locals search. About ten minutes a week.</p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="prog" id="prog">2 of 5 done this week</div>
+    <button class="chk ok" onclick="chk(this)"><span class="bx"></span><span><b>Check this week’s opening hours</b><small>Bank holidays and early closes too</small></span></button>
+    <button class="chk ok" onclick="chk(this)"><span class="bx"></span><span><b>Add one new photo</b><small>A breakfast platter or a fresh cake</small></span></button>
+    <button class="chk" onclick="chk(this)"><span class="bx"></span><span><b>Reply to new reviews</b><small>A short thank you is enough</small></span></button>
+    <button class="chk" onclick="chk(this)"><span class="bx"></span><span><b>Post this week’s special</b><small>Shows on your Google listing as an update</small></span></button>
+    <button class="chk" onclick="chk(this)"><span class="bx"></span><span><b>Check the menu is up to date</b><small>Same menu on Google and on your site</small></span></button>
+    <div class="note" style="color:var(--leaf);background:var(--leaf2)">Example only. Tap a job to tick it off.</div>
+  </div>
+</div>
+
+<!-- NOW VS FIXED -->
+<section>
+  <h2>Your Google listing: now and fixed</h2>
+  <p class="lead">When someone nearby searches for breakfast, this is the difference they see.</p>
+  <div class="vs">
+    <div class="card now">
+      <span class="lbl">Now</span>
+      <h4>Friend Café</h4>
+      <div class="mini-ph"><div style="background:#e8eaed"></div><div style="background:#e8eaed"></div><div style="background:#e8eaed"></div></div>
+      <div class="li"><span class="x">✕</span>No website button. It links back to Google Maps</div>
+      <div class="li"><span class="x">✕</span>No menu on the listing</div>
+      <div class="li"><span class="x">✕</span>No food photos on the listing</div>
+      <div class="li"><span class="x">✕</span>Opening hours: add your hours</div>
+          </div>
+    <div class="card fix">
+      <span class="lbl">Fixed</span>
+      <h4>Friend Café</h4>
+      <div class="mini-ph"><div style="background:#f2b632"></div><div style="background:#8ab66b"></div><div style="background:#b4513a"></div></div>
+      <div class="li"><span class="y">✓</span>Website button to your own site</div>
+      <div class="li"><span class="y">✓</span>Full menu with breakfasts and drinks</div>
+      <div class="li"><span class="y">✓</span>Fresh food and drink photos</div>
+      <div class="li"><span class="y">✓</span>Opening hours for every day</div>
+      <div class="li"><span class="y">✓</span>Weekly posts and specials</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What your menu page shows</h2>
+  <p class="lead">Simple, quick to load on a phone, and easy for Google to read.</p>
+  <div class="menu-grid">
+    <div class="mcard"><div class="ico">🍳</div><div><b>Halal breakfast platters</b><small>The full spread to share with friends</small></div></div>
+    <div class="mcard"><div class="ico">🥓</div><div><b>Custom Irish breakfast</b><small>Made to order, the way you like it</small></div></div>
+    <div class="mcard"><div class="ico">🧊</div><div><b>Iced lattes and matcha</b><small>Cold drinks and coffee</small></div></div>
+    <div class="mcard"><div class="ico">🍰</div><div><b>Cakes</b><small>For a coffee and catch up</small></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="find">
+    <h3>Find Friend Café</h3>
+    <p>891 Stockport Road, Levenshulme, Manchester M19 3PG</p>
+    <p style="opacity:.8;margin-top:8px">Where friends, food, and coffee come together.</p>
+  </div>
+</section>
+</div>
+
+<footer>Free preview made for Friend Café by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+
+<script>
+const MENU={
+  b:[['🍳','Halal breakfast platters','A full spread to share'],['🥓','Custom Irish breakfast','Made to order, your way']],
+  d:[['🧊','Iced lattes','Cold, smooth coffee'],['🍵','Matcha','Matcha drinks'],['☕','Coffee','Your usual, made fresh']],
+  c:[['🍰','Cakes','Fresh on the counter'],['🧁','Something sweet','With your coffee']]
+};
+function menu(k){
+  ['b','d','c'].forEach(x=>document.getElementById('m'+x.toUpperCase()).classList.toggle('on',x===k));
+  document.getElementById('mlist').innerHTML=MENU[k].map(m=>`<div class="mi"><div class="ico" style="font-size:22px">${m[0]}</div><div><b>${m[1]}</b><small>${m[2]}</small></div></div>`).join('');
+}
+menu('b');
+function go(id){document.querySelectorAll('#pTry .scr').forEach(s=>s.classList.toggle('on',s.id===id))}
+function tab(t){
+  document.getElementById('tTry').classList.toggle('on',t==='try');
+  document.getElementById('tOwn').classList.toggle('on',t==='own');
+  document.getElementById('pTry').style.display=t==='try'?'block':'none';
+  document.getElementById('pOwn').style.display=t==='own'?'block':'none';
+}
+function chk(b){b.classList.toggle('ok');upd()}
+function upd(){const n=document.querySelectorAll('#pOwn .chk.ok').length;document.getElementById('bar').style.width=(n*20)+'%';document.getElementById('prog').textContent=n+' of 5 done this week'}
+upd();
+</script>
+</body>
+</html>

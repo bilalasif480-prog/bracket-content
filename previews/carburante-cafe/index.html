@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carburante Cafe · Buffets for Trafford Park teams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--yel:#ffc814;--yel2:#f0a800;--tar:#1c1b19;--tar2:#2b2a27;--white:#fffdf7;--off:#f3f0e8;--muted:#6d685e;--line:#ddd7c9;--green:#1f8a4c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Work Sans","DM Sans",system-ui,sans-serif;background:var(--off);color:var(--tar);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.blk{font-family:"Archivo Black",Impact,sans-serif;font-weight:400}
+.top{background:var(--tar);color:var(--white);padding:14px 18px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:520px;margin:0 auto}
+.logo{font-family:"Archivo Black",sans-serif;font-size:20px;letter-spacing:.5px}
+.logo span{color:var(--yel)}
+.chip{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border:1.5px solid var(--yel);color:var(--yel);padding:4px 9px;border-radius:4px}
+.hero{max-width:520px;margin:0 auto;padding:22px 0 0;position:relative}
+.hero .eyebrow{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#bdb7a8}
+.hero h1{font-family:"Archivo Black",sans-serif;font-size:40px;line-height:1.02;margin:10px 0 12px;max-width:260px}
+.hero h1 span{background:var(--yel);color:var(--tar);padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{color:#cfc9bb;max-width:270px;font-size:15px}
+.gauge{position:absolute;right:-4px;top:28px;width:104px}
+.cta{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:20px;background:var(--yel);color:var(--tar);font-family:"Archivo Black",sans-serif;font-size:19px;padding:16px 18px;border-radius:8px}
+.cta i{font-style:normal;font-size:22px}
+.tape{height:22px;margin-top:22px;background:repeating-linear-gradient(-45deg,var(--yel) 0 14px,var(--tar) 14px 28px);margin-left:-18px;margin-right:-18px}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+section{padding:28px 0 0}
+h2{font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.1}
+.lead{color:var(--muted);font-size:14px;margin-top:4px}
+.prob{margin-top:14px;display:grid;gap:10px}
+.prob div{display:flex;gap:12px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:12px}
+.prob .ic{width:34px;height:34px;border-radius:6px;flex:none;display:grid;place-items:center;font-family:"Archivo Black",sans-serif}
+.prob .bad .ic{background:#f6dcd6;color:#a3321e}.prob .good .ic{background:#d8efe0;color:var(--green)}
+.prob b{display:block;font-size:14px}.prob span{font-size:13px;color:var(--muted)}
+.menu{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.menu div{background:var(--tar);color:var(--white);border-radius:8px;padding:14px 12px;min-height:92px;position:relative;overflow:hidden}
+.menu div:after{content:"";position:absolute;right:-14px;bottom:-14px;width:46px;height:46px;border-radius:50%;background:var(--yel);opacity:.9}
+.menu b{font-family:"Archivo Black",sans-serif;font-size:15px;font-weight:400;display:block;line-height:1.15;position:relative;z-index:1}
+.menu span{font-size:12px;color:#bdb7a8;position:relative;z-index:1}
+.ex{font-size:12px;color:var(--muted);font-style:italic;margin-top:8px}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:32px 0 40px}
+footer a{color:var(--tar);font-weight:700}
+/* app */
+.app{position:fixed;inset:0;background:var(--off);z-index:20;display:none;flex-direction:column}
+.app.open{display:flex}
+.ah{background:var(--tar);color:var(--white);padding:12px 16px 0}
+.at{display:flex;justify-content:space-between;align-items:center}
+.at b{font-family:"Archivo Black",sans-serif;font-size:18px;font-weight:400}
+.x{width:32px;height:32px;border-radius:6px;background:var(--tar2);font-size:18px;color:#fff}
+.tabs{display:flex;margin-top:10px}
+.tabs button{flex:1;padding:10px 0;font-weight:700;color:#9c968a;border-bottom:4px solid transparent}
+.tabs button.on{color:var(--white);border-color:var(--yel)}
+.body{flex:1;overflow:auto;padding:14px 16px 24px}
+.note{background:#fff3c4;border:1px solid #e7cf6f;color:#6b5600;font-size:12px;padding:7px 10px;border-radius:6px;text-align:center}
+.lbl{display:flex;align-items:center;gap:8px;font-family:"Archivo Black",sans-serif;font-size:15px;margin:18px 0 8px}
+.lbl em{font-style:normal;width:24px;height:24px;border-radius:4px;background:var(--yel);display:grid;place-items:center;font-size:13px}
+.lbl small{font-family:"Work Sans","DM Sans",sans-serif;font-size:11px;color:var(--muted);font-style:italic;margin-left:auto;font-weight:500}
+.pl{display:flex;align-items:center;gap:10px;background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:10px 10px 10px 12px;margin-bottom:7px}
+.pl .w{flex:1}.pl b{display:block;font-size:15px}.pl span{font-size:12px;color:var(--muted)}
+.pl .q{min-width:30px;text-align:center;font-family:"Archivo Black",sans-serif;font-size:16px}
+.pl button{width:36px;height:36px;border-radius:6px;background:var(--tar);color:var(--yel);font-size:20px;font-weight:700}
+.pl button.m{background:var(--off);color:var(--tar)}
+.pl.on{border-color:var(--tar)}
+.cnt{display:flex;align-items:center;justify-content:space-between;background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px}
+.cnt output{font-family:"Archivo Black",sans-serif;font-size:22px}
+.cnt button{width:40px;height:40px;border-radius:6px;background:var(--off);font-size:22px;font-weight:700}
+.cnt button.p{background:var(--tar);color:var(--yel)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:4px;gap:4px}
+.seg button{padding:9px 0;border-radius:6px;font-weight:700;font-size:14px}
+.seg button.on{background:var(--tar);color:var(--yel)}
+.dates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.dt{background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:6px 0;text-align:center}
+.dt small{display:block;font-size:11px;color:var(--muted)}
+.dt b{font-family:"Archivo Black",sans-serif;font-size:19px;font-weight:400;line-height:1.1}
+.dt.on{background:var(--yel);border-color:var(--yel2)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.tm{background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:8px 0;font-weight:600;font-size:14px}
+.tm.on{background:var(--tar);color:var(--yel);border-color:var(--tar)}
+.in{width:100%;background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:12px;font-size:16px;margin-bottom:8px}
+.in:focus{outline:none;border-color:var(--tar)}
+.go{width:100%;background:var(--yel);color:var(--tar);font-family:"Archivo Black",sans-serif;font-size:18px;padding:15px;border-radius:8px;margin-top:6px;border-bottom:4px solid var(--yel2)}
+.sum{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.docket{background:var(--white);border:1px solid var(--line);border-radius:4px;margin-top:16px;padding:16px;position:relative}
+.docket:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:linear-gradient(-45deg,transparent 6px,var(--white) 0) 0 0/12px 8px repeat-x,linear-gradient(45deg,transparent 6px,var(--white) 0) 0 0/12px 8px repeat-x}
+.docket .h{display:flex;justify-content:space-between;align-items:center;border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:8px}
+.docket .h b{font-family:"Archivo Black",sans-serif;font-size:20px;font-weight:400}
+.ok{background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.line{display:flex;justify-content:space-between;font-size:14px;padding:5px 0}
+.line span:last-child{font-weight:600}
+.big{width:66px;height:66px;margin:6px auto 10px;border-radius:12px;background:var(--yel);display:grid;place-items:center;font-size:34px;font-family:"Archivo Black",sans-serif}
+.dh{text-align:center}
+.dh h3{font-family:"Archivo Black",sans-serif;font-size:24px;font-weight:400}
+.dh p{color:var(--muted);font-size:14px}
+.oh{display:flex;justify-content:space-between;align-items:end;margin:12px 0 10px}
+.oh h3{font-family:"Archivo Black",sans-serif;font-size:20px;font-weight:400}
+.oh span{font-size:12px;color:var(--muted)}
+.ord{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--tar);border-radius:6px;padding:10px 12px;margin-bottom:8px}
+.ord.new{border-left-color:var(--yel);box-shadow:0 0 0 2px var(--yel)}
+.ord .r1{display:flex;justify-content:space-between;align-items:center}
+.ord .r1 b{font-size:15px}
+.pill{font-size:11px;font-weight:700;padding:3px 8px;border-radius:4px;background:var(--off)}
+.pill.d{background:var(--tar);color:var(--yel)}
+.ord .r2{font-size:13px;color:var(--muted);margin-top:2px}
+.ord .r3{font-size:13px;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="nav"><div class="logo">CARBURANTE<span>.</span></div><div class="chip">Trafford Park</div></div>
+  <div class="hero">
+    <svg class="gauge" viewBox="0 0 104 80" aria-hidden="true">
+      <path d="M10 70 A42 42 0 0 1 94 70" fill="none" stroke="#3a3935" stroke-width="10" stroke-linecap="round"/>
+      <path d="M10 70 A42 42 0 0 1 80 38" fill="none" stroke="#ffc814" stroke-width="10" stroke-linecap="round"/>
+      <line x1="52" y1="70" x2="78" y2="40" stroke="#fffdf7" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="52" cy="70" r="7" fill="#fffdf7"/>
+      <text x="6" y="80" font-size="10" fill="#9c968a" font-family="Archivo Black,sans-serif">E</text>
+      <text x="90" y="80" font-size="10" fill="#9c968a" font-family="Archivo Black,sans-serif">F</text>
+    </svg>
+    <div class="eyebrow">Coffee, Carbs &amp; Cake</div>
+    <h1>Fuel your <span>whole team.</span></h1>
+    <p>Order a buffet for your office in a minute. Pick the platters, say how many, choose a time.</p>
+    <button class="cta" data-step="1" onclick="openApp()">Order a team buffet <i>→</i></button>
+  </div>
+  <div class="tape"></div>
+</div>
+
+<div class="wrap">
+<section>
+  <h2>Why a buffet page?</h2>
+  <div class="prob">
+    <div class="bad"><span class="ic">!</span><p><b>Now: menu and buffet only in story highlights</b><span>Office managers nearby can't find it on Google, and have to message to ask.</span></p></div>
+    <div class="good"><span class="ic">✓</span><p><b>With this: a page any office can open</b><span>They pick platters, headcount and time, and the order lands with you.</span></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Buffet platters</h2>
+  <p class="lead">For meetings, training days and team lunches.</p>
+  <div class="menu">
+    <div><b>Sandwich platter</b><span>Mixed fillings</span></div>
+    <div><b>Wraps</b><span>Mixed fillings</span></div>
+    <div><b>Salad bowl</b><span>Fresh and big</span></div>
+    <div><b>Cakes and traybakes</b><span>The cake part</span></div>
+    <div><b>Hot special of the day</b><span>Like slow cooked beef chilli</span></div>
+    <div><b>Coffee</b><span>The coffee part</span></div>
+  </div>
+  <p class="ex">Example platters, you choose your own.</p>
+</section>
+
+<footer>Free preview made for Carburante Cafe by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="app" id="app">
+  <div class="ah">
+    <div class="at"><b>Team buffet order</b><button class="x" onclick="closeApp()" aria-label="Close">×</button></div>
+    <div class="tabs"><button id="tc" class="on" onclick="tab('c')">Customer view</button><button id="to" data-step="11" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="body" id="body">
+    <div id="cust">
+      <div id="form">
+        <div class="note">Demo only: nothing is sent or charged.</div>
+        <div class="lbl"><em>1</em>Pick your platters <small>Example platters</small></div>
+        <div id="pls"></div>
+        <div class="lbl"><em>2</em>How many people?</div>
+        <div class="cnt"><button onclick="ppl(-5)" aria-label="Fewer">−</button><output id="pp">10 people</output><button class="p" data-step="4" onclick="ppl(5)" aria-label="More">+</button></div>
+        <div class="lbl"><em>3</em>When and how</div>
+        <div class="seg"><button id="sc" class="on" onclick="mode('c')">Collection</button><button id="sd" onclick="mode('d')">Delivery</button></div>
+        <div class="dates" id="dates" style="margin-top:8px"></div>
+        <div class="times" id="times"></div>
+        <div class="lbl"><em>4</em>Your details</div>
+        <input class="in" id="co" placeholder="Company" data-step="7" data-fill="Example Ltd" autocomplete="off">
+        <input class="in" id="nm" placeholder="Your name" data-step="8" data-fill="Sam" autocomplete="off">
+        <input class="in" id="ph" placeholder="Mobile number" inputmode="tel" data-step="9" data-fill="07700 900123" autocomplete="off">
+        <button class="go" data-step="10" onclick="send()">Send buffet order</button>
+        <div class="sum" id="sum"></div>
+      </div>
+      <div id="ok" style="display:none"></div>
+    </div>
+    <div id="owner" style="display:none"></div>
+  </div>
+</div>
+
+<script>
+const pls=[['Sandwich platter','Mixed fillings'],['Wraps','Mixed fillings'],['Salad bowl','Fresh and big'],['Cakes and traybakes','Sweet finish'],['Hot special of the day','Ask what is on']];
+const q=[0,0,0,0,0];let st={p:10,m:'c',d:null,t:null};
+document.getElementById('pls').innerHTML=pls.map((p,i)=>`<div class="pl" id="pl${i}"><div class="w"><b>${p[0]}</b><span>${p[1]}</span></div><button class="m" onclick="add(${i},-1)" aria-label="Less">−</button><span class="q" id="q${i}">0</span><button ${i===0?'data-step="2"':i===3?'data-step="3"':''} onclick="add(${i},1)" aria-label="Add ${p[0]}">+</button></div>`).join('');
+const dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const days=[];let d0=new Date();while(days.length<5){d0=new Date(d0);d0.setDate(d0.getDate()+1);if(d0.getDay()>0&&d0.getDay()<6)days.push(new Date(d0));}
+document.getElementById('dates').innerHTML=days.map((d,i)=>`<button class="dt" ${i===1?'data-step="5"':''} onclick="pickD(this,${i})"><small>${dn[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join('');
+const times=['11:30','12:00','12:30','1:00'];
+document.getElementById('times').innerHTML=times.map(t=>`<button class="tm" ${t==='12:30'?'data-step="6"':''} onclick="pickT(this,'${t}')">${t}</button>`).join('');
+function openApp(){document.getElementById('app').classList.add('open');tab('c');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function add(i,n){q[i]=Math.max(0,q[i]+n);document.getElementById('q'+i).textContent=q[i];document.getElementById('pl'+i).classList.toggle('on',q[i]>0);sum();}
+function ppl(n){st.p=Math.max(5,Math.min(100,st.p+n));document.getElementById('pp').textContent=st.p+' people';sum();}
+function mode(m){st.m=m;document.getElementById('sc').classList.toggle('on',m==='c');document.getElementById('sd').classList.toggle('on',m==='d');sum();}
+function pickD(el,i){document.querySelectorAll('.dt').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.d=i;sum();}
+function pickT(el,t){document.querySelectorAll('.tm').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.t=t;sum();}
+function dayTxt(i){const d=days[i];return dn[d.getDay()]+' '+d.getDate()+' '+mn[d.getMonth()];}
+function ampm(t){return t+(t.startsWith('11')?' am':' pm');}
+function items(){return pls.map((p,i)=>q[i]?q[i]+' × '+p[0]:'').filter(Boolean);}
+function sum(){const n=q.reduce((a,b)=>a+b,0);const s=[n+(n===1?' platter':' platters'),st.p+' people'];if(st.d!==null)s.push(dayTxt(st.d));if(st.t)s.push(ampm(st.t));document.getElementById('sum').textContent=s.join(' · ');}
+function esc(s){return s.replace(/[<>&"]/g,'');}
+function send(){
+  const co=esc(document.getElementById('co').value.trim()||'Your company'),n=esc(document.getElementById('nm').value.trim()||'Customer');
+  const it=items().length?items():['1 × Sandwich platter'];const d=st.d===null?1:st.d,t=st.t||'12:30';
+  window.lastO={co,it,d,t,p:st.p,m:st.m};
+  document.getElementById('form').style.display='none';const ok=document.getElementById('ok');ok.style.display='block';
+  ok.innerHTML=`<div class="dh"><div class="big">✓</div><h3>Buffet order received ✓</h3><p>Thanks ${n}. Carburante will confirm with you.</p></div>
+  <div class="docket"><div class="h"><b>${co}</b><span class="ok">Received</span></div>
+  ${it.map(x=>`<div class="line"><span>${x}</span><span></span></div>`).join('')}
+  <div class="line"><span>People</span><span>${st.p}</span></div>
+  <div class="line"><span>${st.m==='d'?'Delivery':'Collection'}</span><span>${dayTxt(d)}, ${ampm(t)}</span></div></div>
+  <div class="note" style="margin-top:22px">Demo only: nothing is sent or charged.</div>`;
+  document.getElementById('body').scrollTop=0;
+}
+function tab(w){document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+ document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');if(w==='o')owner();document.getElementById('body').scrollTop=0;}
+function owner(){
+  let o=[{co:'Company 1',it:['2 × Sandwich platter','1 × Cakes and traybakes'],d:0,t:'12:00',p:15,m:'c'},
+         {co:'Company 2',it:['1 × Wraps','1 × Salad bowl'],d:1,t:'1:00',p:10,m:'d'},
+         {co:'Company 3',it:['3 × Hot special of the day','2 × Cakes and traybakes'],d:2,t:'12:30',p:25,m:'c'}];
+  const b=window.lastO;if(b){b.n=1;o.push(b);o.sort((a,c)=>a.d-c.d);}
+  const ppl=o.reduce((a,x)=>a+x.p,0);
+  let h=`<div class="note">Demo only: example orders, not real customers.</div><div class="oh"><h3>Upcoming buffets</h3><span>${o.length} orders · ${ppl} people</span></div>`;
+  h+=o.map(x=>`<div class="ord${x.n?' new':''}"><div class="r1"><b>${x.co}${x.n?' (new)':''}</b><span class="pill${x.m==='d'?' d':''}">${x.m==='d'?'Delivery':'Collection'}</span></div>
+   <div class="r2">${dayTxt(x.d)}, ${ampm(x.t)} · ${x.p} people</div><div class="r3">${x.it.join(', ')}</div></div>`).join('');
+  document.getElementById('owner').innerHTML=h;
+}
+sum();
+</script>
+</body>
+</html>

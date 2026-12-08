@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nail Club · The Rock, Bury</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1fb;--plum:#2b1238;--plum2:#4a2160;--lil:#c9a7f0;--lil2:#e6d6fa;--rose:#ff6f9c;--mint:#7be0c3;--ink:#22122c;--muted:#78698a;--line:#e3d6f1;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Outfit",system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.lg{font-family:"Unbounded",sans-serif;font-weight:800;font-size:20px;letter-spacing:-.5px;color:var(--plum)}
+.lg i{font-style:normal;color:var(--rose)}
+.loc{font-size:12px;font-weight:600;color:var(--plum2);background:var(--lil2);padding:6px 10px;border-radius:20px}
+.hero{background:var(--plum);color:#fff;border-radius:28px;padding:22px 20px 20px;position:relative;overflow:hidden}
+.hero .hand{position:absolute;right:-18px;top:6px;width:150px;height:170px}
+.hero h1{font-family:"Unbounded",sans-serif;font-weight:800;font-size:29px;line-height:1.1;letter-spacing:-.8px;max-width:230px;position:relative}
+.hero h1 span{color:var(--lil)}
+.hero p{color:#d9c8ea;max-width:225px;margin-top:10px;font-size:14.5px;position:relative}
+.book{display:block;width:100%;margin-top:18px;background:var(--rose);color:#fff;font-weight:700;font-size:17px;padding:16px;border-radius:16px;position:relative}
+.book small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.walk{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px}
+.wh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.wh b{font-family:"Unbounded",sans-serif;font-size:14px;font-weight:700}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#127a5c}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#1fbf8f;box-shadow:0 0 0 4px rgba(31,191,143,.2);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(31,191,143,.05)}}
+.strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.ws{flex:0 0 auto;border-radius:14px;padding:8px 12px;font-size:13px;line-height:1.25;background:var(--lil2);color:var(--plum)}
+.ws b{display:block;font-size:15px}
+.ws.free{background:#dff7ef;color:#0f5f48}
+.ws.full{background:#f1edf5;color:#a99bb8;text-decoration:line-through}
+.wn{font-size:12px;color:var(--muted);margin-top:8px}
+h2{font-family:"Unbounded",sans-serif;font-weight:700;font-size:20px;margin:26px 0 10px;letter-spacing:-.4px}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px}
+.tc svg{width:34px;height:34px;display:block;margin-bottom:6px}
+.tc b{font-size:15px}
+.hrs{margin-top:16px;display:flex;gap:10px}
+.hrs div{flex:1;background:var(--plum2);color:#fff;border-radius:16px;padding:12px}
+.hrs small{display:block;font-size:11.5px;color:var(--lil);text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.hrs b{font-size:16px}
+footer{margin-top:28px;padding:18px 0 28px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+footer a{color:var(--plum2);font-weight:700}
+
+#app{position:fixed;inset:0;background:var(--bg);display:none;flex-direction:column;z-index:10}
+#app.on{display:flex}
+.ah{background:var(--plum);color:#fff;padding:12px 14px 10px}
+.ah .r{display:flex;align-items:center;justify-content:space-between}
+.ah b{font-family:"Unbounded",sans-serif;font-size:16px}
+.ah button.x{font-size:24px;color:var(--lil);padding:0 4px}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:12px;padding:3px;margin-top:10px}
+.seg button{flex:1;padding:8px;border-radius:10px;font-weight:600;font-size:14px;color:#d9c8ea}
+.seg button.on{background:#fff;color:var(--plum)}
+.dm{font-size:12px;text-align:center;padding:6px;background:var(--lil2);color:var(--plum2);font-weight:600}
+.body{flex:1;overflow-y:auto;padding:14px 14px 22px}
+.sec{margin-bottom:16px}
+.sl{font-family:"Unbounded",sans-serif;font-size:12.5px;font-weight:700;margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.sl i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-size:11px}
+.tr{display:flex;flex-wrap:wrap;gap:7px}
+.tr button{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 13px;font-weight:600;font-size:14px}
+.tr button.on{background:var(--plum);border-color:var(--plum);color:#fff}
+.cal{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.cal button{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:7px 0;line-height:1.15;text-align:center}
+.cal small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.cal b{font-size:17px}
+.cal button.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.cal button.on small{color:#ffe3ec}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tm button{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:8px 0;font-weight:600;font-size:14px}
+.tm button.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.tm button:disabled{color:#c3b6d1;text-decoration:line-through;background:#f3eef8}
+.f{display:block;width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--card);margin-bottom:8px}
+.f:focus{outline:2px solid var(--lil)}
+.go{display:block;width:100%;background:var(--rose);color:#fff;font-weight:700;font-size:16px;padding:15px;border-radius:14px}
+.ok{text-align:center;padding:20px 4px}
+.ok .ring{width:88px;height:88px;border-radius:50%;background:var(--mint);display:grid;place-items:center;margin:0 auto 12px}
+.ok h3{font-family:"Unbounded",sans-serif;font-size:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:14px;text-align:left;font-size:14px}
+.card div{display:flex;justify-content:space-between;padding:3px 0}
+.card span{color:var(--muted)}
+.rem{display:flex;gap:10px;align-items:flex-start;background:var(--lil2);border-radius:14px;padding:12px;margin-top:10px;text-align:left;font-size:13.5px;color:var(--plum2)}
+.rem svg{flex:0 0 22px}
+.oh{font-family:"Unbounded",sans-serif;font-size:16px;font-weight:700}
+.os{font-size:13px;color:var(--muted);margin:2px 0 12px}
+.ap{display:flex;gap:10px;align-items:stretch;margin-bottom:8px}
+.ap .t{width:54px;font-weight:700;font-size:14px;padding-top:10px;color:var(--plum2)}
+.ap .c{flex:1;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lil);border-radius:12px;padding:9px 12px;font-size:13.5px;line-height:1.3}
+.ap .c b{display:block;font-size:14.5px}
+.ap .c span{color:var(--muted)}
+.ap.new .c{border-left-color:var(--rose);background:#fff4f8}
+.ap.wk .c{border-left-color:var(--mint)}
+.tag{float:right;font-size:11px;font-weight:700;padding:2px 7px;border-radius:8px;background:var(--lil2);color:var(--plum2)}
+.ap.new .tag{background:var(--rose);color:#fff}
+.ap.wk .tag{background:#dff7ef;color:#0f5f48}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><div class="lg">Nail Club<i>.</i></div><div class="loc">61 The Rock, Bury</div></div>
+  <section class="hero">
+    <svg class="hand" viewBox="0 0 150 170" aria-hidden="true">
+      <circle cx="92" cy="80" r="62" fill="#4a2160"/>
+      <g transform="rotate(-14 80 110)">
+        <rect x="48" y="30" width="20" height="78" rx="10" fill="#f2c9b0"/><rect x="72" y="18" width="20" height="90" rx="10" fill="#f2c9b0"/><rect x="96" y="26" width="20" height="82" rx="10" fill="#f2c9b0"/><rect x="120" y="42" width="18" height="66" rx="9" fill="#f2c9b0"/>
+        <rect x="40" y="88" width="100" height="70" rx="26" fill="#f2c9b0"/>
+        <rect x="51" y="32" width="14" height="20" rx="7" fill="#ff6f9c"/><rect x="75" y="20" width="14" height="20" rx="7" fill="#c9a7f0"/><rect x="99" y="28" width="14" height="20" rx="7" fill="#ff6f9c"/><rect x="122" y="44" width="13" height="18" rx="6.5" fill="#c9a7f0"/>
+      </g>
+      <path d="M22 30l4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="#7be0c3"/><path d="M36 128l3 5 5 3-5 3-3 5-3-5-5-3 5-3z" fill="#ffd36e"/>
+    </svg>
+    <h1>Book your <span>nails</span> in 30 seconds</h1>
+    <p>Acrylic, BIAB, brows, lashes and waxing. Pick a time yourself, any time of day.</p>
+    <button class="book" data-step="1" onclick="openApp('c')">Book online<small>No DMs, no waiting for a reply</small></button>
+  </section>
+  <div class="walk">
+    <div class="wh"><b>Walk in today</b><span class="live" id="liveTxt">Live</span></div>
+    <div class="strip" id="strip"></div>
+    <div class="wn">Walk-ins welcome when a chair is free. Example times shown.</div>
+  </div>
+  <h2>Treatments</h2>
+  <div class="tg" id="tg"></div>
+  <div class="hrs"><div><small>Open</small><b>Mon to Sat</b></div><div><small>Hours</small><b>9 am to 6 pm</b></div></div>
+  <footer>Free preview made for Nail Club by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div id="app">
+  <div class="ah">
+    <div class="r"><b>Book at Nail Club</b><button class="x" onclick="closeApp()" aria-label="Close">×</button></div>
+    <div class="seg"><button id="tc" class="on" onclick="tab('c')">Book</button><button id="to" data-step="8" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="dm">Demo only: nothing is sent or charged.</div>
+  <div class="body" id="body">
+    <div id="cust">
+      <div id="form">
+        <div class="sec"><div class="sl"><i>1</i>Treatment</div><div class="tr" id="tr"></div></div>
+        <div class="sec"><div class="sl"><i>2</i>Day <span style="font-family:Outfit;font-weight:500;color:var(--muted);font-size:12px">Mon to Sat</span></div><div class="cal" id="cal"></div></div>
+        <div class="sec"><div class="sl"><i>3</i>Time</div><div class="tm" id="tm"></div></div>
+        <div class="sec"><div class="sl"><i>4</i>Your details</div>
+          <input class="f" id="nm" placeholder="Your name" data-step="5" data-fill="Sam" autocomplete="off">
+          <input class="f" id="ph" placeholder="Mobile number" inputmode="tel" data-step="6" data-fill="07700 900123" autocomplete="off">
+        </div>
+        <button class="go" data-step="7" onclick="confirmB()">Confirm booking</button>
+      </div>
+      <div id="done" class="ok" style="display:none">
+        <div class="ring"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#2b1238" stroke-width="3"><path d="M5 13l4 4 10-10"/></svg></div>
+        <h3>Booked ✓</h3>
+        <div class="card" id="card"></div>
+        <div class="rem"><svg viewBox="0 0 24 24" fill="none" stroke="#4a2160" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><div><b>Reminder:</b> you'd get a text the day before, so it's not forgotten. Need to change it? Reply to the reminder.</div></div>
+      </div>
+    </div>
+    <div id="owner" style="display:none">
+      <div class="oh">Today's appointments</div>
+      <div class="os" id="odate"></div>
+      <div id="orows"></div>
+      <p class="os" style="text-align:center;margin-top:12px">Bookings drop in here while your hands are busy. Example entries only.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const T=['Acrylic nails','BIAB nails','Brows','Lashes','Waxing'];
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const TIMES=['9:00','10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00'];
+let tr=1,dy=1,tm=5;
+const days=[];{let d=new Date();d.setDate(d.getDate()+1);while(days.length<6){if(d.getDay()!==0)days.push(new Date(d));d.setDate(d.getDate()+1);}}
+const taken=i=>[[2,6],[0,3,7],[1,7],[1,5,8],[3],[0,2,6]][i];
+const ic=['<path d="M10 4h4v10a2 2 0 0 1-4 0z" fill="#ff6f9c"/><rect x="8" y="14" width="8" height="8" rx="3" fill="#f2c9b0"/>','<path d="M10 4h4v10a2 2 0 0 1-4 0z" fill="#c9a7f0"/><rect x="8" y="14" width="8" height="8" rx="3" fill="#f2c9b0"/>','<path d="M4 12q8-7 16 0" stroke="#4a2160" stroke-width="2.5" fill="none"/>','<path d="M4 12q8 6 16 0M6 13l-1 3M10 15l-.5 3M14 15l.5 3M18 13l1 3" stroke="#4a2160" stroke-width="2" fill="none"/>','<circle cx="12" cy="12" r="7" fill="#ffd36e"/><path d="M9 12h6" stroke="#4a2160" stroke-width="2"/>'];
+document.getElementById('tg').innerHTML=T.map((t,i)=>`<div class="tc"><svg viewBox="0 0 24 24">${ic[i]}</svg><b>${t}</b></div>`).join('');
+function rT(){document.getElementById('tr').innerHTML=T.map((t,i)=>`<button class="${i===tr?'on':''}" ${i===1?'data-step="2"':''} onclick="tr=${i};rT()">${t}</button>`).join('');}
+function rC(){document.getElementById('cal').innerHTML=days.map((d,i)=>`<button class="${i===dy?'on':''}" ${i===2?'data-step="3"':''} onclick="dy=${i};tm=-1;rC()"><small>${DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join('');rM();}
+function rM(){const tk=taken(dy);document.getElementById('tm').innerHTML=TIMES.map((t,i)=>`<button ${tk.includes(i)?'disabled':''} class="${i===tm?'on':''}" ${i===4?'data-step="4"':''} onclick="tm=${i};rM()">${t}</button>`).join('');}
+function fmt(d){return DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];}
+function confirmB(){if(tm<0)tm=4;const n=(document.getElementById('nm').value.trim()||'Customer').replace(/[<>&"]/g,'');
+  document.getElementById('card').innerHTML=`<div><span>Treatment</span><b>${T[tr]}</b></div><div><span>When</span><b>${fmt(days[dy])}, ${TIMES[tm]}</b></div><div><span>Name</span><b>${n}</b></div><div><span>Where</span><b>61 The Rock, Bury</b></div>`;
+  document.getElementById('form').style.display='none';document.getElementById('done').style.display='block';document.getElementById('body').scrollTop=0;}
+function openApp(w){document.getElementById('app').classList.add('on');tab(w);}
+function closeApp(){document.getElementById('app').classList.remove('on');}
+function tab(w){document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');
+  document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';if(w==='o')owner();document.getElementById('body').scrollTop=0;}
+function owner(){const now=new Date();document.getElementById('odate').textContent=now.getDay()===0?'Closed today. Next open day shown.':fmt(now)+' · 9 am to 6 pm';
+  const r=[['9:00','Customer 1','Acrylic nails','Online'],['10:30','Customer 2','Brows','Walk-in','wk'],['11:00','Customer 3','BIAB nails','Online'],['13:00','Customer 4','Lashes','New','new'],['15:00','Customer 5','Waxing','Online'],['16:30','Customer 6','BIAB nails','Walk-in','wk']];
+  document.getElementById('orows').innerHTML=r.map(x=>`<div class="ap ${x[4]||''}"><div class="t">${x[0]}</div><div class="c"><span class="tag">${x[3]}</span><b>${x[2]}</b><span>${x[1]}</span></div></div>`).join('');}
+function strip(){const now=new Date(),h=now.getHours(),closed=now.getDay()===0||h>=18;
+  if(closed){document.getElementById('strip').innerHTML='<div class="ws"><b>Closed now</b>Walk-ins Mon to Sat, 9 to 6</div>';document.getElementById('liveTxt').textContent='Closed';return;}
+  const base=Math.max(9,h),s=[];for(let k=0;k<5;k++){const hh=base+k;if(hh>17)break;s.push(hh+':'+(k%2?'30':'00'));}
+  document.getElementById('strip').innerHTML=s.map((t,i)=>i===0?`<div class="ws free"><b>Free now</b>a chair is open</div>`:`<div class="ws ${i===2?'full':'free'}"><b>${t}</b>${i===2?'taken':'free'}</div>`).join('');}
+rT();rC();strip();
+</script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Another Egg In The Wall · Christmas Dinner, Urmston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--washi:#f5efe3;--paper:#fffcf5;--ink:#1d2640;--ink2:#3a4566;--red:#c3402e;--pine:#2f5d4a;--gold:#c99a3b;--muted:#6f6a60;--line:#e5dccb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Zen Kaku Gothic New","Noto Sans CJK JP",system-ui,sans-serif;background:var(--washi);color:var(--ink);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;
+ background-image:radial-gradient(rgba(29,38,64,.05) 1px,transparent 1px);background-size:14px 14px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.serif{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0 10px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:17px;line-height:1.05;letter-spacing:.2px}
+.logo small{display:block;font-size:11px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+.hanko{width:38px;height:38px;border:2px solid var(--red);color:var(--red);border-radius:8px;display:grid;place-items:center;font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-weight:800;font-size:13px;transform:rotate(-6deg)}
+.hero{position:relative;background:var(--ink);color:#f3ead8;border-radius:4px 28px 4px 28px;padding:22px 20px 22px;overflow:hidden;margin-top:6px}
+.hero .wall{position:absolute;right:-10px;top:52px;width:136px;opacity:.95}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-weight:800;font-size:34px;line-height:1.08;margin:12px 0 10px;max-width:205px}
+.hero p{font-size:14px;color:#cfc7b6;max-width:230px}
+.dates{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+.dates span{border:1px solid rgba(243,234,216,.35);font-size:12px;padding:4px 10px;border-radius:999px}
+.cta{margin-top:18px;width:100%;background:var(--red);color:#fff;font-weight:700;font-size:17px;padding:16px;border-radius:14px;display:flex;justify-content:center;align-items:center;gap:10px;box-shadow:0 5px 0 #8f2a1c}
+.cta svg{width:20px}
+.tiny{font-size:12px;color:#a9a294;margin-top:10px;text-align:center}
+section{padding:28px 0 0}
+h2{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:24px;line-height:1.15}
+.lead{color:var(--muted);font-size:14px;margin-top:4px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.compare div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px}
+.compare b{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.compare .now b{color:var(--red)} .compare .fix b{color:var(--pine)}
+.compare p{font-size:13px;color:var(--ink2);line-height:1.45}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row:last-child{border:0}
+.row span:last-child{color:var(--muted)}
+.cups{display:flex;gap:12px;margin-top:12px}
+.cups .card{margin:0;flex:1}
+.cups h3{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:16px}
+.cups p{font-size:13px;color:var(--muted)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:30px 0 40px}
+footer a{color:var(--ink);font-weight:700}
+/* booking sheet */
+.app{position:fixed;inset:0;background:var(--washi);z-index:20;display:none;flex-direction:column}
+.app.open{display:flex}
+.apphead{background:var(--ink);color:#f3ead8;padding:12px 16px 0}
+.apptop{display:flex;align-items:center;justify-content:space-between}
+.apptop b{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:17px}
+.x{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.1);font-size:18px;color:#fff}
+.tabs{display:flex;gap:4px;margin-top:10px}
+.tabs button{flex:1;padding:10px 0;font-size:14px;font-weight:700;color:#a9a294;border-bottom:3px solid transparent}
+.tabs button.on{color:#fff;border-color:var(--red)}
+.body{flex:1;overflow:auto;padding:14px 16px 24px}
+.note{background:#fff3d6;border:1px solid #ecd49a;color:#6b5420;font-size:12px;padding:7px 10px;border-radius:10px;text-align:center}
+.lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--ink2);margin:16px 0 8px}
+.dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.d{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:8px 0 7px;text-align:center}
+.d small{display:block;font-size:11px;color:var(--muted)}
+.d strong{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:22px;line-height:1.1}
+.d.on{background:var(--pine);border-color:var(--pine);color:#fff}.d.on small{color:#cfe3d8}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.t{background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:8px 0;font-size:14px;font-weight:500}
+.t.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.step{display:flex;align-items:center;justify-content:space-between;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:8px 10px}
+.step button{width:38px;height:38px;border-radius:10px;background:var(--washi);font-size:20px;font-weight:700}
+.step output{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:22px}
+.crs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.c{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px;text-align:left}
+.c strong{display:block;font-size:15px}
+.c small{font-size:12px;color:var(--muted)}
+.c.on{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.in{width:100%;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px;font-size:16px;margin-bottom:8px}
+.in:focus{outline:none;border-color:var(--ink)}
+.go{width:100%;background:var(--red);color:#fff;font-weight:700;font-size:17px;padding:15px;border-radius:14px;margin-top:10px}
+.sum{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.done{text-align:center;padding:26px 8px 10px}
+.tick{width:74px;height:74px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-size:38px}
+.done h3{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:28px}
+.done p{color:var(--muted);font-size:14px;margin-top:6px}
+.ticket{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-top:18px;text-align:left;padding:4px 16px;position:relative}
+.ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:18px;height:18px;background:var(--washi);border-radius:50%;margin-top:-9px}
+.ticket:before{left:-10px;border-right:1px solid var(--line)}.ticket:after{right:-10px;border-left:1px solid var(--line)}
+.ownh{display:flex;justify-content:space-between;align-items:end;margin:4px 0 10px}
+.ownh h3{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:20px}
+.ownh span{font-size:12px;color:var(--muted)}
+.night{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.night .top{display:flex;justify-content:space-between;align-items:center}
+.night .top b{font-family:"Shippori Mincho B1","Noto Serif CJK JP",Georgia,serif;font-size:17px}
+.cov{background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pine)}
+.bk{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-top:1px dashed var(--line)}
+.bk span:last-child{color:var(--muted)}
+.bk.new{background:#eef6f1;margin:0 -8px;padding:5px 8px;border-radius:8px;border:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">
+    <div class="hanko"><svg width="18" height="22" viewBox="0 0 18 22"><ellipse cx="9" cy="12" rx="7.5" ry="9.5" fill="none" stroke="#c3402e" stroke-width="2"/></svg></div>
+    <div><b>Another Egg<br>In The Wall</b><small>Café · Urmston</small></div>
+  </div>
+</header>
+
+<div class="hero">
+  <svg class="wall" viewBox="0 0 150 130" aria-hidden="true">
+    <g fill="none" stroke="#5a6688" stroke-width="2">
+      <rect x="2" y="70" width="46" height="22" rx="2"/><rect x="52" y="70" width="46" height="22" rx="2"/><rect x="102" y="70" width="46" height="22" rx="2"/>
+      <rect x="-22" y="96" width="46" height="22" rx="2"/><rect x="28" y="96" width="46" height="22" rx="2"/><rect x="78" y="96" width="46" height="22" rx="2"/><rect x="128" y="96" width="46" height="22" rx="2"/>
+      <rect x="28" y="44" width="46" height="22" rx="2"/><rect x="128" y="44" width="46" height="22" rx="2"/>
+    </g>
+    <ellipse cx="102" cy="44" rx="20" ry="25" fill="#f8efdc"/>
+    <ellipse cx="96" cy="36" rx="5" ry="8" fill="#fff" opacity=".7"/>
+    <path d="M86 52 q16 8 32 0" stroke="#e0cfae" stroke-width="2" fill="none"/>
+    <g fill="#c99a3b"><circle cx="40" cy="14" r="2"/><circle cx="130" cy="10" r="1.6"/><circle cx="70" cy="24" r="1.4"/></g>
+    <path d="M18 34 l4 -10 l4 10 z M20 34h4v3h-4z" fill="#2f8a64"/>
+  </svg>
+  <div class="kicker">✦ Special Christmas Dinner</div>
+  <h1>Book your Christmas table here</h1>
+  <p>Evenings in December, 2 or 3 courses. Pick a night, a time and how many of you. Done.</p>
+  <div class="dates"><span>Fri 11</span><span>Sat 12</span><span>Fri 18</span><span>Sat 19</span></div>
+  <button class="cta" data-step="1" onclick="openApp()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    Book Christmas dinner</button>
+  <div class="tiny">No DMs, no WhatsApp back and forth.</div>
+</div>
+
+<section>
+  <h2>Right now vs. with this page</h2>
+  <div class="compare">
+    <div class="now"><b>Now</b><p>Guests DM you or scan a QR code to WhatsApp. You reply one by one and keep the list by hand.</p></div>
+    <div class="fix"><b>With this</b><p>Guests book themselves any time. You see every evening's tables and covers in one list.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Christmas dinner evenings</h2>
+  <p class="lead">Bookings from 5:00 pm, last booking 8:00 pm.</p>
+  <div class="card">
+    <div class="row"><span>Friday 11 December</span><span>2 or 3 courses</span></div>
+    <div class="row"><span>Saturday 12 December</span><span>2 or 3 courses</span></div>
+    <div class="row"><span>Friday 18 December</span><span>2 or 3 courses</span></div>
+    <div class="row"><span>Saturday 19 December</span><span>2 or 3 courses</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>The rest of the year</h2>
+  <div class="cups">
+    <div class="card"><h3>Speciality coffee</h3><p>Single origin beans.</p></div>
+    <div class="card"><h3>Mentaiko pasta</h3><p>The signature dish.</p></div>
+  </div>
+  <div class="card">
+    <div class="row"><span>Wednesday to Saturday</span><span>9:00 to 16:00</span></div>
+    <div class="row"><span>Sunday</span><span>10:00 to 16:00</span></div>
+    <div class="row"><span>Monday and Tuesday</span><span>Closed</span></div>
+    <div class="row"><span>44 Brook Road</span><span>Urmston M41 5RY</span></div>
+  </div>
+</section>
+
+<footer>Free preview made for Another Egg In The Wall by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="app" id="app">
+  <div class="apphead">
+    <div class="apptop"><b>Christmas Dinner</b><button class="x" onclick="closeApp()" aria-label="Close">×</button></div>
+    <div class="tabs"><button id="tg" class="on" onclick="tab('g')">Guest view</button><button id="to" data-step="9" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="body" id="body">
+    <div id="guest">
+      <div id="form">
+        <div class="note">Demo only: nothing is sent or charged.</div>
+        <div class="lbl">1 · Pick an evening</div>
+        <div class="dgrid" id="dg"></div>
+        <div class="lbl">2 · Pick a time</div>
+        <div class="tgrid" id="tgd"></div>
+        <div class="lbl">3 · How many of you?</div>
+        <div class="step"><button onclick="ppl(-1)" aria-label="Fewer">−</button><output id="pp">2 guests</output><button data-step="4" onclick="ppl(1)" aria-label="More">+</button></div>
+        <div class="lbl">4 · Courses</div>
+        <div class="crs">
+          <button class="c on" onclick="crs(this,2)"><strong>2 courses</strong><small>Christmas menu</small></button>
+          <button class="c" data-step="5" onclick="crs(this,3)"><strong>3 courses</strong><small>Christmas menu</small></button>
+        </div>
+        <div class="lbl">5 · Your details</div>
+        <input class="in" id="nm" placeholder="Name" data-step="6" data-fill="Sam" autocomplete="off">
+        <input class="in" id="ph" placeholder="Mobile number" inputmode="tel" data-step="7" data-fill="07700 900123" autocomplete="off">
+        <button class="go" data-step="8" onclick="book()">Book table</button>
+        <div class="sum" id="sum"></div>
+      </div>
+      <div id="ok" style="display:none"></div>
+    </div>
+    <div id="owner" style="display:none"></div>
+  </div>
+</div>
+
+<script>
+const days=[['Fri',11],['Sat',12],['Fri',18],['Sat',19]];
+const times=['5:00','5:30','6:00','6:30','7:00','7:30','8:00'];
+let st={d:null,t:null,p:2,c:2};
+document.getElementById('dg').innerHTML=days.map((d,i)=>`<button class="d" ${i===2?'data-step="2"':''} onclick="pickD(this,${i})"><small>${d[0]}</small><strong>${d[1]}</strong><small>Dec</small></button>`).join('');
+document.getElementById('tgd').innerHTML=times.map(t=>`<button class="t" ${t==='6:30'?'data-step="3"':''} onclick="pickT(this,'${t}')">${t}</button>`).join('')+'<span></span>';
+function openApp(){document.getElementById('app').classList.add('open');tab('g');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function pickD(el,i){document.querySelectorAll('.d').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.d=i;sum();}
+function pickT(el,t){document.querySelectorAll('.t').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.t=t;sum();}
+function ppl(n){st.p=Math.max(1,Math.min(12,st.p+n));document.getElementById('pp').textContent=st.p+(st.p===1?' guest':' guests');sum();}
+function crs(el,n){document.querySelectorAll('.c').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.c=n;sum();}
+function dayName(i){const d=days[i];return (d[0]==='Fri'?'Friday ':'Saturday ')+d[1]+' December';}
+function sum(){const s=[];if(st.d!==null)s.push(dayName(st.d));if(st.t)s.push(st.t+' pm');s.push(st.p+' guests',st.c+' courses');document.getElementById('sum').textContent=s.join(' · ');}
+function esc(s){return s.replace(/[<>&"]/g,'');}
+function book(){
+  const n=esc(document.getElementById('nm').value.trim()||'Guest');
+  const d=st.d===null?2:st.d,t=st.t||'6:30';
+  document.getElementById('form').style.display='none';
+  const ok=document.getElementById('ok');ok.style.display='block';
+  ok.innerHTML=`<div class="done"><div class="tick">✓</div><h3>Table booked ✓</h3><p>Thanks ${n}. See you for Christmas dinner.</p>
+  <div class="ticket"><div class="row"><span>Evening</span><span>${dayName(d)}</span></div><div class="row"><span>Time</span><span>${t} pm</span></div>
+  <div class="row"><span>Guests</span><span>${st.p}</span></div><div class="row"><span>Menu</span><span>${st.c} courses</span></div>
+  <div class="row"><span>Where</span><span>44 Brook Road, Urmston</span></div></div>
+  <p style="margin-top:14px">The café sees this booking straight away.</p><div class="note" style="margin-top:12px">Demo only: nothing is sent or charged.</div></div>`;
+  document.getElementById('body').scrollTop=0;window.lastB={n,d,t};
+}
+function tab(w){document.getElementById('guest').style.display=w==='g'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+ document.getElementById('tg').classList.toggle('on',w==='g');document.getElementById('to').classList.toggle('on',w==='o');if(w==='o')owner();document.getElementById('body').scrollTop=0;}
+function owner(){
+  const nights=[
+    [['5:00','Customer 1',4,3],['6:00','Customer 2',2,2],['7:30','Customer 3',6,3]],
+    [['5:30','Customer 4',2,3],['6:30','Customer 5',5,2],['7:00','Customer 6',3,3],['8:00','Customer 7',2,2]],
+    [['5:00','Customer 8',4,2],['7:00','Customer 9',2,3]],
+    [['6:00','Customer 10',8,3]]];
+  const b=window.lastB;
+  if(b){nights[b.d].push([b.t,b.n,st.p,st.c,1]);nights[b.d].sort((a,c)=>parseFloat(a[0].replace(':','.'))-parseFloat(c[0].replace(':','.')));}
+  let h=`<div class="note">Demo only: example bookings, not real guests.</div><div class="ownh"><h3>Christmas dinner bookings</h3><span>All four evenings</span></div>`;
+  nights.forEach((rows,i)=>{const cov=rows.reduce((a,r)=>a+r[2],0);
+    h+=`<div class="night"><div class="top"><b>${dayName(i)}</b><span class="cov">${cov} covers</span></div><div class="bar"><i style="width:${Math.min(100,cov/30*100)}%"></i></div>`+
+    rows.map(r=>`<div class="bk${r[4]?' new':''}"><span>${r[0]} pm · ${r[1]}${r[4]?' (new)':''}</span><span>${r[2]} guests · ${r[3]} courses</span></div>`).join('')+`</div>`;});
+  document.getElementById('owner').innerHTML=h;
+}
+sum();
+</script>
+</body>
+</html>

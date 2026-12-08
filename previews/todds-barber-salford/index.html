@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Todds Barbers Salford · Book a chair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141416;--panel:#1f1f23;--panel2:#2a2a30;--text:#f2efe8;--muted:#9c988f;--red:#d63a3a;--blue:#2e5fb3;--cream:#efe6d2;--line:#34343b;--ok:#3fbf7f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Barlow,"Fira Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.bb{font-family:"Bebas Neue",Anton,Impact,sans-serif;letter-spacing:.5px;font-weight:400}
+.stripe{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px,var(--blue) 24px 36px,#fff 36px 48px)}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.name{font-family:"Bebas Neue",Anton,sans-serif;font-size:30px;line-height:.9}
+.name small{display:block;font-family:Barlow,"Fira Sans",sans-serif;font-size:11px;letter-spacing:3px;color:var(--muted);font-weight:600;margin-top:4px}
+.pole{width:20px;height:54px;border-radius:10px;border:3px solid var(--cream);overflow:hidden;position:relative}
+.pole i{position:absolute;inset:-40px 0;background:repeating-linear-gradient(-35deg,var(--red) 0 8px,#fff 8px 16px,var(--blue) 16px 24px,#fff 24px 32px);animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:translateY(32px)}}
+.hero{position:relative;padding:8px 0 6px}
+.hero h1{font-family:"Bebas Neue",Anton,sans-serif;font-size:54px;line-height:1;letter-spacing:.5px;max-width:250px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:var(--muted);font-size:16px;margin-top:12px;max-width:320px}
+.chair{position:absolute;right:-4px;top:10px;width:96px;opacity:.9}
+.cta{margin-top:20px;width:100%;background:var(--cream);color:#141416;font-family:"Bebas Neue",Anton,sans-serif;font-size:28px;letter-spacing:1px;padding:14px 0 11px;border-radius:6px;position:relative}
+.cta:after{content:"";position:absolute;left:8px;right:8px;bottom:-6px;height:6px;background:repeating-linear-gradient(-45deg,var(--red) 0 8px,#fff 8px 16px,var(--blue) 16px 24px,#fff 24px 32px);border-radius:0 0 4px 4px}
+.addr{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px;margin-top:20px}
+.addr svg{width:16px;flex:none}
+section{padding:30px 0 0}
+h2{font-family:"Bebas Neue",Anton,sans-serif;font-size:34px;line-height:1}
+.lead{color:var(--muted);font-size:14px;margin-top:4px}
+.why{display:grid;gap:10px;margin-top:14px}
+.why div{background:var(--panel);border-left:4px solid var(--red);padding:12px 14px;border-radius:4px}
+.why div.g{border-color:var(--ok)}
+.why b{display:block;font-size:15px}
+.why span{font-size:13px;color:var(--muted)}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.svc div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 12px}
+.svc b{font-family:"Bebas Neue",Anton,sans-serif;font-size:22px;font-weight:400;display:block}
+.svc span{font-size:12px;color:var(--muted)}
+.ex{font-size:12px;color:var(--muted);margin-top:8px;font-style:italic}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:34px 0 40px}
+footer a{color:var(--cream);font-weight:700}
+/* app */
+.app{position:fixed;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}
+.app.open{display:flex}
+.ah{padding:12px 16px 0;background:var(--panel);border-bottom:1px solid var(--line)}
+.at{display:flex;justify-content:space-between;align-items:center}
+.at b{font-family:"Bebas Neue",Anton,sans-serif;font-size:26px;font-weight:400}
+.x{width:32px;height:32px;border-radius:50%;background:var(--panel2);font-size:18px}
+.tabs{display:flex;margin-top:8px}
+.tabs button{flex:1;padding:10px 0;font-weight:700;color:var(--muted);border-bottom:3px solid transparent}
+.tabs button.on{color:var(--text);border-color:var(--red)}
+.body{flex:1;overflow:auto;padding:14px 16px 24px}
+.note{background:#2b2616;border:1px solid #5b4d22;color:#e8d396;font-size:12px;padding:7px 10px;border-radius:6px;text-align:center}
+.lbl{font-family:"Bebas Neue",Anton,sans-serif;font-size:20px;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.lbl small{font-family:Barlow,"Fira Sans",sans-serif;font-size:11px;color:var(--muted);font-style:italic}
+.sv{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px;text-align:left}
+.sv b{font-size:16px}.sv span{font-size:12px;color:var(--muted)}
+.sv .r{width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);flex:none}
+.sv.on{border-color:var(--cream)}.sv.on .r{border:6px solid var(--red)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.dy{background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:6px 0;text-align:center}
+.dy small{display:block;font-size:11px;color:var(--muted)}
+.dy b{font-family:"Bebas Neue",Anton,sans-serif;font-size:24px;font-weight:400;line-height:1}
+.dy.on{background:var(--red);border-color:var(--red)}.dy.on small{color:#ffd9d9}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tm{background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:9px 0;font-weight:600;font-size:14px}
+.tm.on{background:var(--cream);color:#141416;border-color:var(--cream)}
+.tm.off{opacity:.3;text-decoration:line-through;pointer-events:none}
+.in{width:100%;background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:12px;font-size:16px;margin-bottom:8px}
+.in:focus{outline:none;border-color:var(--cream)}
+.rem{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);margin:4px 0 6px}
+.rem i{width:34px;height:20px;border-radius:10px;background:var(--ok);position:relative;flex:none}
+.rem i:after{content:"";position:absolute;right:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff}
+.go{width:100%;background:var(--red);color:#fff;font-family:"Bebas Neue",Anton,sans-serif;font-size:26px;letter-spacing:1px;padding:12px 0 9px;border-radius:6px;margin-top:8px}
+.sum{text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+.done{text-align:center;padding-top:14px}
+.tick{width:64px;height:64px;border-radius:50%;background:var(--ok);display:grid;place-items:center;margin:0 auto 10px;font-size:32px;color:#0f2a1c;font-weight:700}
+.done h3{font-family:"Bebas Neue",Anton,sans-serif;font-size:40px;font-weight:400;line-height:1}
+.done p{color:var(--muted);font-size:14px;margin-top:4px}
+.slip{background:var(--cream);color:#141416;border-radius:6px;padding:10px 14px;margin-top:14px;text-align:left}
+.slip div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #c9bfa7;font-size:14px}
+.slip div:last-child{border:0}
+.phone{margin:16px auto 0;max-width:300px;background:#0b0b0c;border:2px solid var(--line);border-radius:22px;padding:12px 12px 16px;text-align:left}
+.phone .bar{font-size:11px;color:var(--muted);text-align:center;margin-bottom:8px}
+.sms{background:#2c2c31;border-radius:16px 16px 16px 4px;padding:10px 12px;font-size:13px;line-height:1.45}
+.sms small{display:block;color:var(--muted);font-size:11px;margin-bottom:3px}
+.cap{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+.oh{display:flex;justify-content:space-between;align-items:end;margin:12px 0 10px}
+.oh h3{font-family:"Bebas Neue",Anton,sans-serif;font-size:28px;font-weight:400;line-height:1}
+.oh span{font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stats div{background:var(--panel);border-radius:8px;padding:8px 10px}
+.stats b{font-family:"Bebas Neue",Anton,sans-serif;font-size:26px;font-weight:400;display:block;line-height:1}
+.stats span{font-size:11px;color:var(--muted)}
+.slot{display:flex;gap:12px;align-items:center;background:var(--panel);border-radius:8px;padding:10px 12px;margin-bottom:6px}
+.slot .t{font-family:"Bebas Neue",Anton,sans-serif;font-size:22px;width:52px;flex:none}
+.slot .w{flex:1;font-size:14px}.slot .w span{display:block;font-size:12px;color:var(--muted)}
+.tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#1d3a2b;color:#8fe3b5;white-space:nowrap}
+.slot.new{outline:2px solid var(--red)}
+.slot.free{background:transparent;border:1.5px dashed var(--line)}
+.slot.free .w{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<div class="wrap">
+<header>
+  <div class="name">Todds Barbers<small>SALFORD</small></div>
+  <div class="pole"><i></i></div>
+</header>
+
+<div class="hero">
+  <svg class="chair" viewBox="0 0 120 130" aria-hidden="true" fill="none" stroke="#3a3a42" stroke-width="3">
+    <path d="M38 20h44v46H38z" fill="#24242a"/><path d="M30 66h60v14H30z" fill="#24242a"/>
+    <path d="M30 66V40M90 66V40" /><path d="M60 80v26M40 112h40" /><path d="M48 106h24v6H48z" fill="#3a3a42"/>
+  </svg>
+  <h1>Book a chair.<br><em>Get a reminder.</em><br>Turn up.</h1>
+  <p>Pick your cut, pick a time, done. A text the day before means fewer empty chairs.</p>
+  <button class="cta" data-step="1" onclick="openApp()">Book online</button>
+  <div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>175 Broughton Lane, Salford M7 1UD</div>
+</div>
+
+<section>
+  <h2>Why this helps</h2>
+  <div class="why">
+    <div><b>Now: phone or walk in only</b><span>No way to book when the shop is busy or closed, and no reminder, so some bookings never show.</span></div>
+    <div class="g"><b>With this: book any time</b><span>Customers book themselves day or night and get a reminder text the day before.</span></div>
+    <div class="g"><b>One list for the day</b><span>You see who is in the chair next, at a glance.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="svc">
+    <div><b>Haircut</b><span>Classic cut</span></div>
+    <div><b>Skin fade</b><span>Fade to the skin</span></div>
+    <div><b>Beard trim</b><span>Shape and tidy</span></div>
+    <div><b>Kids' cut</b><span>For the little ones</span></div>
+  </div>
+  <p class="ex">Example services, you choose your own.</p>
+</section>
+
+<footer>Free preview made for Todds Barbers Salford by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="app" id="app">
+  <div class="stripe"></div>
+  <div class="ah">
+    <div class="at"><b>Book at Todds</b><button class="x" onclick="closeApp()" aria-label="Close">×</button></div>
+    <div class="tabs"><button id="tc" class="on" onclick="tab('c')">Customer view</button><button id="to" data-step="8" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="body" id="body">
+    <div id="cust">
+      <div id="form">
+        <div class="note">Demo only: nothing is sent or charged.</div>
+        <div class="lbl">1. Service <small>Example services, you choose your own</small></div>
+        <div id="svcs"></div>
+        <div class="lbl">2. Day</div>
+        <div class="days" id="days"></div>
+        <div class="lbl">3. Time <small>Example times, you set your hours</small></div>
+        <div class="times" id="times"></div>
+        <div class="lbl">4. Your details</div>
+        <input class="in" id="nm" placeholder="Name" data-step="5" data-fill="Sam" autocomplete="off">
+        <input class="in" id="ph" placeholder="Mobile number" inputmode="tel" data-step="6" data-fill="07700 900123" autocomplete="off">
+        <div class="rem"><i></i>Text me a reminder the day before</div>
+        <button class="go" data-step="7" onclick="book()">Confirm booking</button>
+        <div class="sum" id="sum">Pick a service, day and time.</div>
+      </div>
+      <div id="ok" style="display:none"></div>
+    </div>
+    <div id="owner" style="display:none"></div>
+  </div>
+</div>
+
+<script>
+const services=[['Haircut','Classic cut'],['Skin fade','Fade to the skin'],['Beard trim','Shape and tidy'],['Kids\' cut','For the little ones']];
+const times=['9:30','10:00','10:30','11:00','11:30','12:00','1:00','1:30','2:00','2:30','3:00','3:30'];
+const taken=['10:00','11:30','1:00','3:00'];
+const dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const today=new Date();const dlist=[];for(let i=1;i<=7;i++){const d=new Date(today);d.setDate(today.getDate()+i);dlist.push(d);}
+let st={s:null,d:null,t:null};
+document.getElementById('svcs').innerHTML=services.map((s,i)=>`<button class="sv" ${i===1?'data-step="2"':''} onclick="pickS(this,${i})"><div><b>${s[0]}</b><br><span>${s[1]}</span></div><span class="r"></span></button>`).join('');
+document.getElementById('days').innerHTML=dlist.map((d,i)=>`<button class="dy" ${i===1?'data-step="3"':''} onclick="pickD(this,${i})"><small>${dn[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join('');
+document.getElementById('times').innerHTML=times.map(t=>`<button class="tm${taken.includes(t)?' off':''}" ${t==='2:30'?'data-step="4"':''} onclick="pickT(this,'${t}')">${t}</button>`).join('');
+function openApp(){document.getElementById('app').classList.add('open');tab('c');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function pickS(el,i){document.querySelectorAll('.sv').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.s=i;sum();}
+function pickD(el,i){document.querySelectorAll('.dy').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.d=i;sum();}
+function pickT(el,t){document.querySelectorAll('.tm').forEach(e=>e.classList.remove('on'));el.classList.add('on');st.t=t;sum();}
+function ampm(t){const h=+t.split(':')[0];return t+(h>=9&&h<12?' am':' pm');}
+function dayTxt(i){const d=dlist[i];return dn[d.getDay()]+' '+d.getDate()+' '+mn[d.getMonth()];}
+function sum(){const s=[];if(st.s!==null)s.push(services[st.s][0]);if(st.d!==null)s.push(dayTxt(st.d));if(st.t)s.push(ampm(st.t));document.getElementById('sum').textContent=s.length?s.join(' · '):'Pick a service, day and time.';}
+function esc(s){return s.replace(/[<>&"]/g,'');}
+function book(){
+  const n=esc(document.getElementById('nm').value.trim()||'Customer');
+  const s=services[st.s===null?1:st.s][0],d=st.d===null?1:st.d,t=st.t||'2:30';
+  window.lastB={n,s,t,d};
+  document.getElementById('form').style.display='none';
+  const ok=document.getElementById('ok');ok.style.display='block';
+  ok.innerHTML=`<div class="done"><div class="tick">✓</div><h3>Booked ✓</h3><p>See you then, ${n}.</p>
+  <div class="slip"><div><span>Service</span><b>${s}</b></div><div><span>When</span><b>${dayTxt(d)}, ${ampm(t)}</b></div><div><span>Where</span><b>175 Broughton Lane</b></div></div>
+  <div class="phone"><div class="bar">Text the day before</div><div class="sms"><small>Todds Barbers</small>Hi ${n}, just a reminder: ${s.toLowerCase()} tomorrow at ${ampm(t)}, 175 Broughton Lane. Can't make it? Tap here to change your time.</div></div>
+  <div class="cap">Example of the reminder your customers would get.</div>
+  <div class="note" style="margin-top:12px">Demo only: nothing is sent or charged.</div></div>`;
+  document.getElementById('body').scrollTop=0;
+}
+function tab(w){document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+ document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');if(w==='o')owner();document.getElementById('body').scrollTop=0;}
+function owner(){
+  let rows=[['10:00','Customer 1','Haircut',1],['11:30','Customer 2','Beard trim',1],['12:00',null],['1:00','Customer 3','Kids\' cut',1],['1:30',null],['2:30',null],['3:00','Customer 4','Skin fade',1]];
+  const b=window.lastB;if(b){rows=rows.map(r=>r[0]===b.t?[b.t,b.n,b.s,1,1]:r);}
+  const booked=rows.filter(r=>r[1]).length;
+  let h=`<div class="note">Demo only: example bookings, not real customers.</div><div class="oh"><h3>Chair list</h3><span>${b?dayTxt(b.d):dn[today.getDay()]+' '+today.getDate()+' '+mn[today.getMonth()]}</span></div>
+  <div class="stats"><div><b>${booked}</b><span>booked</span></div><div><b>${booked}</b><span>reminders set</span></div><div><b>${rows.length-booked}</b><span>free slots</span></div></div>`;
+  h+=rows.map(r=>r[1]?`<div class="slot${r[4]?' new':''}"><div class="t">${r[0]}</div><div class="w">${r[1]}${r[4]?' (new)':''}<span>${r[2]}</span></div><span class="tag">Reminder on</span></div>`
+    :`<div class="slot free"><div class="t">${r[0]}</div><div class="w">Free, open for booking</div></div>`).join('');
+  document.getElementById('owner').innerHTML=h;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bridge Coffee · Bradford Street, Bolton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf6ee;--card:#ffffff;--teal:#1d4e57;--teal2:#2f6f7a;--terra:#c8643b;--terra2:#a94f2b;--butter:#f3d68b;--ink:#1e2a2c;--muted:#6b7778;--line:#e7ddcc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:"Work Sans",system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.serif{font-family:"Fraunces",Georgia,serif}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.name{font-family:"Fraunces",serif;font-weight:800;font-size:22px;color:var(--teal)}
+.open{font-size:12px;font-weight:600;color:var(--teal);background:#dcece9;padding:6px 10px;border-radius:20px}
+.hero{background:var(--teal);color:#fff;border-radius:22px;overflow:hidden;position:relative}
+.hero svg.br{display:block;width:100%;height:auto}
+.hero .in{padding:4px 20px 22px}
+.hero h1{font-family:"Fraunces",serif;font-weight:800;font-size:33px;line-height:1.05;letter-spacing:-.5px}
+.hero p{color:#cfe2df;margin-top:8px;font-size:15px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.b1{background:var(--terra);color:#fff;font-weight:700;padding:15px 10px;border-radius:14px;font-size:16px;box-shadow:0 4px 0 var(--terra2)}
+.b2{background:transparent;color:#fff;font-weight:600;padding:15px 10px;border-radius:14px;font-size:16px;border:1.5px solid rgba(255,255,255,.5)}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0}
+.hours div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.hours b{display:block;font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.hours span{font-family:"Fraunces",serif;font-weight:600;font-size:19px;color:var(--teal)}
+.where{margin-top:10px;font-size:13.5px;color:var(--muted);display:flex;gap:8px;align-items:center}
+h2{font-family:"Fraunces",serif;font-weight:800;font-size:26px;color:var(--teal);margin:28px 0 4px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:12px}
+.menu{display:grid;gap:10px}
+.mc{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.mc svg{flex:0 0 56px;height:56px}
+.mc b{font-size:16px;display:block}
+.mc span{font-size:13.5px;color:var(--muted)}
+.new{display:inline-block;background:var(--butter);color:#6a4a08;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;margin-left:6px;vertical-align:2px}
+footer{margin:30px 0 0;padding:18px 0 28px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+footer a{color:var(--terra2);font-weight:600}
+
+#app{position:fixed;inset:0;background:var(--cream);display:none;flex-direction:column;z-index:10}
+#app.on{display:flex}
+.ah{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--teal);color:#fff}
+.ah b{flex:1;font-family:"Fraunces",serif;font-size:18px}
+.ah button{font-size:24px;color:#cfe2df;padding:0 6px}
+.tb{display:flex;background:var(--teal);padding:0 10px 10px;gap:8px}
+.tb button{flex:1;padding:9px;border-radius:10px;font-weight:600;font-size:14px;color:#cfe2df;background:rgba(255,255,255,.08)}
+.tb button.on{background:#fff;color:var(--teal)}
+.dm{font-size:12px;text-align:center;padding:6px;background:var(--butter);color:#5a3f06;font-weight:600}
+.body{flex:1;overflow-y:auto;padding:14px 14px 20px}
+.steps{display:flex;gap:6px;margin-bottom:12px}
+.steps i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.steps i.on{background:var(--terra)}
+.v{display:none}.v.on{display:block}
+.v h3{font-family:"Fraunces",serif;font-size:21px;color:var(--teal);margin-bottom:10px}
+.lab{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:14px 0 8px}
+.cakes{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ck{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px;text-align:center;font-weight:600;font-size:14px}
+.ck svg{display:block;margin:0 auto 6px;width:54px;height:44px}
+.ck.on{border-color:var(--terra);background:#fdf0ea}
+.sz{display:flex;gap:8px;flex-wrap:wrap}
+.sz button{border:1.5px solid var(--line);background:var(--card);padding:9px 13px;border-radius:12px;font-weight:600;font-size:14px}
+.sz button.on{border-color:var(--terra);background:#fdf0ea;color:var(--terra2)}
+.go{display:block;width:100%;margin-top:16px;background:var(--terra);color:#fff;font-weight:700;font-size:16px;padding:15px;border-radius:14px;box-shadow:0 4px 0 var(--terra2)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.dy{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;line-height:1.2}
+.dy small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.dy b{font-size:17px}
+.dy em{display:block;font-style:normal;font-size:10.5px;color:var(--teal2)}
+.dy.on{border-color:var(--terra);background:#fdf0ea}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.times button{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:9px 0;font-weight:600;font-size:14px}
+.times button.on{border-color:var(--terra);background:var(--terra);color:#fff}
+.hint{font-size:12.5px;color:var(--muted);margin-top:8px}
+.f{display:block;width:100%;margin-top:8px;padding:13px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--card)}
+.f:focus{outline:2px solid var(--teal2)}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum span{color:var(--muted)}
+.done{text-align:center;padding:24px 6px}
+.tick{width:84px;height:84px;border-radius:50%;background:#dcece9;display:grid;place-items:center;margin:0 auto 14px}
+.done h3{font-size:26px}
+.done p{color:var(--muted);margin-top:6px}
+.own h3{font-family:"Fraunces",serif;font-size:21px;color:var(--teal)}
+.dayh{font-size:12px;font-weight:700;color:var(--terra2);text-transform:uppercase;letter-spacing:1px;margin:14px 0 6px}
+.or{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:7px}
+.or .tm{font-family:"Fraunces",serif;font-weight:800;color:var(--teal);font-size:16px;width:52px}
+.or .d{flex:1;font-size:13.5px;line-height:1.3}
+.or .d b{display:block;font-size:14px}
+.or .d span{color:var(--muted)}
+.pill{font-size:11px;font-weight:700;padding:3px 8px;border-radius:10px;background:#dcece9;color:var(--teal)}
+.pill.n{background:#fdf0ea;color:var(--terra2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><div class="name">Bridge Coffee</div><div class="open" id="openNow">Bradford Street, Bolton</div></div>
+  <section class="hero">
+    <svg class="br" viewBox="0 0 390 150" aria-hidden="true">
+      <rect width="390" height="150" fill="#1d4e57"/>
+      <circle cx="320" cy="44" r="22" fill="#f3d68b"/>
+      <path d="M0 120 Q195 20 390 120" fill="none" stroke="#c8643b" stroke-width="10"/>
+      <g stroke="#e9b59c" stroke-width="3">
+        <line x1="60" y1="100" x2="60" y2="120"/><line x1="105" y1="78" x2="105" y2="120"/><line x1="150" y1="64" x2="150" y2="120"/><line x1="195" y1="60" x2="195" y2="120"/><line x1="240" y1="64" x2="240" y2="120"/><line x1="285" y1="78" x2="285" y2="120"/><line x1="330" y1="100" x2="330" y2="120"/>
+      </g>
+      <rect x="0" y="118" width="390" height="8" fill="#c8643b"/>
+      <path d="M0 132 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#2f6f7a" stroke-width="3"/>
+      <g transform="translate(176 22)"><path d="M6 14h26v10a13 13 0 0 1-26 0z" fill="#fbf6ee"/><path d="M32 16h4a5 5 0 0 1 0 10h-4" fill="none" stroke="#fbf6ee" stroke-width="3"/><path d="M13 4q3 4 0 7M21 2q3 4 0 8" stroke="#fbf6ee" stroke-width="2" fill="none"/></g>
+    </svg>
+    <div class="in">
+      <h1>Coffee, cakes and now eggs, just outside Bolton</h1>
+      <p>A friendly local coffee shop. See the menu, and pre-order a whole cake to collect.</p>
+      <div class="btns">
+        <button class="b1" data-step="1" onclick="openApp('c')">Pre-order a cake</button>
+        <button class="b2" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">See the menu</button>
+      </div>
+    </div>
+  </section>
+  <div class="hours">
+    <div><b>Mon to Sat</b><span>9 am to 3 pm</span></div>
+    <div><b>Sunday</b><span>8 am to 2 pm</span></div>
+  </div>
+  <div class="where"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d4e57" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Bradford Street, Bolton BL2 1JX</div>
+
+  <h2 id="menu">The menu</h2>
+  <p class="sub">All in one place, no scrolling through posts.</p>
+  <div class="menu">
+    <div class="mc"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#dcece9"/><path d="M15 24h22v8a11 11 0 0 1-22 0z" fill="#1d4e57"/><path d="M37 26h3a4 4 0 0 1 0 8h-3" fill="none" stroke="#1d4e57" stroke-width="3"/></svg><div><b>Coffee</b><span>Your usual, made to order.</span></div></div>
+    <div class="mc"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#fdf0ea"/><path d="M12 34l16-14 16 14z" fill="#f3d68b"/><rect x="12" y="34" width="32" height="8" rx="2" fill="#c8643b"/><circle cx="28" cy="18" r="3" fill="#a94f2b"/></svg><div><b>Cakes</b><span>On the counter, or pre-order a whole one.</span></div></div>
+    <div class="mc"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#fbf0d4"/><ellipse cx="28" cy="30" rx="15" ry="12" fill="#fff"/><circle cx="28" cy="29" r="6" fill="#f2b632"/></svg><div><b>Eggs <span class="new">New</span></b><span>Added because you asked for them in our feedback forms.</span></div></div>
+  </div>
+  <footer>Free preview made for Bridge Coffee by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div id="app">
+  <div class="ah"><b>Cake pre-order</b><button onclick="closeApp()" aria-label="Close">×</button></div>
+  <div class="tb"><button id="tc" class="on" onclick="tab('c')">Order a cake</button><button id="to" data-step="11" onclick="tab('o')">Owner view</button></div>
+  <div class="dm">Demo only: nothing is sent or charged.</div>
+  <div class="body" id="body">
+    <div id="cust">
+      <div class="steps"><i id="s1" class="on"></i><i id="s2"></i><i id="s3"></i></div>
+      <div class="v on" id="v1">
+        <h3>Which cake?</h3>
+        <div class="cakes" id="cakes"></div>
+        <div class="lab">Size</div>
+        <div class="sz" id="sizes"></div>
+        <button class="go" data-step="4" onclick="show(2)">Choose collection time</button>
+      </div>
+      <div class="v" id="v2">
+        <h3>When will you collect?</h3>
+        <div class="lab">Day</div>
+        <div class="days" id="days"></div>
+        <div class="lab">Time</div>
+        <div class="times" id="times"></div>
+        <div class="hint" id="hint"></div>
+        <button class="go" data-step="7" onclick="show(3)">Next</button>
+      </div>
+      <div class="v" id="v3">
+        <h3>Your details</h3>
+        <div class="sum" id="sum"></div>
+        <input class="f" id="nm" placeholder="Your name" data-step="8" data-fill="Sam" autocomplete="off">
+        <input class="f" id="ph" placeholder="Mobile number" inputmode="tel" data-step="9" data-fill="07700 900123" autocomplete="off">
+        <button class="go" data-step="10" onclick="place()">Place pre-order</button>
+      </div>
+      <div class="v" id="v4"><div class="done">
+        <div class="tick"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1d4e57" stroke-width="3"><path d="M5 13l4 4 10-10"/></svg></div>
+        <h3 class="serif" style="color:var(--teal)">Pre-order placed ✓</h3>
+        <p id="doneTxt"></p>
+        <div class="sum" id="sum2" style="text-align:left;margin-top:14px"></div>
+      </div></div>
+    </div>
+    <div id="owner" class="own" style="display:none">
+      <h3>Collections this week</h3>
+      <p class="hint" style="margin-top:2px">Every cake order in one list, with the time it is collected.</p>
+      <div id="orows"></div>
+      <p class="hint" style="text-align:center;margin-top:12px">Example entries only.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const cakes=[['Victoria sponge','#f6d1d9'],['Carrot cake','#f0a868'],['Chocolate fudge','#6b3b26'],['Lemon drizzle','#f6e27a'],['Brownies box','#4a2a1c']];
+const sizes={cake:['Whole, 8 slices','Whole, 12 slices'],box:['Box of 6','Box of 12']};
+let ck=1,sz=0,dy=2,tm=1;
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const days=[];{const d=new Date();for(let i=1;i<=8;i++){const x=new Date(d);x.setDate(d.getDate()+i);days.push(x);}}
+function slots(d){const sun=d.getDay()===0,s=[],st=sun?8:9,en=sun?14:15;for(let h=st;h<en;h++){s.push(h+':00');s.push(h+':30');}return s.slice(1,-1);}
+function fmt(d){return DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];}
+function cakeSvg(c){return `<svg viewBox="0 0 54 44"><ellipse cx="27" cy="38" rx="24" ry="5" fill="#e7ddcc"/><rect x="7" y="16" width="40" height="20" rx="4" fill="${c}"/><rect x="7" y="24" width="40" height="3" fill="#fff" opacity=".7"/><path d="M7 18q5 5 10 0t10 0t10 0t10 0" fill="none" stroke="#fff" stroke-width="2"/></svg>`;}
+function rCakes(){document.getElementById('cakes').innerHTML=cakes.map((c,i)=>`<button class="ck${i===ck?' on':''}" ${i===1?'data-step="2"':''} onclick="ck=${i};sz=0;rCakes()">${cakeSvg(c[1])}${c[0]}</button>`).join('');rSizes();}
+function rSizes(){const s=sizes[ck===4?'box':'cake'];document.getElementById('sizes').innerHTML=s.map((t,i)=>`<button class="${i===sz?'on':''}" ${i===1?'data-step="3"':''} onclick="sz=${i};rSizes()">${t}</button>`).join('');}
+function rDays(){document.getElementById('days').innerHTML=days.map((d,i)=>`<button class="dy${i===dy?' on':''}" ${i===2?'data-step="5"':''} onclick="dy=${i};tm=1;rDays()"><small>${DN[d.getDay()]}</small><b>${d.getDate()}</b><em>${d.getDay()===0?'8 to 2':'9 to 3'}</em></button>`).join('');rTimes();}
+function rTimes(){const s=slots(days[dy]);if(tm>=s.length)tm=0;document.getElementById('times').innerHTML=s.map((t,i)=>`<button class="${i===tm?'on':''}" ${i===3?'data-step="6"':''} onclick="tm=${i};rTimes()">${t}</button>`).join('');
+  document.getElementById('hint').textContent=days[dy].getDay()===0?'Sunday collections between 8:30 and 1:30, inside opening hours.':'Collections between 9:30 and 2:30, inside opening hours.';}
+function sel(){return {c:cakes[ck][0],s:sizes[ck===4?'box':'cake'][sz],d:fmt(days[dy]),t:slots(days[dy])[tm]};}
+function sumHtml(){const o=sel();return `<div><span>Cake</span><b>${o.c}</b></div><div><span>Size</span><b>${o.s}</b></div><div><span>Collect</span><b>${o.d}, ${o.t}</b></div><div><span>Where</span><b>Bradford Street</b></div>`;}
+function show(n){[1,2,3,4].forEach(i=>document.getElementById('v'+i).classList.toggle('on',i===n));[1,2,3].forEach(i=>document.getElementById('s'+i).classList.toggle('on',i<=n));
+  if(n===3)document.getElementById('sum').innerHTML=sumHtml();document.getElementById('body').scrollTop=0;}
+function place(){const n=(document.getElementById('nm').value.trim()||'Customer').replace(/[<>&"]/g,'');const o=sel();
+  document.getElementById('doneTxt').textContent='Thanks '+n+'. Your '+o.c.toLowerCase()+' will be ready to collect on '+o.d+' at '+o.t+'.';
+  document.getElementById('sum2').innerHTML=sumHtml();show(4);}
+function openApp(w){document.getElementById('app').classList.add('on');tab(w);}
+function closeApp(){document.getElementById('app').classList.remove('on');}
+function tab(w){document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');
+  document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';if(w==='o')owner();document.getElementById('body').scrollTop=0;}
+function owner(){const o=sel();const list=[
+  {d:fmt(days[0]),t:slots(days[0])[4],n:'Customer 1',c:'Victoria sponge',s:'Whole, 8 slices',p:'Ready'},
+  {d:o.d,t:o.t,n:'Customer 2',c:o.c,s:o.s,p:'New',nw:1},
+  {d:o.d,t:slots(days[dy])[8]||o.t,n:'Customer 3',c:'Brownies box',s:'Box of 12',p:'To prepare'},
+  {d:fmt(days[4]),t:slots(days[4])[2],n:'Customer 4',c:'Lemon drizzle',s:'Whole, 12 slices',p:'To prepare'}];
+  let h='',last='';list.forEach(x=>{if(x.d!==last){h+=`<div class="dayh">${x.d}</div>`;last=x.d;}
+  h+=`<div class="or"><div class="tm">${x.t}</div><div class="d"><b>${x.c}</b><span>${x.s} · ${x.n}</span></div><span class="pill${x.nw?' n':''}">${x.p}</span></div>`;});
+  document.getElementById('orows').innerHTML=h;}
+rCakes();rDays();
+</script>
+</body>
+</html>

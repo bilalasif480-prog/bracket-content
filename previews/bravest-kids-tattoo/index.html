@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Bravest Kids Tattoo · Bury</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16111c;--ink2:#221a2b;--ink3:#2f2539;--pink:#ff8fb8;--pink2:#ffc7db;--mint:#8ee3c8;--lilac:#b9a4ff;--cream:#fff4ec;--mut:#b3a6bf;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--cream);font-family:"Manrope",system-ui,sans-serif;font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.syne{font-family:"Syne",system-ui,sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.mark{display:flex;align-items:center;gap:10px}
+.mark svg{width:34px;height:34px}
+.mark b{font-family:"Syne",sans-serif;font-weight:800;font-size:15px;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+.mark small{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--mint);font-weight:700}
+.pill{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--ink);background:var(--mint);border-radius:999px;padding:6px 10px;text-transform:uppercase}
+.hero{position:relative;padding:4px 0 16px}
+.hero h1{font-family:"Syne",sans-serif;font-weight:800;font-size:33px;line-height:1.02;letter-spacing:-.5px}
+.hero h1 span{color:var(--pink)}
+.hero p{color:var(--mut);margin-top:9px;max-width:330px}
+.hero .flash{position:absolute;right:-6px;top:-4px;width:92px;opacity:.95}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.facts span{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--pink2)}
+.tabs{display:flex;gap:6px;margin:6px 0 12px}
+.tabs button{flex:1;padding:11px;border-radius:14px;border:1.5px solid var(--line);font-weight:800;font-size:14px;color:var(--mut)}
+.tabs button.on{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+.panel{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:16px;min-height:520px;position:relative}
+.prog{display:flex;gap:5px;margin-bottom:14px}
+.prog i{flex:1;height:5px;border-radius:5px;background:var(--ink3)}
+.prog i.on{background:linear-gradient(90deg,var(--pink),var(--lilac))}
+.q{display:none}
+.q.on{display:block;animation:up .3s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.q h2{font-family:"Syne",sans-serif;font-size:23px;font-weight:800;line-height:1.1}
+.q .h{color:var(--mut);font-size:13.5px;margin:4px 0 14px}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{background:var(--ink3);border:1.5px solid transparent;border-radius:18px;padding:14px;text-align:left;font-weight:800;font-size:15px;transition:.15s}
+.opt small{display:block;font-weight:500;font-size:12px;color:var(--mut);margin-top:2px}
+.opt.sel{border-color:var(--pink);background:#3b2a3f}
+.opt svg{display:block;margin-bottom:10px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.grid3 .opt{padding:11px 8px;text-align:center;font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:9px 14px;border-radius:999px;background:var(--ink3);font-weight:700;font-size:14px;border:1.5px solid transparent}
+.chip.sel{border-color:var(--mint);color:var(--mint)}
+.lab{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin:14px 0 8px}
+.drop{display:flex;flex-direction:column;align-items:center;gap:6px;border:2px dashed rgba(255,143,184,.5);border-radius:18px;padding:20px 12px;text-align:center;color:var(--mut);font-size:13px}
+.drop b{color:var(--cream);font-size:15px}
+.drop input{display:none}
+.drop .pick{margin-top:6px;background:var(--ink3);border-radius:999px;padding:8px 14px;font-weight:800;color:var(--pink2);font-size:13px}
+.filled{font-size:13px;color:var(--mint);margin-top:6px;min-height:18px}
+input.t{width:100%;background:var(--ink3);border:1.5px solid transparent;border-radius:14px;padding:13px 14px;color:var(--cream);font:inherit;font-size:16px;margin-bottom:10px;outline:none}
+input.t:focus{border-color:var(--lilac)}
+.go{display:block;width:100%;margin-top:14px;background:var(--pink);color:var(--ink);font-weight:800;font-size:16px;padding:15px;border-radius:16px;text-align:center}
+.go.mint{background:var(--mint)}
+.sum{background:var(--ink3);border-radius:16px;padding:10px 12px;font-size:13px;color:var(--pink2);margin-top:6px}
+.sum b{color:var(--cream)}
+.demo{font-size:12px;color:var(--mut);text-align:center;margin-top:10px}
+.thx{text-align:center;padding-top:28px}
+.thx .ok{width:88px;height:88px;border-radius:50%;margin:0 auto 16px;background:conic-gradient(var(--pink),var(--lilac),var(--mint),var(--pink));display:grid;place-items:center;animation:pop .45s ease}
+.thx .ok i{width:74px;height:74px;border-radius:50%;background:var(--ink2);display:grid;place-items:center}
+@keyframes pop{0%{transform:scale(.3) rotate(-40deg)}100%{transform:none}}
+.thx h2{font-size:25px}
+.thx p{color:var(--mut);margin-top:6px}
+/* owner */
+.own h2{font-family:"Syne",sans-serif;font-size:22px;font-weight:800}
+.own .h{color:var(--mut);font-size:13.5px;margin:3px 0 12px}
+.enq{background:var(--ink3);border-radius:18px;padding:12px;margin-bottom:10px;border-left:4px solid var(--lilac)}
+.enq.new{border-left-color:var(--pink)}
+.enq .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.enq .hd b{font-size:15px}
+.enq .st{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:3px 8px;border-radius:999px;background:rgba(255,143,184,.18);color:var(--pink)}
+.enq .st.r{background:rgba(142,227,200,.16);color:var(--mint)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px}
+.kv span{color:var(--mut)}
+.thumb{display:inline-flex;align-items:center;gap:6px;color:var(--pink2)}
+.thumb i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--lilac),var(--pink))}
+.acts{display:flex;gap:8px;margin-top:10px}
+.acts button{flex:1;padding:9px;border-radius:12px;font-weight:800;font-size:13px;background:var(--ink2);color:var(--cream)}
+.acts button.p{background:var(--mint);color:var(--ink)}
+section{padding:30px 0 0}
+section h2{font-family:"Syne",sans-serif;font-size:25px;font-weight:800;line-height:1.08}
+section .lead{color:var(--mut);margin:6px 0 14px}
+.tip{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.tip .n{flex:0 0 36px;height:36px;border-radius:12px;display:grid;place-items:center;font-family:"Syne",sans-serif;font-weight:800;color:var(--ink)}
+.tip b{display:block;font-size:15.5px}
+.tip p{color:var(--mut);font-size:13.5px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cmp{border-radius:18px;padding:14px;font-size:13px}
+.cmp.a{background:var(--ink2);border:1px solid var(--line);color:var(--mut)}
+.cmp.b{background:var(--cream);color:var(--ink)}
+.cmp h3{font-family:"Syne",sans-serif;font-size:15px;margin-bottom:8px}
+.cmp.a h3{color:var(--cream)}
+.bub{background:var(--ink3);border-radius:14px 14px 14px 4px;padding:7px 10px;margin-bottom:6px;color:var(--cream)}
+.bub.me{background:#4a3755;border-radius:14px 14px 4px 14px;margin-left:16px}
+.cmp.b li{list-style:none;padding:4px 0;border-top:1px solid #f0dfd2}
+.cmp.b li:first-child{border-top:0}
+.cmp.b li::before{content:"✓ ";color:#d1477a;font-weight:800}
+.visit{margin-top:4px;background:linear-gradient(135deg,#3a2546,#22192c);border:1px solid var(--line);border-radius:22px;padding:18px}
+.visit h3{font-family:"Syne",sans-serif;font-size:20px}
+.visit p{color:var(--mut);margin-top:4px}
+footer{margin-top:34px;border-top:1px solid var(--line);padding:22px 16px 30px;text-align:center;font-size:13px;color:var(--mut)}
+footer a{color:var(--pink);font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <div class="mark">
+    <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ff8fb8"/><path d="M17 7l2.6 6.2 6.6.5-5 4.3 1.6 6.5L17 21l-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z" fill="#16111c"/></svg>
+    <div><b>The Bravest Kids</b><small>TATTOO · BURY</small></div>
+  </div>
+  <span class="pill">Free preview</span>
+</div>
+
+<div class="hero">
+  <svg class="flash" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8c8 14 22 18 34 16-6 12-2 26 8 34-14 2-22 12-24 26-10-10-26-10-36 0-2-14-10-24-24-26 10-8 14-22 8-34 12 2 26-2 34-16z" fill="none" stroke="#8ee3c8" stroke-width="2.5"/><circle cx="50" cy="52" r="14" fill="none" stroke="#ff8fb8" stroke-width="2.5"/><path d="M50 40c4 6 4 18 0 24M38 52c6-4 18-4 24 0" stroke="#b9a4ff" stroke-width="2" fill="none"/></svg>
+  <h1>Your tattoo idea,<br><span>all in one go.</span></h1>
+  <p>A short enquiry form so every design request arrives with the details the studio needs. No more back and forth in DMs.</p>
+  <div class="facts"><span>Custom tattoo + piercing</span><span>Female owned</span><span>Since 2015</span><span>A safe space for everybody</span></div>
+</div>
+
+<div class="tabs">
+  <button id="tA" class="on" onclick="tab('a')">Send an enquiry</button>
+  <button id="tO" onclick="tab('o')" data-step="11">Owner view</button>
+</div>
+
+<div class="panel" id="pA">
+  <div class="prog"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="q on" id="q1">
+    <h2>What are you after?</h2>
+    <p class="h">Pick one to start.</p>
+    <div class="big2">
+      <button class="opt" data-step="1" onclick="pick('kind','Tattoo',this,'q2')">
+        <svg width="40" height="40" viewBox="0 0 40 40"><path d="M8 32l14-14M22 18l6-6 4 4-6 6zM28 12l4-4" stroke="#ff8fb8" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="8" cy="32" r="2.5" fill="#8ee3c8"/></svg>Tattoo<small>Custom design</small></button>
+      <button class="opt" onclick="pick('kind','Piercing',this,'q2')">
+        <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="22" r="10" fill="none" stroke="#b9a4ff" stroke-width="3"/><circle cx="20" cy="12" r="3" fill="#8ee3c8"/></svg>Piercing<small>Ask about options</small></button>
+    </div>
+    <div class="sum" style="margin-top:16px">This replaces the first five or six DMs. The studio gets everything at once and can reply with a plan.</div>
+  </div>
+
+  <div class="q" id="q2">
+    <h2>Where on the body?</h2>
+    <p class="h">Roughly is fine.</p>
+    <div class="grid3">
+      <button class="opt" data-step="2" onclick="pick('place','Forearm',this,'q3')">Forearm</button>
+      <button class="opt" onclick="pick('place','Upper arm',this,'q3')">Upper arm</button>
+      <button class="opt" onclick="pick('place','Hand',this,'q3')">Hand</button>
+      <button class="opt" onclick="pick('place','Leg',this,'q3')">Leg</button>
+      <button class="opt" onclick="pick('place','Back',this,'q3')">Back</button>
+      <button class="opt" onclick="pick('place','Chest',this,'q3')">Chest</button>
+      <button class="opt" onclick="pick('place','Ankle',this,'q3')">Ankle</button>
+      <button class="opt" onclick="pick('place','Ear',this,'q3')">Ear</button>
+      <button class="opt" onclick="pick('place','Other',this,'q3')">Other</button>
+    </div>
+  </div>
+
+  <div class="q" id="q3">
+    <h2>Size and style</h2>
+    <div class="lab" style="margin-top:4px">Rough size</div>
+    <div class="chips">
+      <button class="chip" onclick="chip('size','Coin size',this)">Coin size</button>
+      <button class="chip" data-step="3" onclick="chip('size','Palm size',this)">Palm size</button>
+      <button class="chip" onclick="chip('size','Hand span',this)">Hand span</button>
+      <button class="chip" onclick="chip('size','Larger piece',this)">Larger piece</button>
+    </div>
+    <div class="lab">Style</div>
+    <div class="big2">
+      <button class="opt" onclick="pick('style','Blackwork',this,'q4')">Blackwork</button>
+      <button class="opt" data-step="4" onclick="pick('style','Fineline',this,'q4')">Fineline</button>
+      <button class="opt" onclick="pick('style','Colour',this,'q4')">Colour</button>
+      <button class="opt" onclick="pick('style','Other',this,'q4')">Other / not sure</button>
+    </div>
+  </div>
+
+  <div class="q" id="q4">
+    <h2>Show us your idea</h2>
+    <p class="h">A reference photo or sketch helps the artist plan your design.</p>
+    <label class="drop">
+      <svg width="44" height="44" viewBox="0 0 44 44"><rect x="5" y="9" width="34" height="26" rx="6" fill="none" stroke="#ff8fb8" stroke-width="2.5"/><circle cx="16" cy="19" r="3.5" fill="#8ee3c8"/><path d="M8 32l10-8 7 5 5-4 8 7" fill="none" stroke="#b9a4ff" stroke-width="2.5"/></svg>
+      <b>Add a reference photo</b>
+      Screenshots, sketches or Pinterest saves
+      <input type="file" accept="image/*" onchange="file(this)">
+      <span class="pick">Choose photo</span>
+    </label>
+    <div class="filled" id="fname"></div>
+    <button class="go" data-step="5" onclick="show('q5')">Next</button>
+    <p class="demo">You can also skip this and send it later.</p>
+  </div>
+
+  <div class="q" id="q5">
+    <h2>When suits you?</h2>
+    <div class="chips">
+      <button class="chip" onclick="day(this)">Mon</button><button class="chip" onclick="day(this)">Tue</button><button class="chip" data-step="6" onclick="day(this)">Wed</button><button class="chip" onclick="day(this)">Thu</button><button class="chip" onclick="day(this)">Fri</button><button class="chip" data-step="7" onclick="day(this)">Sat</button><button class="chip" onclick="day(this)">Any</button>
+    </div>
+    <div class="lab">Your details</div>
+    <input class="t" placeholder="First name" data-step="8" data-fill="Sam" autocomplete="off">
+    <input class="t" placeholder="Mobile number" inputmode="tel" data-step="9" data-fill="07700 900123" autocomplete="off">
+    <div class="sum" id="sum"></div>
+    <button class="go mint" data-step="10" onclick="send()">Send enquiry</button>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+
+  <div class="q" id="q6">
+    <div class="thx">
+      <div class="ok"><i><svg width="38" height="38" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="#8ee3c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+      <h2 class="syne">Thanks, we’ll get back to you ✓</h2>
+      <p>Your idea, placement, size, style and days are all with the studio in one message.</p>
+      <div class="sum" id="sum2" style="text-align:left;margin-top:16px"></div>
+      <p class="demo">Demo only: nothing is sent or charged.</p>
+      <button class="go" style="background:var(--ink3);color:var(--cream)" onclick="reset()">Start again</button>
+    </div>
+  </div>
+</div>
+
+<div class="panel own" id="pO" style="display:none">
+  <h2>Enquiries</h2>
+  <p class="h">Every request with the details in one place. Reply when you’re ready.</p>
+  <div id="newEnq"></div>
+  <div class="enq new">
+    <div class="hd"><b>Customer 2</b><span class="st">New</span></div>
+    <div class="kv"><span>Type</span>Tattoo<span>Placement</span>Upper arm<span>Size</span>Hand span<span>Style</span>Blackwork<span>Reference</span><span class="thumb"><i></i>1 photo</span><span>Days</span>Fri, Sat</div>
+    <div class="acts"><button class="p">Reply</button><button>Ask a question</button></div>
+  </div>
+  <div class="enq">
+    <div class="hd"><b>Customer 3</b><span class="st r">Replied</span></div>
+    <div class="kv"><span>Type</span>Piercing<span>Placement</span>Ear<span>Days</span>Any</div>
+    <div class="acts"><button>Open</button></div>
+  </div>
+  <p class="demo" style="text-align:left">Example entries only.</p>
+</div>
+
+<section>
+  <h2>DMs now, one form fixed</h2>
+  <p class="lead">Right now portfolios and prep info sit in Instagram highlights and every enquiry starts in the DMs.</p>
+  <div class="compare">
+    <div class="cmp a">
+      <h3>Now</h3>
+      <div class="bub">hi can i book a tattoo?</div>
+      <div class="bub me">What are you thinking of?</div>
+      <div class="bub">small one on my arm</div>
+      <div class="bub me">Which part, and what style?</div>
+      <div class="bub">not sure yet 🙈</div>
+    </div>
+    <div class="cmp b">
+      <h3>Fixed</h3>
+      <ul>
+        <li>Tattoo or piercing</li><li>Placement</li><li>Rough size</li><li>Style</li><li>Reference photo</li><li>Preferred days</li><li>Name and number</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Before your appointment</h2>
+  <p class="lead">Prep tips on the page, so nobody has to dig through highlights.</p>
+  <div class="tip"><div class="n" style="background:var(--pink)">1</div><div><b>Eat beforehand</b><p>Have a proper meal and bring a drink or snack.</p></div></div>
+  <div class="tip"><div class="n" style="background:var(--mint)">2</div><div><b>Bring your ID</b><p>Have photo ID with you on the day.</p></div></div>
+  <div class="tip"><div class="n" style="background:var(--lilac)">3</div><div><b>Wear something comfy</b><p>Clothes that make the spot easy to reach.</p></div></div>
+  <div class="tip"><div class="n" style="background:var(--pink2)">4</div><div><b>Aftercare</b><p>Follow the aftercare you’re given on the day.</p></div></div>
+  <div class="tip"><div class="n" style="background:var(--cream)">5</div><div><b>Ask if you’re unsure</b><p>No question is silly. This is a safe space for everybody.</p></div></div>
+</section>
+
+<section>
+  <div class="visit">
+    <h3>Visit the studio</h3>
+    <p>22 The Rock, Bury BL9 0NT</p>
+    <p>Custom tattoo and piercing studio. Walk ins and enquiries welcome.</p>
+  </div>
+</section>
+</div>
+
+<footer>Free preview made for The Bravest Kids Tattoo by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+
+<script>
+const S={kind:'',place:'',size:'',style:'',days:[],photo:false};
+const order=['q1','q2','q3','q4','q5','q6'];
+function show(id){
+  document.querySelectorAll('#pA .q').forEach(q=>q.classList.toggle('on',q.id===id));
+  const i=order.indexOf(id);
+  document.querySelectorAll('.prog i').forEach((b,k)=>b.classList.toggle('on',k<=Math.min(i,4)));
+  if(id==='q5')summ('sum');
+}
+function pick(k,v,el,next){
+  S[k]=v;
+  el.parentNode.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  if(k==='style'&&!S.size)S.size='Not sure';
+  setTimeout(()=>show(next),260);
+}
+function chip(k,v,el){S[k]=v;el.parentNode.querySelectorAll('.chip').forEach(c=>c.classList.remove('sel'));el.classList.add('sel')}
+function day(el){el.classList.toggle('sel');S.days=[...document.querySelectorAll('#q5 .chip.sel')].map(c=>c.textContent);summ('sum')}
+function file(inp){if(inp.files&&inp.files[0]){S.photo=true;document.getElementById('fname').textContent='✓ '+inp.files[0].name+' added (stays on your phone in this demo)'}}
+function summ(id){document.getElementById(id).innerHTML=`<b>${S.kind||'Tattoo'}</b> · ${S.place||'?'} · ${S.size||'?'} · ${S.style||'?'}<br>Days: ${S.days.length?S.days.join(', '):'pick above'}`}
+function send(){summ('sum2');show('q6');
+  const ins=document.querySelectorAll('#q5 input.t');
+  document.getElementById('newEnq').innerHTML=`<div class="enq new"><div class="hd"><b>Customer 1 · just now</b><span class="st">New</span></div><div class="kv"><span>Type</span>${S.kind}<span>Placement</span>${S.place}<span>Size</span>${S.size}<span>Style</span>${S.style}<span>Reference</span>${S.photo?'<span class="thumb"><i></i>1 photo</span>':'To follow'}<span>Days</span>${S.days.join(', ')||'Any'}</div><div class="acts"><button class="p">Reply</button><button>Ask a question</button></div></div>`;
+}
+function reset(){S.kind=S.place=S.size=S.style='';S.days=[];S.photo=false;document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('#q5 input.t').forEach(i=>i.value='');document.getElementById('fname').textContent='';show('q1')}
+function tab(t){
+  document.getElementById('tA').classList.toggle('on',t==='a');document.getElementById('tO').classList.toggle('on',t==='o');
+  document.getElementById('pA').style.display=t==='a'?'block':'none';document.getElementById('pO').style.display=t==='o'?'block':'none';
+}
+</script>
+</body>
+</html>

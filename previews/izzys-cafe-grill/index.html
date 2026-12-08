@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Izzy's · Café &amp; Charcoal Grill, Withington</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf5ec;--card:#fffdf9;--terra:#c4532d;--terra2:#9e3d1d;--olive:#556b2f;--olive2:#3f5122;--coal:#2b2622;--ember:#f29a38;--muted:#76695d;--line:#eadfce}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,Poppins,system-ui,sans-serif;background:var(--cream);color:var(--coal);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.ser{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0 8px}
+.logo{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-size:32px;line-height:1;color:var(--terra)}
+.logo small{display:block;font-family:Manrope,Poppins,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:4px}
+.halal{border:2px solid var(--olive);color:var(--olive);font-weight:800;font-size:12px;padding:5px 10px;border-radius:999px;letter-spacing:1px}
+.hero{margin-top:8px;border-radius:24px;overflow:hidden;background:var(--coal);color:#fbefe0;position:relative}
+.grill{display:block;width:100%;height:150px}
+.hcopy{padding:4px 20px 22px}
+.hcopy h1{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:36px;line-height:1.05}
+.hcopy h1 em{color:var(--ember);font-style:italic}
+.hcopy p{color:#d6c8b6;font-size:15px;margin-top:8px}
+.cta{margin-top:18px;width:100%;background:var(--terra);color:#fff;font-weight:800;font-size:17px;padding:16px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:10px}
+.cta svg{width:20px}
+.hrs{display:flex;align-items:center;gap:8px;font-size:13px;color:#d6c8b6;margin-top:12px;justify-content:center}
+.hrs i{width:8px;height:8px;border-radius:50%;background:#7fd07f}
+section{padding:28px 0 0}
+h2{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:28px;line-height:1.1}
+.lead{color:var(--muted);font-size:14px;margin-top:2px}
+.vs{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.vs div{padding:14px 16px;display:flex;gap:12px}
+.vs div+div{border-top:1px solid var(--line)}
+.vs .d{width:10px;height:10px;border-radius:50%;margin-top:7px;flex:none}
+.vs b{display:block;font-size:14px}.vs span{font-size:13px;color:var(--muted)}
+.meals{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.meals span{background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.info{margin-top:12px;background:var(--olive);color:#f1f0e2;border-radius:18px;padding:16px}
+.info div{display:flex;justify-content:space-between;padding:6px 0;font-size:14px;border-bottom:1px solid rgba(255,255,255,.15)}
+.info div:last-child{border:0}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:32px 0 40px}
+footer a{color:var(--terra2);font-weight:800}
+/* app */
+.app{position:fixed;inset:0;background:var(--cream);z-index:20;display:none;flex-direction:column}
+.app.open{display:flex}
+.ah{padding:12px 16px 0;background:var(--card);border-bottom:1px solid var(--line)}
+.at{display:flex;justify-content:space-between;align-items:center}
+.at b{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:24px;color:var(--terra)}
+.x{width:32px;height:32px;border-radius:50%;background:var(--cream);font-size:18px}
+.tabs{display:flex;gap:6px;margin-top:8px;padding-bottom:10px}
+.tabs button{flex:1;padding:9px 0;border-radius:999px;font-weight:800;font-size:14px;color:var(--muted);background:var(--cream)}
+.tabs button.on{background:var(--coal);color:#fff}
+.body{flex:1;overflow:auto;padding:12px 16px 100px}
+.note{background:#fdf0d8;border:1px solid #efd29e;color:#6d5021;font-size:12px;padding:7px 10px;border-radius:10px;text-align:center}
+.cat{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-size:21px;margin:16px 0 6px;display:flex;align-items:baseline;justify-content:space-between}
+.cat small{font-family:Manrope,Poppins,sans-serif;font-size:11px;color:var(--muted);font-style:italic}
+.it{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dish{width:48px;height:48px;border-radius:14px;flex:none;display:grid;place-items:center}
+.dish svg{width:30px;height:30px}
+.it .w{flex:1}.it b{display:block;font-size:15px}.it span{font-size:12px;color:var(--muted)}
+.add{min-width:40px;height:40px;border-radius:12px;background:var(--terra);color:#fff;font-size:20px;font-weight:800;padding:0 10px}
+.add.has{background:var(--olive)}
+.bbar{position:absolute;left:12px;right:12px;bottom:14px;background:var(--coal);color:#fff;border-radius:18px;padding:12px 14px;display:none;align-items:center;justify-content:space-between;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.bbar.on{display:flex}
+.bbar span{font-size:14px}
+.bbar button{background:var(--terra);color:#fff;font-weight:800;padding:10px 16px;border-radius:999px}
+.blist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 14px;margin-top:12px}
+.blist div{display:flex;justify-content:space-between;padding:7px 0;font-size:14px;border-bottom:1px dashed var(--line)}
+.blist div:last-child{border:0}
+.lbl{font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.tm{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 0;font-weight:700;font-size:14px}
+.tm.on{background:var(--olive);border-color:var(--olive);color:#fff}
+.in{width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px;font-size:16px;margin-bottom:8px}
+.in:focus{outline:none;border-color:var(--terra)}
+.go{width:100%;background:var(--terra);color:#fff;font-weight:800;font-size:17px;padding:15px;border-radius:999px;margin-top:6px}
+.pay{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+.done{text-align:center;padding-top:16px}
+.flame{width:78px;height:78px;margin:0 auto 10px;border-radius:50%;background:var(--olive);display:grid;place-items:center;color:#fff;font-size:36px}
+.done h3{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:32px}
+.done p{color:var(--muted);font-size:14px}
+.ready{margin-top:14px;background:var(--coal);color:#fff;border-radius:18px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.ready b{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:26px;color:var(--ember)}
+.ready span{font-size:13px;color:#d6c8b6;text-align:left}
+.oh{display:flex;justify-content:space-between;align-items:end;margin:12px 0 10px}
+.oh h3{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:24px}
+.oh span{font-size:12px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.cols div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.cols b{font-family:"DM Serif Display",Gelasio,Georgia,serif;font-weight:400;font-size:24px;display:block;line-height:1.1}
+.cols span{font-size:11px;color:var(--muted)}
+.oc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px}
+.oc.new{border:2px solid var(--terra)}
+.oc .r1{display:flex;justify-content:space-between;align-items:center}
+.oc .r1 b{font-size:15px}
+.st{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px}
+.st.n{background:#fbe0d5;color:var(--terra2)}.st.p{background:#fdf0d8;color:#8a5a12}.st.r{background:#e3ecd2;color:var(--olive2)}
+.oc .r2{font-size:13px;color:var(--muted);margin-top:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">Izzy's<small>Café &amp; Charcoal Grill</small></div>
+  <div class="halal">HALAL</div>
+</nav>
+
+<div class="hero">
+  <svg class="grill" viewBox="0 0 390 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="glow" cx="50%" cy="100%" r="70%"><stop offset="0" stop-color="#f29a38" stop-opacity=".75"/><stop offset=".6" stop-color="#c4532d" stop-opacity=".25"/><stop offset="1" stop-color="#2b2622" stop-opacity="0"/></radialGradient></defs>
+    <rect width="390" height="150" fill="url(#glow)"/>
+    <g fill="#1d1916"><circle cx="40" cy="140" r="18"/><circle cx="90" cy="146" r="22"/><circle cx="150" cy="140" r="20"/><circle cx="210" cy="148" r="24"/><circle cx="270" cy="140" r="19"/><circle cx="330" cy="146" r="23"/><circle cx="380" cy="140" r="18"/></g>
+    <g fill="#f29a38"><circle cx="66" cy="132" r="3"/><circle cx="178" cy="128" r="2.5"/><circle cx="240" cy="134" r="3"/><circle cx="305" cy="128" r="2"/><circle cx="120" cy="126" r="2"/></g>
+    <g stroke="#8a7d70" stroke-width="3"><line x1="20" y1="110" x2="370" y2="110"/><line x1="20" y1="96" x2="370" y2="96"/></g>
+    <g stroke="#55493f" stroke-width="5" stroke-linecap="round"><line x1="60" y1="70" x2="170" y2="70"/><line x1="200" y1="62" x2="330" y2="62"/></g>
+    <g><rect x="74" y="60" width="18" height="20" rx="6" fill="#a8562f"/><rect x="98" y="60" width="18" height="20" rx="6" fill="#c4532d"/><rect x="122" y="60" width="18" height="20" rx="6" fill="#a8562f"/>
+       <rect x="214" y="53" width="14" height="18" rx="5" fill="#556b2f"/><rect x="234" y="53" width="18" height="18" rx="6" fill="#c4532d"/><rect x="258" y="53" width="14" height="18" rx="5" fill="#f29a38"/><rect x="278" y="53" width="18" height="18" rx="6" fill="#a8562f"/><rect x="302" y="53" width="14" height="18" rx="5" fill="#556b2f"/></g>
+    <g fill="none" stroke="#d6c8b6" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"><path d="M110 40 q-8 -10 0 -20 q8 -10 0 -20"/><path d="M260 34 q-8 -10 0 -20 q8 -10 0 -20"/></g>
+  </svg>
+  <div class="hcopy">
+    <h1>Order ahead.<br><em>Skip the wait.</em></h1>
+    <p>See the menu, pick your food, choose a collection time. It's ready when you walk in.</p>
+    <button class="cta" data-step="1" onclick="openApp()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Order for collection</button>
+    <div class="hrs"><i></i>Open every day, 10 am to 10 pm</div>
+  </div>
+</div>
+
+<section>
+  <h2>Why this helps</h2>
+  <div class="vs">
+    <div><span class="d" style="background:var(--terra)"></span><p><b>Now: menu only in Instagram highlights</b><span>No website, and the only way to order for collection is to call or turn up.</span></p></div>
+    <div><span class="d" style="background:var(--olive)"></span><p><b>With this: a menu anyone can find</b><span>People order from their phone and pick a time. You see each order as it comes in.</span></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Breakfast to late dinner</h2>
+  <p class="lead">Coffee, brunch, charcoal grill and Mediterranean dishes.</p>
+  <div class="meals"><span>Breakfast</span><span>Lunch</span><span>Dinner</span><span>Halal</span></div>
+  <div class="info">
+    <div><span>Monday to Sunday</span><span>10 am to 10 pm</span></div>
+    <div><span>446 Wilmslow Road</span><span>Withington M20 3BW</span></div>
+  </div>
+</section>
+
+<footer>Free preview made for Izzy's by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div class="app" id="app">
+  <div class="ah">
+    <div class="at"><b>Izzy's</b><button class="x" onclick="closeApp()" aria-label="Close">×</button></div>
+    <div class="tabs"><button id="tc" class="on" onclick="tab('c')">Customer view</button><button id="to" data-step="10" onclick="tab('o')">Owner view</button></div>
+  </div>
+  <div class="body" id="body">
+    <div id="cust">
+      <div id="menu">
+        <div class="note">Demo only: nothing is sent or charged.</div>
+        <div id="items"></div>
+      </div>
+      <div id="check" style="display:none">
+        <div class="cat">Your order</div>
+        <div class="blist" id="blist"></div>
+        <div class="lbl">Collection time</div>
+        <div class="times" id="times"></div>
+        <div class="lbl">Your details</div>
+        <input class="in" id="nm" placeholder="Name" data-step="7" data-fill="Sam" autocomplete="off">
+        <input class="in" id="ph" placeholder="Mobile number" inputmode="tel" data-step="8" data-fill="07700 900123" autocomplete="off">
+        <button class="go" data-step="9" onclick="place()">Place order</button>
+        <div class="pay">Demo only: nothing is sent or charged.</div>
+      </div>
+      <div id="ok" style="display:none"></div>
+    </div>
+    <div id="owner" style="display:none"></div>
+  </div>
+  <div class="bbar" id="bbar"><span id="bcount">1 item</span><button data-step="5" onclick="toCheck()">Choose collection time</button></div>
+</div>
+
+<script>
+const icons={
+ plate:'<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#fff" stroke="#d9cbb7" stroke-width="2"/><circle cx="12" cy="14" r="4" fill="#f2c14e"/><rect x="16" y="15" width="8" height="5" rx="2" fill="#a8562f"/></svg>',
+ wrap:'<svg viewBox="0 0 32 32"><path d="M6 24 L22 6 q4 4 4 8 L12 28 q-4 0 -6 -4z" fill="#e8c992"/><path d="M8 22 l12 -12" stroke="#556b2f" stroke-width="3"/></svg>',
+ grill:'<svg viewBox="0 0 32 32"><line x1="4" y1="16" x2="28" y2="16" stroke="#55493f" stroke-width="2"/><rect x="7" y="11" width="5" height="10" rx="2" fill="#a8562f"/><rect x="13.5" y="11" width="5" height="10" rx="2" fill="#c4532d"/><rect x="20" y="11" width="5" height="10" rx="2" fill="#556b2f"/></svg>',
+ dip:'<svg viewBox="0 0 32 32"><ellipse cx="16" cy="18" rx="12" ry="8" fill="#fff" stroke="#d9cbb7" stroke-width="2"/><ellipse cx="16" cy="17" rx="8" ry="4.5" fill="#e3c58f"/><circle cx="16" cy="17" r="1.6" fill="#556b2f"/></svg>',
+ star:'<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="#f29a38"/><path d="M16 9l2 5h5l-4 3 1.5 5-4.5-3-4.5 3 1.5-5-4-3h5z" fill="#fff"/></svg>',
+ cup:'<svg viewBox="0 0 32 32"><path d="M7 11h15v8a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6z" fill="#fff" stroke="#55493f" stroke-width="2"/><path d="M22 13h2a3 3 0 0 1 0 6h-2" fill="none" stroke="#55493f" stroke-width="2"/><path d="M12 5q-2 2 0 4M17 5q-2 2 0 4" stroke="#a89a8a" stroke-width="1.5" fill="none"/></svg>',
+ can:'<svg viewBox="0 0 32 32"><rect x="10" y="5" width="12" height="22" rx="3" fill="#556b2f"/><rect x="10" y="12" width="12" height="7" fill="#f1f0e2"/></svg>'};
+const menu=[
+ ['Brunch',[['Brunch plate','From the brunch menu','plate','#fdf0d8']]],
+ ['Charcoal grill',[['Charcoal grill wrap','Straight off the grill','wrap','#f3e6d3'],['Mixed grill platter','For one or to share','grill','#f6ddd2']]],
+ ['Mediterranean',[['Hummus','Mezze','dip','#ecefdc'],['Today\'s special','Ask what is on','star','#fdebd5']]],
+ ['Drinks',[['Coffee','Hot drinks','cup','#efe7dc'],['Cold drinks','Soft drinks and juices','can','#e3ecd2']]]];
+const flat=[];menu.forEach(c=>c[1].forEach(i=>flat.push(i)));
+const q=flat.map(()=>0);
+const stepFor={'Mixed grill platter':2,'Hummus':3,'Coffee':4};
+let idx=0;
+document.getElementById('items').innerHTML=menu.map((c,ci)=>`<div class="cat">${c[0]}${ci===0?'<small>Example dishes, you add your real menu</small>':''}</div>`+c[1].map(it=>{const i=idx++;return `<div class="it"><div class="dish" style="background:${it[3]}">${icons[it[2]]}</div><div class="w"><b>${it[0]}</b><span>${it[1]}</span></div><button class="add" id="a${i}" ${stepFor[it[0]]?`data-step="${stepFor[it[0]]}"`:''} onclick="add(${i})" aria-label="Add ${it[0]}">+</button></div>`}).join('')).join('');
+const times=['In 20 min','In 30 min','In 45 min','6:30 pm','7:00 pm','7:30 pm'];
+document.getElementById('times').innerHTML=times.map(t=>`<button class="tm" ${t==='7:00 pm'?'data-step="6"':''} onclick="pickT(this,'${t}')">${t}</button>`).join('');
+let time=null;
+function openApp(){document.getElementById('app').classList.add('open');tab('c');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function count(){return q.reduce((a,b)=>a+b,0);}
+function add(i){q[i]++;const b=document.getElementById('a'+i);b.textContent='× '+q[i];b.classList.add('has');bar();}
+function bar(){const c=count();const show=c>0&&document.getElementById('menu').style.display!=='none'&&document.getElementById('cust').style.display!=='none';
+ document.getElementById('bbar').classList.toggle('on',show);document.getElementById('bcount').textContent=c+(c===1?' item':' items');}
+function lines(){return flat.map((it,i)=>q[i]?`<div><span>${q[i]} × ${it[0]}</span><span></span></div>`:'').join('');}
+function toCheck(){document.getElementById('blist').innerHTML=lines()+`<div><span style="color:var(--muted)">Collect from 446 Wilmslow Road</span></div>`;
+ document.getElementById('menu').style.display='none';document.getElementById('check').style.display='block';bar();document.getElementById('body').scrollTop=0;}
+function pickT(el,t){document.querySelectorAll('.tm').forEach(e=>e.classList.remove('on'));el.classList.add('on');time=t;}
+function esc(s){return s.replace(/[<>&"]/g,'');}
+function place(){const n=esc(document.getElementById('nm').value.trim()||'Customer');const t=time||'7:00 pm';
+ window.lastO={n,t,l:flat.map((it,i)=>q[i]?q[i]+' × '+it[0]:'').filter(Boolean)};
+ document.getElementById('check').style.display='none';const ok=document.getElementById('ok');ok.style.display='block';
+ ok.innerHTML=`<div class="done"><div class="flame">✓</div><h3>Order placed ✓</h3><p>Thanks ${n}. Izzy's has your order.</p></div>
+ <div class="ready"><span>Ready to collect<br>446 Wilmslow Road</span><b>${t}</b></div>
+ <div class="blist">${lines()}</div><div class="note" style="margin-top:12px">Demo only: nothing is sent or charged.</div>`;document.getElementById('body').scrollTop=0;}
+function tab(w){document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
+ document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');if(w==='o')owner();bar();document.getElementById('body').scrollTop=0;}
+function owner(){
+ let o=[{n:'Customer 1',t:'6:15 pm',l:['2 × Charcoal grill wrap','2 × Cold drinks'],s:'r'},{n:'Customer 2',t:'6:30 pm',l:['1 × Brunch plate','1 × Coffee'],s:'p'},{n:'Customer 3',t:'6:45 pm',l:['1 × Mixed grill platter','1 × Hummus'],s:'p'}];
+ const b=window.lastO;if(b)o.push({n:b.n,t:b.t,l:b.l,s:'n',x:1});
+ const lab={n:'New',p:'On the grill',r:'Ready'};
+ let h=`<div class="note">Demo only: example orders, not real customers.</div><div class="oh"><h3>Collection orders</h3><span>Tonight</span></div>
+ <div class="cols"><div><b>${o.filter(x=>x.s==='n').length}</b><span>new</span></div><div><b>${o.filter(x=>x.s==='p').length}</b><span>on the grill</span></div><div><b>${o.filter(x=>x.s==='r').length}</b><span>ready</span></div></div>`;
+ h+=o.map(x=>`<div class="oc${x.x?' new':''}"><div class="r1"><b>${x.t} · ${x.n}${x.x?' (new)':''}</b><span class="st ${x.s}">${lab[x.s]}</span></div><div class="r2">${x.l.join(', ')}</div></div>`).join('');
+ document.getElementById('owner').innerHTML=h;}
+</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Gatsby Salon &amp; Academy · Eccles and Monton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1412;--ink2:#18201d;--gold:#d6b46a;--gold2:#b8934a;--cream:#f4ecdc;--mist:#a9b2ad;--emer:#1f5c4a;--line:rgba(214,180,106,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--cream);font-family:"Josefin Sans",system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+.deco{font-family:"Limelight",serif;font-weight:400}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px;border-bottom:1px solid var(--line)}
+.logo{font-family:"Limelight",serif;font-size:19px;letter-spacing:.5px;color:var(--gold)}
+.logo small{display:block;font-family:"Josefin Sans";font-size:10px;letter-spacing:3px;color:var(--mist);text-transform:uppercase}
+.chip-acc{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:6px 10px;border-radius:2px}
+.hero{position:relative;padding:26px 0 22px;text-align:center;overflow:hidden}
+.fan{display:block;margin:0 auto 6px;width:190px;height:96px}
+.hero h1{font-family:"Limelight",serif;font-weight:400;font-size:34px;line-height:1.08;color:#fff;margin:6px 0 10px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:var(--mist);font-size:15px;max-width:330px;margin:0 auto}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:20px;padding:16px;background:var(--gold);color:var(--ink);font-weight:700;font-size:17px;letter-spacing:.5px;border-radius:3px;box-shadow:0 0 0 1px var(--ink),0 0 0 3px var(--gold)}
+.cta svg{width:22px;height:22px}
+.under{font-size:12px;color:var(--mist);margin-top:12px}
+.salons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 6px}
+.salon{border:1px solid var(--line);padding:14px 12px;border-radius:3px;background:var(--ink2)}
+.salon b{display:block;font-family:"Limelight",serif;font-weight:400;color:var(--gold);font-size:16px;margin-bottom:4px}
+.salon span{font-size:13px;color:var(--mist);line-height:1.35;display:block}
+.band{margin:22px 0 0;padding:18px 16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.band svg{flex:0 0 44px;height:44px}
+.band p{font-size:14px;color:var(--mist)}
+.band b{color:var(--cream)}
+h2{font-family:"Limelight",serif;font-weight:400;font-size:24px;color:#fff;margin:26px 0 10px;text-align:center}
+.svc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.svc span{border:1px solid var(--line);padding:7px 12px;font-size:13px;border-radius:2px}
+footer{margin-top:30px;padding:20px 0 30px;border-top:1px solid var(--line);text-align:center;font-size:12px;color:var(--mist)}
+footer a{color:var(--gold)}
+
+/* chat sheet */
+#app{position:fixed;inset:0;background:var(--ink);display:none;flex-direction:column;z-index:10}
+#app.open{display:flex}
+.top{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--ink2)}
+.av{width:38px;height:38px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--ink);font-family:"Limelight";font-size:17px}
+.top .t{flex:1;line-height:1.2}
+.top .t b{display:block;font-weight:700;font-size:15px}
+.top .t span{font-size:12px;color:#7fd1ad}
+.x{font-size:22px;color:var(--mist);padding:4px 8px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.tabs button{padding:11px 0;font-weight:600;font-size:14px;color:var(--mist);letter-spacing:.5px}
+.tabs button.on{color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+.demo{font-size:11.5px;text-align:center;color:var(--ink);background:var(--gold);padding:5px 8px;font-weight:600}
+#log{flex:1;overflow-y:auto;padding:14px 14px 8px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:84%;padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.4;animation:pop .25s ease}
+.m.b{background:var(--ink2);border:1px solid var(--line);border-bottom-left-radius:3px;align-self:flex-start}
+.m.u{background:var(--emer);align-self:flex-end;border-bottom-right-radius:3px}
+.m.ok{background:#173a2e;border:1px solid #3c8f6f;align-self:flex-start}
+.m.ok b{color:#9ee6c4}
+.sys{align-self:center;font-size:12px;color:var(--gold);border:1px dashed var(--line);padding:5px 10px;border-radius:20px;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#dock{border-top:1px solid var(--line);padding:10px 12px 14px;background:var(--ink2)}
+.g{display:none;flex-wrap:wrap;gap:7px}
+.g.on{display:flex}
+.q{border:1px solid var(--gold);color:var(--gold);padding:8px 12px;border-radius:18px;font-size:13.5px;text-align:left}
+.q.solid{background:var(--gold);color:var(--ink);font-weight:700}
+.lbl{width:100%;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mist)}
+.g input{flex:1 1 140px;min-width:0;background:var(--ink);border:1px solid var(--line);color:var(--cream);font:inherit;font-size:15px;padding:10px 12px;border-radius:8px}
+.g input:focus{outline:1px solid var(--gold)}
+#ownerPane{display:none;flex:1;overflow-y:auto;padding:14px}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.kp div{background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:10px 8px;text-align:center}
+.kp b{display:block;font-family:"Limelight";font-size:22px;color:var(--gold);font-weight:400}
+.kp span{font-size:11px;color:var(--mist)}
+.row{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+.row .ic{width:34px;height:34px;border-radius:50%;background:var(--ink2);border:1px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--gold);flex:0 0 34px}
+.row .d{flex:1;font-size:13.5px;line-height:1.35}
+.row .d b{display:block;font-size:14px}
+.row .d span{color:var(--mist)}
+.st{font-size:11px;font-weight:700;padding:4px 8px;border-radius:12px;white-space:nowrap}
+.st.bk{background:#173a2e;color:#9ee6c4}
+.st.pt{background:#3a2f17;color:var(--gold)}
+.st.an{background:#22282b;color:var(--mist)}
+.note{font-size:12px;color:var(--mist);margin-top:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">The Gatsby<small>Salon &amp; Academy</small></div>
+    <div class="chip-acc">Two salons</div>
+  </header>
+  <section class="hero">
+    <svg class="fan" viewBox="0 0 190 96" fill="none" stroke="#d6b46a" stroke-width="1.4" aria-hidden="true">
+      <path d="M95 94 L95 10"/><path d="M95 94 L52 18"/><path d="M95 94 L138 18"/><path d="M95 94 L22 44"/><path d="M95 94 L168 44"/>
+      <path d="M10 94 A85 85 0 0 1 180 94"/><path d="M34 94 A61 61 0 0 1 156 94"/><path d="M58 94 A37 37 0 0 1 132 94"/>
+      <circle cx="95" cy="94" r="6" fill="#d6b46a"/>
+    </svg>
+    <h1>Ask us <em>anything</em>,<br>day or night</h1>
+    <p>Hair and beauty in Eccles and Monton. Our assistant answers your questions and books you into the right salon.</p>
+    <button class="cta" data-step="1" onclick="openApp()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>
+      Chat and book now
+    </button>
+    <div class="under">Answers in seconds · one place for both salons</div>
+    <div class="salons">
+      <div class="salon"><b>Rocky Lane</b><span>75 Rocky Lane<br>Eccles M30 9LS</span></div>
+      <div class="salon"><b>Monton Road</b><span>203 Monton Road<br>Monton M30 9PN</span></div>
+    </div>
+  </section>
+  <div class="band">
+    <svg viewBox="0 0 44 44" fill="none" stroke="#d6b46a" stroke-width="1.5"><rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)"/><path d="M15 23l5 5 9-11"/></svg>
+    <p><b>The Guild accredited.</b> Plus a training academy for anyone learning the trade.</p>
+  </div>
+  <h2>Hair and beauty</h2>
+  <div class="svc"><span>Hair</span><span>Beauty</span><span>Training academy</span></div>
+  <footer>Free preview made for The Gatsby Salon &amp; Academy by Bracket · <a href="https://bracketkw.com">bracketkw.com</a></footer>
+</div>
+
+<div id="app">
+  <div class="top">
+    <div class="av">G</div>
+    <div class="t"><b>Gatsby assistant</b><span>● Online for both salons</span></div>
+    <button class="x" onclick="closeApp()" aria-label="Close">×</button>
+  </div>
+  <div class="tabs"><button id="tc" class="on" onclick="tab('c')">Customer chat</button><button id="to" data-step="11" onclick="tab('o')">Owner view</button></div>
+  <div class="demo">Demo only: nothing is sent or charged.</div>
+  <div id="custPane" style="display:flex;flex-direction:column;flex:1;min-height:0">
+    <div id="log"></div>
+    <div id="dock">
+      <div class="g on" id="g1">
+        <div class="lbl">Tap a question</div>
+        <button class="q" data-step="2" onclick="ask1()">Which salon is nearer Monton?</button>
+        <button class="q" onclick="ask2()">Can I book a cut and colour on Saturday?</button>
+        <button class="q" onclick="ask3()">Do you run training courses?</button>
+      </div>
+      <div class="g" id="g2">
+        <div class="lbl">Tap a question</div>
+        <button class="q" data-step="3" onclick="ask2()">Can I book a cut and colour on Saturday?</button>
+        <button class="q" onclick="ask3()">Do you run training courses?</button>
+      </div>
+      <div class="g" id="g3">
+        <div class="lbl">Which salon?</div>
+        <button class="q" onclick="salon('Rocky Lane')">Rocky Lane, Eccles</button>
+        <button class="q" data-step="4" onclick="salon('Monton Road')">Monton Road, Monton</button>
+      </div>
+      <div class="g" id="g4">
+        <div class="lbl">Saturday, free times (demo)</div>
+        <button class="q" onclick="time('10:00')">10:00</button>
+        <button class="q" data-step="5" onclick="time('11:30')">11:30</button>
+        <button class="q" onclick="time('14:00')">14:00</button>
+      </div>
+      <div class="g" id="g5">
+        <div class="lbl">Your details</div>
+        <input id="nm" placeholder="Your name" data-step="6" data-fill="Sam" autocomplete="off">
+        <input id="ph" placeholder="Mobile" inputmode="tel" data-step="7" data-fill="07700 900123" autocomplete="off">
+        <button class="q solid" style="width:100%;text-align:center" data-step="8" onclick="book()">Book it</button>
+      </div>
+      <div class="g" id="g6">
+        <div class="lbl">Anything else?</div>
+        <button class="q" data-step="9" onclick="ask3()">Do you run training courses?</button>
+      </div>
+      <div class="g" id="g7">
+        <button class="q solid" data-step="10" onclick="handover()">Yes, pass me to the team</button>
+        <button class="q" onclick="say('u','No thanks');show('g8')">No thanks</button>
+      </div>
+      <div class="g" id="g8"><div class="lbl" style="text-align:center">Chat finished · the team has everything</div></div>
+    </div>
+  </div>
+  <div id="ownerPane">
+    <div class="kp"><div><b id="k1">3</b><span>Chats today</span></div><div><b id="k2">1</b><span>Booked</span></div><div><b id="k3">1</b><span>For the team</span></div></div>
+    <div id="rows"></div>
+    <div class="note">Both salons, one list. No more two phones ringing while you work.<br>Example entries only.</div>
+  </div>
+</div>
+
+<script>
+let picked='Monton Road',slot='11:30',booked=false,passed=false;
+const log=()=>document.getElementById('log');
+function esc(s){return s.replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]))}
+function say(w,h){const d=document.createElement('div');d.className=w==='sys'?'sys':'m '+w;d.innerHTML=h;log().appendChild(d);log().scrollTop=1e5;}
+function show(id){document.querySelectorAll('.g').forEach(g=>g.classList.toggle('on',g.id===id));log().scrollTop=1e5;}
+function openApp(){document.getElementById('app').classList.add('open');if(!log().children.length)say('b','Hello! I can answer questions about both Gatsby salons and book you in. What would you like to know?');}
+function closeApp(){document.getElementById('app').classList.remove('open');}
+function ask1(){say('u','Which salon is nearer Monton?');
+  setTimeout(()=>{say('b','Our <b>Monton Road</b> salon is right in Monton, at 203 Monton Road, M30 9PN. The other one is at 75 Rocky Lane, Eccles M30 9LS.');show('g2');},250);}
+function ask2(){say('u','Can I book a cut and colour on Saturday?');
+  setTimeout(()=>{say('b','I can help with that. Which salon would you like?');show('g3');},250);}
+function salon(s){picked=s;say('u',s);setTimeout(()=>{say('b','Here are free Saturday times at '+s+'. Which suits you?');show('g4');},250);}
+function time(t){slot=t;say('u','Saturday, '+t);setTimeout(()=>{say('b','Lovely. Just your name and mobile and you are in.');show('g5');},250);}
+function book(){const n=esc(document.getElementById('nm').value.trim()||'Customer');booked=true;
+  say('u',n+' · '+esc(document.getElementById('ph').value.trim()||'mobile'));
+  setTimeout(()=>{say('ok','<b>Booked ✓ at '+picked+'</b><br>Cut and colour, Saturday '+slot+'. We will text you a reminder.');show('g6');},250);}
+function ask3(){say('u','Do you run training courses?');
+  setTimeout(()=>{say('b','Yes, The Gatsby has a training academy. I don\'t have the course details to hand, so I\'ll pass your question to the team. Is that OK?');show('g7');},250);}
+function handover(){passed=true;say('u','Yes, pass me to the team');
+  setTimeout(()=>{say('sys','A person from the team takes over from here');say('ok','<b>Passed to the team ✓</b><br>They will reply here about training courses.');show('g8');},250);}
+function tab(w){document.getElementById('tc').classList.toggle('on',w==='c');document.getElementById('to').classList.toggle('on',w==='o');
+  document.getElementById('custPane').style.display=w==='c'?'flex':'none';document.getElementById('ownerPane').style.display=w==='o'?'block':'none';if(w==='o')owner();}
+function owner(){const r=[
+  {i:'C1',n:'Customer 1',d:'Cut and colour · Monton Road · Sat '+slot,s:'bk',t:'Booked'},
+  {i:'C2',n:'Customer 2',d:'Training course question',s:'pt',t:'Passed to team'},
+  {i:'C3',n:'Customer 3',d:'Which salon is nearer? · answered',s:'an',t:'Answered'},
+  {i:'C4',n:'Customer 4',d:'Hair appointment · Rocky Lane · Thu',s:'bk',t:'Booked'},
+  {i:'C5',n:'Customer 5',d:'Question the assistant could not answer',s:'pt',t:'Passed to team'}];
+  document.getElementById('rows').innerHTML=r.map(x=>`<div class="row"><div class="ic">${x.i}</div><div class="d"><b>${x.n}</b><span>${x.d}</span></div><span class="st ${x.s}">${x.t}</span></div>`).join('');
+  document.getElementById('k1').textContent=r.length;document.getElementById('k2').textContent=r.filter(x=>x.s==='bk').length;document.getElementById('k3').textContent=r.filter(x=>x.s==='pt').length;}
+</script>
+</body>
+</html>
