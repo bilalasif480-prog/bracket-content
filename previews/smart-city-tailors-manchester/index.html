@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1b33">
+<title>Smart City Tailors, Oldham Street · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f1b33;--navy2:#1c2d52;--brass:#c9a45c;--brass2:#e8cf96;--ivory:#f7f3ea;--paper:#fffdf8;--ink:#141a26;--muted:#6c7282;--line:#e6dfcf;--ok:#1f9d6b;
+ --spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:Manrope,system-ui,sans-serif;background:#070d1a;color:var(--ink);overflow-x:hidden}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--paper);position:relative;box-shadow:0 0 90px rgba(0,0,0,.5);padding-bottom:84px}
+/* app bar */
+.bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(15,27,51,.82);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);color:#fff}
+.logo{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brass),var(--brass2));color:var(--navy);font:900 17px 'Playfair Display',serif;box-shadow:0 6px 16px rgba(201,164,92,.4)}
+.bar b{font:800 15px Manrope;letter-spacing:.01em}.bar small{display:block;font-size:11.5px;color:#b9c3d8;font-weight:600}
+.open{margin-left:auto;font:800 10.5px Manrope;letter-spacing:.1em;text-transform:uppercase;color:#9ff0c9;display:flex;align-items:center;gap:6px}
+.open i{width:7px;height:7px;border-radius:50%;background:#3ddc84;animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,132,.7)}70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+/* screens */
+.screen{display:none;animation:scr .55s var(--spring)}
+.screen.on{display:block}
+@keyframes scr{from{opacity:0;transform:translateX(24px)}}
+/* hero */
+.hero{position:relative;height:470px;overflow:hidden;color:#fff;background:radial-gradient(90% 70% at 85% 10%,#2c4377 0,transparent 60%),radial-gradient(80% 60% at 0% 100%,#3a2d14 0,transparent 60%),linear-gradient(180deg,var(--navy),#14213f)}
+#spool{position:absolute;inset:0;width:100%;height:100%}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:0 20px 24px;z-index:2;background:linear-gradient(0deg,rgba(15,27,51,.96) 35%,transparent)}
+.kick{font:800 11px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--brass2)}
+h1{font:900 40px/1.02 'Playfair Display',serif;margin:8px 0}
+h1 .w{display:inline-block;opacity:0;transform:translateY(28px) rotateX(-70deg);transform-origin:50% 100%;animation:rise .9s var(--spring) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{color:#cfd6e6;font-size:14.5px}
+.cta{display:flex;gap:9px;margin-top:16px}
+.btn{flex:1;position:relative;overflow:hidden;border:0;border-radius:15px;padding:14px 8px;font:800 14px Manrope;cursor:pointer;transition:transform .35s var(--spring)}
+.btn:active{transform:scale(.94)}
+.gold{background:linear-gradient(135deg,var(--brass),var(--brass2));color:var(--navy);box-shadow:0 12px 28px rgba(201,164,92,.45)}
+.gold:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 3s infinite}
+@keyframes shine{60%,100%{left:130%}}
+.ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+/* ticker */
+.tick-strip{background:var(--brass);color:var(--navy);white-space:nowrap;overflow:hidden;font:800 12.5px Manrope;letter-spacing:.1em;text-transform:uppercase;padding:10px 0}
+.tick-strip div{display:inline-block;animation:mq 20s linear infinite}.tick-strip span{margin:0 16px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:26px 18px}
+h2{font:800 26px/1.1 'Playfair Display',serif;margin-bottom:6px}
+.lead{color:var(--muted);font-size:13.5px;margin-bottom:14px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s var(--ease),transform .8s var(--spring)}.rv.in{opacity:1;transform:none}
+/* now vs fixed */
+.nf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nf div{border-radius:16px;padding:13px;font-size:12.5px;line-height:1.4}
+.nf .now{background:#fbecec;border:1px solid #f1caca;color:#7d2a2a}.nf .fix{background:#e9f7f0;border:1px solid #bfe7d3;color:#155c40}
+.nf b{display:block;font:800 11px Manrope;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+/* service cards */
+.cards{display:grid;gap:12px;perspective:900px}
+.card{position:relative;overflow:hidden;border-radius:20px;padding:18px;color:#fff;min-height:112px;cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease-out}
+.card:nth-child(1){background:linear-gradient(135deg,#1c2d52,#3b5a96)}.card:nth-child(2){background:linear-gradient(135deg,#4b3a17,#b08636)}.card:nth-child(3){background:linear-gradient(135deg,#2a1d3d,#6a4a8c)}
+.card .em{position:absolute;right:14px;top:12px;font-size:40px;transform:translateZ(40px)}
+.card small{font:800 10.5px Manrope;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.card b{display:block;font:800 21px 'Playfair Display',serif;margin:6px 0 3px;transform:translateZ(30px)}
+.card span{font-size:12.5px;opacity:.85}
+.card .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.28),transparent 45%);pointer-events:none}
+/* services screen */
+.seg{position:relative;display:flex;background:#efe9dc;border-radius:15px;padding:5px;margin:0 0 14px}
+.seg button{position:relative;z-index:1;flex:1;border:0;background:none;font:800 12.5px Manrope;padding:10px 0;color:var(--muted);cursor:pointer;transition:color .3s}
+.seg button.on{color:var(--navy)}
+.seg .ind{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:11px;background:#fff;box-shadow:0 4px 14px rgba(15,27,51,.16);transition:transform .5s var(--spring)}
+.svc{display:grid;gap:9px}.svc[hidden]{display:none}
+.row{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(15,27,51,.06);animation:pop .55s var(--spring) both;cursor:pointer}
+.row:nth-child(2){animation-delay:.06s}.row:nth-child(3){animation-delay:.12s}.row:nth-child(4){animation-delay:.18s}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+.row .ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:23px;background:linear-gradient(135deg,#f3ead6,#e7ecf7)}
+.row b{display:block;font-size:14.5px}.row small{color:var(--muted);font-size:12px}
+.row .ar{margin-left:auto;color:var(--brass);font-weight:900}
+.note{background:#fff7e4;border:1px solid #ecd9a8;border-radius:14px;padding:11px 13px;font-size:12.5px;color:#6b5110;margin-top:14px}
+/* hours */
+.hrs{display:grid;gap:7px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 13px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:13.5px}
+.hrs div.today{border-color:var(--brass);box-shadow:0 0 0 3px rgba(201,164,92,.2);font-weight:800}
+/* booking flow */
+.steps{display:flex;gap:6px;margin-bottom:14px}.steps i{flex:1;height:5px;border-radius:3px;background:#e9e2d2;transition:background .4s}.steps i.on{background:var(--brass)}
+.pane{display:none;animation:scr .5s var(--spring)}.pane.on{display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.opt{border:1.5px solid var(--line);border-radius:14px;padding:13px 10px;background:#fff;font:700 13.5px Manrope;text-align:left;cursor:pointer;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.opt:active{transform:scale(.94)}.opt.sel{border-color:var(--navy);background:#eef1f8;transform:scale(1.03)}
+.opt span{display:block;font-size:22px;margin-bottom:4px}
+label{display:block;font:800 12.5px Manrope;margin:12px 0 5px}
+input,textarea{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:12px;font:15px Manrope;background:#fff;transition:border-color .3s,box-shadow .3s}
+input:focus,textarea:focus{outline:0;border-color:var(--brass);box-shadow:0 0 0 4px rgba(201,164,92,.2)}
+.photo{display:flex;align-items:center;gap:10px;border:1.5px dashed #cdbf9c;border-radius:14px;padding:14px;cursor:pointer;background:#fffaf0;font-size:13px;color:#6b5110}
+.photo input{display:none}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.day{flex:none;width:62px;border:1.5px solid var(--line);border-radius:14px;padding:9px 0;text-align:center;background:#fff;cursor:pointer;font:700 12px Manrope;transition:transform .3s var(--spring),background .3s}
+.day b{display:block;font:900 20px 'Playfair Display',serif}.day.sel{background:var(--navy);color:#fff;border-color:var(--navy);transform:translateY(-3px)}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.go{width:100%;margin-top:16px;border:0;border-radius:15px;padding:15px;font:800 15.5px Manrope;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;cursor:pointer;transition:transform .35s var(--spring)}
+.go:active{transform:scale(.96)}
+.back{background:none;border:0;color:var(--muted);font:700 13px Manrope;margin-top:10px;cursor:pointer;width:100%}
+.ok{text-align:center;padding:20px 6px}
+.tk{width:86px;height:86px;margin:0 auto 12px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.ok.play circle{animation:dr .7s var(--ease) forwards}.ok.play path{animation:dr .45s .55s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.summary{background:#f4f1e8;border-radius:14px;padding:12px;font-size:13px;text-align:left;margin-top:12px;line-height:1.6}
+.demo{font-size:11.5px;color:#8a6a12;text-align:center;margin-top:12px}
+/* owner */
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0 16px}
+.stat div{border-radius:16px;padding:13px 4px;text-align:center;font-size:11.5px;color:var(--muted);background:linear-gradient(160deg,#fff,#f1ece0);border:1px solid var(--line)}
+.stat strong{display:block;font:900 26px 'Playfair Display',serif;color:var(--navy)}
+.job{border:1px solid var(--line);border-radius:16px;padding:13px;margin-bottom:10px;background:#fff;box-shadow:0 6px 16px rgba(15,27,51,.06)}
+.job.fresh{animation:slide .7s var(--spring);border-color:var(--brass);box-shadow:0 0 0 4px rgba(201,164,92,.22)}
+@keyframes slide{from{opacity:0;transform:translateY(-18px) scale(.95)}}
+.job .top{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.job b{display:block;font-size:15px;margin:4px 0 2px}.job .who{font-size:12.5px}
+.tag{font:800 10.5px Manrope;padding:3px 8px;border-radius:8px;background:#e6f6ee;color:#137a4c}.tag.new{background:#fff1d6;color:#8a5a00}.tag.wip{background:#e7ecf7;color:#2b4b8a}
+.ct{display:flex;gap:7px;margin-top:9px}.ct a{flex:1;text-align:center;text-decoration:none;font:800 12.5px Manrope;padding:9px 0;border-radius:11px;background:#eef1f8;color:var(--navy);transition:transform .3s var(--spring)}.ct a:active{transform:scale(.93)}.ct a.p{background:var(--navy);color:#fff}
+footer{padding:20px 18px 8px;text-align:center;font-size:12px;color:var(--muted)}
+/* bottom tab bar */
+.tabbar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;z-index:40;display:flex;background:rgba(255,253,248,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 6px calc(8px + env(safe-area-inset-bottom))}
+.tabbar button{flex:1;border:0;background:none;padding:6px 0;font:800 10.5px Manrope;color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;transition:color .3s,transform .3s var(--spring)}
+.tabbar button span{font-size:20px;transition:transform .4s var(--spring)}
+.tabbar button.on{color:var(--navy)}.tabbar button.on span{transform:translateY(-3px) scale(1.15)}
+.tabbar .bk span{width:44px;height:44px;margin-top:-22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--brass),var(--brass2));box-shadow:0 10px 22px rgba(201,164,92,.5);font-size:20px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="bar"><div class="logo">S</div><div><b>Smart City Tailors</b><small>123 Oldham Street, M4</small></div><div class="open"><i></i>Open 6 days</div></div>
+
+  <!-- HOME -->
+  <div class="screen on" id="home">
+    <header class="hero">
+      <canvas id="spool"></canvas>
+      <div class="cap">
+        <div class="kick">Alterations · Dry cleaning · Made to measure</div>
+        <h1 id="h1">Fits like it was made for you</h1>
+        <p>Tailors on Oldham Street with over 16 years' experience.</p>
+        <div class="cta"><button class="btn gold" onclick="show('book')" data-step="1">Book an alteration</button><button class="btn ghost" onclick="show('services')">Services</button></div>
+      </div>
+    </header>
+    <div class="tick-strip"><div><span>Trousers shortened</span><span>✦</span><span>Dresses taken in</span><span>✦</span><span>Zips replaced</span><span>✦</span><span>Suits dry cleaned</span><span>✦</span><span>Trousers shortened</span><span>✦</span><span>Dresses taken in</span><span>✦</span><span>Zips replaced</span><span>✦</span><span>Suits dry cleaned</span><span>✦</span></div></div>
+    <section>
+      <div class="rv"><h2>Now vs fixed</h2><p class="lead">What a customer sees on your website today, and in this preview.</p></div>
+      <div class="nf rv"><div class="now"><b>Now</b>Alterations, Dry Cleaning, Made to Measure and Contact all open the same home page text.</div><div class="fix"><b>Fixed</b>Each service has its own page, and customers can send their alteration with a photo and pick a drop-off time.</div></div>
+    </section>
+    <section style="padding-top:4px">
+      <div class="rv"><h2>What we do</h2><p class="lead">Tap a card, or tilt your phone.</p></div>
+      <div class="cards">
+        <div class="card rv tilt" onclick="show('services');svc(0)"><div class="gl"></div><div class="em">✂️</div><small>Most asked</small><b>Alterations</b><span>Hems, taking in, zips, sleeves</span></div>
+        <div class="card rv tilt" onclick="show('services');svc(1)"><div class="gl"></div><div class="em">👔</div><small>Same shop</small><b>Dry cleaning</b><span>Suits, coats, dresses</span></div>
+        <div class="card rv tilt" onclick="show('services');svc(2)"><div class="gl"></div><div class="em">🧵</div><small>Bespoke</small><b>Made to measure</b><span>Measured in the shop</span></div>
+      </div>
+    </section>
+    <section style="padding-top:4px">
+      <div class="rv"><h2>Opening times</h2></div>
+      <div class="hrs rv" id="hrs"></div>
+      <div class="note rv">Preview note: your website says Mon to Sat 9am to 7pm, but Google shows different hours (and Sunday reads 12pm to 3:30am). Here they live in one place, so they always match.</div>
+    </section>
+    <footer>Free preview made for Smart City Tailors by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="screen" id="services">
+    <section>
+      <h2>Services</h2><p class="lead">Every service on its own page, so Google can show the right one.</p>
+      <div class="seg" id="seg"><div class="ind" id="ind"></div><button class="on" onclick="svc(0)">Alterations</button><button onclick="svc(1)">Dry cleaning</button><button onclick="svc(2)">Made to measure</button></div>
+      <div class="svc"><div class="row" onclick="pre('Trousers','Shorten')"><div class="ic">👖</div><div><b>Trousers shortened</b><small>Example service · price on request</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Dress','Take in')"><div class="ic">👗</div><div><b>Dresses taken in or let out</b><small>Example service</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Coat','New zip')"><div class="ic">🧥</div><div><b>Zips replaced</b><small>Coats, jeans, bags</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Jacket','Sleeves')"><div class="ic">🧶</div><div><b>Sleeves and repairs</b><small>Example service</small></div><span class="ar">›</span></div></div>
+      <div class="svc" hidden><div class="row" onclick="pre('Suit','Dry clean')"><div class="ic">🤵</div><div><b>Suits and jackets</b><small>Example service · price on request</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Dress','Dry clean')"><div class="ic">👗</div><div><b>Dresses and eveningwear</b><small>Example service</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Coat','Dry clean')"><div class="ic">🧥</div><div><b>Coats</b><small>Example service</small></div><span class="ar">›</span></div></div>
+      <div class="svc" hidden><div class="row" onclick="pre('Suit','Made to measure')"><div class="ic">📏</div><div><b>Made to measure suits</b><small>Measured in the shop</small></div><span class="ar">›</span></div><div class="row" onclick="pre('Dress','Made to measure')"><div class="ic">🪡</div><div><b>Dressmaking</b><small>Example service</small></div><span class="ar">›</span></div></div>
+      <button class="go" onclick="show('book')">Book an alteration</button>
+    </section>
+  </div>
+
+  <!-- BOOK -->
+  <div class="screen" id="book">
+    <section>
+      <h2>Book an alteration</h2><p class="lead">Tell us what needs doing and pick a time to drop it off.</p>
+      <div class="steps"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="pane on" id="p1">
+        <label style="margin-top:0">What is it?</label>
+        <div class="grid" id="gItem"><button class="opt" onclick="sel(this,'item')" data-step="2"><span>👖</span>Trousers</button><button class="opt" onclick="sel(this,'item')"><span>👗</span>Dress</button><button class="opt" onclick="sel(this,'item')"><span>🧥</span>Coat</button><button class="opt" onclick="sel(this,'item')"><span>🤵</span>Suit</button></div>
+        <label>What needs doing?</label>
+        <div class="grid" id="gJob"><button class="opt" onclick="sel(this,'job')" data-step="3">Shorten</button><button class="opt" onclick="sel(this,'job')">Take in</button><button class="opt" onclick="sel(this,'job')">New zip</button><button class="opt" onclick="sel(this,'job')">Something else</button></div>
+        <button class="go" onclick="next(2)" data-step="4">Next</button>
+      </div>
+      <div class="pane" id="p2">
+        <label style="margin-top:0">Add a photo (optional)</label>
+        <label class="photo" style="margin:0;font-weight:600"><input type="file" accept="image/*" onchange="ph(this)">📷 <span id="phT">Tap to add a photo of the garment</span></label>
+        <label>Anything we should know?</label>
+        <textarea rows="3" id="notes" placeholder="e.g. 2cm shorter, keep the original hem"></textarea>
+        <button class="go" onclick="next(3)" data-step="5">Next</button><button class="back" onclick="next(1)">Back</button>
+      </div>
+      <div class="pane" id="p3">
+        <label style="margin-top:0">Drop-off day</label>
+        <div class="days" id="days"></div>
+        <label>Time</label>
+        <div class="times" id="times"></div>
+        <button class="go" onclick="next(4)" data-step="7">Next</button><button class="back" onclick="next(2)">Back</button>
+      </div>
+      <div class="pane" id="p4">
+        <label style="margin-top:0">Your name</label><input id="nm" placeholder="Your name" autocomplete="name" data-step="8" data-fill="Sam">
+        <label>Mobile</label><input id="mb" type="tel" inputmode="tel" placeholder="07..." autocomplete="tel">
+        <label>Email</label><input id="em" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email">
+        <p class="lead" style="margin-top:8px">We'll text you when it's ready to collect.</p>
+        <button class="go" onclick="done()" data-step="9">Confirm drop-off</button><button class="back" onclick="next(3)">Back</button>
+      </div>
+      <div class="pane ok" id="p5">
+        <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+        <h2>Booked</h2><p class="lead">See you at 123 Oldham Street.</p>
+        <div class="summary" id="sum"></div>
+        <button class="go" onclick="show('owner')" data-step="10">See it in the owner view</button><button class="back" onclick="reset()">Book another</button>
+      </div>
+      <p class="demo">Demo only: nothing is sent or charged.</p>
+    </section>
+  </div>
+
+  <!-- OWNER -->
+  <div class="screen" id="owner">
+    <section>
+      <h2>Your jobs today</h2><p class="lead">Every booking arrives with the garment, the job, a photo and the customer's name, mobile and email.</p>
+      <div class="stat"><div><strong id="sNew">1</strong>new</div><div><strong>1</strong>in progress</div><div><strong>1</strong>ready</div></div>
+      <div id="jobs">
+        <div class="job"><div class="top"><span>Drop-off 10:00</span><span class="tag new">New</span></div><b>Dress · Take in</b><span class="who">Customer 1 · 07700 900001 · customer1@example.com</span><div class="ct"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+        <div class="job"><div class="top"><span>Due Thursday</span><span class="tag wip">In progress</span></div><b>Suit · Sleeves</b><span class="who">Customer 2 · 07700 900002 · customer2@example.com</span><div class="ct"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+        <div class="job"><div class="top"><span>Ready to collect</span><span class="tag">Ready</span></div><b>Coat · New zip</b><span class="who">Customer 3 · 07700 900003 · customer3@example.com</span><div class="ct"><a class="p" href="sms:07700900003">Text "ready"</a><a href="tel:07700900003">Call</a><a href="mailto:customer3@example.com">Email</a></div></div>
+      </div>
+      <p class="demo">Example entries only (made-up numbers and emails).</p>
+    </section>
+  </div>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="on" data-t="home" onclick="show('home')"><span>🏠</span>Home</button>
+    <button data-t="services" onclick="show('services')"><span>🧵</span>Services</button>
+    <button class="bk" data-t="book" onclick="show('book')"><span>✂️</span>Book</button>
+    <button data-t="owner" onclick="show('owner')"><span>📋</span>Owner view</button>
+  </nav>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+(()=>{const h=$('h1');h.innerHTML=h.textContent.split(' ').map((w,i)=>'<span class="w" style="animation-delay:'+(.15+i*.1)+'s">'+w+'</span>').join(' ')})();
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabbar button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));window.scrollTo({top:0,behavior:'smooth'});observe()}
+function svc(i){document.querySelectorAll('#seg button').forEach((b,j)=>b.classList.toggle('on',j===i));$('ind').style.transform='translateX('+(i*100)+'%)';document.querySelectorAll('.svc').forEach((l,j)=>{l.hidden=j!==i;if(j===i)l.querySelectorAll('.row').forEach(r=>{r.style.animation='none';r.offsetHeight;r.style.animation=''})})}
+// hours (from Google listing / website: Mon to Sat; shown as one source)
+const H=[['Monday','9am – 7pm'],['Tuesday','9am – 7pm'],['Wednesday','9am – 7pm'],['Thursday','9am – 7pm'],['Friday','9am – 7pm'],['Saturday','9am – 7pm'],['Sunday','Closed']];
+const td=(new Date().getDay()+6)%7;$('hrs').innerHTML=H.map((h,i)=>'<div class="'+(i===td?'today':'')+'"><span>'+h[0]+(i===td?' · today':'')+'</span><span>'+h[1]+'</span></div>').join('');
+// reveal
+let io;function observe(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.screen.on .rv:not(.in)').forEach(el=>io.observe(el))}observe();
+// tilt
+document.querySelectorAll('.tilt').forEach(c=>{const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*16)+'deg) rotateX('+((.5-py)*12)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// booking
+const B={item:'',job:'',day:'',time:''};
+function sel(b,k){b.parentNode.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));b.classList.add('sel');B[k]=b.lastChild.textContent.trim()}
+function pre(item,job){show('book');reset();[...$('gItem').children].forEach(b=>{if(b.lastChild.textContent.trim()===item)sel(b,'item')});[...$('gJob').children].forEach(b=>{if(b.textContent.trim()===job)sel(b,'job')});if(!B.job){B.job=job}}
+function next(n){if(n===2&&!B.item){sel($('gItem').children[0],'item')}if(n===2&&!B.job){sel($('gJob').children[0],'job')}
+ if(n===4&&!B.time){$('times').children[0].click()}
+ for(let i=1;i<=5;i++)$('p'+i).classList.toggle('on',i===n);document.querySelectorAll('.steps i').forEach((s,i)=>s.classList.toggle('on',i<Math.min(n,4)))}
+function ph(inp){$('phT').textContent=inp.files&&inp.files[0]?'Photo added ✓ '+inp.files[0].name:'Tap to add a photo of the garment'}
+// days: next 6 open days (no Sundays)
+(()=>{const d=new Date(),out=[];const dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];while(out.length<6){d.setDate(d.getDate()+1);if(d.getDay()!==0)out.push(new Date(d))}
+ $('days').innerHTML=out.map((x,i)=>'<button class="day'+(i===0?' sel':'')+'" data-d="'+dn[x.getDay()]+' '+x.getDate()+'" '+(i===1?'data-step="6"':'')+' onclick="pickDay(this)">'+dn[x.getDay()]+'<b>'+x.getDate()+'</b></button>').join('');B.day=$('days').children[0].dataset.d;
+ $('times').innerHTML=['9:30','11:00','12:30','14:00','15:30','17:30'].map(t=>'<button class="opt" style="text-align:center" onclick="sel(this,\'time\')">'+t+'</button>').join('')})();
+function pickDay(b){$('days').querySelectorAll('.day').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.day=b.dataset.d}
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+let n=0;
+function done(){const nm=$('nm').value||'New customer',mb=$('mb').value||'07700 900456',em=$('em').value||'newcustomer@example.com';
+ $('sum').innerHTML='<b>'+esc(B.item)+' · '+esc(B.job)+'</b><br>Drop-off: '+esc(B.day)+' at '+esc(B.time)+'<br>'+esc(nm)+' · '+esc(mb);
+ next(5);const ok=$('p5');ok.classList.remove('play');ok.offsetHeight;ok.classList.add('play');
+ const j=document.createElement('div');j.className='job fresh';const tel=esc(mb.replace(/\s/g,''));
+ j.innerHTML='<div class="top"><span>Drop-off '+esc(B.day)+', '+esc(B.time)+'</span><span class="tag new">New</span></div><b>'+esc(B.item)+' · '+esc(B.job)+($('phT').textContent.includes('✓')?' · 📷 photo':'')+'</b><span class="who">'+esc(nm)+' · '+esc(mb)+' · '+esc(em)+'</span><div class="ct"><a class="p" href="tel:'+tel+'">Call</a><a href="sms:'+tel+'">Text</a><a href="mailto:'+esc(em)+'">Email</a></div>';
+ $('jobs').prepend(j);$('sNew').textContent=String(2+n++)}
+function reset(){B.item=B.job=B.time='';document.querySelectorAll('#book .opt').forEach(o=>o.classList.remove('sel'));next(1)}
+// 3D spool + needle
+(function(){if(!window.THREE)return;const cv=$('spool');let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return}R.setPixelRatio(Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,1.4,10);C.lookAt(0,.6,0);
+ S.add(new THREE.AmbientLight(0xdfe6ff,.55));const k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(4,6,5);S.add(k);const p=new THREE.PointLight(0xc9a45c,1.4,14);p.position.set(-3,2,3);S.add(p);
+ const g=new THREE.Group();S.add(g);
+ const wood=new THREE.MeshStandardMaterial({color:0xc9a06a,roughness:.55});
+ const brass=new THREE.MeshStandardMaterial({color:0xc9a45c,roughness:.2,metalness:.85});
+ const steel=new THREE.MeshStandardMaterial({color:0xdfe3ea,roughness:.15,metalness:.95});
+ const thread=new THREE.MeshStandardMaterial({color:0x2f4f9a,roughness:.6});
+ const top=new THREE.Mesh(new THREE.CylinderGeometry(1.25,1.25,.22,64),wood);top.position.y=1.15;g.add(top);
+ const bot=top.clone();bot.position.y=-1.15;g.add(bot);
+ const core=new THREE.Mesh(new THREE.CylinderGeometry(.5,.5,2.2,32),wood);g.add(core);
+ for(let i=0;i<22;i++){const t=new THREE.Mesh(new THREE.TorusGeometry(.98,.07,10,60),thread);t.rotation.x=Math.PI/2;t.position.y=-.98+i*.094;t.rotation.z=i*.3;g.add(t)}
+ const rimT=new THREE.Mesh(new THREE.TorusGeometry(1.25,.04,10,80),brass);rimT.rotation.x=Math.PI/2;rimT.position.y=1.26;g.add(rimT);
+ const rimB=rimT.clone();rimB.position.y=-1.26;g.add(rimB);
+ // loose thread curve to needle
+ const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(.98,.3,0),new THREE.Vector3(1.8,.9,.6),new THREE.Vector3(2.3,1.9,.2),new THREE.Vector3(1.9,2.6,-.2)]);
+ g.add(new THREE.Mesh(new THREE.TubeGeometry(curve,60,.03,8,false),thread));
+ const needle=new THREE.Group();const shaft=new THREE.Mesh(new THREE.CylinderGeometry(.035,.005,2.2,16),steel);needle.add(shaft);
+ const eye=new THREE.Mesh(new THREE.TorusGeometry(.07,.02,8,20),steel);eye.position.y=1.05;needle.add(eye);
+ needle.position.set(1.9,2.6,-.2);needle.rotation.z=-.6;S.add(needle);
+ // tape measure ribbon
+ const tape=new THREE.Mesh(new THREE.TorusGeometry(2.2,.02,4,120,Math.PI*1.4),new THREE.MeshStandardMaterial({color:0xe8cf96,roughness:.5}));tape.rotation.x=1.2;tape.position.y=.2;S.add(tape);
+ const sp=new THREE.Group();for(let i=0;i<36;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.025,6,6),new THREE.MeshBasicMaterial({color:i%2?0xc9a45c:0x9fb3e0}));m.position.set((Math.random()-.5)*7,Math.random()*4-1,(Math.random()-.5)*4);sp.add(m)}S.add(sp);
+ g.position.y=.6;g.rotation.x=.25;
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ const clk=new THREE.Clock();(function loop(){const t=clk.getElapsedTime();g.rotation.y=t*.5+tx*.8;g.rotation.x=.25+ty*.3;g.position.y=.6+Math.sin(t*1.3)*.08;
+  needle.position.y=2.4+Math.sin(t*2)*.25;needle.rotation.z=-.6+Math.sin(t*2)*.1;tape.rotation.z=t*.2;sp.rotation.y=t*.05;R.render(S,C);requestAnimationFrame(loop)})()})();
+</script>
+</body>
+</html>
