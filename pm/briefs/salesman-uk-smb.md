@@ -326,3 +326,12 @@ Besides Google Maps, Yell, Companies House and Instagram, also find owner-run sm
 
 ## 26. Visible preview link (Bilal, 8 Dec 2026: "I can see the preview, but no link")
 In every email the preview picture stays clickable, AND right under it there is a plain visible link line: "Open your free preview: <full live preview address>" (e.g. https://bracket-previews.pages.dev/<slug>/). Write the real address as the link text so the owner sees exactly where it goes; never hide it behind the picture only.
+
+## 27. Previews must feel like a premium website (Bilal, 8 Dec 2026: "too plain; needs 3D, animations, everything clickable, like my site and the perfume/AC demos")
+Every preview from now on (and any old preview before it is sent to a lead) is built to this bar, fresh for each business (no copied layout):
+- **A 3D hero** tied to the business (three.js from cdnjs, e.g. a teacup for a café, a tap/pipe for a plumber, a scissors/chair for a salon), gently rotating, reacting to mouse/phone tilt; CSS fallback if WebGL fails.
+- **Motion:** headline words rise in, sections reveal on scroll, spring buttons, sliding tab indicator, a bottom sheet that springs up, animated success tick, a moving ticker strip, 3D tilt cards with light glare. Respect prefers-reduced-motion.
+- **Look:** proper web fonts (e.g. Fraunces/Inter), rich gradients, glass (blurred) top bar, soft shadows; brand colours fitting the business.
+- **Everything works:** every button, tab, card and link does something real (scrolls, switches, opens, submits the demo). Before sending, run a Playwright click test on every visible button at 390 px and fix any that do nothing, and check there are no console errors.
+- Same honesty rules: example dishes/prices clearly marked as examples, "Demo only: nothing is sent or charged", footer "Free preview made for <business> by Bracket · bracketkw.com".
+- Reference: previews/art-of-tea-didsbury/ (rebuilt 8 Dec 2026 to this standard).
