@@ -343,3 +343,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 17:55 Kuwait · pm: §26 — emails show a visible 'Open your free preview: <link>' line under the picture.
 - 2026-12-08 18:10 Kuwait · pm: art-of-tea preview rebuilt premium (3D teacup hero, motion, working menu tabs, tilt cards); §27 premium-preview standard + click test for all previews.
 - 2026-12-08 18:06 Kuwait · pm: §27 — app-style browser previews for app-fit businesses (bookings, loyalty, memberships); website previews for the rest.
+- 2026-12-08 18:12 Kuwait · pm: art-of-tea preview: party form now takes name, mobile and email; owner view shows them with Call/Text/Email; full A–Z flow check rule added to §27.

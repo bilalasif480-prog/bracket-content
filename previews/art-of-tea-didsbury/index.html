@@ -123,6 +123,8 @@ input:focus{outline:0;border-color:var(--rose);box-shadow:0 0 0 4px rgba(224,105
 .enq .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
 .enq b{display:block;font:700 16px Fraunces,serif;margin:4px 0}
 .enq small{color:var(--muted);font-size:12.5px}
+.ct{display:flex;gap:8px;margin-top:10px}.ct a{flex:1;text-align:center;text-decoration:none;font:800 13px Inter;padding:10px 0;border-radius:12px;background:#f6eaee;color:var(--plum);transition:transform .3s var(--spring)}.ct a:active{transform:scale(.94)}.ct a.p{background:var(--plum);color:#fff}
+.who{display:block;font-size:12.5px;color:var(--ink);margin-top:2px}
 .tag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:8px;background:#e6f6ee;color:#137a4c}
 .tag.new{background:#fff1d6;color:#8a5a00}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
@@ -179,14 +181,14 @@ input:focus{outline:0;border-color:var(--rose);box-shadow:0 0 0 4px rgba(224,105
 
   <div id="owner">
     <h2>Party and hire enquiries</h2>
-    <p class="lead">Every enquiry arrives with the date, type and number of guests.</p>
+    <p class="lead">Every enquiry arrives with the date, guests and the customer's name, mobile and email.</p>
     <div class="stat"><div><strong id="sNew">1</strong>new</div><div><strong>1</strong>replied</div><div><strong>1</strong>confirmed</div></div>
     <div id="list">
-      <div class="enq"><div class="top"><span>Work Christmas do · 24 guests</span><span class="tag new">New</span></div><b>Thu 17 Dec, evening</b><small>Customer 1 · buffet wanted</small></div>
-      <div class="enq"><div class="top"><span>Birthday · 15 guests</span><span class="tag">Replied</span></div><b>Sat 9 Jan, afternoon</b><small>Customer 2</small></div>
-      <div class="enq"><div class="top"><span>Book launch · 40 guests</span><span class="tag">Confirmed</span></div><b>Thu 21 Jan, evening</b><small>Customer 3</small></div>
+      <div class="enq"><div class="top"><span>Work Christmas do · 24 guests</span><span class="tag new">New</span></div><b>Thu 17 Dec, evening</b><small>Buffet wanted</small><span class="who">Customer 1 · 07700 900001 · customer1@example.com</span><div class="ct"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+      <div class="enq"><div class="top"><span>Birthday · 15 guests</span><span class="tag">Replied</span></div><b>Sat 9 Jan, afternoon</b><span class="who">Customer 2 · 07700 900002 · customer2@example.com</span><div class="ct"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+      <div class="enq"><div class="top"><span>Book launch · 40 guests</span><span class="tag">Confirmed</span></div><b>Thu 21 Jan, evening</b><span class="who">Customer 3 · 07700 900003 · customer3@example.com</span><div class="ct"><a class="p" href="tel:07700900003">Call</a><a href="sms:07700900003">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
     </div>
-    <p class="demo">Example entries only, so you can say yes or no in one reply.</p>
+    <p class="demo">Example entries only (made-up numbers and emails). Each enquiry comes with the customer's name, mobile and email, so you can call, text or email them in one tap.</p>
   </div>
 </div>
 
@@ -202,6 +204,10 @@ input:focus{outline:0;border-color:var(--rose);box-shadow:0 0 0 4px rgba(224,105
     </div>
     <label>Date</label><input type="date" value="2026-12-18">
     <label>Guests</label><input id="g" inputmode="numeric" placeholder="How many?" data-step="3" data-fill="30">
+    <label>Your name</label><input id="nm" placeholder="Your name" autocomplete="name">
+    <label>Mobile</label><input id="ph" type="tel" inputmode="tel" placeholder="07..." autocomplete="tel">
+    <label>Email</label><input id="em" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email">
+    <p class="sub" style="margin-top:8px">We'll reply by text or email, whichever you prefer.</p>
     <button class="go" onclick="step(2)" data-step="4">Send enquiry</button>
   </div>
   <div id="s2" style="display:none" class="okbox">
@@ -234,7 +240,8 @@ function closeE(){document.getElementById('sheet').classList.remove('show');setT
 function pick(b){document.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));b.classList.add('sel')}
 let added=false;
 function step(n){document.getElementById('s1').style.display=n===1?'block':'none';const s2=document.getElementById('s2');s2.style.display=n===2?'block':'none';s2.classList.toggle('play',n===2);
- if(n===2&&!added){added=true;const g=document.getElementById('g').value||'30';const e=document.createElement('div');e.className='enq fresh';e.innerHTML='<div class="top"><span>Christmas party · '+g+' guests</span><span class="tag new">New</span></div><b>Fri 18 Dec, evening</b><small>New enquiry · just now</small>';document.getElementById('list').prepend(e);document.getElementById('sNew').textContent='2'}}
+ if(n===2&&!added){added=true;const g=document.getElementById('g').value||'30';const e=document.createElement('div');e.className='enq fresh';const nm=document.getElementById('nm').value||'New customer',ph=document.getElementById('ph').value||'07700 900456',em=document.getElementById('em').value||'newcustomer@example.com';const esc=t=>t.replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+ e.innerHTML='<div class="top"><span>Christmas party · '+esc(g)+' guests</span><span class="tag new">New</span></div><b>Fri 18 Dec, evening</b><small>New enquiry · just now</small><span class="who">'+esc(nm)+' · '+esc(ph)+' · '+esc(em)+'</span><div class="ct"><a class="p" href="tel:'+esc(ph.replace(/\s/g,''))+'">Call</a><a href="sms:'+esc(ph.replace(/\s/g,''))+'">Text</a><a href="mailto:'+esc(em)+'">Email</a></div>';document.getElementById('list').prepend(e);document.getElementById('sNew').textContent='2'}}
 function tab(w){document.getElementById('sheet').classList.remove('show');document.getElementById('cust').style.display=w==='c'?'block':'none';document.getElementById('owner').style.display=w==='o'?'block':'none';
  document.getElementById('tCust').classList.toggle('on',w==='c');document.getElementById('tOwn').classList.toggle('on',w==='o');document.getElementById('tabs').classList.toggle('own',w==='o');window.scrollTo({top:0,behavior:'smooth'})}
 
