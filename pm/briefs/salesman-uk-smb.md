@@ -308,3 +308,6 @@ Cold DMs mostly sit unseen in "Message requests". So each lead gets every allowe
 - One message per channel per business, ever. The no-doubling check (§20) covers forms too: log "form sent <date>" only.
 - Still no cold WhatsApp, no cold texts, no calls by the agents.
 - Email and form pace: start around 5 a day in total and raise slowly only while nothing bounces or goes to spam (§19).
+
+## 23. Sole traders get email too (Bilal, 8 Dec 2026; overrides "limited companies only" in §6, §10i, §12, §13a, §13f, §20, §22)
+Bilal decided in chat that sole traders and partnerships with a **public business email** (Instagram Contact button, website, Google/Facebook page) also get ONE email, same timing as §20 (1–2 weekdays after the DM). He was told UK PECR treats sole traders as individuals and accepts that risk. Extra care for these: plain honest B2B message about their business only, never a personal address or a guessed one, clear opt-out line, stop instantly on any "no"/"unsubscribe"/complaint and mark "no". If they have no email, use the website contact form (§22). Same no-doubling check, same slow pace (§19).

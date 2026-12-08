@@ -329,3 +329,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 12:10 Kuwait · pm: §21 warm-up — comments task follows/likes/comments on leads due a DM 1–2 days later; CLAUDE.md override added so the Mac comments task follows it.
 - 2026-12-08 12:12 Kuwait · pm: §21 warm-up is comment only, no follow (Bilal).
 - 2026-12-08 12:15 Kuwait · pm: §22 — comment → DM → one inbox message (email for Ltd, website contact form for others); slow start ~5/day.
+- 2026-12-08 12:18 Kuwait · pm: §23 — sole traders with a public business email now get one email too (Bilal's decision, PECR risk explained).
