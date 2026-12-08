@@ -360,3 +360,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 22:30 Kuwait · pm: bakery reel rebuilt (no-deposit cake, Comment DEPOSIT); nails payoff clarified; checklist items 14–15 (problem owner can't fix alone; show it happening).
 - 2026-12-08 22:35 Kuwait · pm: checklist item 16 — every reel's problem must come from a sourced row in the research sheet; bakery deposit problem added as row 50.
 - 2026-12-08 22:40 Kuwait · pm: No-shortcuts rule repeated and made concrete (5 steps: sourced problem, the owner's feeling, story on paper, full frame-by-frame check, then post; never rush).
+- 2026-12-08 22:45 Kuwait · pm: daily reel review moved 16:47 → 11:47 Kuwait so fixes are never rushed; full second-by-second check.
