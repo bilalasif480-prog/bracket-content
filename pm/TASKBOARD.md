@@ -332,3 +332,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-08 12:18 Kuwait · pm: §23 — sole traders with a public business email now get one email too (Bilal's decision, PECR risk explained).
 - 2026-12-08 12:20 Kuwait · pm: §24 — free preview shown bold in emails, in subject, and in capitals on contact forms.
 - 2026-12-08 12:20 Kuwait · pm: updated 3 scheduled tasks to the new flow (comments = warm-up, no follow/like; salesman queues next-day warm-ups, marks email/form due, sends contact forms max 5/day; email task emails DM'd leads 1–2 days later incl. sole traders, bold free preview, no-doubling check).
+- 2026-12-08 16:55 Kuwait · pm · daily review: barber reviews v2 (7 Dec) 145 views / 8.0 s avg, 0 shares; lesson: open on a loss felt today, not the cause, and stop repeating hair/beauty (4 in a row); today's reel changed: no (groomer reel already passes). research/daily-lessons.md
