@@ -19,7 +19,7 @@ const WARM = '#ffe7c2';
 // shop interior: back wall shelves + counter. cake = 0..1 (how much of the cake box shows)
 function shop(t, o = {}) {
   let s = `<rect width="1080" height="1920" fill="${WARM}"/>`;
-  for (let i = 0; i < 3; i++) s += `<rect x="90" y="${420 + i * 170}" width="900" height="16" rx="8" fill="#c98b5f"/>` +
+  for (let i = o.skipTop ? 1 : 0; i < 3; i++) s += `<rect x="90" y="${420 + i * 170}" width="900" height="16" rx="8" fill="#c98b5f"/>` +
     [0, 1, 2, 3, 4].map(j => `<rect x="${130 + j * 170}" y="${370 + i * 170}" width="90" height="50" rx="10" fill="${['#e05a9a', '#c98b5f', '#f2c14e', '#f6e3c6', '#e05a9a'][(i + j) % 5]}" opacity="${o.dim ? .35 : .9}"/>`).join('');
   s += `<rect x="0" y="1180" width="1080" height="740" fill="#7a4b2f"/><rect x="0" y="1150" width="1080" height="50" fill="#5c3721"/>`;
   return s;
@@ -33,11 +33,17 @@ function cakeBox(x, y, k = 1, label = 'Birthday cake') {
 
 // ---------- 0–3.3 HOOK: the cake waits, the door never opens ----------
 function hook(t) {
-  let s = shop(t);
-  s += V.clock(900, 640, 80, 5, 9 + t * 1.2);
-  s += Ch.person(300, 1170, t, { ...owner, pose: 'idle', mood: t > 1.8 ? 'sad' : 'tired', s: 1.05 });
-  s += cakeBox(700, 1060, eb(seg(t, .1, .45)));
-  if (t > 1.9) s += Ch.bubble(330, 620, 'Where is he?', seg(t, 1.9, 2.1), { tail: -20, size: 46 });
+  let s = shop(t, { skipTop: true }); // top shelf hidden so the 3-line headline never sits on it
+  // 9 Dec daily review: the first 3 s must visibly move (groomer v2 held 6.1 s with a near-static opening).
+  // The day races past on the clock, 10:00 am -> 5:00 pm, while the cake waits.
+  const mins = 600 + Math.round(eo(seg(t, .2, 3.0)) * 420), hh = Math.floor(mins / 60), mm = mins % 60;
+  const lab = `${hh > 12 ? hh - 12 : hh}:${String(mm).padStart(2, '0')} ${hh >= 12 ? 'pm' : 'am'}`;
+  s += V.clock(880, 640, 95, hh % 12, mm);
+  s += `<rect x="740" y="790" width="280" height="84" rx="42" fill="${mins > 640 ? '#e0463a' : INK}"/>` + W.T(lab, 880, 846, 44, '#fff', { ls: 0 });
+  s += W.T('He said 10 am', 880, 920, 30, '#6b5a4a', { ls: 0 });
+  s += Ch.person(300, 1170, t, { ...owner, pose: 'idle', mood: t > 1.6 ? 'sad' : 'tired', s: 1.05 });
+  s += cakeBox(640, 1060, eb(seg(t, .1, .45)));
+  if (t > 1.2) s += Ch.bubble(330, 620, 'Where is he?', seg(t, 1.2, 1.4), { tail: -20, size: 46 });
   s += S.head(t, -2, 'She baked his | birthday cake. | He *never* *came.*', { col: INK, acc: C.red, size: 88, y: 110 });
   return s;
 }
