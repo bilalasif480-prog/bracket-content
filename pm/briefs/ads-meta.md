@@ -46,3 +46,20 @@ Act like a professional Meta ads manager. Don't wait to be asked: plan, build (a
 - **Frequency + fatigue:** watch frequency, hook rate and cost per conversation; refresh creatives from the newest reel packs when they tire; ask instamake (via the PM) for ad-specific cuts when needed.
 - **Budget split recommendation** as the account grows (e.g. most to cold at first, then shifting toward retargeting), always as a proposal for Bilal's yes.
 - Keep `ads/bracket-ads-plan.md` updated with a "Full funnel" section: stages, audiences, creatives, offers per stage, when each turns on, and what's waiting for Bilal.
+
+## Settings checklist from Bilal's reel check (Bilal, 9 Dec 2026: "put this in the ads agent")
+Checked against Meta/Google help pages and known ads experts on 9 Dec 2026. Apply on every campaign build and in the weekly check.
+
+**Meta**
+- *"Push delivery to this ad"* (Ad setup → Multi-Advertiser Ads → "show more settings"; needs 2+ ads in the ad set; you enter a % of budget and how long). It pushes spend to ONE chosen ad, not to every ad. Use it only to give a new reel a fair test inside an ad set that already has a winner; never on more than one ad per ad set (minimum spend may not be met). Not needed at the small starting budget.
+- *Which creative is winning:* use Breakdown → Creative → Media (or Dynamic creative element for copy). The ad-set "Audience insights" **bubble chart** shows age/gender groups (cost per result vs CTR), NOT which ad wins; use it only to spot audience segments, never to pick creatives.
+- Placements: if any placement is excluded on Sales/Leads campaigns, check the "limited spend on excluded placements" default (Meta may still spend up to 5% per excluded placement) and switch it off unless Bilal wants it.
+
+**Google Ads (for when Google Ads starts; same money line: drafts only, every spend needs Bilal's yes)**
+- Locations: UK / Greater Manchester with **"Presence: people in or regularly in"** — never the default "Presence or interest".
+- **Turn off auto-applied recommendations** at account level; review recommendations by hand weekly.
+- Search campaigns: **untick Google search partners and the Display Network**.
+- Conversions: only real ones count (contact form = GA4 key event generate_lead on /thanks; WhatsApp/email taps). Remove page views or duplicates from conversion goals so Smart Bidding isn't misled.
+- **Negative keywords** from day one (jobs, course, free template, DIY, "how to", wix/squarespace login, salary…), and check the search terms report weekly.
+- Match types: start phrase/exact; no broad match until there are real conversions. Check AI Max / auto-generated assets are off unless reviewed.
+- Ad schedule: UK business hours first; device and location reports reviewed weekly.
