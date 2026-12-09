@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14213a">
+<title>Response Pest Control, Tameside · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nt:#14213a;--nt2:#1e3054;--lamp:#ffc53d;--sky:#dfe9f7;--pap:#f7f9fd;--ink:#16203a;--mut:#5b6785;--ln:#d5deee;--red:#d8452e;--ok:#1f8a5b;--sp:cubic-bezier(.2,.9,.25,1.25);--ez:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font:15.5px/1.5 'Instrument Sans',system-ui,sans-serif;background:#0b1425;color:var(--ink);overflow-x:hidden}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--lamp);outline-offset:2px}
+.pg{max-width:520px;margin:0 auto;background:var(--pap);min-height:100vh;position:relative;padding-bottom:84px}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;text-wrap:balance}
+/* scene */
+.sc{position:relative;background:radial-gradient(80% 55% at 50% 62%,#34507f,transparent 70%),linear-gradient(#0f1a30,var(--nt2));color:#fff;overflow:hidden;padding-top:18px}
+.who{display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-weight:700;position:relative;z-index:3}
+.who a{color:var(--nt);background:var(--lamp);text-decoration:none;border-radius:10px;padding:10px 14px;transition:transform .35s var(--sp)}.who a:active{transform:scale(.94)}
+h1{font-weight:800;font-size:43px;line-height:.98;letter-spacing:-1px;padding:22px 18px 0;position:relative;z-index:3}
+h1 span{display:inline-block;opacity:0;transform:translateY(28px) rotate(2deg);animation:up .8s var(--sp) forwards}@keyframes up{to{opacity:1;transform:none}}
+.sc>p{padding:8px 18px 0;color:#c9d6ee;max-width:36ch;position:relative;z-index:3}
+.stage{position:relative;height:365px;margin-top:-6px}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.hot{position:absolute;left:0;top:0;border:0;background:var(--pap);color:var(--ink);border-radius:12px;padding:9px 13px;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.35);white-space:nowrap;transition:background .3s}
+.hot.on{background:var(--lamp)}
+/* pests */
+.sheet{background:var(--pap);border-radius:24px 24px 0 0;margin-top:-22px;position:relative;z-index:4;padding:24px 18px 8px}
+h2{font-weight:800;font-size:26px;line-height:1.1;letter-spacing:-.4px}.sub{color:var(--mut);margin:6px 0 14px;max-width:44ch}
+.ps{display:flex;flex-wrap:wrap;gap:9px}
+.ps button{border:1.5px solid var(--ln);background:#fff;border-radius:13px;padding:12px 15px;font-weight:700;transition:transform .35s var(--sp),background .3s,color .3s,border-color .3s;animation:pp .45s var(--sp) backwards}
+@keyframes pp{from{opacity:0;transform:scale(.8)}}.ps button:active{transform:scale(.94)}.ps .on{background:var(--nt);border-color:var(--nt);color:#fff}
+.lb,label{display:block;font-weight:700;margin:20px 0 8px}.opt{font-weight:400;color:var(--mut)}
+.urg{display:grid;gap:8px}.urg button{display:flex;gap:12px;align-items:center;text-align:left;border:1.5px solid var(--ln);background:#fff;border-radius:14px;padding:13px;transition:transform .35s var(--sp),border-color .3s,box-shadow .3s}
+.urg button:active{transform:scale(.98)}.urg b{display:block}.urg small{color:var(--mut);font-size:13.5px}
+.urg i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #a9b6d0;transition:border .25s}.urg .on{border-color:var(--nt);box-shadow:0 0 0 3px rgba(255,197,61,.55)}.urg .on i{border:6px solid var(--nt)}
+.sl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sl button{border:1.5px solid var(--ln);background:#fff;border-radius:12px;padding:12px 4px;font-weight:700;font-size:14px;transition:transform .35s var(--sp),background .3s}.sl button:active{transform:scale(.94)}.sl .on{background:var(--nt);border-color:var(--nt);color:#fff}
+.f{width:100%;border:1.5px solid var(--ln);border-radius:12px;background:#fff;padding:13px;font-size:16px;transition:border-color .3s,box-shadow .3s}.f:focus{outline:0;border-color:var(--nt);box-shadow:0 0 0 4px rgba(255,197,61,.4)}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed #a9b6d0;border-radius:12px;padding:13px;margin:0;cursor:pointer;font-weight:600}.up img{width:48px;height:48px;object-fit:cover;border-radius:8px}
+.err{color:#b3301c;font-weight:600;min-height:24px;margin-top:12px}
+.big{width:100%;border:0;border-radius:15px;padding:17px;font-weight:700;font-size:17px;background:var(--lamp);color:var(--nt);box-shadow:0 12px 26px rgba(255,197,61,.4);transition:transform .35s var(--sp)}.big:active{transform:scale(.97)}
+.demo{font-size:13px;color:var(--mut);text-align:center;margin:13px 0}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ez),transform .8s var(--sp)}.rv.in{opacity:1;transform:none}
+/* ticker */
+.tick{background:var(--lamp);overflow:hidden;white-space:nowrap;font-weight:700;padding:11px 0;margin-top:22px}.tick div{display:inline-block;animation:tk 26s linear infinite}@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:30px 18px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14.5px}th,td{text-align:left;vertical-align:top;padding:12px;width:50%}th{background:var(--nt);color:#fff;font-weight:700}td+td{background:#eaf6f0}tr+tr td{border-top:1px solid var(--ln)}
+.ar{width:100%;display:flex;gap:9px}.ar input{flex:1;min-width:0}.ar button{border:0;border-radius:12px;background:var(--nt);color:#fff;font-weight:700;padding:0 18px;transition:transform .35s var(--sp)}.ar button:active{transform:scale(.95)}
+#arR{min-height:26px;margin-top:10px;font-weight:600}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:32px 18px 20px}
+/* tab bar */
+.tb{position:fixed;z-index:30;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--ln);padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
+.tb button{position:relative;z-index:1;border:0;background:none;padding:13px;font-weight:700}.tb i{position:absolute;top:8px;left:14px;height:49px;width:calc(50% - 14px);background:var(--lamp);border-radius:13px;transition:transform .5s var(--sp)}.tb.o i{transform:translateX(100%)}
+.tb em{font-style:normal;background:var(--red);color:#fff;border-radius:9px;padding:1px 7px;font-size:12.5px;margin-left:5px;display:inline-block}.tb em.b{animation:bm .5s var(--sp)}@keyframes bm{50%{transform:scale(1.6)}}
+/* confirm */
+.ov{position:fixed;inset:0;z-index:40;display:flex;align-items:flex-end;justify-content:center;background:rgba(11,20,37,0);visibility:hidden;transition:background .35s,visibility 0s .5s}.ov.on{visibility:visible;background:rgba(11,20,37,.65);transition:background .35s}
+.ov>div{width:100%;max-width:520px;background:var(--pap);border-radius:26px 26px 0 0;padding:28px 20px 26px;transform:translateY(105%);transition:transform .6s var(--sp);text-align:center}.ov.on>div{transform:none}
+.ov svg{width:92px;height:92px}.ov circle,.ov path{fill:none;stroke:var(--ok);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:260;stroke-dashoffset:260}.ov.on circle{animation:d .7s .2s var(--ez) forwards}.ov.on path{animation:d .6s .7s var(--ez) forwards}@keyframes d{to{stroke-dashoffset:0}}
+.ov p{margin:8px 0 18px;color:var(--mut)}
+/* owner */
+#ow{display:none;padding:28px 18px}
+.jb{background:#fff;border-radius:16px;padding:15px;margin-top:12px;border:1px solid var(--ln)}.jb.n{animation:nw .8s var(--sp);box-shadow:0 0 0 4px rgba(255,197,61,.5)}@keyframes nw{from{opacity:0;transform:translateY(-24px)}}
+.jb header{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mut);font-weight:600}.jb header b{color:var(--red)}.jb header b.l{color:var(--ok)}
+.jb h3{font-size:20px;margin:5px 0 3px}.jb p{font-size:14.5px;overflow-wrap:anywhere}.jb img{width:76px;height:76px;object-fit:cover;border-radius:10px;margin-top:8px}
+.jb div{display:flex;gap:8px;margin-top:12px}.jb a{flex:1;text-align:center;text-decoration:none;color:var(--ink);font-weight:700;font-size:14.5px;background:var(--sky);border-radius:11px;padding:11px 0}.jb a:first-child{background:var(--nt);color:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,h1 span{opacity:1;transform:none}.ov circle,.ov path{stroke-dashoffset:0}}
+</style>
+</head>
+<body><div class="pg">
+<main id="cu">
+ <div class="sc">
+  <div class="who"><span>Response Pest Control</span><a href="tel:01618211851">Call us</a></div>
+  <h1 id="h1">Where did you see it?</h1>
+  <p>Tap the spot in the house. We cover Tameside, Oldham, Bury, Stockport and nearby.</p>
+  <div class="stage" id="stage"><canvas id="cv" aria-hidden="true"></canvas></div>
+ </div>
+ <div class="sheet" id="book">
+  <h2 id="plH">In the loft</h2><p class="sub">Which is it most like? Not sure is fine.</p>
+  <div class="ps" id="ps"></div>
+  <span class="lb">How bad is it?</span>
+  <div class="urg" id="urg"><button data-v="Urgent"><i></i><span><b>Urgent</b><small>It's in the house now, or someone's been stung or bitten</small></span></button><button data-v="This week" class="on" data-step="3"><i></i><span><b>This week</b><small>I keep seeing signs of it</small></span></button><button data-v="Just checking"><i></i><span><b>Just checking</b><small>I'd like someone to take a look</small></span></button></div>
+  <span class="lb">When suits you?</span>
+  <div class="sl" id="dy"></div><div class="sl" id="tm" style="margin-top:8px"><button class="on" data-v="morning">Morning</button><button data-v="afternoon">Afternoon</button><button data-v="evening">Evening</button></div>
+  <p class="sub" style="margin:8px 0 0;font-size:13.5px">Example times. You would set your own.</p>
+  <span class="lb">Photo <span class="opt">(optional, droppings or a nest help)</span></span>
+  <label class="up"><input type="file" id="ph" accept="image/*" hidden><span id="phT">Tap to add a photo</span></label>
+  <label for="nm">Name</label><input class="f" id="nm" autocomplete="name" data-step="5" data-fill="Jo">
+  <label for="mb">Mobile</label><input class="f" id="mb" type="tel" autocomplete="tel" data-step="6" data-fill="07700 900456">
+  <label for="em">Email <span class="opt">(optional)</span></label><input class="f" id="em" type="email" autocomplete="email">
+  <label for="pc">Postcode</label><input class="f" id="pc" autocomplete="postal-code" data-step="7" data-fill="OL6">
+  <div class="err" id="err" role="alert"></div>
+  <button class="big" id="send" data-step="8">Request a visit</button>
+  <p class="demo">Demo only: nothing is sent or charged.</p>
+ </div>
+
+ <div class="tick" aria-hidden="true"><div id="tk"></div></div>
+
+ <section class="rv"><h2>Do you cover my town?</h2><p class="sub">Type a town and find out.</p><div class="ar"><input class="f" id="ar" aria-label="Town" placeholder="e.g. Hyde"><button id="arB">Check</button></div><p id="arR" role="status"></p></section>
+
+ <section class="rv"><h2>What this fixes on your site</h2><p class="sub">Seen on responsepestcontrol.co.uk, 9 December 2026.</p>
+ <table><tr><th>Now</th><th>In this preview</th></tr>
+ <tr><td>Every page is headed "Wasp Nest Treatment 2021"</td><td>No old dates. The page opens on the customer's problem</td></tr>
+ <tr><td>The Facebook and Twitter icons open Wix's own pages</td><td>No dead ends. Your real pages can be linked here</td></tr>
+ <tr><td>"Than you for your enquiry"</td><td>A clear confirmation with the pest, day and time</td></tr></table></section>
+ <footer>Free preview made for Response Pest Control by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</main>
+<div id="ow"><h2>Jobs to ring back</h2><p class="sub">Urgent ones come first. You know the pest, the room and the postcode before you pick up the phone.</p><div id="js"></div><p class="demo">The entries named "Customer" are examples with made-up contact details.</p></div>
+</div>
+<nav class="tb" id="tb"><i></i><button id="t0">Customer</button><button id="t1" data-step="10">Owner view <em id="ct">2</em></button></nav>
+<div class="ov" id="ov"><div role="dialog" aria-modal="true" aria-label="Visit requested"><svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="40"/><path d="M28 47l13 13 24-27"/></svg><h2>Visit requested</h2><p id="okT"></p><button class="big" id="ok" data-step="9">Done</button></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=i=>document.getElementById(i),$$=(s,r=document)=>[...r.querySelectorAll(s)],esc=t=>String(t).replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('h1').innerHTML=$('h1').textContent.split(' ').map((w,i)=>`<span style="animation-delay:${i*.08}s">${w}</span>`).join(' ');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});$$('.rv').forEach(e=>io.observe(e));
+const P=[['Loft','In the loft',['Squirrels','Birds or pigeons','Wasps','Mice','Not sure'],[0,1.75,.9]],['Bedroom','In the bedroom',['Bed bugs','Fleas','Mites','Mice','Not sure'],[-.95,.55,1.1]],['Kitchen','In the kitchen',['Mice','Rats','Cockroaches','Silverfish','Not sure'],[.95,-.6,1.1]],['Garden','In the garden',['Rats','Wasps','Bees','Moles','Not sure'],[-2.05,-1.15,1.2]]];
+const S={pl:0,p:'Squirrels',u:'This week',d:'',t:'morning',ph:''};
+const hots=P.map((p,i)=>{const b=document.createElement('button');b.className='hot';b.textContent=p[0];if(i===2)b.dataset.step=1;b.onclick=()=>{place(i);$('book').scrollIntoView({behavior:'smooth'})};$('stage').append(b);return b});
+function place(i){S.pl=i;hots.forEach((h,j)=>h.classList.toggle('on',i===j));$('plH').textContent=P[i][1];S.p=P[i][2][0];$('ps').innerHTML=P[i][2].map((n,j)=>`<button class="${j?'':'on'}" data-v="${n}" style="animation-delay:${j*.05}s" ${j===1?'data-step="2"':''}>${n}</button>`).join('')}
+const choose=(id,k)=>{$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('button',$(id)).forEach(x=>x.classList.toggle('on',x===b));S[k]=b.dataset.v}};
+choose('ps','p');choose('urg','u');choose('dy','d');choose('tm','t');place(0);
+$('dy').innerHTML=[1,2,3].map((n,i)=>{const d=new Date();d.setDate(d.getDate()+n);const l=d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}).replace(',','');if(!i)S.d=l;return`<button class="${i?'':'on'}" data-v="${l}" ${i===1?'data-step="4"':''}>${l}</button>`}).join('');
+$('ph').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{S.ph=r.result;$('phT').innerHTML='<img alt="Your photo" src="'+r.result+'">';$('phT').insertAdjacentText('beforeend',' Photo added. Tap to change')};r.readAsDataURL(f)};
+const J=[{u:'Urgent',p:'Wasps',w:'In the loft',s:'Today, afternoon',pc:'SK14',nm:'Customer 1',mb:'07700 900001',em:'customer1@example.com'},{u:'This week',p:'Mice',w:'In the kitchen',s:'Tomorrow, morning',pc:'OL7',nm:'Customer 2',mb:'07700 900002',em:'customer2@example.com'}];
+function draw(){const r={Urgent:0,'This week':1,'Just checking':2};$('js').innerHTML=[...J].sort((a,b)=>r[a.u]-r[b.u]||(b.n?1:0)-(a.n?1:0)).map(j=>{const t=j.mb.replace(/[^\d+]/g,'');return`<article class="jb ${j.n?'n':''}"><header><b class="${j.u==='Urgent'?'':'l'}">${j.u}</b><span>${esc(j.s)} · ${esc(j.pc)}</span></header><h3>${esc(j.p)}</h3><p>${j.w}<br>${esc(j.nm)} · ${esc(j.mb)}${j.em?' · '+esc(j.em):''}</p>${j.ph?`<img alt="Customer photo" src="${j.ph}">`:''}<div><a href="tel:${t}">Call</a><a href="sms:${t}">Text</a>${j.em?`<a href="mailto:${esc(j.em)}">Email</a>`:''}</div></article>`}).join('');$('ct').textContent=J.length}draw();
+$('send').onclick=()=>{const v=k=>$(k).value.trim(),nm=v('nm'),mb=v('mb'),em=v('em'),pc=v('pc');let m='';if(!nm)m='Add your name so we know who to ask for.';else if(mb.replace(/\D/g,'').length<10)m='Add a mobile number with at least 10 digits.';else if(em&&!/^\S+@\S+\.\S+$/.test(em))m='That email address looks incomplete.';else if(!pc)m='Add your postcode so we can plan the visit.';$('err').textContent=m;if(m)return;
+ J.forEach(j=>j.n=0);const pest=S.p==='Not sure'?'Not sure what it is':S.p;J.push({n:1,u:S.u,p:pest,w:P[S.pl][1],s:S.d+', '+S.t,pc:pc.toUpperCase(),nm,mb,em,ph:S.ph});draw();$('ct').classList.remove('b');void $('ct').offsetWidth;$('ct').classList.add('b');
+ $('okT').textContent=`${pest}, ${P[S.pl][1].toLowerCase()}. ${S.d}, ${S.t}. We'll ring ${mb} to confirm.`;$('ov').classList.add('on')};
+$('ok').onclick=()=>$('ov').classList.remove('on');$('ov').onclick=e=>{if(e.target===$('ov'))$('ov').classList.remove('on')};addEventListener('keydown',e=>{if(e.key==='Escape')$('ov').classList.remove('on')});
+const view=i=>{$('tb').classList.toggle('o',!!i);$('cu').style.display=i?'none':'block';$('ow').style.display=i?'block':'none';scrollTo(0,0)};$('t0').onclick=()=>view(0);$('t1').onclick=()=>view(1);
+const T=['Ashton-under-Lyne','Bury','Denton','Glossop','Hyde','Mossley','Manchester','Oldham','Prestwich','Rochdale','Stalybridge','Saddleworth','Stockport','Tameside'];
+$('tk').innerHTML=(T.join(' &nbsp;·&nbsp; ')+' &nbsp;·&nbsp; ').repeat(2);
+const area=()=>{const q=$('ar').value.trim().toLowerCase().replace(/-/g,' ');const h=q.length>2&&T.find(t=>t.toLowerCase().replace(/-/g,' ').startsWith(q));$('arR').textContent=!q?'Type a town first.':h?`Yes, we cover ${h}.`:`${$('ar').value.trim()} isn't on the main list, but we travel about 30 miles. Ring 0161 821 1851 to check.`};
+$('arB').onclick=area;$('ar').onkeydown=e=>{if(e.key==='Enter')area()};
+// 3D house at night, cut open; labels follow the rooms
+(()=>{const cv=$('cv'),st=$('stage');const flat=()=>{const xy=[[50,12],[27,40],[72,62],[12,84]];hots.forEach((h,i)=>{h.style.left=xy[i][0]+'%';h.style.top=xy[i][1]+'%'})};let R;if(!window.THREE)return flat();try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return flat()}
+ R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;const sn=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,60);
+ sn.add(new THREE.HemisphereLight(0xbcd0ff,0x22304f,.65));const mo=new THREE.DirectionalLight(0xdfe8ff,.6);mo.position.set(-4,6,5);sn.add(mo);
+ const g=new THREE.Group();sn.add(g);const M=c=>new THREE.MeshStandardMaterial({color:new THREE.Color(c).convertSRGBToLinear(),roughness:.8,flatShading:true});
+ const bx=(w,h,d,c,x,y,z)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),M(c));b.position.set(x,y,z);g.add(b);return b};
+ const gr=new THREE.Mesh(new THREE.CylinderGeometry(3.3,3.1,.22,40),M('#3f6b4a'));gr.position.y=-1.72;g.add(gr);
+ const W='#e9dcc6',I='#f5e7cd';bx(3.8,.1,2,W,0,-1.56,0);bx(3.8,.1,2,W,0,-.05,0);bx(3.8,.1,2,W,0,1.3,0);bx(.1,2.9,2,'#b5523b',-1.9,-.13,0);bx(.1,2.9,2,'#b5523b',1.9,-.13,0);bx(3.8,2.9,.1,I,0,-.13,-.95);bx(.08,2.8,1.9,I,0,-.13,0);
+ // roof: two slopes, back gable
+ [[-1,.62],[1,-.62]].forEach(([s,r])=>{const p=bx(2.55,.12,2.3,'#42506e',s*1.02,2.0,0);p.rotation.z=-s*.62});
+ const sh=new THREE.Shape();sh.moveTo(-1.85,0);sh.lineTo(1.85,0);sh.lineTo(0,1.3);const gb=new THREE.Mesh(new THREE.ShapeGeometry(sh),M('#c9a77c'));gb.position.set(0,1.34,-.9);g.add(gb);
+ bx(.34,.9,.34,'#9a4431',1.15,2.45,-.4);
+ // furniture
+ bx(1.2,.25,.9,'#7a5a3c',-.95,.15,-.35);bx(1.1,.18,.8,'#8fb0e0',-.95,.34,-.35);bx(.35,.12,.5,'#fff',-1.3,.48,-.4);bx(.5,.8,.4,'#8a6a48',1.4,.42,-.6);bx(.7,.6,.06,'#9fc3ff',.7,.75,-.88);
+ bx(1.7,.6,.5,'#5d7fa8',.95,-1.2,-.6);bx(1.7,.06,.55,'#fff',.95,-.88,-.6);bx(.5,1.15,.5,'#dfe6ee',.35,-.94,-.6);bx(1.2,.4,.6,'#c96f4a',-1,-1.28,-.4);bx(1.2,.5,.15,'#c96f4a',-1,-1,-.7);
+ bx(.55,.4,.5,'#8a6a48',-.6,1.6,-.3);bx(.4,.3,.4,'#a5805a',.2,1.55,-.2);
+ [[-2.6,.5],[2.6,.2],[2.4,1.1]].forEach(([x,z])=>{bx(.12,.5,.12,'#6b4a30',x,-1.4,z);const c=new THREE.Mesh(new THREE.IcosahedronGeometry(.42,0),M('#4f8a59'));c.position.set(x,-.95,z);g.add(c)});
+ const lamps=P.map(p=>{const l=new THREE.PointLight(0xffc56b,.5,3.2);l.position.set(p[3][0],p[3][1]+.1,.5);g.add(l);return l});
+ // small critter walking around the picked room
+ const cr=new THREE.Group();const b1=new THREE.Mesh(new THREE.SphereGeometry(.11,12,10),M('#2a2420'));b1.scale.set(1.5,.8,.9);cr.add(b1);const b2=new THREE.Mesh(new THREE.SphereGeometry(.065,10,8),M('#2a2420'));b2.position.set(.17,.02,0);cr.add(b2);const tl=new THREE.Mesh(new THREE.CylinderGeometry(.008,.02,.26,6),M('#5a4a42'));tl.rotation.z=Math.PI/2;tl.position.x=-.26;cr.add(tl);g.add(cr);
+ const FL=[[-.1,1.44,.75,.9],[-.95,.08,.7,.65],[.95,-1.43,.7,.65],[-2.3,-1.53,1.2,.35]];
+ let tx=0,ty=0,sx=0,sy=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.6,Math.min(.6,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/90))}});
+ let w=0,h=0;const fit=()=>{w=st.clientWidth;h=st.clientHeight;if(!w)return;R.setSize(w,h,false);cam.aspect=w/h;cam.position.set(0,1.5,Math.max(10.2,12.4/cam.aspect));cam.lookAt(0,.42,0);cam.updateProjectionMatrix()};new ResizeObserver(fit).observe(st);fit();
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches,k=new THREE.Clock(),v=new THREE.Vector3();(function loop(){requestAnimationFrame(loop);if(!st.clientWidth)return;const t=still?0:k.getElapsedTime();
+  sx+=(tx-sx)*.12;sy+=(ty-sy)*.12;if(Math.abs(tx-sx)<.002)sx=tx;g.rotation.y=-.14+(still?0:Math.pow(Math.max(0,1-t/1.8),3)*-1.1)+sx*.4;g.rotation.x=sy*.1;lamps.forEach((l,i)=>l.intensity+=((i===S.pl?2.1+Math.sin(t*9)*.12:.35)-l.intensity)*.1);
+  const f=FL[S.pl],a=Math.sin(t*.9);cr.position.set(f[0]+a*f[3],f[1]+.06+Math.abs(Math.sin(t*9))*.02,f[2]);cr.rotation.y=Math.cos(t*.9)>0?0:Math.PI;
+  g.updateMatrixWorld();hots.forEach((b,i)=>{v.set(...P[i][3]).applyMatrix4(g.matrixWorld).project(cam);const hw=b.offsetWidth/2;const x=Math.max(hw+10,Math.min(w-hw-10,(v.x+1)/2*w)),y=(1-v.y)/2*h;b.style.transform=`translate(${x-hw}px,${y-18}px)`});R.render(sn,cam)})()})();
+</script></body></html>
