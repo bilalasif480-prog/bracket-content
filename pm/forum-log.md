@@ -15,3 +15,4 @@ Profile (8 Dec 2026): website field set to bracketkw.com and About set to "Websi
 | Date | Thread | Action | Reply to us |
 |---|---|---|---|
 | 2026-12-08 | none | 0 replies: no thread from 5 to 8 Dec fit (only a competitor's site review, vendor research posts, intros and off-topic advice); inbox had only the forum's welcome message | no |
+| 2026-12-09 | none | 0 replies: no thread from 6 to 9 Dec fit (a web firm's discussion post, an SEO consultant's ChatGPT listing promo, a local AI visibility tool maker asking for a site review, already 12 replies; the rest finance, intros or off topic); no alerts, inbox only the welcome message | no |
