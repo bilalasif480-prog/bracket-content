@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f5c5a">
+<title>Doggy's Dolittle, Swinton · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0f5c5a;--teal2:#14807c;--sea:#7fd6c9;--sun:#ffc93c;--sun2:#ff9f1c;--coral:#ff6b5b;--cream:#fffaf0;--ink:#133331;--muted:#5d7472;--line:#e3eee9;--ok:#1aa46a;
+ --spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:#0b3c3b;line-height:1.45;overflow-x:hidden}
+.disp{font-family:"Baloo 2",Nunito,sans-serif}
+.wrap{max-width:560px;margin:0 auto;background:var(--cream);min-height:100vh;position:relative;overflow:hidden;box-shadow:0 0 80px rgba(0,0,0,.35)}
+/* glass bar */
+.bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(255,250,240,.72);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);border-bottom:1px solid rgba(15,92,90,.08)}
+.logo{display:flex;align-items:center;gap:8px;font:800 17px/1 "Baloo 2",sans-serif;color:var(--teal);white-space:nowrap}
+.logo i{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--sun),var(--sun2));display:grid;place-items:center;font-style:normal;font-size:16px;box-shadow:0 4px 10px rgba(255,159,28,.4)}
+.sw{margin-left:auto;position:relative;display:flex;background:rgba(15,92,90,.1);border-radius:999px;padding:3px}
+.sw button{position:relative;z-index:1;border:0;background:none;font:800 12px Nunito;color:var(--teal);padding:7px 11px;border-radius:999px;cursor:pointer;transition:color .3s}
+.sw button.on{color:#fff}
+.sw .knob{position:absolute;top:3px;bottom:3px;left:3px;width:var(--w,50%);border-radius:999px;background:var(--teal);transition:transform .5s var(--spring),width .5s var(--spring)}
+/* hero */
+.hero{position:relative;height:610px;overflow:hidden;background:radial-gradient(90% 60% at 85% 10%,#ffe08a 0,transparent 60%),radial-gradient(80% 60% at 0% 80%,#9fe6db 0,transparent 60%),linear-gradient(170deg,#e9fbf6 0,#fff4d6 100%)}
+#bone3d{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fb{position:absolute;left:50%;top:90px;width:260px;height:180px;margin-left:-130px;perspective:700px}
+.fb .bone{position:absolute;left:30px;top:70px;width:200px;height:42px;transform-style:preserve-3d;animation:spin 7s linear infinite}
+.fb .bone b{position:absolute;inset:0;border-radius:21px;background:linear-gradient(180deg,#fffdf6,#f1e3c4);box-shadow:inset 0 -8px 14px rgba(150,110,40,.25),0 20px 30px rgba(15,92,90,.25)}
+.fb .bone s{position:absolute;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffef9,#ead8b2);box-shadow:inset 0 -6px 10px rgba(150,110,40,.2)}
+.fb .bone s:nth-child(2){left:-24px;top:-30px}.fb .bone s:nth-child(3){left:-24px;top:16px}.fb .bone s:nth-child(4){right:-24px;top:-30px}.fb .bone s:nth-child(5){right:-24px;top:16px}
+@keyframes spin{0%{transform:rotateY(-25deg) rotateZ(-8deg) translateY(0)}50%{transform:rotateY(25deg) rotateZ(8deg) translateY(-14px)}100%{transform:rotateY(-25deg) rotateZ(-8deg) translateY(0)}}
+.fb .ball{position:absolute;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6ff9a,#c9e11e 60%,#9bb10f);box-shadow:0 12px 18px rgba(0,0,0,.15);animation:bounce 1.6s cubic-bezier(.5,0,.5,1) infinite alternate}
+.fb .ball:after{content:"";position:absolute;inset:6px;border-radius:50%;border:3px solid rgba(255,255,255,.8);border-left-color:transparent;border-right-color:transparent;transform:rotate(30deg)}
+.fb .ball.a{left:-6px;top:0}.fb .ball.b{right:-4px;top:120px;width:34px;height:34px;animation-delay:.5s}
+@keyframes bounce{to{transform:translateY(-26px) rotate(160deg)}}
+.has3d .fb{display:none}
+.paws{position:absolute;inset:0;pointer-events:none}
+.paws span{position:absolute;font-size:20px;opacity:.25;animation:drift 9s ease-in-out infinite}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.htxt{position:absolute;left:0;right:0;bottom:0;padding:0 20px 24px;z-index:2;background:linear-gradient(0deg,var(--cream) 40%,rgba(255,250,240,0))}
+.chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border-radius:999px;padding:6px 12px 6px 8px;font:800 12px Nunito;color:var(--teal);box-shadow:0 6px 16px rgba(15,92,90,.12)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(26,164,106,.6)}70%{box-shadow:0 0 0 8px rgba(26,164,106,0)}100%{box-shadow:0 0 0 0 rgba(26,164,106,0)}}
+h1{font:800 46px/.95 "Baloo 2",sans-serif;color:var(--teal);margin:12px 0 8px;letter-spacing:-.01em}
+h1 .w{display:inline-block;opacity:0;transform:translateY(34px) scale(.8);animation:pop .8s var(--spring) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.htxt p{color:var(--muted);font-size:15.5px;font-weight:700}
+.cta{display:flex;gap:10px;margin-top:16px}
+.btn{position:relative;overflow:hidden;border:0;border-radius:18px;font:900 15px Nunito;padding:15px 10px;cursor:pointer;transition:transform .35s var(--spring),box-shadow .35s}
+.btn:active{transform:scale(.94)}
+.b1{flex:1.4;background:linear-gradient(135deg,var(--coral),#ff8f5b);color:#fff;box-shadow:0 12px 26px rgba(255,107,91,.4)}
+.b1:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.b2{flex:1;background:#fff;color:var(--teal);box-shadow:0 8px 18px rgba(15,92,90,.12)}
+/* ticker */
+.tick{background:var(--teal);color:#dff7f2;overflow:hidden;white-space:nowrap;font:900 13px Nunito;letter-spacing:.06em;padding:12px 0}
+.tick div{display:inline-block;animation:mq 24s linear infinite}.tick span{margin:0 14px}.tick em{font-style:normal;color:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:30px 18px}
+h2{font:800 30px/1.05 "Baloo 2",sans-serif;color:var(--teal)}
+.lead{color:var(--muted);font-size:14.5px;margin:4px 0 16px;font-weight:600}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .7s var(--ease),transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* problem strip */
+.ps{display:grid;gap:10px}
+.pr{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px}
+.pr .n{flex:none;font:800 11px Nunito;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:8px;background:#ffe9e5;color:#c2412f}
+.pr .f{background:#dcf7ee;color:#0d7a55}
+.pr b{display:block;font-size:14.5px}.pr small{color:var(--muted);font-size:13px}
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:12px;perspective:900px}
+.card{position:relative;border:0;text-align:left;border-radius:24px;padding:16px 14px 14px;min-height:150px;color:#fff;overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .3s;font-family:Nunito;box-shadow:0 12px 24px rgba(15,92,90,.18)}
+.card.wide{grid-column:1/3;min-height:120px}
+.card .em{font-size:34px;display:block;transform:translateZ(40px);filter:drop-shadow(0 6px 8px rgba(0,0,0,.2))}
+.card b{display:block;font:800 21px/1.05 "Baloo 2",sans-serif;margin-top:10px;transform:translateZ(30px)}
+.card small{display:block;font-size:12.5px;opacity:.92;margin-top:3px;transform:translateZ(20px)}
+.card .go{position:absolute;right:12px;top:12px;font:900 11px Nunito;background:rgba(255,255,255,.25);border-radius:999px;padding:4px 9px}
+.card .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.35),transparent 50%);pointer-events:none}
+.c1{background:linear-gradient(140deg,#14807c,#2fb3a1)}.c2{background:linear-gradient(140deg,#ff6b5b,#ff9f6b)}.c3{background:linear-gradient(140deg,#6c5ce7,#a29bfe)}.c4{background:linear-gradient(140deg,#e58e00,#ffc93c)}.c5{background:linear-gradient(140deg,#0984e3,#74c0fc)}
+/* portal */
+.portal{margin-top:16px;display:flex;align-items:center;gap:12px;width:100%;border:2px dashed #b9dcd5;background:#f2fbf8;border-radius:20px;padding:14px;cursor:pointer;text-align:left;font-family:Nunito;transition:transform .35s var(--spring)}
+.portal:active{transform:scale(.97)}
+.portal .k{flex:none;width:44px;height:44px;border-radius:14px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:20px}
+.portal b{display:block;font-size:15px;color:var(--teal)}.portal small{color:var(--muted);font-size:12.5px}
+/* visit */
+.vis{display:grid;gap:10px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center}
+.vc .ic{flex:none;width:42px;height:42px;border-radius:13px;background:#fff1c9;display:grid;place-items:center;font-size:20px}
+.vc b{display:block;font-size:15px}.vc small{color:var(--muted);font-size:13px}
+.vc a{margin-left:auto;font:900 12.5px Nunito;color:#fff;background:var(--teal);border-radius:12px;padding:9px 12px;text-decoration:none}
+footer{padding:22px 18px 30px;text-align:center;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+footer b{color:var(--teal)}
+/* booking screen */
+.bk{position:fixed;inset:0;top:var(--bh,58px);z-index:50;display:flex;justify-content:center;pointer-events:none}
+.bk .in{width:100%;max-width:560px;background:var(--cream);transform:translateY(100%);transition:transform .6s var(--spring);display:flex;flex-direction:column;pointer-events:auto}
+.bk.show .in{transform:none}
+.bk:not(.show) .in{pointer-events:none;visibility:hidden;transition:transform .6s var(--spring),visibility 0s .6s}
+.bh{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}
+.x{border:0;background:#fff;width:38px;height:38px;border-radius:12px;font:900 18px Nunito;color:var(--teal);cursor:pointer;box-shadow:0 4px 12px rgba(15,92,90,.12)}
+.bh b{font:800 20px "Baloo 2",sans-serif;color:var(--teal)}
+.prog{height:6px;margin:0 16px;border-radius:3px;background:#e2efeb;overflow:hidden}
+.prog div{height:100%;width:25%;border-radius:3px;background:linear-gradient(90deg,var(--teal2),var(--sea));transition:width .6s var(--spring)}
+.steps{flex:1;overflow:auto;padding:16px 16px 20px}
+.st{display:none;animation:slide .5s var(--spring)}
+.st.on{display:block}
+@keyframes slide{from{opacity:0;transform:translateX(40px)}}
+.st h3{font:800 24px "Baloo 2",sans-serif;color:var(--ink);line-height:1.1}
+.st .sub{color:var(--muted);font-size:13.5px;margin:4px 0 14px}
+.pick{display:grid;gap:9px}
+.pk{display:flex;align-items:center;gap:12px;border:2px solid var(--line);background:#fff;border-radius:16px;padding:12px;font:800 15px Nunito;color:var(--ink);text-align:left;cursor:pointer;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.pk span{font-size:22px}
+.pk.sel{border-color:var(--teal);background:#e8f7f3;transform:scale(1.02)}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dy{border:2px solid var(--line);background:#fff;border-radius:16px;padding:10px 4px;text-align:center;cursor:pointer;font-family:Nunito;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.dy small{display:block;font:800 11px Nunito;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.dy b{font:800 22px "Baloo 2",sans-serif;color:var(--ink)}
+.dy.sel{border-color:var(--teal);background:#e8f7f3;transform:scale(1.04)}
+.seg2{display:flex;gap:8px;margin-top:12px}
+.seg2 button{flex:1;border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px 4px;font:800 13px Nunito;color:var(--ink);cursor:pointer}
+.seg2 button.sel{border-color:var(--teal);background:#e8f7f3}
+label{display:block;font:800 13px Nunito;margin:11px 0 5px;color:var(--ink)}
+input,textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px;font:600 15px Nunito;background:#fff;color:var(--ink);transition:border-color .3s,box-shadow .3s}
+textarea{min-height:64px;resize:vertical}
+input:focus,textarea:focus{outline:0;border-color:var(--teal2);box-shadow:0 0 0 4px rgba(20,128,124,.15)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:#c2412f;font:800 12.5px Nunito;margin-top:8px;min-height:16px}
+.nx{width:100%;margin-top:16px;border:0;border-radius:18px;background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;font:900 16px Nunito;padding:16px;cursor:pointer;transition:transform .35s var(--spring)}
+.nx:active{transform:scale(.96)}
+.done{text-align:center;padding-top:20px}
+.tk{width:96px;height:96px;margin:0 auto 14px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:#e6f7ef;stroke-dasharray:260;stroke-dashoffset:260}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.done.play circle{animation:draw .7s var(--ease) forwards}.done.play path{animation:draw .45s .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sum{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;text-align:left;margin-top:14px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:4px 0}.sum span{color:var(--muted)}
+.demo{font:700 12px Nunito;color:#8a6200;background:#fff4d1;border-radius:12px;padding:9px 12px;text-align:center;margin:12px 16px 16px}
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;z-index:60;width:min(92vw,420px);transform:translate(-50%,calc(100% + 60px));visibility:hidden;background:var(--ink);color:#fff;border-radius:18px;padding:14px 16px;font:700 13.5px Nunito;box-shadow:0 16px 40px rgba(0,0,0,.3);transition:transform .55s var(--spring)}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+/* owner */
+#owner{display:none;padding:22px 16px 30px}
+.og{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}
+.og div{border-radius:18px;padding:12px 6px;text-align:center;color:#fff;font:800 12px Nunito}
+.og strong{display:block;font:800 30px/1 "Baloo 2",sans-serif}
+.og div:nth-child(1){background:linear-gradient(140deg,#14807c,#2fb3a1)}.og div:nth-child(2){background:linear-gradient(140deg,#ff6b5b,#ff9f6b)}.og div:nth-child(3){background:linear-gradient(140deg,#6c5ce7,#a29bfe)}
+.flt{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px;scrollbar-width:none}
+.flt button{flex:none;border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font:800 12.5px Nunito;color:var(--ink);cursor:pointer}
+.flt button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.rq{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(15,92,90,.06)}
+.rq.fresh{animation:inn .7s var(--spring);border-color:var(--sun2);box-shadow:0 0 0 4px rgba(255,201,60,.3)}
+@keyframes inn{from{opacity:0;transform:translateY(-18px) scale(.95)}}
+.rq .t{display:flex;justify-content:space-between;align-items:center;font:800 12.5px Nunito;color:var(--muted)}
+.rq .tag{font:900 11px Nunito;border-radius:8px;padding:3px 8px;background:#e6f7ef;color:#0d7a55}
+.rq .tag.new{background:#fff1c9;color:#8a5a00}
+.rq b{display:block;font:800 18px "Baloo 2",sans-serif;margin:4px 0 0}
+.rq small{display:block;color:var(--muted);font-size:13px}
+.rq .who{font-size:13px;color:var(--ink);margin-top:4px}
+.ct{display:flex;gap:8px;margin-top:10px}.ct a{flex:1;text-align:center;text-decoration:none;font:900 13px Nunito;padding:10px 0;border-radius:12px;background:#e8f7f3;color:var(--teal)}.ct a.p{background:var(--teal);color:#fff}
+.empty{text-align:center;color:var(--muted);font-weight:700;padding:16px;display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div class="logo"><i>🐾</i>Doggy's Dolittle</div>
+    <div class="sw" id="sw"><div class="knob" id="knob"></div><button class="on" id="tC" onclick="view('c')">Customer</button><button id="tO" onclick="view('o')" data-step="8">Owner view</button></div>
+  </div>
+
+  <div id="cust">
+    <header class="hero">
+      <div class="paws"><span style="left:8%;top:14%">🐾</span><span style="left:78%;top:40%;animation-delay:-3s">🐾</span><span style="left:20%;top:48%;animation-delay:-6s">🐾</span></div>
+      <div class="fb" aria-hidden="true"><div class="bone"><b></b><s></s><s></s><s></s><s></s></div><div class="ball a"></div><div class="ball b"></div></div>
+      <canvas id="bone3d" aria-hidden="true"></canvas>
+      <div class="htxt">
+        <span class="chip"><i></i>Crèche · grooming · classes · Swinton</span>
+        <h1 id="h1">Happy dogs, all in one place</h1>
+        <p>Daycare, grooming, training classes, agility and a dog pool at Wheatsheaf Industrial Estate, Swinton.</p>
+        <div class="cta">
+          <button class="btn b1" onclick="openB()" data-step="1">Request a booking</button>
+          <button class="btn b2" onclick="go('services')">See services</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="tick"><div><span>Doggy daycare</span><em>✦</em><span>Grooming</span><em>✦</em><span>Training classes</span><em>✦</em><span>Agility</span><em>✦</em><span>Dog pool</span><em>✦</em><span>Doggy daycare</span><em>✦</em><span>Grooming</span><em>✦</em><span>Training classes</span><em>✦</em><span>Agility</span><em>✦</em><span>Dog pool</span><em>✦</em></div></div>
+
+    <section id="services">
+      <div class="rv"><h2>Everything we do</h2><p class="lead">Tap a service to ask for a place. No more hunting through highlights.</p></div>
+      <div class="svc">
+        <button class="card c1 rv tilt" onclick="openB('Daycare')"><span class="go">Ask ›</span><span class="em">🏠</span><b>Doggy daycare</b><small>Play, rest and company while you work</small><span class="gl"></span></button>
+        <button class="card c2 rv tilt" onclick="openB('Grooming')"><span class="go">Ask ›</span><span class="em">✂️</span><b>Grooming</b><small>Bath, trim and tidy</small><span class="gl"></span></button>
+        <button class="card c3 rv tilt" onclick="openB('Training class')"><span class="go">Ask ›</span><span class="em">🎓</span><b>Training classes</b><small>Learn together, step by step</small><span class="gl"></span></button>
+        <button class="card c4 rv tilt" onclick="openB('Agility')"><span class="go">Ask ›</span><span class="em">🏁</span><b>Agility</b><small>Jumps, tunnels and weaves</small><span class="gl"></span></button>
+        <button class="card c5 wide rv tilt" onclick="openB('Dog pool')"><span class="go">Ask ›</span><span class="em">🏊</span><b>Dog pool</b><small>Swim sessions in our own pool</small><span class="gl"></span></button>
+      </div>
+      <button class="portal rv" onclick="portal()"><span class="k">🔑</span><span><b>Existing clients: open your client portal</b><small>Your bookings and details stay where they are now</small></span></button>
+    </section>
+
+    <section id="why" style="background:linear-gradient(180deg,var(--cream),#eef9f5)">
+      <div class="rv"><h2>Why this page</h2><p class="lead">What this preview fixes, from what we could see online.</p></div>
+      <div class="ps">
+        <div class="pr rv"><span class="n">Now</span><div><b>Google shows no website for you</b><small>People who search for you can't see what you offer or ask for a place.</small></div></div>
+        <div class="pr rv"><span class="n">Now</span><div><b>Services are spread out</b><small>Daycare, grooming, classes, agility and the pool sit across Instagram highlights, TikTok and the portal.</small></div></div>
+        <div class="pr rv"><span class="n f">Fixed</span><div><b>One link for everything</b><small>Every service on one page, one booking request form, and your portal one tap away.</small></div></div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="rv"><h2>Find us</h2></div>
+      <div class="vis">
+        <div class="vc rv"><span class="ic">📍</span><div><b>Unit 2, Wheatsheaf Industrial Estate</b><small>Labtec Street, Swinton, M27 8SF</small></div><a href="https://www.google.com/maps/search/?api=1&query=Wheatsheaf+Industrial+Estate+Labtec+Street+Swinton+M27+8SF" target="_blank" rel="noopener">Map</a></div>
+        <div class="vc rv"><span class="ic">🕗</span><div><b>Hours: example, to be confirmed</b><small>Your real opening times go here</small></div><a href="#" onclick="openB();return false">Ask</a></div>
+      </div>
+    </section>
+    <footer>Free preview made for <b>Doggy's Dolittle</b> by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Booking requests</h2>
+    <p class="lead">Every request arrives with the service, day, dog and the owner's name, mobile and email.</p>
+    <div class="og"><div><strong id="nDay">2</strong>daycare</div><div><strong id="nGroom">1</strong>grooming</div><div><strong id="nOther">2</strong>classes &amp; more</div></div>
+    <div class="flt" id="flt"><button class="on" onclick="flt(this,'all')">All</button><button onclick="flt(this,'Daycare')">Daycare</button><button onclick="flt(this,'Grooming')">Grooming</button><button onclick="flt(this,'Training class')">Classes</button><button onclick="flt(this,'Agility')">Agility</button><button onclick="flt(this,'Dog pool')">Pool</button></div>
+    <div id="list">
+      <div class="rq" data-s="Daycare"><div class="t"><span>Daycare · full day</span><span class="tag new">New</span></div><b>Bella, cockapoo</b><small>Wants a trial day next week</small><div class="who">Customer 1 · 07700 900101 · customer1@example.com</div><div class="ct"><a class="p" href="tel:07700900101">Call</a><a href="sms:07700900101">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+      <div class="rq" data-s="Grooming"><div class="t"><span>Grooming</span><span class="tag">Replied</span></div><b>Max, golden retriever</b><small>Bath and tidy, morning drop off</small><div class="who">Customer 2 · 07700 900102 · customer2@example.com</div><div class="ct"><a class="p" href="tel:07700900102">Call</a><a href="sms:07700900102">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+      <div class="rq" data-s="Dog pool"><div class="t"><span>Dog pool</span><span class="tag new">New</span></div><b>Luna, labrador</b><small>First swim, a bit nervous</small><div class="who">Customer 3 · 07700 900103 · customer3@example.com</div><div class="ct"><a class="p" href="tel:07700900103">Call</a><a href="sms:07700900103">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
+      <div class="rq" data-s="Daycare"><div class="t"><span>Daycare · half day</span><span class="tag">Confirmed</span></div><b>Rocco, French bulldog</b><small>Regular, Mondays</small><div class="who">Customer 4 · 07700 900104 · customer4@example.com</div><div class="ct"><a class="p" href="tel:07700900104">Call</a><a href="sms:07700900104">Text</a><a href="mailto:customer4@example.com">Email</a></div></div>
+      <div class="rq" data-s="Training class"><div class="t"><span>Training class</span><span class="tag new">New</span></div><b>Pip, spaniel puppy</b><small>Puppy class, weekends if possible</small><div class="who">Customer 5 · 07700 900105 · customer5@example.com</div><div class="ct"><a class="p" href="tel:07700900105">Call</a><a href="sms:07700900105">Text</a><a href="mailto:customer5@example.com">Email</a></div></div>
+    </div>
+    <p class="empty" id="empty">No requests for this service yet.</p>
+    <p class="demo" style="margin:14px 0 0">Example entries only (made-up names, numbers and emails). Call, text or email any customer in one tap.</p>
+  </div>
+</div>
+
+<!-- booking flow -->
+<div class="bk" id="bk" aria-hidden="true"><div class="in">
+  <div class="bh"><button class="x" onclick="closeB()" aria-label="Close">✕</button><b id="bt">Request a booking</b></div>
+  <div class="prog"><div id="pg"></div></div>
+  <div class="steps">
+    <div class="st on" id="st1">
+      <h3>What would you like?</h3><p class="sub">Step 1 of 3 · pick a service</p>
+      <div class="pick" id="svcPick">
+        <button class="pk" data-v="Daycare" onclick="pickS(this)" data-step="2"><span>🏠</span>Doggy daycare</button>
+        <button class="pk" data-v="Grooming" onclick="pickS(this)"><span>✂️</span>Grooming</button>
+        <button class="pk" data-v="Training class" onclick="pickS(this)"><span>🎓</span>Training class</button>
+        <button class="pk" data-v="Agility" onclick="pickS(this)"><span>🏁</span>Agility</button>
+        <button class="pk" data-v="Dog pool" onclick="pickS(this)"><span>🏊</span>Dog pool</button>
+      </div>
+      <p class="err" id="e1"></p>
+      <button class="nx" onclick="next(2)">Next</button>
+    </div>
+    <div class="st" id="st2">
+      <h3>Which day?</h3><p class="sub">Step 2 of 3 · we'll confirm the time with you</p>
+      <div class="days" id="days"></div>
+      <div class="seg2" id="part"><button class="sel" onclick="pickP(this)">Morning</button><button onclick="pickP(this)">Afternoon</button><button onclick="pickP(this)">Full day</button></div>
+      <p class="err" id="e2"></p>
+      <button class="nx" onclick="next(3)" data-step="4">Next</button>
+    </div>
+    <div class="st" id="st3">
+      <h3>Your dog and you</h3><p class="sub">Step 3 of 3 · so we can reply</p>
+      <div class="row2"><div><label for="dn">Dog's name</label><input id="dn" placeholder="e.g. Bella" data-step="5" data-fill="Bella"></div><div><label for="db">Breed</label><input id="db" placeholder="e.g. Cockapoo"></div></div>
+      <label for="on">Your name</label><input id="on" placeholder="Your name" autocomplete="name" data-step="6" data-fill="Sam">
+      <div class="row2"><div><label for="om">Mobile</label><input id="om" type="tel" inputmode="tel" placeholder="07..." autocomplete="tel"></div><div><label for="oe">Email</label><input id="oe" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email"></div></div>
+      <label for="nt">Anything we should know?</label><textarea id="nt" placeholder="Vaccinations, nerves, allergies..."></textarea>
+      <p class="err" id="e3"></p>
+      <button class="nx" onclick="send()" data-step="7">Send request</button>
+    </div>
+    <div class="st done" id="st4">
+      <svg class="tk" viewBox="0 0 96 96"><circle cx="48" cy="48" r="42"/><path d="M30 49l12 12 25-27"/></svg>
+      <h3>Request sent ✓</h3><p class="sub">We'll text or email you to confirm.</p>
+      <div class="sum" id="sum"></div>
+      <button class="nx" onclick="closeB()">Done</button>
+    </div>
+  </div>
+  <p class="demo">Demo only: nothing is sent or charged.</p>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+(()=>{const h=$('h1');h.innerHTML=h.textContent.split(' ').map((w,i)=>'<span class="w" style="animation-delay:'+(.1+i*.1)+'s">'+w+'</span>').join(' ')})();
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),3200)}
+function portal(){toast('On your real site this opens your existing client portal. Demo only: nothing is opened here.')}
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// tilt
+document.querySelectorAll('.tilt').forEach(c=>{const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*16)+'deg) rotateX('+((.5-py)*12)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// view switch
+function sizeKnob(){const a=document.querySelector('#sw button.on'),k=$('knob');k.style.setProperty('--w',a.offsetWidth+'px');k.style.transform='translateX('+(a.offsetLeft-3)+'px)'}
+function view(w){closeB(true);$('toast').classList.remove('show');$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';$('tC').classList.toggle('on',w==='c');$('tO').classList.toggle('on',w==='o');sizeKnob();window.scrollTo({top:0,behavior:'smooth'})}
+const setBh=()=>document.documentElement.style.setProperty('--bh',document.querySelector('.bar').offsetHeight+'px');setBh();addEventListener('resize',setBh);
+addEventListener('load',sizeKnob);addEventListener('resize',sizeKnob);document.fonts&&document.fonts.ready.then(sizeKnob);
+// booking
+const B={s:'',d:'',p:'Morning'};
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+(function(){const box=$('days');let d=new Date();let n=0;while(n<6){d.setDate(d.getDate()+1);if(d.getDay()===0)continue;const b=document.createElement('button');b.className='dy';const lab=DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];b.dataset.v=lab;b.innerHTML='<small>'+DN[d.getDay()]+'</small><b>'+d.getDate()+'</b><small>'+MN[d.getMonth()]+'</small>';b.onclick=()=>pickD(b);if(n===1)b.dataset.step='3';box.appendChild(b);n++}})();
+function openB(s){$('bk').classList.add('show');$('bk').setAttribute('aria-hidden','false');show(1);if(s){const b=document.querySelector('#svcPick [data-v="'+s+'"]');if(b){pickS(b);show(2)}}}
+function closeB(q){$('bk').classList.remove('show');$('bk').setAttribute('aria-hidden','true')}
+function show(n){for(let i=1;i<=4;i++)$('st'+i).classList.toggle('on',i===n);$('pg').style.width=(n*25)+'%';$('st4').classList.toggle('play',n===4);document.querySelector('.steps').scrollTop=0;['e1','e2','e3'].forEach(e=>$(e).textContent='')}
+function pickS(b){document.querySelectorAll('#svcPick .pk').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.s=b.dataset.v;$('bt').textContent=B.s+' request';setTimeout(()=>show(2),350)}
+function pickD(b){document.querySelectorAll('.dy').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.d=b.dataset.v}
+function pickP(b){document.querySelectorAll('#part button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.p=b.textContent}
+function next(n){if(n===2&&!B.s){$('e1').textContent='Please pick a service.';return}if(n===3&&!B.d){$('e2').textContent='Please pick a day.';return}show(n)}
+let added=0;
+function send(){const dn=$('dn').value.trim(),on=$('on').value.trim();if(!dn||!on){$('e3').textContent='Please add your dog\'s name and your name.';return}
+ const om=$('om').value.trim()||'07700 900456',oe=$('oe').value.trim()||'you@example.com',br=$('db').value.trim();
+ $('sum').innerHTML='<div><span>Service</span><b>'+esc(B.s)+'</b></div><div><span>Day</span><b>'+esc(B.d)+' · '+esc(B.p)+'</b></div><div><span>Dog</span><b>'+esc(dn)+(br?' ('+esc(br)+')':'')+'</b></div><div><span>Owner</span><b>'+esc(on)+'</b></div>';
+ show(4);
+ const e=document.createElement('div');e.className='rq fresh';e.dataset.s=B.s;const tel=om.replace(/\s/g,'');
+ e.innerHTML='<div class="t"><span>'+esc(B.s)+' · '+esc(B.d)+', '+esc(B.p.toLowerCase())+'</span><span class="tag new">Just now</span></div><b>'+esc(dn)+(br?', '+esc(br):'')+'</b><small>'+esc($('nt').value.trim()||'New request from the website')+'</small><div class="who">'+esc(on)+' · '+esc(om)+' · '+esc(oe)+'</div><div class="ct"><a class="p" href="tel:'+esc(tel)+'">Call</a><a href="sms:'+esc(tel)+'">Text</a><a href="mailto:'+esc(oe)+'">Email</a></div>';
+ $('list').prepend(e);added++;const k=B.s==='Daycare'?'nDay':B.s==='Grooming'?'nGroom':'nOther';$(k).textContent=+$(k).textContent+1}
+document.querySelectorAll('#st3 input').forEach(i=>i.addEventListener('input',()=>$('e3').textContent=''));
+function flt(b,s){document.querySelectorAll('#flt button').forEach(x=>x.classList.toggle('on',x===b));let n=0;document.querySelectorAll('#list .rq').forEach(r=>{const v=s==='all'||r.dataset.s===s;r.style.display=v?'':'none';if(v)n++});$('empty').style.display=n?'none':'block'}
+
+// 3D hero: dog bone + tennis balls (three.js); CSS fallback stays if this fails
+(function(){try{if(!window.THREE)return;const cv=$('bone3d');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,1.6,12);C.lookAt(0,1.2,0);
+ S.add(new THREE.HemisphereLight(0xfff6e0,0x7fd6c9,.6));const k=new THREE.DirectionalLight(0xffffff,.9);k.position.set(4,6,5);S.add(k);const f=new THREE.PointLight(0xffc93c,.8,14);f.position.set(-3,3,3);S.add(f);
+ const g=new THREE.Group();S.add(g);
+ const boneM=new THREE.MeshStandardMaterial({color:0xf6e4c0,roughness:.5});
+ const shaft=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,3.2,40),boneM);shaft.rotation.z=Math.PI/2;g.add(shaft);
+ [[-1.6,.42],[-1.6,-.42],[1.6,.42],[1.6,-.42]].forEach(p=>{const s=new THREE.Mesh(new THREE.SphereGeometry(.62,40,40),boneM);s.position.set(p[0],p[1],0);g.add(s)});
+ g.position.set(0,3.1,0);g.scale.setScalar(.62);
+ const balls=[];const ballM=new THREE.MeshStandardMaterial({color:0xd7ee2a,roughness:.85});const seamM=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.6});
+ [[-1.8,2.0,1,.4],[1.9,2.5,-.5,.36],[1.3,4.4,-1,.28]].forEach((p,i)=>{const b=new THREE.Group();b.add(new THREE.Mesh(new THREE.SphereGeometry(p[3],32,32),ballM));const s=new THREE.Mesh(new THREE.TorusGeometry(p[3]*.98,p[3]*.06,8,48),seamM);s.rotation.x=.6;b.add(s);b.position.set(p[0],p[1],p[2]);b.userData={y:p[1],o:i*1.3};S.add(b);balls.push(b)});
+ const dots=new THREE.Group();for(let i=0;i<30;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.05,6,6),new THREE.MeshBasicMaterial({color:i%2?0x14807c:0xff6b5b}));m.position.set((Math.random()-.5)*8,Math.random()*5-.5,(Math.random()-.5)*4);dots.add(m)}S.add(dots);
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const clk=new THREE.Clock();
+ R.render(S,C);document.querySelector('.hero').classList.add('has3d');
+ let vis=true;new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(cv);let last=0;
+ (function loop(now){if(!rm)requestAnimationFrame(loop);if(rm&&now)return;if(now&&(now-last<33||!vis||$('bk').classList.contains('show')||$('cust').style.display==='none'))return;last=now||0;const t=rm?0:clk.getElapsedTime();g.rotation.y=Math.sin(t*.7)*.7+tx*.8;g.rotation.x=.25+Math.sin(t*.5)*.25+ty*.4;g.rotation.z=Math.sin(t*.9)*.2;g.position.y=3.1+Math.sin(t*1.5)*.12;
+  balls.forEach(b=>{b.position.y=b.userData.y+Math.abs(Math.sin(t*2+b.userData.o))*.7;b.rotation.x=t*1.5+b.userData.o;b.rotation.z=t});dots.rotation.y=t*.05;R.render(S,C)})();
+}catch(e){}})();
+</script>
+</body>
+</html>

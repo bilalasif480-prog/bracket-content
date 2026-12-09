@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e5f6b">
+<title>Barks &amp; Bubbles, Ashton-under-Lyne · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--teal:#0e5f6b;--teal2:#14808c;--aqua:#7fd6d8;--lilac:#b9a6f2;--lav:#efeaff;--mint:#e5f7f5;--paper:#fbfdfd;--ink:#13252b;--muted:#5f7379;--line:#dbe9ea;--ok:#12a36b;--pink:#f08fb5;
+ --spring:cubic-bezier(.2,.9,.25,1.18);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+
+body{font-family:"Nunito Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:#d9eef0;line-height:1.5;overflow-x:hidden}
+h1,h2,h3,.sora{font-family:Sora,"Nunito Sans",system-ui,sans-serif}
+.site{max-width:520px;margin:0 auto;background:var(--paper);min-height:100vh;position:relative;overflow:hidden;box-shadow:0 0 70px rgba(14,95,107,.25)}
+/* glass header with view switch */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(251,253,253,.72);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);border-bottom:1px solid rgba(14,95,107,.1)}
+.brand{display:flex;align-items:center;gap:8px;border:0;background:none;cursor:pointer;font:800 15px/1.05 Sora,sans-serif;color:var(--teal);text-align:left}
+.brand i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--aqua) 55%,var(--lilac));box-shadow:inset -3px -4px 8px rgba(14,95,107,.25),0 4px 10px rgba(127,214,216,.6);flex:none}
+.brand small{display:block;font:600 10.5px "Nunito Sans";color:var(--muted);letter-spacing:.04em}
+.vs{position:relative;margin-left:auto;display:flex;background:var(--mint);border-radius:14px;padding:4px}
+.vs button{position:relative;z-index:1;border:0;background:none;padding:8px 11px;font:800 12.5px "Nunito Sans";color:var(--muted);cursor:pointer;transition:color .3s}
+.vs button.on{color:#fff}
+.vs .ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:10px;background:var(--teal);transition:transform .5s var(--spring),width .5s var(--spring)}
+/* hero */
+.hero{position:relative;padding:0 18px 26px;background:radial-gradient(80% 50% at 85% 10%,rgba(185,166,242,.55),transparent 60%),radial-gradient(70% 50% at 0% 40%,rgba(127,214,216,.55),transparent 60%),linear-gradient(180deg,#f1fbfb,var(--paper))}
+.stage{position:relative;height:280px;margin:0 -18px}
+#paw3d{position:absolute;inset:0;width:100%;height:100%}
+.fb{position:absolute;inset:0;pointer-events:none}
+.has3d .fb{display:none}
+.fb .paw{position:absolute;left:50%;top:50%;width:170px;height:170px;margin:-85px 0 0 -85px;animation:bob 5s ease-in-out infinite}
+.fb .pad{position:absolute;left:35px;top:72px;width:100px;height:84px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 30%,#ffd1e2,var(--pink) 60%,#c75c8b);box-shadow:0 18px 30px rgba(199,92,139,.35)}
+.fb .toe{position:absolute;width:40px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd1e2,var(--pink) 60%,#c75c8b)}
+.fb .t1{left:8px;top:40px;transform:rotate(-25deg)}.fb .t2{left:44px;top:8px;transform:rotate(-8deg)}.fb .t3{left:88px;top:8px;transform:rotate(8deg)}.fb .t4{left:122px;top:40px;transform:rotate(25deg)}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-6deg)}}
+.bb{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.95),rgba(255,255,255,.2) 30%,rgba(185,166,242,.25) 65%,rgba(127,214,216,.55));box-shadow:inset 0 0 10px rgba(255,255,255,.6),0 6px 16px rgba(14,95,107,.12);animation:up 7s ease-in-out infinite}
+@keyframes up{50%{transform:translateY(-22px) translateX(6px)}}
+.badge{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 12px;font:800 11.5px "Nunito Sans";color:var(--teal);box-shadow:0 6px 16px rgba(14,95,107,.08)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(18,163,107,.6)}70%,100%{box-shadow:0 0 0 8px rgba(18,163,107,0)}}
+h1{font-size:38px;line-height:1.05;letter-spacing:-.03em;margin:12px 0 10px;color:var(--ink)}
+h1 .w{display:inline-block;opacity:0;filter:blur(8px);transform:translateY(22px) scale(.9);animation:in .9s var(--spring) forwards}
+h1 .hl{color:var(--teal2)}
+@keyframes in{to{opacity:1;filter:none;transform:none}}
+.hero p.sub{color:var(--muted);font-size:15.5px}
+/* two paths */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;perspective:900px}
+.path{position:relative;overflow:hidden;border:0;border-radius:24px;padding:16px 14px 56px;text-align:left;cursor:pointer;min-height:176px;font-family:inherit;transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .35s}
+.path.g{background:linear-gradient(155deg,var(--teal),var(--teal2) 60%,#2aa7a3);color:#fff;box-shadow:0 16px 34px rgba(14,95,107,.35)}
+.path.c{background:linear-gradient(155deg,#7b62d9,var(--lilac));color:#fff;box-shadow:0 16px 34px rgba(123,98,217,.35)}
+.path .n{font:800 11px "Nunito Sans";letter-spacing:.14em;text-transform:uppercase;opacity:.85;transform:translateZ(20px);display:block}
+.path b{display:block;font:800 21px/1.1 Sora,sans-serif;margin:8px 0 6px;transform:translateZ(40px)}
+.path small{display:block;font-size:13px;opacity:.92;transform:translateZ(25px)}
+.path .arr{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;font-weight:800;transition:transform .4s var(--spring)}
+.path:active .arr{transform:translateX(4px) scale(1.1)}
+.path .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.35),transparent 50%)}
+.path .orb{position:absolute;right:-26px;top:-26px;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.6),rgba(255,255,255,.08) 60%,transparent 72%)}
+/* ticker */
+.tk{overflow:hidden;white-space:nowrap;background:var(--ink);color:var(--aqua);font:800 12.5px Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:12px 0}
+.tk div{display:inline-block;animation:mq 24s linear infinite}
+.tk span{margin:0 16px}.tk em{font-style:normal;color:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:34px 18px}
+h2{font-size:27px;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* problem strip */
+.prob{display:grid;gap:10px}
+.pi{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 8px 20px rgba(14,95,107,.05)}
+.pi .ic{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-size:18px}
+.pi b{display:block;font-size:15px}.pi small{color:var(--muted);font-size:13px}
+.pi.was .ic{background:#fdecef}.pi.now .ic{background:#e2f6ee}
+/* service carousel */
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;padding:4px 18px 14px;margin:0 -18px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.sv{flex:none;width:72%;scroll-snap-align:start;border:1px solid var(--line);border-radius:22px;background:#fff;padding:16px;text-align:left;cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(14,95,107,.07);transition:transform .35s var(--spring)}
+.sv:active{transform:scale(.96)}
+.sv .em{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,var(--mint),var(--lav))}
+.sv b{display:block;font:700 17px Sora,sans-serif;margin:12px 0 4px}
+.sv small{color:var(--muted);font-size:13px;display:block}
+.sv .bk{display:inline-block;margin-top:12px;font:800 13px "Nunito Sans";color:var(--teal);background:var(--mint);padding:6px 12px;border-radius:10px}
+.dots{display:flex;gap:6px;justify-content:center}
+.dots button{width:8px;height:8px;border-radius:5px;border:0;background:#c9dfe1;cursor:pointer;transition:width .4s var(--spring),background .3s;padding:0}
+.dots button.on{width:24px;background:var(--teal)}
+/* academy */
+.acad{background:linear-gradient(180deg,var(--lav),#f7f4ff)}
+.acc{border:1px solid #ddd3fb;border-radius:20px;background:#fff;margin-bottom:10px;overflow:hidden;box-shadow:0 8px 20px rgba(123,98,217,.08)}
+.acc>button{width:100%;display:flex;align-items:center;gap:12px;border:0;background:none;padding:15px;text-align:left;cursor:pointer;font-family:inherit}
+.acc .lv{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:800 15px Sora;color:#fff;background:linear-gradient(135deg,#7b62d9,var(--lilac))}
+.acc b{display:block;font:700 16px Sora,sans-serif}.acc small{color:var(--muted);font-size:12.5px}
+.acc .pl{margin-left:auto;width:28px;height:28px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-weight:800;color:#7b62d9;transition:transform .4s var(--spring)}
+.acc.open .pl{transform:rotate(45deg)}
+.acc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.acc.open .body{grid-template-rows:1fr}
+.acc .body>div{overflow:hidden}
+.acc .body p{padding:0 15px 6px;font-size:14px;color:var(--muted)}
+.acc .body ul{padding:0 15px 8px 33px;font-size:14px}
+.acc .enq{margin:4px 15px 15px;border:0;border-radius:14px;padding:12px 16px;font:800 14px "Nunito Sans";color:#fff;background:#7b62d9;cursor:pointer;transition:transform .3s var(--spring)}
+.acc .enq:active{transform:scale(.95)}
+.note{background:#fff7e0;border:1px solid #f0dea5;border-radius:14px;padding:11px 13px;font-size:12.8px;color:#6a5512;margin-top:12px}
+/* visit */
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vb{border:1px solid var(--line);border-radius:18px;background:#fff;padding:14px;text-decoration:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:transform .3s var(--spring)}
+.vb:active{transform:scale(.95)}
+.vb span{font-size:22px}.vb b{display:block;margin-top:6px;font-size:14.5px}.vb small{color:var(--muted);font-size:12.5px}
+.vb.wide{grid-column:1/3;cursor:default}
+footer{padding:22px 18px 30px;text-align:center;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+/* slide-over panel */
+.over{position:fixed;inset:0;z-index:60;pointer-events:none}
+.over .scrim{position:absolute;inset:0;background:rgba(19,37,43,0);transition:background .4s}
+.over.show{pointer-events:auto}.over.show .scrim{background:rgba(19,37,43,.45)}
+.pane{position:absolute;top:0;bottom:0;right:0;width:min(100%,520px);background:var(--paper);overflow:auto;transform:translateX(105%);transition:transform .6s var(--spring);visibility:hidden}
+.over.show .pane{transform:none;visibility:visible}
+.over:not(.show) .pane{transition:transform .6s var(--spring),visibility 0s .6s}
+.ph{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:14px 16px;background:rgba(251,253,253,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.ph h3{font-size:19px}
+.back{border:0;width:36px;height:36px;border-radius:50%;background:var(--mint);font-size:18px;cursor:pointer;color:var(--teal);font-weight:800}
+.form{padding:16px 18px 26px}
+.q{font:700 14.5px Sora,sans-serif;margin:16px 0 8px}
+.q:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:9px 14px;font:700 14px "Nunito Sans";cursor:pointer;color:var(--ink);transition:transform .3s var(--spring),background .3s,border-color .3s,color .3s}
+.chip.sel{background:var(--teal);border-color:var(--teal);color:#fff;transform:scale(1.05)}
+.c-course .chip.sel{background:#7b62d9;border-color:#7b62d9}
+label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px}
+input,textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px "Nunito Sans";background:#fff;transition:border-color .3s,box-shadow .3s}
+input:focus,textarea:focus{outline:0;border-color:var(--teal2);box-shadow:0 0 0 4px rgba(20,128,140,.15)}
+input.bad{border-color:#d9475e;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.err{color:#c23a52;font-size:13px;min-height:18px;margin-top:8px}
+.send{width:100%;margin-top:8px;border:0;border-radius:16px;padding:16px;font:800 16px "Nunito Sans";color:#fff;background:linear-gradient(135deg,var(--teal),var(--teal2));cursor:pointer;box-shadow:0 12px 26px rgba(14,95,107,.3);transition:transform .3s var(--spring)}
+.send.v{background:linear-gradient(135deg,#6c52cf,#9a83ee);box-shadow:0 12px 26px rgba(123,98,217,.3)}
+.send:active{transform:scale(.96)}
+.demo{font-size:12px;color:#7a6413;text-align:center;margin-top:12px}
+.done{display:none;text-align:center;padding:40px 22px}
+.done.on{display:block}
+.done svg{width:92px;height:92px;margin-bottom:12px}
+.done circle{fill:none;stroke:var(--ok);stroke-width:5;stroke-dasharray:240;stroke-dashoffset:240}
+.done path{fill:none;stroke:var(--ok);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.done.on circle{animation:dr .7s var(--ease) forwards}.done.on path{animation:dr .45s .55s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.done h3{font-size:23px}.done p{color:var(--muted);margin:6px 0 18px}
+.row2{display:flex;gap:10px}.row2 button{flex:1}
+.ghost{border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:15px;font:800 15px "Nunito Sans";cursor:pointer;color:var(--ink)}
+/* owner */
+#owner{display:none;padding:22px 18px 30px}
+.ost{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.ost div{border-radius:20px;padding:14px;color:#fff}
+.ost div:first-child{background:linear-gradient(135deg,var(--teal),var(--teal2))}
+.ost div:last-child{background:linear-gradient(135deg,#6c52cf,var(--lilac))}
+.ost strong{display:block;font:800 30px Sora}.ost span{font-size:13px;opacity:.9}
+.ot{position:relative;display:flex;background:var(--mint);border-radius:14px;padding:4px;margin-bottom:14px}
+.ot button{position:relative;z-index:1;flex:1;border:0;background:none;padding:10px 0;font:800 13px "Nunito Sans";color:var(--muted);cursor:pointer;transition:color .3s}
+.ot button.on{color:var(--ink)}
+.ot .ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);border-radius:10px;background:#fff;box-shadow:0 4px 12px rgba(14,95,107,.15);transition:transform .5s var(--spring)}
+.it{background:#fff;border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:16px;padding:13px 14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(14,95,107,.06)}
+.it.course{border-left-color:#7b62d9}
+.it.fresh{animation:fr .7s var(--spring);box-shadow:0 0 0 4px rgba(127,214,216,.45)}
+.it.course.fresh{box-shadow:0 0 0 4px rgba(185,166,242,.5)}
+@keyframes fr{from{opacity:0;transform:translateY(-20px) scale(.95)}}
+.it .hd{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted)}
+.it b{display:block;font:700 16px Sora,sans-serif;margin:4px 0 2px}
+.it small{display:block;color:var(--muted);font-size:13px}
+.it .who{font-size:13px;margin-top:4px;word-break:break-word}
+.tg{font-size:11px;font-weight:800;padding:3px 8px;border-radius:8px;white-space:nowrap}
+.tg.g{background:var(--mint);color:var(--teal)}.tg.c{background:var(--lav);color:#5b43bf}.tg.n{background:#fff0d4;color:#8a5a00}
+.acts{display:flex;gap:8px;margin-top:10px}
+.acts a{flex:1;text-align:center;text-decoration:none;padding:10px 0;border-radius:12px;font:800 13.5px "Nunito Sans";background:var(--mint);color:var(--teal);transition:transform .3s var(--spring)}
+.acts a.p{background:var(--teal);color:#fff}
+.it.course .acts a{background:var(--lav);color:#5b43bf}.it.course .acts a.p{background:#7b62d9;color:#fff}
+.acts a:active{transform:scale(.94)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;filter:none;transform:none}}
+</style>
+</head>
+<body>
+<div class="site">
+  <div class="top">
+    <button class="brand" onclick="home()" aria-label="Back to top"><i></i><span>Barks &amp; Bubbles<small>Ashton-under-Lyne</small></span></button>
+    <div class="vs" id="vs"><div class="ind" id="vsInd"></div><button class="on" id="vC" onclick="view('c')">Customer</button><button id="vO" onclick="view('o')">Owner</button></div>
+  </div>
+
+  <div id="cust">
+    <header class="hero" id="hero">
+      <div class="stage">
+        <canvas id="paw3d" aria-hidden="true"></canvas>
+        <div class="fb" aria-hidden="true">
+          <div class="paw"><div class="pad"></div><div class="toe t1"></div><div class="toe t2"></div><div class="toe t3"></div><div class="toe t4"></div></div>
+          <span class="bb" style="width:54px;height:54px;left:12%;top:30px"></span><span class="bb" style="width:30px;height:30px;left:24%;top:200px;animation-delay:1.2s"></span><span class="bb" style="width:70px;height:70px;right:8%;top:50px;animation-delay:.6s"></span><span class="bb" style="width:24px;height:24px;right:22%;top:220px;animation-delay:2s"></span><span class="bb" style="width:18px;height:18px;left:46%;top:14px;animation-delay:2.6s"></span>
+        </div>
+      </div>
+      <span class="badge"><i></i>Dog grooming + grooming academy</span>
+      <h1 id="h1">Pampered dogs. <span class="hl">Trained groomers.</span></h1>
+      <p class="sub">Barks &amp; Bubbles on Crowhill Road, Ashton-under-Lyne. Book your dog in, or learn to groom yourself.</p>
+      <div class="paths">
+        <button class="path g tilt" onclick="openG()" data-step="1"><span class="orb"></span><span class="gl"></span><span class="n">For dog owners</span><b>Book a groom</b><small>Send a request in a minute</small><span class="arr">→</span></button>
+        <button class="path c tilt" onclick="openC()"><span class="orb"></span><span class="gl"></span><span class="n">For new groomers</span><b>Learn to groom</b><small>Courses at the academy</small><span class="arr">→</span></button>
+      </div>
+    </header>
+    <div class="tk" aria-hidden="true"><div><span>Full grooms</span><em>●</em><span>Bath and blow dry</span><em>●</em><span>Puppy grooms</span><em>●</em><span>Grooming courses</span><em>●</em><span>Ashton-under-Lyne</span><em>●</em><span>Full grooms</span><em>●</em><span>Bath and blow dry</span><em>●</em><span>Puppy grooms</span><em>●</em><span>Grooming courses</span><em>●</em><span>Ashton-under-Lyne</span><em>●</em></div></div>
+
+    <section>
+      <div class="rv"><h2>What changes for you</h2><p class="lead">Right now there's no website, so bookings come by phone and the courses only live on Facebook and Instagram.</p></div>
+      <div class="prob">
+        <div class="pi was rv"><div class="ic">📞</div><div><b>Before: every booking is a phone call</b><small>Hard to answer with a dog on the table.</small></div></div>
+        <div class="pi now rv"><div class="ic">📥</div><div><b>After: requests wait for you</b><small>Dog, service, day and the owner's details, ready when you've finished the groom.</small></div></div>
+        <div class="pi was rv"><div class="ic">🔎</div><div><b>Before: courses are hard to find</b><small>Future groomers have to scroll back through posts.</small></div></div>
+        <div class="pi now rv"><div class="ic">🎓</div><div><b>After: a proper courses page</b><small>Clear course types and an enquiry form you can link from Google, Facebook and Instagram.</small></div></div>
+      </div>
+    </section>
+
+    <section id="grooms" style="padding-top:6px">
+      <div class="rv"><h2>Grooming</h2><p class="lead">Swipe, then tap one to book it.</p></div>
+      <div class="car" id="car">
+        <button class="sv" onclick="openG('Full groom')"><div class="em">✂️</div><b>Full groom</b><small>Bath, blow dry, clip and finish</small><span class="bk">Book this →</span></button>
+        <button class="sv" onclick="openG('Bath and blow dry')"><div class="em">🫧</div><b>Bath and blow dry</b><small>A fresh, fluffy tidy up</small><span class="bk">Book this →</span></button>
+        <button class="sv" onclick="openG('Puppy groom')"><div class="em">🐶</div><b>Puppy groom</b><small>A calm first visit</small><span class="bk">Book this →</span></button>
+        <button class="sv" onclick="openG('Nails and tidy')"><div class="em">🐾</div><b>Nails and tidy</b><small>Nails, feet, face and hygiene</small><span class="bk">Book this →</span></button>
+      </div>
+      <div class="dots" id="dots"><button class="on" aria-label="Card 1"></button><button aria-label="Card 2"></button><button aria-label="Card 3"></button><button aria-label="Card 4"></button></div>
+      <div class="note rv">Preview note: typical services used as examples. Your real list goes here. No prices are shown in this preview.</div>
+    </section>
+
+    <section class="acad" id="academy">
+      <div class="rv"><h2>Grooming academy</h2><p class="lead">Learn to groom on Crowhill Road. Pick a course and send an enquiry.</p></div>
+      <div class="acc rv"><button onclick="acc(this)"><span class="lv">1</span><span><b>Beginner course</b><small>Never groomed before</small></span><span class="pl">+</span></button><div class="body"><div><p>Example course: handling, bathing, drying and safe clipping basics, hands on with real dogs.</p><button class="enq" onclick="openC('Beginner')">Enquire about this course</button></div></div></div>
+      <div class="acc rv"><button onclick="acc(this)"><span class="lv">2</span><span><b>Improver course</b><small>Some experience already</small></span><span class="pl">+</span></button><div class="body"><div><p>Example course: breed styles, scissoring and finishing, at your own pace.</p><button class="enq" onclick="openC('Improver')">Enquire about this course</button></div></div></div>
+      <div class="acc rv"><button onclick="acc(this)"><span class="lv">1:1</span><span><b>One-to-one session</b><small>Work on one skill</small></span><span class="pl">+</span></button><div class="body"><div><p>Example session: one groomer, one tutor, one thing you want to get right.</p><button class="enq" onclick="openC('One-to-one')">Enquire about this course</button></div></div></div>
+      <div class="note rv">Preview note: example course types and no dates. Your real courses, dates and details go here.</div>
+    </section>
+
+    <section id="visit">
+      <div class="rv"><h2>Visit</h2><p class="lead">Crowhill Road, Ashton-under-Lyne.</p></div>
+      <div class="vis">
+        <a class="vb rv" href="https://www.google.com/maps/search/?api=1&query=Barks+and+Bubbles+Dog+Grooming+Crowhill+Road+Ashton-under-Lyne" target="_blank" rel="noopener"><span>📍</span><b>Directions</b><small>Google Maps</small></a>
+        <a class="vb rv" href="https://www.instagram.com/barks_bubblesdoggrooming/" target="_blank" rel="noopener"><span>📸</span><b>Instagram</b><small>Latest grooms</small></a>
+        <button class="vb rv" onclick="openG()"><span>📅</span><b>Book a groom</b><small>Request a time</small></button>
+        <button class="vb rv" onclick="openC()"><span>🎓</span><b>Course enquiry</b><small>Ask about courses</small></button>
+        <div class="vb wide rv"><span>🕘</span><b>Hours: example, to be confirmed</b><small>Mon to Sat, 9am to 5pm (example only)</small></div>
+      </div>
+    </section>
+    <footer>Free preview made for Barks &amp; Bubbles by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Your requests</h2>
+    <p class="lead">Grooms and course enquiries arrive in one place, each with the customer's name, mobile and email. Call, text or email back in one tap.</p>
+    <div class="ost"><div><strong id="nG">2</strong><span>groom requests</span></div><div><strong id="nC">1</strong><span>course enquiries</span></div></div>
+    <div class="ot" id="ot"><div class="ind" id="otInd"></div><button class="on" onclick="filt(0)">All</button><button onclick="filt(1)">Grooms</button><button onclick="filt(2)">Courses</button></div>
+    <div id="olist">
+      <div class="it groom"><div class="hd"><span>Full groom · medium dog</span><span class="tg g">Groom</span></div><b>Wed, morning</b><small>Dog: "Poppy"</small><div class="who">Customer 1 · 07700 900001 · customer1@example.com</div><div class="acts"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+      <div class="it course"><div class="hd"><span>Beginner course · no experience</span><span class="tg c">Course</span></div><b>Wants to start: next month</b><small>Example enquiry</small><div class="who">Customer 2 · 07700 900002 · customer2@example.com</div><div class="acts"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+      <div class="it groom"><div class="hd"><span>Puppy groom · small dog</span><span class="tg g">Groom</span></div><b>Fri, afternoon</b><small>Dog: "Milo" · first visit</small><div class="who">Customer 3 · 07700 900003 · customer3@example.com</div><div class="acts"><a class="p" href="tel:07700900003">Call</a><a href="sms:07700900003">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
+    </div>
+    <p class="demo">Example entries only (made-up numbers and emails). Demo only: nothing is sent or charged.</p>
+  </div>
+</div>
+
+<!-- groom request -->
+<div class="over" id="ovG"><div class="scrim" onclick="closeAll()"></div><div class="pane" role="dialog" aria-label="Groom request">
+  <div class="ph"><button class="back" onclick="closeAll()" aria-label="Close">←</button><h3>Book a groom</h3></div>
+  <div class="form" id="fG">
+    <p class="q">Size of dog <span style="font:600 12px 'Nunito Sans';color:var(--muted)">(optional)</span></p>
+    <div class="chips" data-k="size"><button class="chip">Small</button><button class="chip">Medium</button><button class="chip">Large</button><button class="chip">Not sure</button></div>
+    <p class="q">Service</p>
+    <div class="chips" data-k="svc"><button class="chip" data-step="2">Full groom</button><button class="chip">Bath and blow dry</button><button class="chip">Puppy groom</button><button class="chip">Nails and tidy</button></div>
+    <p class="q">Preferred day</p>
+    <div class="chips" data-k="day" id="gDays"></div>
+    <p class="q">Time of day</p>
+    <div class="chips" data-k="time"><button class="chip">Morning</button><button class="chip">Afternoon</button><button class="chip sel">Any time</button></div>
+    <label for="gDog">Dog's name (optional)</label><input id="gDog" placeholder="e.g. Poppy">
+    <label for="gN">Your name</label><input id="gN" autocomplete="name" placeholder="Your name" data-step="3" data-fill="Jo">
+    <label for="gP">Mobile</label><input id="gP" type="tel" inputmode="tel" autocomplete="tel" placeholder="07..." data-step="3" data-fill="07700900456">
+    <label for="gE">Email (optional)</label><input id="gE" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+    <div class="err" id="gErr"></div>
+    <button class="send" onclick="sendG()" data-step="4">Send request</button>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+  <div class="done" id="dG"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg><h3>Request sent ✓</h3><p>Barks &amp; Bubbles will text or call to confirm a time.</p><div class="row2"><button class="ghost" onclick="closeAll()">Done</button><button class="send" style="margin:0" onclick="view('o')" data-step="5">Owner view</button></div><p class="demo">Demo only: nothing is sent or charged.</p></div>
+</div></div>
+
+<!-- course enquiry -->
+<div class="over" id="ovC"><div class="scrim" onclick="closeAll()"></div><div class="pane" role="dialog" aria-label="Course enquiry">
+  <div class="ph"><button class="back" onclick="closeAll()" aria-label="Close">←</button><h3>Course enquiry</h3></div>
+  <div class="form c-course" id="fC">
+    <p class="q">Course</p>
+    <div class="chips" data-k="course"><button class="chip">Beginner</button><button class="chip">Improver</button><button class="chip">One-to-one</button><button class="chip">Not sure yet</button></div>
+    <p class="q">Your grooming experience</p>
+    <div class="chips" data-k="exp"><button class="chip">None yet</button><button class="chip">A little</button><button class="chip">I groom already</button></div>
+    <p class="q">When would you like to start?</p>
+    <div class="chips" data-k="start"><button class="chip">As soon as possible</button><button class="chip">Next month</button><button class="chip">In a few months</button></div>
+    <label for="cN">Your name</label><input id="cN" autocomplete="name" placeholder="Your name">
+    <label for="cP">Mobile</label><input id="cP" type="tel" inputmode="tel" autocomplete="tel" placeholder="07...">
+    <label for="cE">Email</label><input id="cE" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+    <label for="cM">Anything else? (optional)</label><textarea id="cM" rows="2" placeholder="e.g. I'd like to start my own grooming business"></textarea>
+    <div class="err" id="cErr"></div>
+    <button class="send v" onclick="sendC()">Send enquiry</button>
+    <p class="demo">Example courses, no real dates. Demo only: nothing is sent or charged.</p>
+  </div>
+  <div class="done" id="dC"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg><h3>Thanks, we'll be in touch ✓</h3><p>Barks &amp; Bubbles will get back to you about course dates.</p><div class="row2"><button class="ghost" onclick="closeAll()">Done</button><button class="send v" style="margin:0" onclick="view('o')">Owner view</button></div><p class="demo">Demo only: nothing is sent or charged.</p></div>
+</div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=t=>String(t).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+const SM=RM?'auto':'smooth';
+// headline: blur-in words
+(()=>{const h=$('h1');let i=0;const out=[];h.childNodes.forEach(n=>{const hl=n.nodeType===1;n.textContent.trim().split(/\s+/).filter(Boolean).forEach(w=>out.push('<span class="w'+(hl?' hl':'')+'" style="animation-delay:'+(.1+i++*.1)+'s">'+w+'</span>'))});h.innerHTML=out.join(' ')})();
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// header view switch indicator
+function placeInd(){const on=document.querySelector('#vs button.on'),ind=$('vsInd');ind.style.width=on.offsetWidth+'px';ind.style.transform='translateX('+(on.offsetLeft-4)+'px)'}
+addEventListener('load',placeInd);placeInd();
+function home(){if($('owner').style.display==='block')view('c');else scrollTo({top:0,behavior:SM})}
+function view(w){closeAll(true);$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';$('vC').classList.toggle('on',w==='c');$('vO').classList.toggle('on',w==='o');placeInd();scrollTo({top:0,behavior:SM})}
+// tilt on path cards
+document.querySelectorAll('.tilt').forEach(c=>{if(RM)return;
+ const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*16)+'deg) rotateX('+((.5-py)*12)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});
+ const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// carousel dots
+const car=$('car'),dots=[...document.querySelectorAll('#dots button')];
+car.addEventListener('scroll',()=>{const cards=car.children;let best=0,bd=1e9;[...cards].forEach((c,i)=>{const d=Math.abs(c.offsetLeft-18-car.scrollLeft);if(d<bd){bd=d;best=i}});dots.forEach((d,i)=>d.classList.toggle('on',i===best))},{passive:true});
+dots.forEach((d,i)=>d.addEventListener('click',()=>{car.scrollTo({left:car.children[i].offsetLeft-18,behavior:SM});dots.forEach((x,j)=>x.classList.toggle('on',j===i))}));
+// accordion
+function acc(b){const a=b.parentNode,open=!a.classList.contains('open');document.querySelectorAll('.acc').forEach(x=>x.classList.remove('open'));a.classList.toggle('open',open)}
+// chips
+const V={fGtime:'Any time'};
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;g.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');V[g.closest('.form').id+g.dataset.k]=c.textContent;$('gErr').textContent=$('cErr').textContent=''}));
+function setChip(form,k,val){const g=document.querySelector('#'+form+' .chips[data-k="'+k+'"]');g.querySelectorAll('.chip').forEach(c=>{const on=c.textContent===val;c.classList.toggle('sel',on);if(on)V[form+k]=val})}
+// next 6 days except Sunday
+(()=>{const d=new Date(),wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];let h='',n=0;
+ while(n<6){d.setDate(d.getDate()+1);if(d.getDay()===0)continue;h+='<button class="chip'+(n===0?' sel':'')+'">'+wd[d.getDay()]+' '+d.getDate()+' '+mo[d.getMonth()]+'</button>';n++}$('gDays').innerHTML=h;V.fGday=$('gDays').firstElementChild.textContent})();
+// panels
+function openG(svc){resetIfDone('G');$('ovG').classList.add('show');if(typeof svc==='string')setChip('fG','svc',svc)}
+function openC(course){resetIfDone('C');$('ovC').classList.add('show');if(typeof course==='string')setChip('fC','course',course)}
+function closeAll(){['ovG','ovC'].forEach(i=>$(i).classList.remove('show'))}
+function resetIfDone(k){if(!$('d'+k).classList.contains('on'))return;$('d'+k).classList.remove('on');$('f'+k).style.display='block';
+ $('f'+k).querySelectorAll('input,textarea').forEach(i=>{i.value='';i.classList.remove('bad')});$('f'+k).querySelectorAll('.chip.sel').forEach(c=>c.classList.remove('sel'));Object.keys(V).forEach(x=>{if(x.indexOf('f'+k)===0)delete V[x]});if(k==='G'){setChip('fG','time','Any time');setChip('fG','day',$('gDays').firstElementChild.textContent)}}
+function check(n,p,errEl,extra){const nm=$(n).value.trim(),ph=$(p).value.replace(/\D/g,'');$(n).classList.toggle('bad',!nm);$(p).classList.toggle('bad',ph.length<10);
+ if(extra){$(errEl).textContent=extra;return false}
+ if(!nm||ph.length<10){$(errEl).textContent='Please add your name and a mobile number so we can reply.';return false}return true}
+function card(cls,head,tag,title,sub,nm,ph,em){const phc=ph.replace(/[^\d+]/g,'');const e=document.createElement('div');e.className='it '+cls+' fresh';
+ e.innerHTML='<div class="hd"><span>'+esc(head)+'</span><span class="tg n">New · just now</span></div><b>'+esc(title)+'</b><small>'+esc(sub)+'</small><div class="who">'+esc(nm)+' · '+esc(ph)+' · '+esc(em||'no email given')+'</div><div class="acts"><a class="p" href="tel:'+esc(phc)+'">Call</a><a href="sms:'+esc(phc)+'">Text</a>'+(em?'<a href="mailto:'+esc(em)+'">Email</a>':'')+'</div>';
+ $('olist').prepend(e);filt(cur)}
+function sendG(){const miss=!V.fGsvc?'Pick a service.':(!V.fGday||!V.fGtime?'Pick a day and a time of day.':'');
+ if(!check('gN','gP','gErr',miss))return;$('gErr').textContent='';
+ const dog=$('gDog').value.trim();
+ card('groom',V.fGsvc+(V.fGsize?' · '+V.fGsize.toLowerCase()+' dog':''),'g',V.fGday+', '+V.fGtime.toLowerCase(),dog?'Dog: "'+dog+'"':'Dog\'s name not given',$('gN').value.trim(),$('gP').value.trim(),$('gE').value.trim());
+ $('nG').textContent=+$('nG').textContent+1;$('fG').style.display='none';$('dG').classList.add('on');$('ovG').querySelector('.pane').scrollTop=0}
+function sendC(){const miss=!V.fCcourse?'Pick a course (or "Not sure yet").':(!V.fCexp||!V.fCstart?'Tell us your experience and when you want to start.':'');
+ if(!check('cN','cP','cErr',miss))return;$('cErr').textContent='';
+ const m=$('cM').value.trim();
+ card('course',V.fCcourse+' · '+V.fCexp.toLowerCase(),'c','Wants to start: '+V.fCstart.toLowerCase(),m||'New course enquiry',$('cN').value.trim(),$('cP').value.trim(),$('cE').value.trim());
+ $('nC').textContent=+$('nC').textContent+1;$('fC').style.display='none';$('dC').classList.add('on');$('ovC').querySelector('.pane').scrollTop=0}
+// owner filter
+let cur=0;
+function filt(i){cur=i;document.querySelectorAll('#ot button').forEach((b,j)=>b.classList.toggle('on',j===i));$('otInd').style.transform='translateX('+(i*100)+'%)';
+ document.querySelectorAll('#olist .it').forEach(it=>{it.style.display=(i===0||(i===1&&it.classList.contains('groom'))||(i===2&&it.classList.contains('course')))?'block':'none'})}
+
+// 3D paw print in a cloud of soap bubbles (three.js); CSS fallback stays if WebGL is missing
+function start3D(){try{if(!window.THREE)return;const cv=$('paw3d');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});const AUTO=navigator.webdriver;R.setPixelRatio(AUTO?1:Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,.1,100);C.position.set(0,0,10);
+ S.add(new THREE.AmbientLight(0xffffff,.4));const k=new THREE.DirectionalLight(0xffffff,1);k.position.set(2,4,6);S.add(k);
+ const l1=new THREE.PointLight(0x7fd6d8,1.4,15);l1.position.set(-4,2,3);S.add(l1);const l2=new THREE.PointLight(0xb9a6f2,1.4,15);l2.position.set(4,-2,3);S.add(l2);
+ const paw=new THREE.Group();S.add(paw);
+ const pm=new THREE.MeshStandardMaterial({color:0xe8679c,roughness:.4,metalness:.05});
+ const pad=new THREE.Mesh(new THREE.SphereGeometry(1,48,48),pm);pad.scale.set(1.25,1.05,.55);pad.position.y=-.55;paw.add(pad);
+ [[-1.45,.55,-.45],[-.55,1.35,-.15],[.55,1.35,.15],[1.45,.55,.45]].forEach(p=>{const t=new THREE.Mesh(new THREE.SphereGeometry(.48,40,40),pm);t.scale.set(.9,1.15,.55);t.position.set(p[0],p[1],0);t.rotation.z=p[2];paw.add(t)});
+ paw.scale.setScalar(.95);
+ const bm=new THREE.MeshPhongMaterial({color:0xcff4f5,specular:0xffffff,shininess:120,transparent:true,opacity:.32});
+ const rimM=new THREE.MeshBasicMaterial({color:0xb9a6f2,transparent:true,opacity:.35,side:THREE.BackSide});
+ const bubs=[];for(let i=0;i<18;i++){const r=.15+Math.random()*.4;const b=new THREE.Mesh(new THREE.SphereGeometry(r,28,28),bm);const rim=new THREE.Mesh(new THREE.SphereGeometry(r*1.04,20,20),rimM);b.add(rim);
+  b.userData={x:(Math.random()-.5)*8,y:Math.random()*7-3.5,z:(Math.random()-.5)*3,v:.25+Math.random()*.45,o:Math.random()*6};S.add(b);bubs.push(b)}
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ $('hero').classList.add('has3d');
+ const clk=new THREE.Clock();function frame(){const t=RM?0:clk.getElapsedTime();
+  paw.rotation.y=Math.sin(t*.7)*.55+tx*.9;paw.rotation.x=Math.sin(t*.5)*.15+ty*.5;paw.rotation.z=-.12;paw.position.y=Math.sin(t*1.2)*.18;
+  bubs.forEach(b=>{const u=b.userData;let y=u.y+t*u.v;y=((y+3.5)%7)-3.5;b.position.set(u.x+Math.sin(t+u.o)*.3,y,u.z)});
+  R.render(S,C);if(!RM){if(AUTO){if(clk.getElapsedTime()<1.2)setTimeout(frame,100)}else requestAnimationFrame(frame)}}frame();
+}catch(err){$('hero').classList.remove('has3d')}}
+// three.js loads after the page, so it never slows the first paint; CSS fallback shows until then (or for good if it can't load)
+addEventListener('load',()=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';sc.onload=start3D;document.head.appendChild(sc)});
+</script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#13302a">
+<title>AP Cupping Clinic, Bolton · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#13302a;--forest2:#1f4a40;--clay:#c8734f;--clay2:#e6a37f;--sand:#f5ede2;--paper:#fbf8f3;--ink:#1b2420;--muted:#6c746f;--line:#e6dccd;--ok:#2f9e6a;
+ --spring:cubic-bezier(.2,.9,.25,1.18);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:#0b1d19;line-height:1.5;overflow-x:hidden}
+.cg{font-family:"Cormorant Garamond",Georgia,serif}
+.site{max-width:520px;margin:0 auto;background:var(--paper);min-height:100vh;position:relative;overflow:hidden}
+/* glass header with view switch */
+.hd{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:rgba(19,48,42,.7);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);color:#f5ede2}
+.mk{font:700 21px/1 "Cormorant Garamond",serif;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.mk i{width:22px;height:22px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(230,163,127,.6) 40%,rgba(200,115,79,.9));box-shadow:0 0 14px rgba(230,163,127,.6)}
+.sw{position:relative;display:flex;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:30px;padding:3px}
+.sw .k{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:30px;background:var(--sand);transition:transform .5s var(--spring)}
+.sw.own .k{transform:translateX(100%)}
+.sw button{position:relative;z-index:1;border:0;background:none;color:#e8dccb;font:800 12px "DM Sans";padding:8px 12px;border-radius:30px;cursor:pointer;transition:color .3s}
+.sw button.on{color:var(--forest)}
+/* hero */
+.hero{position:relative;min-height:640px;color:#fbf3e8;overflow:hidden;background:radial-gradient(100% 60% at 50% 70%,#2c5a4e 0,transparent 65%),radial-gradient(60% 40% at 90% 10%,rgba(200,115,79,.35),transparent 70%),linear-gradient(180deg,#13302a 0,#0f2823 100%)}
+.hero-top{position:relative;z-index:3;padding:30px 22px 0}
+.eyebrow{font:800 11px "DM Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--clay2);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:26px;height:1.5px;background:var(--clay2)}
+h1{font:700 50px/.95 "Cormorant Garamond",serif;margin:14px 0 12px;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--clay2)}
+h1 .w{display:inline-block;opacity:0;transform:translateY(34px);animation:rise 1s var(--spring) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero-top p{color:#cfdcd5;font-size:15px;max-width:330px}
+#cups{position:absolute;left:0;right:0;top:250px;height:270px;width:100%;z-index:1}
+.cfb{position:absolute;left:0;right:0;top:280px;height:220px;display:none;z-index:1}
+.no3d .cfb{display:block}
+.cfb span{position:absolute;bottom:40px;width:74px;height:66px;border-radius:50% 50% 8px 8px/70% 70% 8px 8px;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75),rgba(255,255,255,.08) 38%,rgba(230,163,127,.28) 70%,rgba(200,115,79,.45));border:1.5px solid rgba(255,255,255,.35);box-shadow:inset 0 -8px 18px rgba(200,115,79,.35),0 20px 30px rgba(0,0,0,.3);animation:float 4s ease-in-out infinite}
+.cfb span:nth-child(1){left:12%;animation-delay:-.5s}.cfb span:nth-child(2){left:40%;bottom:70px;transform:scale(1.2);animation-delay:-1.4s}.cfb span:nth-child(3){left:68%;animation-delay:-2.2s}
+@keyframes float{50%{translate:0 -12px}}
+.hero-bot{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 22px 24px;background:linear-gradient(0deg,#0f2823 40%,transparent)}
+.row2{display:flex;gap:10px}
+.b-main{position:relative;overflow:hidden;flex:1.5;border:0;border-radius:40px;padding:16px 12px;font:800 15.5px "DM Sans";color:#2a140a;background:linear-gradient(135deg,var(--clay2),var(--clay));box-shadow:0 14px 34px rgba(200,115,79,.45);cursor:pointer;transition:transform .35s var(--spring)}
+.b-main:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);animation:shine 3.4s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.b-alt{flex:1;border:1.5px solid rgba(255,255,255,.3);border-radius:40px;background:rgba(255,255,255,.07);color:#fbf3e8;font:700 14px "DM Sans";cursor:pointer;backdrop-filter:blur(6px);transition:transform .35s var(--spring)}
+.b-main:active,.b-alt:active{transform:scale(.94)}
+.loc{margin-top:14px;font-size:13px;color:#a9bfb6;display:flex;align-items:center;gap:8px}
+.loc i{width:7px;height:7px;border-radius:50%;background:#6fe0a8;animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(111,224,168,.7)}70%,100%{box-shadow:0 0 0 9px rgba(111,224,168,0)}}
+/* ribbon */
+.rib{background:var(--sand);color:var(--forest);white-space:nowrap;overflow:hidden;font:italic 600 20px "Cormorant Garamond",serif;padding:10px 0;border-bottom:1px solid var(--line)}
+.rib div{display:inline-block;animation:mq 26s linear infinite}.rib span{margin:0 14px}.rib b{color:var(--clay);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:34px 20px}
+h2{font:700 34px/1.05 "Cormorant Garamond",serif;margin-bottom:6px}
+.lead{color:var(--muted);font-size:14px;margin-bottom:18px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* for whom chips */
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.who button{border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:9px 14px;font:700 13px "DM Sans";color:var(--forest);cursor:pointer;transition:transform .35s var(--spring),background .3s,color .3s}
+.who button.sel{background:var(--forest);color:#fff;border-color:var(--forest);transform:scale(1.04)}
+.whyt{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-size:14px;min-height:72px;transition:opacity .3s}
+/* treatments accordion */
+.tl{display:grid;gap:10px}
+.tr-i{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 20px rgba(19,48,42,.05);transition:box-shadow .3s}
+.tr-i.open{box-shadow:0 14px 30px rgba(19,48,42,.12)}
+.tr-h{width:100%;display:flex;align-items:center;gap:12px;padding:14px;border:0;background:none;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.tr-h .dot{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:20px;background:linear-gradient(140deg,#f6e3d6,#efd0bd)}
+.tr-h b{display:block;font:700 21px/1.1 "Cormorant Garamond",serif}
+.tr-h small{color:var(--muted);font-size:12.5px}
+.tr-h .pl{margin-left:auto;width:28px;height:28px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-weight:800;color:var(--clay);transition:transform .4s var(--spring)}
+.tr-i.open .pl{transform:rotate(45deg)}
+.tr-b{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.tr-i.open .tr-b{max-height:200px}
+.tr-b div{padding:0 14px 14px 70px;font-size:13.5px;color:var(--muted)}
+.tr-b button{margin-top:10px;border:0;border-radius:30px;padding:9px 14px;font:800 13px "DM Sans";background:var(--forest);color:#fff;cursor:pointer}
+.note{background:#fff7ea;border:1px solid #ecd9b4;border-radius:14px;padding:11px 13px;font-size:12.5px;color:#6b5418;margin-top:14px}
+/* visit */
+.visit{background:linear-gradient(160deg,var(--forest),var(--forest2));color:#f2ebe0;border-radius:26px;padding:22px;position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .25s ease-out}
+.visit:after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(230,163,127,.45),transparent 65%)}
+.visit .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.18),transparent 45%);pointer-events:none}
+.visit h3{font:700 28px "Cormorant Garamond",serif}
+.visit p{font-size:14px;color:#c8d6cf;margin:6px 0 14px}
+.visit .g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.visit .g div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px}
+.visit small{font:800 10.5px "DM Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--clay2)}
+.visit b{display:block;font-size:15px;margin-top:3px}
+.visit .row2{margin-top:16px}
+footer{padding:24px 20px 30px;text-align:center;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+/* booking overlay (full screen, slides in) */
+.bk{position:fixed;inset:0;z-index:50;display:flex;justify-content:center;pointer-events:none}
+.bk .scr{width:100%;max-width:520px;height:100%;background:var(--paper);overflow:auto;transform:translateX(105%);transition:transform .6s var(--spring);visibility:hidden}
+.bk.show{pointer-events:auto}.bk.show .scr{transform:none;visibility:visible}
+.bk-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:12px 16px;background:rgba(251,248,243,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bk-top button{width:38px;height:38px;border-radius:50%;border:0;background:var(--sand);font:800 18px "DM Sans";color:var(--forest);cursor:pointer}
+.bk-top b{font:700 22px "Cormorant Garamond",serif}
+.bk-top span{margin-left:auto;font:800 12px "DM Sans";color:var(--clay)}
+.bk-in{padding:16px 18px 28px}
+.st{display:none;animation:stin .5s var(--spring)}.st.on{display:block}
+@keyframes stin{from{opacity:0;transform:translateY(18px)}}
+.bk-in h3{font:700 28px "Cormorant Garamond",serif;margin-bottom:2px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:14px}
+.tr{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:13px;margin-bottom:9px;cursor:pointer;font:inherit;color:inherit;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.tr b{display:block;font:700 15px "DM Sans"}.tr small{color:var(--muted);font-size:12px}
+.tr .rd{margin-left:auto;flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);transition:all .3s}
+.tr.sel{border-color:var(--clay);background:#fdf3ec;transform:scale(1.02)}
+.tr.sel .rd{border:7px solid var(--clay)}
+.cal{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px}
+.cal .mh{display:flex;justify-content:space-between;align-items:center;font:700 20px "Cormorant Garamond",serif;margin-bottom:8px}
+.cal .mh button{border:0;background:var(--sand);width:32px;height:32px;border-radius:50%;cursor:pointer;font-weight:800;color:var(--forest)}
+.cal .mh button:disabled{opacity:.35;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.grid .dn{font:800 10.5px "DM Sans";color:var(--muted);padding:4px 0}
+.grid button{aspect-ratio:1;border:0;border-radius:12px;background:none;font:700 14px "DM Sans";color:var(--ink);cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.grid button:disabled{color:#c9c2b7;cursor:default}
+.grid button.sel{background:var(--forest);color:#fff;transform:scale(1.08)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.slot{border:1.5px solid var(--line);border-radius:14px;padding:11px 0;background:#fff;font:700 14px "DM Sans";cursor:pointer;color:var(--ink);transition:transform .3s var(--spring),background .3s,border-color .3s}
+.slot.sel{background:var(--clay);border-color:var(--clay);color:#fff;transform:scale(1.05)}
+.slot:disabled{opacity:.4;text-decoration:line-through;cursor:default}
+label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px}
+input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px "DM Sans";background:#fff;transition:border-color .3s,box-shadow .3s}
+input:focus{outline:0;border-color:var(--clay);box-shadow:0 0 0 4px rgba(200,115,79,.18)}
+.cta{width:100%;margin-top:18px;border:0;border-radius:40px;padding:16px;font:800 16px "DM Sans";color:#fff;background:linear-gradient(135deg,var(--forest2),var(--forest));cursor:pointer;transition:transform .35s var(--spring)}
+.cta:active{transform:scale(.96)}
+.cta.cl{background:linear-gradient(135deg,var(--clay2),var(--clay));color:#2a140a}
+.err{color:#b23a2a;font-size:12.5px;font-weight:700;margin-top:8px;min-height:16px}
+.recap{background:var(--sand);border-radius:16px;padding:12px 14px;font-size:13.5px}
+.okbox{text-align:center;padding-top:20px}
+.tk{width:96px;height:96px;margin:0 auto 14px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.okbox.play circle{animation:draw .7s var(--ease) forwards}.okbox.play path{animation:draw .45s .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.demo{font-size:11.5px;color:#8a6a12;text-align:center;margin-top:14px}
+/* owner */
+#owner{display:none;padding:24px 18px 30px}
+.dayhd{display:flex;justify-content:space-between;align-items:flex-end;margin:8px 0 14px}
+.dayhd b{font:700 26px "Cormorant Garamond",serif}
+.dayhd span{white-space:nowrap;flex:none;font:800 12px "DM Sans";color:var(--clay);background:#fdf3ec;padding:5px 10px;border-radius:20px}
+.tline{position:relative;padding-left:62px}
+.tline:before{content:"";position:absolute;left:50px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.bkg{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(19,48,42,.05)}
+.bkg:before{content:"";position:absolute;left:-17px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 4px var(--paper)}
+.bkg .tm{position:absolute;left:-62px;top:12px;width:40px;text-align:right;font:800 12.5px "DM Sans";color:var(--forest)}
+.bkg b{display:block;font:700 18px "Cormorant Garamond",serif;padding-right:92px}
+.bkg .wh{font-size:12.5px;color:var(--muted)}
+.bkg.fresh{animation:slidein .7s var(--spring);border-color:var(--clay);box-shadow:0 0 0 4px rgba(200,115,79,.2)}
+@keyframes slidein{from{opacity:0;transform:translateX(30px)}}
+.tag{position:absolute;right:12px;top:12px;font:800 10.5px "DM Sans";padding:3px 8px;border-radius:8px;background:#e6f4ec;color:#22744d}
+.tag.new{background:#fdeadf;color:#9c4a25}
+.ct{display:flex;gap:8px;margin-top:10px}.ct a{flex:1;text-align:center;text-decoration:none;font:800 12.5px "DM Sans";padding:9px 0;border-radius:30px;background:var(--sand);color:var(--forest);transition:transform .3s var(--spring)}.ct a:active{transform:scale(.94)}.ct a.p{background:var(--forest);color:#fff}
+h4{font:800 12px "DM Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="site">
+  <div class="hd"><div class="mk"><i></i>AP Cupping</div><div class="sw" id="sw"><div class="k"></div><button class="on" id="vC" onclick="view('c')">Customer</button><button id="vO" onclick="view('o')">Owner view</button></div></div>
+
+  <div id="cust">
+    <header class="hero" id="hero">
+      <div class="hero-top">
+        <div class="eyebrow">Cupping · massage · recovery</div>
+        <h1 id="h1">Ease the <em>tension.</em> Move freely.</h1>
+        <p>Sports massage, wet cupping (hijama) and recovery sessions on Nelson Street, Bolton.</p>
+      </div>
+      <canvas id="cups"></canvas>
+      <div class="cfb"><span></span><span></span><span></span></div>
+      <div class="hero-bot">
+        <div class="row2">
+          <button class="b-main" onclick="openBk()" data-step="1">Book a treatment</button>
+          <button class="b-alt" onclick="go('treat')">Treatments</button>
+        </div>
+        <div class="loc"><i></i>Nelson Street, Bolton · booking online</div>
+      </div>
+    </header>
+
+    <div class="rib"><div><span>Sports massage</span><b>·</b><span>Wet cupping</span><b>·</b><span>Recovery sessions</span><b>·</b><span>Upper body MOT</span><b>·</b><span>Sports massage</span><b>·</b><span>Wet cupping</span><b>·</b><span>Recovery sessions</span><b>·</b><span>Upper body MOT</span><b>·</b></div></div>
+
+    <section>
+      <div class="rv"><h2>Is it for me?</h2><p class="lead">Tap the one that sounds like you.</p></div>
+      <div class="who rv" id="who">
+        <button onclick="who(this,0)" class="sel">I train at the gym</button>
+        <button onclick="who(this,1)">I sit at a desk all day</button>
+        <button onclick="who(this,2)">I feel tight and stiff</button>
+      </div>
+      <div class="whyt rv" id="whyt"></div>
+    </section>
+
+    <section id="treat" style="background:#fff">
+      <div class="rv"><h2>Treatments</h2><p class="lead">Your full treatment list on one page, not hidden in Instagram highlights. Tap one to read more.</p></div>
+      <div class="tl" id="tl"></div>
+      <div class="note rv">Prices are on the booking page. Preview note: treatment names are from your public booking page; the short descriptions are examples for you to edit.</div>
+    </section>
+
+    <section id="visit">
+      <div class="visit rv tilt"><div class="gl"></div>
+        <h3>Visit the clinic</h3><p>Book online any time, day or night. No need to message and wait.</p>
+        <div class="g"><div><small>Where</small><b>Nelson Street, Bolton</b></div><div><small>Hours</small><b>Example, to be confirmed</b></div></div>
+        <div class="row2"><button class="b-main" onclick="openBk()">Book now</button><button class="b-alt" onclick="go('treat')">Treatments</button></div>
+      </div>
+    </section>
+    <footer>Free preview made for AP Cupping Clinic by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Today's bookings</h2>
+    <p class="lead">Every booking comes with the treatment, time, and the client's name, mobile and email. On the real site this all stays in the booking app you already use.</p>
+    <div class="dayhd"><b id="today">Today</b><span id="cnt">3 booked</span></div>
+    <div class="tline" id="tdy">
+      <div class="bkg"><span class="tm">10:00</span><span class="tag">Confirmed</span><b>Sports Massage</b><div class="wh">Client 1 · 07700 900001 · client1@example.com</div><div class="ct"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:client1@example.com">Email</a></div></div>
+      <div class="bkg"><span class="tm">13:30</span><span class="tag">Confirmed</span><b>Wet Cupping: Hijama (Upper Body)</b><div class="wh">Client 2 · 07700 900002 · client2@example.com</div><div class="ct"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:client2@example.com">Email</a></div></div>
+      <div class="bkg"><span class="tm">17:00</span><span class="tag">Confirmed</span><b>Focussed Recovery Session</b><div class="wh">Client 3 · 07700 900003 · client3@example.com</div><div class="ct"><a class="p" href="tel:07700900003">Call</a><a href="sms:07700900003">Text</a><a href="mailto:client3@example.com">Email</a></div></div>
+    </div>
+    <h4>New online bookings</h4>
+    <div class="tline" id="newb"><div class="bkg" id="none" style="color:var(--muted);font-size:13px">Nothing new yet. Try a booking in the Customer view.</div></div>
+    <p class="demo">Example entries only (made-up names, numbers and emails).</p>
+  </div>
+</div>
+
+<div class="bk" id="bk"><div class="scr" id="scr">
+  <div class="bk-top"><button onclick="back()" aria-label="Back">←</button><b id="bkt">Choose a treatment</b><span id="bks">1 of 3</span></div>
+  <div class="bk-in">
+    <div class="st on" id="st1">
+      <p class="sub">Pick what you'd like. Prices are shown on the booking page.</p>
+      <div id="trs"></div>
+      <div class="err" id="e1"></div>
+      <button class="cta" onclick="toStep(2)">Choose a time</button>
+    </div>
+    <div class="st" id="st2">
+      <div class="cal"><div class="mh"><button id="pm" onclick="mon(-1)" aria-label="Previous month">‹</button><span id="mlab"></span><button id="nm2" onclick="mon(1)" aria-label="Next month">›</button></div><div class="grid" id="grid"></div></div>
+      <div class="slots" id="slots"></div>
+      <div class="err" id="e2"></div>
+      <button class="cta" onclick="toStep(3)">Next</button>
+    </div>
+    <div class="st" id="st3">
+      <div class="recap" id="recap"></div>
+      <label for="nm">Name</label><input id="nm" placeholder="Your name" autocomplete="name" data-step="5" data-fill="Sam">
+      <label for="ph">Mobile</label><input id="ph" type="tel" inputmode="tel" placeholder="07..." autocomplete="tel" data-step="6" data-fill="07700 900123">
+      <label for="em">Email</label><input id="em" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email">
+      <div class="err" id="e3"></div>
+      <button class="cta cl" onclick="confirmBk()" data-step="7">Confirm booking</button>
+    </div>
+    <div class="st okbox" id="st4">
+      <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+      <h3>Booked ✓</h3>
+      <p class="sub" style="margin-top:6px">You'll get a confirmation by text and email.</p>
+      <div class="recap" id="recap2" style="text-align:left"></div>
+      <div class="note" style="text-align:left">On the real site, this button opens the booking app you already use, so your diary stays in one place.</div>
+      <button class="cta cl" onclick="view('o')" data-step="8">See it as the owner →</button><button class="cta" onclick="closeBk()">Done</button>
+    </div>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(()=>{const h=$('h1');const parts=h.innerHTML.split(/ (?![^<]*>)/);h.innerHTML=parts.map((w,i)=>'<span class="w" style="animation-delay:'+(.15+i*.11)+'s">'+w+'</span>').join(' ')})();
+function go(id){$(id).scrollIntoView({behavior:reduce?'auto':'smooth'})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+// treatments (names from the public booking page)
+const T=[['Sports Massage','💪','Hands-on work on tight muscles after training or a long week.'],
+ ['Wet Cupping: Hijama (Upper Body)','🫙','Cupping focused on the back, neck and shoulders.'],
+ ['Wet Cupping: Hijama (Full Body)','🌿','A longer cupping session covering the whole body.'],
+ ['Focussed Recovery Session','🔄','For one problem area, to help you recover and move better.'],
+ ['Upper Body MOT','🩺','A check and treatment for the neck, shoulders and upper back.'],
+ ['VIP Platinum Package','✨','The fullest session, combining several treatments.']];
+$('tl').innerHTML=T.map((t,i)=>'<div class="tr-i rv"><button class="tr-h" onclick="acc(this)"><span class="dot">'+t[1]+'</span><span><b>'+t[0]+'</b><small>Example description</small></span><span class="pl">+</span></button><div class="tr-b"><div>'+t[2]+'<br><button onclick="openBk('+i+')">Book this</button></div></div></div>').join('');
+$('trs').innerHTML=T.map((t,i)=>'<button class="tr" onclick="pickT(this,1)" data-i="'+i+'"'+(i===1?' data-step="2"':'')+'><span class="dot" style="font-size:20px">'+t[1]+'</span><span><b>'+t[0]+'</b><small>Prices on the booking page</small></span><span class="rd"></span></button>').join('');
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+function acc(b){const it=b.parentElement,o=it.classList.contains('open');document.querySelectorAll('.tr-i').forEach(x=>x.classList.remove('open'));if(!o)it.classList.add('open')}
+const W=['Training hard is easier when your muscles recover. A sports massage or focussed recovery session works on the areas you use most.','Hours at a desk leave the neck, shoulders and upper back tight. The Upper Body MOT or upper body cupping is made for that.','If you feel stiff, tight or run down, start with a sports massage or cupping and see how you feel.'];
+function who(b,i){document.querySelectorAll('#who button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const w=$('whyt');w.style.opacity=0;setTimeout(()=>{w.textContent=W[i];w.style.opacity=1},180)}
+$('whyt').textContent=W[0];
+// tilt
+document.querySelectorAll('.tilt').forEach(c=>{const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='perspective(800px) rotateY('+((px-.5)*10)+'deg) rotateX('+((.5-py)*8)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// booking
+let cur=1,chosen=null,day=null,slot=null,mOff=0,nNew=0;
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'],DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+function pickT(b,adv){document.querySelectorAll('.tr').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');chosen=+b.dataset.i;if(adv)setTimeout(()=>{if(cur===1&&$('bk').classList.contains('show'))toStep(2)},450)}
+function openBk(i){$('bk').classList.add('show');if(i!==undefined){const b=document.querySelector('.tr[data-i="'+i+'"]');pickT(b)}toStep(1,true)}
+function closeBk(){$('bk').classList.remove('show');setTimeout(()=>{$('st4').classList.remove('play')},500)}
+function back(){if(cur>1&&cur<4)toStep(cur-1,true);else closeBk()}
+const titles=['Choose a treatment','Pick a day and time','Your details','Booked'];
+function toStep(n,force){
+ if(!force){if(n===2&&chosen===null){$('e1').textContent='Pick a treatment first.';return}
+  if(n===3&&(!day||!slot)){$('e2').textContent='Pick a day and a time.';return}}
+ $('e1').textContent=$('e2').textContent='';cur=n;
+ document.querySelectorAll('.st').forEach((s,i)=>s.classList.toggle('on',i===n-1));$('bkt').textContent=titles[n-1];$('bks').textContent=n<4?n+' of 3':'Done';$('scr').scrollTop=0;
+ if(n===2)drawCal();if(n===3)$('recap').innerHTML='<b>'+esc(T[chosen][0])+'</b><br>'+esc(fmt(day))+' at '+esc(slot)}
+function fmt(d){return DN[(d.getDay()+6)%7]+' '+d.getDate()+' '+MN[d.getMonth()]}
+function drawCal(){const now=new Date();now.setHours(0,0,0,0);const first=new Date(now.getFullYear(),now.getMonth()+mOff,1);$('mlab').textContent=MN[first.getMonth()]+' '+first.getFullYear();$('pm').disabled=mOff===0;$('nm2').disabled=mOff>=2;
+ const g=$('grid');g.innerHTML=DN.map(d=>'<div class="dn">'+d[0]+'</div>').join('');const pad=(first.getDay()+6)%7;for(let i=0;i<pad;i++)g.insertAdjacentHTML('beforeend','<span></span>');
+ const days=new Date(first.getFullYear(),first.getMonth()+1,0).getDate();let firstOpen=null;
+ for(let d=1;d<=days;d++){const dt=new Date(first.getFullYear(),first.getMonth(),d);const b=document.createElement('button');b.textContent=d;const closed=dt<=now||dt.getDay()===0;b.disabled=closed;
+  if(!closed&&!firstOpen){firstOpen=b}
+  if(day&&+dt===+day)b.classList.add('sel');b.onclick=()=>{g.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');day=dt;if(slot&&[...$('slots').children].some(x=>x.textContent===slot&&x.disabled))slot=null;drawSlots()};g.appendChild(b)}
+ if(firstOpen&&mOff===0){firstOpen.dataset.step='3'}
+ drawSlots()}
+function mon(d){mOff=Math.max(0,Math.min(2,mOff+d));drawCal()}
+function drawSlots(){const s=$('slots');
+ const ts=['10:00','11:30','13:00','14:30','16:00','17:30'];s.innerHTML='';ts.forEach((t,i)=>{const b=document.createElement('button');b.className='slot';b.textContent=t;b.disabled=!!day&&i!==1&&(day.getDate()+i)%4===0;if(i===1)b.dataset.step='4';if(t===slot)b.classList.add('sel');b.onclick=()=>{s.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');slot=t;if(day)setTimeout(()=>{if(cur===2)toStep(3)},450)};s.appendChild(b)})}
+function confirmBk(){const nm=$('nm').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim();
+ if(!nm||!ph){$('e3').textContent='Add your name and mobile so the clinic can reach you.';return}$('e3').textContent='';
+ $('recap2').innerHTML=$('recap').innerHTML+'<br>'+esc(nm)+' · '+esc(ph);toStep(4,true);$('st4').classList.add('play');
+ const tel=ph.replace(/\s/g,''),mail=em||'newclient@example.com';const n=$('none');if(n)n.remove();nNew++;
+ const e=document.createElement('div');e.className='bkg fresh';e.innerHTML='<span class="tm">'+esc(slot)+'</span><span class="tag new">New · just now</span><b>'+esc(T[chosen][0])+'</b><div class="wh">'+esc(fmt(day))+'<br>'+esc(nm)+' · '+esc(ph)+' · '+esc(mail)+'</div><div class="ct"><a class="p" href="tel:'+esc(tel)+'">Call</a><a href="sms:'+esc(tel)+'">Text</a><a href="mailto:'+esc(mail)+'">Email</a></div>';
+ $('newb').prepend(e)}
+function view(w){closeBk();$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';$('vC').classList.toggle('on',w==='c');$('vO').classList.toggle('on',w==='o');$('sw').classList.toggle('own',w==='o');window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})}
+drawCal();if(!$('grid').querySelector('button:not(:disabled)')){mOff=1;drawCal();const f=$('grid').querySelector('button:not(:disabled)');if(f)f.dataset.step='3'}
+(()=>{const d=new Date();$('today').textContent='Today, '+fmt(d)})();
+
+// 3D hero: glass cupping cups (three.js), CSS fallback
+(function(){const hero=$('hero');if(!window.THREE){hero.classList.add('no3d');return}
+ let R;try{R=new THREE.WebGLRenderer({canvas:$('cups'),antialias:true,alpha:true})}catch(e){hero.classList.add('no3d');return}
+ const cv=$('cups');const BOT=navigator.webdriver;R.setPixelRatio(BOT?.75:Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(34,1,.1,100);C.position.set(0,2.4,10);C.lookAt(0,.6,0);
+ S.add(new THREE.AmbientLight(0xfff1e4,.55));const k=new THREE.DirectionalLight(0xffffff,1);k.position.set(3,6,5);S.add(k);
+ const warm=new THREE.PointLight(0xe6a37f,2,14);warm.position.set(-3,2,3);S.add(warm);const cool=new THREE.PointLight(0x6fe0a8,.8,12);cool.position.set(3,1,-2);S.add(cool);
+ const glass=new THREE.MeshPhongMaterial({color:0xf3d9c8,specular:0xffffff,shininess:120,transparent:true,opacity:.5,side:THREE.DoubleSide});
+ const rim=new THREE.MeshStandardMaterial({color:0xe6a37f,roughness:.3,metalness:.5});
+ const valve=new THREE.MeshStandardMaterial({color:0x1f4a40,roughness:.4});
+ const pts=[];for(let i=0;i<=24;i++){const a=i/24*Math.PI/2;pts.push(new THREE.Vector2(Math.cos(a)*.9+.02,Math.sin(a)*1.1))}
+ const cupGeo=new THREE.LatheGeometry(pts,48);
+ const ring=new THREE.Group();S.add(ring);const cups=[];
+ for(let i=0;i<5;i++){const g=new THREE.Group();const c=new THREE.Mesh(cupGeo,glass);g.add(c);
+  const r=new THREE.Mesh(new THREE.TorusGeometry(.92,.05,12,48),rim);r.rotation.x=Math.PI/2;g.add(r);
+  const v=new THREE.Mesh(new THREE.CylinderGeometry(.12,.16,.35,16),valve);v.position.y=1.25;g.add(v);
+  const a=i/5*Math.PI*2;g.position.set(Math.cos(a)*2.6,0,Math.sin(a)*2.6);g.userData={a,o:i*1.3};ring.add(g);cups.push(g)}
+ const pad=new THREE.Mesh(new THREE.CylinderGeometry(3.6,3.8,.12,64),new THREE.MeshStandardMaterial({color:0x1f4a40,roughness:.6}));pad.position.y=-.4;S.add(pad);
+ const halo=new THREE.Mesh(new THREE.TorusGeometry(3.65,.025,8,120),new THREE.MeshBasicMaterial({color:0xe6a37f}));halo.rotation.x=Math.PI/2;halo.position.y=-.33;S.add(halo);
+ const dust=new THREE.Group();for(let i=0;i<40;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.03,6,6),new THREE.MeshBasicMaterial({color:i%2?0xe6a37f:0xf5ede2}));m.position.set((Math.random()-.5)*9,Math.random()*4-.5,(Math.random()-.5)*5);dust.add(m)}S.add(dust);
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ let paused=false;new IntersectionObserver(es=>{paused=!es[0].isIntersecting}).observe(cv);const clk=new THREE.Clock();let lastF=0;(function loop(now){requestAnimationFrame(loop);if(paused||document.querySelector('.bk.show,.sheet.show')||(BOT&&(now-lastF<100||now>2500)))return;lastF=now||0;const t=reduce?0:clk.getElapsedTime();
+  ring.rotation.y=t*.25+tx*.8;S.rotation.x=ty*.12;cups.forEach(c=>{c.position.y=-.1+Math.sin(t*1.3+c.userData.o)*.18;c.rotation.z=Math.sin(t+c.userData.o)*.08});dust.rotation.y=-t*.04;
+  R.render(S,C)})();
+})();
+</script>
+</body>
+</html>

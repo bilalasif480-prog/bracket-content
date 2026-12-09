@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f3d3a">
+<title>Demi &amp; Dogs, Little Lever · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0f3d3a;--teal2:#16605a;--mint:#bfe8d6;--sun:#ffc845;--coral:#ff7a59;--sand:#fff8ec;--paper:#fffdf8;--ink:#13211f;--muted:#5f6f6c;--line:#e6dfcf;--ok:#16a36a;
+ --spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:#0b2b29;line-height:1.45;overflow-x:hidden}
+.disp{font-family:"Bricolage Grotesque","DM Sans",sans-serif}
+.wrap{max-width:560px;margin:0 auto;background:var(--paper);min-height:100vh;position:relative;overflow:hidden}
+/* glass top bar */
+.bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(15,61,58,.78);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);color:#fff}
+.logo{font:800 17px "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.logo span{color:var(--sun)}
+.seg{margin-left:auto;position:relative;display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+.seg button{position:relative;z-index:1;border:0;background:none;color:#d6efe7;font:800 12.5px "DM Sans";padding:8px 12px;border-radius:999px;cursor:pointer;transition:color .3s}
+.seg button.on{color:var(--teal)}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--sun);transition:transform .55s var(--spring)}
+.seg.own .pill{transform:translateX(100%)}
+/* hero */
+.hero{position:relative;min-height:600px;padding:26px 20px 28px;color:#fff;overflow:hidden;
+ background:radial-gradient(80% 60% at 85% 20%,#1f7d72 0,transparent 60%),radial-gradient(70% 50% at 0% 90%,#0a2725 0,transparent 70%),linear-gradient(165deg,#0f3d3a,#124a45 60%,#0d3532)}
+#paw3d{position:absolute;left:0;right:0;top:40px;height:330px;width:100%}
+.fb{position:absolute;left:50%;top:70px;width:250px;height:250px;margin-left:-125px;pointer-events:none}
+.fb .p{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c7,var(--sun) 45%,#e09a12);box-shadow:0 18px 40px rgba(0,0,0,.35),inset -8px -10px 18px rgba(0,0,0,.15)}
+.fb .main{width:120px;height:104px;left:65px;top:118px;border-radius:48% 48% 44% 44%}
+.fb .t1{width:52px;height:62px;left:28px;top:62px;transform:rotate(-22deg)}
+.fb .t2{width:54px;height:66px;left:82px;top:30px;transform:rotate(-6deg)}
+.fb .t3{width:54px;height:66px;left:142px;top:34px;transform:rotate(8deg)}
+.fb .t4{width:52px;height:62px;left:192px;top:70px;transform:rotate(24deg)}
+.fb{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
+.has3d .fb{display:none}
+.ball{position:absolute;right:26px;top:96px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4ff9a,#c9e22a 55%,#95ad10);box-shadow:0 10px 20px rgba(0,0,0,.3);animation:bounce 1.6s cubic-bezier(.5,0,.5,1) infinite}
+.ball:before,.ball:after{content:"";position:absolute;inset:6px;border:3px solid rgba(255,255,255,.85);border-radius:50%;clip-path:inset(0 55% 0 0)}
+.ball:after{clip-path:inset(0 0 0 55%)}
+@keyframes bounce{50%{transform:translateY(34px) scaleY(.9)}}
+.has3d .ball{display:none}
+.htxt{position:relative;z-index:2;margin-top:330px}
+.chip{display:inline-flex;align-items:center;gap:8px;font:800 11px "DM Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--mint);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 11px;border-radius:999px}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--sun);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,200,69,.7)}70%,100%{box-shadow:0 0 0 9px rgba(255,200,69,0)}}
+h1{font:800 46px/.98 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;margin:12px 0 10px}
+h1 .w{display:inline-block;opacity:0;transform:translateY(28px) scale(.9);animation:rise .8s var(--spring) forwards}
+h1 em{font-style:normal;color:var(--sun)}
+@keyframes rise{to{opacity:1;transform:none}}
+.htxt p{color:#cfe6df;font-size:15.5px;max-width:34ch}
+.cta{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.btn{position:relative;overflow:hidden;border:0;border-radius:16px;font:800 15px "DM Sans";padding:15px 18px;cursor:pointer;transition:transform .35s var(--spring),box-shadow .35s}
+.btn:active{transform:scale(.94)}
+.bp{flex:1 1 100%;background:var(--sun);color:#2a1f00;box-shadow:0 14px 30px rgba(255,200,69,.35)}
+.bp:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 3s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.bs{flex:1;background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+/* ticker */
+.tick-strip{background:var(--coral);color:#fff;white-space:nowrap;overflow:hidden;font:800 13px "DM Sans";letter-spacing:.06em;text-transform:uppercase;padding:11px 0}
+.tick-strip div{display:inline-block;animation:marq 24s linear infinite}
+.tick-strip span{margin:0 16px}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:34px 20px}
+h2{font:800 30px/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin-bottom:6px}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s var(--ease),transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* now vs fixed */
+.nvf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nvf div{border-radius:18px;padding:14px;font-size:13px}
+.nvf .now{background:#fff1ec;border:1px solid #ffd2c4;color:#7a2d17}
+.nvf .fix{background:#e9f8f1;border:1px solid #bfe8d6;color:#0f4d3c}
+.nvf b{display:block;font:800 12px "DM Sans";letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.nvf li{margin:0 0 6px 16px}
+/* services: tilt cards */
+.svcs{display:grid;gap:12px;perspective:900px}
+.svc{position:relative;display:flex;gap:14px;align-items:center;padding:16px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px rgba(15,61,58,.08);transform-style:preserve-3d;transition:transform .25s ease-out;cursor:pointer;overflow:hidden;text-align:left;width:100%;font:inherit;color:inherit}
+.svc .ic{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;transform:translateZ(24px);box-shadow:0 8px 16px rgba(0,0,0,.12)}
+.svc:nth-child(1) .ic{background:linear-gradient(135deg,#ffe7a3,var(--sun))}
+.svc:nth-child(2) .ic{background:linear-gradient(135deg,#c9f0df,#7fd1b0)}
+.svc:nth-child(3) .ic{background:linear-gradient(135deg,#ffd6c9,var(--coral))}
+.svc b{display:block;font:800 18px "Bricolage Grotesque",sans-serif;transform:translateZ(18px)}
+.svc small{color:var(--muted);font-size:13px;display:block;transform:translateZ(10px)}
+.svc .go{margin-left:auto;font:800 12px "DM Sans";color:var(--teal2);background:#e9f8f1;border-radius:999px;padding:6px 10px;white-space:nowrap}
+.svc .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.7),transparent 45%);mix-blend-mode:soft-light}
+/* booking card */
+#book{background:linear-gradient(180deg,var(--paper),var(--sand))}
+.card{background:#fff;border-radius:26px;padding:18px;border:1px solid var(--line);box-shadow:0 20px 40px rgba(15,61,58,.1)}
+.prog{display:flex;gap:6px;margin-bottom:16px}
+.prog i{flex:1;height:6px;border-radius:3px;background:#ece6d8;overflow:hidden;position:relative}
+.prog i:after{content:"";position:absolute;inset:0;background:var(--teal2);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--spring)}
+.prog i.on:after{transform:scaleX(1)}
+.stp{display:none;animation:in .55s var(--spring)}
+.stp.on{display:block}
+@keyframes in{from{opacity:0;transform:translateX(30px)}}
+.stp h3{font:800 21px "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.opt{border:1.5px solid var(--line);border-radius:16px;padding:12px;background:#fff;text-align:left;cursor:pointer;font:700 14px "DM Sans";color:var(--ink);transition:transform .35s var(--spring),border-color .3s,background .3s}
+.opt small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.opt:active{transform:scale(.95)}
+.opt.sel{border-color:var(--teal2);background:#eaf7f2;transform:scale(1.03)}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:none;width:62px;border:1.5px solid var(--line);border-radius:16px;padding:10px 0;text-align:center;background:#fff;cursor:pointer;font:700 12px "DM Sans";color:var(--muted);transition:transform .35s var(--spring),background .3s,border-color .3s}
+.day b{display:block;font:800 20px "Bricolage Grotesque";color:var(--ink)}
+.day.sel{background:var(--teal);border-color:var(--teal);color:#cfe6df;transform:translateY(-3px)}
+.day.sel b{color:#fff}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.tm{border:1.5px solid var(--line);border-radius:12px;padding:10px 0;background:#fff;font:800 14px "DM Sans";cursor:pointer;color:var(--ink);transition:transform .35s var(--spring),background .3s}
+.tm.sel{background:var(--sun);border-color:var(--sun);transform:scale(1.05)}
+label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px}
+input,select{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px "DM Sans";background:#fff;color:var(--ink);transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus{outline:0;border-color:var(--teal2);box-shadow:0 0 0 4px rgba(22,96,90,.15)}
+.row{display:flex;gap:10px;margin-top:16px}
+.next{flex:1;border:0;border-radius:16px;background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;font:800 16px "DM Sans";padding:15px;cursor:pointer;transition:transform .35s var(--spring),opacity .3s}
+.next:active{transform:scale(.96)}
+.back{border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:0 16px;font:800 14px "DM Sans";cursor:pointer;color:var(--muted)}
+.err{color:#b4321a;font-size:12.5px;margin-top:8px;min-height:1em}
+.okbox{text-align:center;padding:8px 4px}
+.tk{width:88px;height:88px;margin:4px auto 12px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.okbox.play circle{animation:draw .7s var(--ease) forwards}.okbox.play path{animation:draw .45s .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sum{background:var(--sand);border-radius:16px;padding:12px 14px;text-align:left;font-size:13.5px;margin:12px 0}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.sum span{color:var(--muted)}
+.demo{font-size:11.5px;color:#7a5a00;text-align:center;margin-top:12px;background:#fff6dc;border-radius:10px;padding:7px}
+/* hours */
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}
+.hc small{color:var(--muted);font:800 11px "DM Sans";letter-spacing:.1em;text-transform:uppercase}
+.hc b{display:block;font:800 19px "Bricolage Grotesque";margin-top:3px}
+.note{background:#fff6dc;border:1px solid #f1dc9a;border-radius:14px;padding:11px 13px;font-size:12.5px;color:#6b5110;margin-top:12px}
+footer{padding:24px 20px 30px;text-align:center;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--teal2);font-weight:800}
+/* owner */
+#owner{display:none;padding:22px 18px 30px;background:var(--sand);min-height:100vh}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0 16px}
+.stats div{background:#fff;border-radius:18px;padding:12px 4px;text-align:center;font-size:12px;color:var(--muted);border:1px solid var(--line)}
+.stats strong{display:block;font:800 28px "Bricolage Grotesque";color:var(--teal)}
+.rq{background:#fff;border-radius:20px;padding:14px;margin-bottom:10px;border:1px solid var(--line);box-shadow:0 10px 22px rgba(15,61,58,.06);transition:opacity .4s}
+.rq.fresh{animation:drop .7s var(--spring);border-color:var(--sun);box-shadow:0 0 0 4px rgba(255,200,69,.25)}
+@keyframes drop{from{opacity:0;transform:translateY(-22px) scale(.95)}}
+.rq .top{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted)}
+.rq b{display:block;font:800 17px "Bricolage Grotesque";margin:4px 0 2px}
+.rq .who{font-size:13px;margin-top:4px}
+.tag{font:800 11px "DM Sans";padding:4px 9px;border-radius:999px;background:#fff1c9;color:#7a5600}
+.tag.ok{background:#e1f6ec;color:#0f7a4d}.tag.no{background:#fde4dc;color:#9a3216}
+.ct{display:flex;gap:7px;margin-top:10px}
+.ct a,.ct button{flex:1;text-align:center;text-decoration:none;font:800 13px "DM Sans";padding:10px 0;border-radius:12px;background:#eef5f3;color:var(--teal);border:0;cursor:pointer;transition:transform .3s var(--spring)}
+.ct a:active,.ct button:active{transform:scale(.93)}
+.ct a.p{background:var(--teal);color:#fff}
+.ct .acc{background:#e1f6ec;color:#0f7a4d}.ct .dec{background:#fde4dc;color:#9a3216}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,120px);background:var(--teal);color:#fff;font:700 14px "DM Sans";padding:12px 18px;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.25);transition:transform .5s var(--spring),opacity .3s;z-index:50;max-width:90%;opacity:0;pointer-events:none}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div class="logo">Demi <span>&amp;</span> Dogs</div>
+    <div class="seg" id="seg"><div class="pill"></div><button class="on" id="tC" onclick="tab('c')">Customer</button><button id="tO" onclick="tab('o')" data-step="9">Owner view</button></div>
+  </div>
+
+  <div id="cust">
+    <header class="hero">
+      <canvas id="paw3d"></canvas>
+      <div class="fb" aria-hidden="true"><i class="p t1"></i><i class="p t2"></i><i class="p t3"></i><i class="p t4"></i><i class="p main"></i></div>
+      <div class="ball" aria-hidden="true"></div>
+      <div class="htxt">
+        <div class="chip"><i></i>Little Lever · Bolton</div>
+        <h1 id="h1">Happy dogs, <em>booked in seconds.</em></h1>
+        <p>Dog grooming, walking and sitting in Little Lever. Send a booking request any time, day or night.</p>
+        <div class="cta">
+          <button class="btn bp" onclick="go('book')" data-step="1">Request a booking</button>
+          <button class="btn bs" onclick="go('services')">Services</button>
+          <button class="btn bs" onclick="go('hours')">Hours</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="tick-strip" aria-hidden="true"><div><span>Grooming</span><span>🐾</span><span>Dog walking</span><span>🐾</span><span>Dog sitting</span><span>🐾</span><span>Nervous dogs welcome</span><span>🐾</span><span>Grooming</span><span>🐾</span><span>Dog walking</span><span>🐾</span><span>Dog sitting</span><span>🐾</span><span>Nervous dogs welcome</span><span>🐾</span></div></div>
+
+    <section>
+      <div class="rv"><h2>What this fixes</h2><p class="lead">Right now customers find you through a Linktree. Here's the difference a proper site makes.</p></div>
+      <div class="nvf rv">
+        <div class="now"><b>Now</b><ul><li>Linktree only, no website</li><li>Booking means calling or messaging</li><li>Requests get lost in DMs</li></ul></div>
+        <div class="fix"><b>Fixed</b><ul><li>Your own site, found on Google</li><li>Book any time in under a minute</li><li>Every request in one list</li></ul></div>
+      </div>
+    </section>
+
+    <section id="services" style="padding-top:6px">
+      <div class="rv"><h2>Services</h2><p class="lead">Tap a card to start a booking for it.</p></div>
+      <div class="svcs">
+        <button class="svc rv tilt" onclick="startWith('Grooming')"><div class="gl"></div><div class="ic">✂️</div><div><b>Dog grooming</b><small>Full groom, bath and tidy, nails</small></div><span class="go">Book</span></button>
+        <button class="svc rv tilt" onclick="startWith('Dog walking')"><div class="gl"></div><div class="ic">🦮</div><div><b>Dog walking</b><small>Local walks with photo updates</small></div><span class="go">Book</span></button>
+        <button class="svc rv tilt" onclick="startWith('Dog sitting')"><div class="gl"></div><div class="ic">🏡</div><div><b>Dog sitting</b><small>Care while you're away</small></div><span class="go">Book</span></button>
+      </div>
+    </section>
+
+    <section id="book">
+      <div class="rv"><h2>Request a booking</h2><p class="lead">Four quick steps. Demi confirms by text or email.</p></div>
+      <div class="card rv">
+        <div class="prog" id="prog"><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="stp on" id="st1">
+          <h3>Your dog</h3><p class="sub">Size helps Demi plan the time needed.</p>
+          <div class="opts" id="sizes">
+            <button class="opt" onclick="sel(this,'size')" data-step="2">Small<small>e.g. Shih Tzu</small></button>
+            <button class="opt" onclick="sel(this,'size')">Medium<small>e.g. Cocker Spaniel</small></button>
+            <button class="opt" onclick="sel(this,'size')">Large<small>e.g. Labrador</small></button>
+            <button class="opt" onclick="sel(this,'size')">Extra large<small>e.g. Newfoundland</small></button>
+          </div>
+          <label for="breed">Breed</label><input id="breed" placeholder="e.g. Cockapoo">
+          <label for="svc">Service</label>
+          <select id="svc"><option>Grooming</option><option>Dog walking</option><option>Dog sitting</option></select>
+          <p class="err" id="e1"></p>
+          <div class="row"><button class="next" onclick="nx(2)" data-step="4">Next: pick a day</button></div>
+        </div>
+        <div class="stp" id="st2">
+          <h3>Pick a day and time</h3><p class="sub">Example slots: you set the real ones.</p>
+          <div class="days" id="days"></div>
+          <div class="times" id="times"></div>
+          <p class="err" id="e2"></p>
+          <div class="row"><button class="back" onclick="nx(1)">Back</button><button class="next" onclick="nx(3)" data-step="6">Next: your details</button></div>
+        </div>
+        <div class="stp" id="st3">
+          <h3>Your details</h3><p class="sub">So Demi can confirm with you.</p>
+          <label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Your name">
+          <label for="ph">Mobile</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="07...">
+          <label for="em">Email</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+          <label for="nt">Anything Demi should know? (optional)</label><input id="nt" placeholder="e.g. nervous with dryers">
+          <p class="err" id="e3"></p>
+          <div class="row"><button class="back" onclick="nx(2)">Back</button><button class="next" onclick="send()" data-step="8">Send request</button></div>
+        </div>
+        <div class="stp okbox" id="st4">
+          <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+          <h3>Request sent ✓</h3><p class="sub">Demi will confirm by text or email.</p>
+          <div class="sum" id="sum"></div>
+          <button class="next" style="width:100%" onclick="reset()">Make another request</button>
+        </div>
+        <p class="demo">Demo only: nothing is sent or charged.</p>
+      </div>
+    </section>
+
+    <section id="hours">
+      <div class="rv"><h2>Hours and area</h2></div>
+      <div class="hrs rv"><div class="hc"><small>Mon to Fri</small><b>Example hours</b></div><div class="hc"><small>Saturday</small><b>Example hours</b></div></div>
+      <div class="note rv">Hours: example, to be confirmed. Booking requests can be sent any time; Demi replies when she's free.</div>
+      <p class="lead rv" style="margin-top:14px">Based in Little Lever, Bolton (BL3).</p>
+      <button class="btn bp rv" style="width:100%;background:var(--teal);color:#fff;box-shadow:none" onclick="go('book')">Request a booking</button>
+    </section>
+    <footer>Free preview made for Demi &amp; Dogs by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener">bracketkw.com</a><br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Today's requests</h2>
+    <p class="lead">Every request arrives with the dog, the day and the owner's name, mobile and email. Accept or decline in one tap.</p>
+    <div class="stats"><div><strong id="sNew">2</strong>new</div><div><strong id="sOk">1</strong>accepted</div><div><strong id="sAll">3</strong>this week</div></div>
+    <div id="list">
+      <div class="rq"><div class="top"><span>Grooming · Medium · Spaniel</span><span class="tag">New</span></div><b>Thu, 10:00</b><div class="who">Customer 1 · 07700 900101 · customer1@example.com</div><div class="ct"><a class="p" href="tel:07700900101">Call</a><a href="sms:07700900101">Text</a><a href="mailto:customer1@example.com">Email</a></div><div class="ct"><button class="acc" onclick="act(this,1)">Accept</button><button class="dec" onclick="act(this,0)">Decline</button></div></div>
+      <div class="rq"><div class="top"><span>Dog walking · Large · Labrador</span><span class="tag">New</span></div><b>Fri, 12:00</b><div class="who">Customer 2 · 07700 900102 · customer2@example.com</div><div class="ct"><a class="p" href="tel:07700900102">Call</a><a href="sms:07700900102">Text</a><a href="mailto:customer2@example.com">Email</a></div><div class="ct"><button class="acc" onclick="act(this,1)">Accept</button><button class="dec" onclick="act(this,0)">Decline</button></div></div>
+      <div class="rq"><div class="top"><span>Dog sitting · Small · Shih Tzu</span><span class="tag ok">Accepted</span></div><b>Sat, all day</b><div class="who">Customer 3 · 07700 900103 · customer3@example.com</div><div class="ct"><a class="p" href="tel:07700900103">Call</a><a href="sms:07700900103">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
+    </div>
+    <p class="demo">Example entries only (made-up numbers and emails). Demo only: nothing is sent or charged.</p>
+    <button class="btn" style="width:100%;margin-top:14px;background:var(--teal);color:#fff" onclick="tab('c')">Back to the customer site</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+// headline words rise
+(()=>{const W=[['Happy',0],['dogs,',0],['booked',1],['in',1],['seconds.',1]];$('h1').innerHTML=W.map(([w,e],i)=>'<span class="w" style="animation-delay:'+(.15+i*.1)+'s">'+(e?'<em>'+w+'</em>':w)+'</span>').join(' ')})();
+function go(id){if($('cust').style.display==='none')tab('c');$(id).scrollIntoView({behavior:'smooth',block:'start'})}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)}
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// tilt + glare
+document.querySelectorAll('.tilt').forEach(c=>{const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*14)+'deg) rotateX('+((.5-py)*12)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// booking state
+const B={size:'',day:'',time:''};
+function sel(b,k){b.parentNode.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));b.classList.add('sel');B[k]=b.firstChild.textContent.trim()}
+function startWith(s){$('svc').value=s;nx(1);go('book');toast(s+' selected')}
+// days: next 7 days except Sunday
+(function(){const d=new Date();const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];let n=0,html='';for(let k=1;n<6;k++){const x=new Date(d);x.setDate(d.getDate()+k);if(x.getDay()===0)continue;n++;html+='<button class="day" '+'onclick="pickDay(this)" data-l="'+wd[x.getDay()]+' '+x.getDate()+'">'+wd[x.getDay()]+'<b>'+x.getDate()+'</b></button>'}$('days').innerHTML=html})();
+const T=['09:00','10:30','12:00','13:30','15:00','16:30'];
+$('times').innerHTML=T.map((t,i)=>'<button class="tm" '+(i===1?'data-step="5" ':'')+'onclick="pickTime(this)">'+t+'</button>').join('');
+function pickDay(b){document.querySelectorAll('.day').forEach(o=>o.classList.remove('sel'));b.classList.add('sel');B.day=b.dataset.l;B.time='';document.querySelectorAll('.tm').forEach(o=>o.classList.remove('sel'))}
+function pickTime(b){document.querySelectorAll('.tm').forEach(o=>o.classList.remove('sel'));b.classList.add('sel');B.time=b.textContent}
+function nx(n){
+ if(n===2&&!B.size){$('e1').textContent='Please pick your dog\'s size.';return}
+ if(n===3&&(!B.day||!B.time)){$('e2').textContent='Please pick a day and a time.';return}
+ ['e1','e2','e3'].forEach(e=>$(e).textContent='');
+ document.querySelectorAll('.stp').forEach((s,i)=>{s.classList.toggle('on',i===n-1)});
+ document.querySelectorAll('#prog i').forEach((p,i)=>p.classList.toggle('on',i<n));
+ if(n===2&&!document.querySelector('.day.sel'))pickDay(document.querySelector('.day'))}
+let newCount=2;
+function send(){const nm=$('nm').value.trim()||'New customer',ph=$('ph').value.trim()||'07700 900456',em=$('em').value.trim()||'newcustomer@example.com';
+ if(!$('nm').value.trim()){$('nm').value=nm}
+ const svc=$('svc').value,br=$('breed').value.trim();const dogTxt=B.size+(br?' · '+br:'');
+ nx(4);const ok=$('st4');ok.classList.remove('play');void ok.offsetWidth;ok.classList.add('play');document.querySelectorAll('#prog i').forEach(p=>p.classList.add('on'));
+ $('sum').innerHTML='<div><span>Service</span><b>'+esc(svc)+'</b></div><div><span>Dog</span><b>'+esc(dogTxt)+'</b></div><div><span>When</span><b>'+esc(B.day+', '+B.time)+'</b></div><div><span>Name</span><b>'+esc(nm)+'</b></div>';
+ const p=ph.replace(/\s/g,'');const e=document.createElement('div');e.className='rq fresh';
+ e.innerHTML='<div class="top"><span>'+esc(svc+' · '+dogTxt)+'</span><span class="tag">New · just now</span></div><b>'+esc(B.day+', '+B.time)+'</b><div class="who">'+esc(nm+' · '+ph+' · '+em)+'</div>'+($('nt').value.trim()?'<div class="who" style="color:var(--muted)">Note: '+esc($('nt').value.trim())+'</div>':'')+
+ '<div class="ct"><a class="p" href="tel:'+esc(p)+'">Call</a><a href="sms:'+esc(p)+'">Text</a><a href="mailto:'+esc(em)+'">Email</a></div><div class="ct"><button class="acc" onclick="act(this,1)">Accept</button><button class="dec" onclick="act(this,0)">Decline</button></div>';
+ $('list').prepend(e);newCount++;$('sNew').textContent=newCount;$('sAll').textContent=+$('sAll').textContent+1}
+function reset(){['breed','nm','ph','em','nt'].forEach(i=>$(i).value='');B.size=B.day=B.time='';document.querySelectorAll('.opt,.day,.tm').forEach(o=>o.classList.remove('sel'));nx(1)}
+function act(b,yes){const c=b.closest('.rq');const t=c.querySelector('.tag');t.className='tag '+(yes?'ok':'no');t.textContent=yes?'Accepted':'Declined';b.parentNode.remove();
+ newCount=Math.max(0,newCount-1);$('sNew').textContent=newCount;if(yes)$('sOk').textContent=+$('sOk').textContent+1;toast(yes?'Accepted: the customer would get a confirmation text (demo)':'Declined: the customer would get a polite text (demo)')}
+function tab(w){$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';$('tC').classList.toggle('on',w==='c');$('tO').classList.toggle('on',w==='o');$('seg').classList.toggle('own',w==='o');window.scrollTo({top:0,behavior:'smooth'})}
+
+// 3D paw print + tennis ball (three.js); CSS paw shows if this fails
+(function(){if(!window.THREE)return;try{const cv=$('paw3d');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,0,11);
+ S.add(new THREE.AmbientLight(0xfff2d6,.6));const k=new THREE.DirectionalLight(0xffffff,1);k.position.set(3,4,6);S.add(k);const p2=new THREE.PointLight(0x7fd1b0,1.3,14);p2.position.set(-4,-2,3);S.add(p2);
+ const gold=new THREE.MeshStandardMaterial({color:0xffc845,roughness:.3,metalness:.25});
+ const g=new THREE.Group();S.add(g);
+ const pad=new THREE.Mesh(new THREE.SphereGeometry(1.25,48,48),gold);pad.scale.set(1.2,1,.5);pad.position.y=-.9;g.add(pad);
+ [[-1.75,.35,-.35],[-.65,1.25,-.1],[.65,1.25,.1],[1.75,.35,.35]].forEach(([x,y,r])=>{const t=new THREE.Mesh(new THREE.SphereGeometry(.6,40,40),gold);t.scale.set(.85,1.05,.5);t.position.set(x,y,0);t.rotation.z=-r;g.add(t)});
+ // tennis ball
+ const ball=new THREE.Mesh(new THREE.SphereGeometry(.55,40,40),new THREE.MeshStandardMaterial({color:0xcfe62e,roughness:.85}));S.add(ball);
+ const seam=new THREE.Mesh(new THREE.TorusGeometry(.56,.035,8,60),new THREE.MeshStandardMaterial({color:0xffffff,roughness:.6}));ball.add(seam);seam.rotation.x=1.1;
+ // bubbles
+ const bub=[];for(let i=0;i<18;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.08+Math.random()*.14,16,16),new THREE.MeshStandardMaterial({color:0xbfe8d6,transparent:true,opacity:.45,roughness:.1}));m.userData={x:(Math.random()-.5)*8,o:Math.random()*6,s:.3+Math.random()*.5};S.add(m);bub.push(m)}
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ document.querySelector('.hero').classList.add('has3d');
+ const red=matchMedia('(prefers-reduced-motion: reduce)').matches;let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(cv);const slow=!!navigator.webdriver;if(slow)R.setPixelRatio(1);let fr=0;const clk=new THREE.Clock();
+ (function loop(){const t=red?0:clk.getElapsedTime();g.rotation.y=Math.sin(t*.6)*.6+tx*.8;g.rotation.x=-.15+ty*.4;g.position.y=.3+Math.sin(t*1.3)*.12;
+  ball.position.set(3.1,1.6-Math.abs(Math.sin(t*2.2))*1.8,.8);ball.rotation.z=-t*3;
+  bub.forEach(b=>{const p=((t*b.userData.s+b.userData.o)%6)/6;b.position.set(b.userData.x+Math.sin(t+b.userData.o)*.3,-3+p*7,-1.5)});
+  if(vis&&(!slow||(fr++<4)))R.render(S,C);if(!red)requestAnimationFrame(loop)})();
+}catch(e){}})();
+</script>
+</body>
+</html>

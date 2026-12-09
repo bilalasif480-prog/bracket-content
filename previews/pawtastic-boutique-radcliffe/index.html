@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2e2346">
+<title>Pawtastic Boutique, Radcliffe · free app preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--aub:#2e2346;--aub2:#4b3a72;--lilac:#cbb8f0;--blush:#f6c9d4;--sage:#a9d3b5;--cream:#fbf7f2;--card:#fff;--ink:#1f1a2b;--muted:#6f6880;--line:#ebe4f2;--ok:#2aa56b;
+ --spring:cubic-bezier(.2,.9,.25,1.18);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:#1b1429;line-height:1.45;overflow-x:hidden}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--cream);position:relative;overflow:hidden;padding-bottom:96px}
+/* app bar */
+.appbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(251,247,242,.72);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border-bottom:1px solid rgba(46,35,70,.06)}
+.av{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--aub),var(--aub2));color:#fff;font:400 20px "Instrument Serif"}
+.appbar b{font:800 15px "Plus Jakarta Sans";display:block;line-height:1.1}
+.appbar small{font-size:11.5px;color:var(--muted)}
+.bell{margin-left:auto;position:relative;width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:17px;cursor:pointer;transition:transform .35s var(--spring)}
+.bell:active{transform:scale(.9)}
+.bell i{position:absolute;top:6px;right:7px;width:8px;height:8px;border-radius:50%;background:#e0567a;display:none}
+.bell.dot i{display:block;animation:pop .5s var(--spring)}
+/* screens */
+.scr{display:none;padding:16px 16px 10px;animation:slide .5s var(--spring)}
+.scr.on{display:block}
+@keyframes slide{from{opacity:0;transform:translateX(24px)}}
+/* hero card */
+.hero{position:relative;height:330px;border-radius:28px;overflow:hidden;color:#fff;background:radial-gradient(70% 60% at 80% 10%,#7b5fb3 0,transparent 60%),radial-gradient(60% 60% at 10% 100%,#e78aa5 0,transparent 60%),linear-gradient(160deg,var(--aub),#3d2d60);box-shadow:0 24px 50px rgba(46,35,70,.3)}
+#b3d{position:absolute;inset:0;width:100%;height:100%}
+.fbub{position:absolute;inset:0;pointer-events:none}
+.fbub i{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.95),rgba(255,255,255,.15) 32%,rgba(203,184,240,.35) 60%,rgba(246,201,212,.5));box-shadow:inset -6px -8px 16px rgba(123,95,179,.35),0 10px 24px rgba(0,0,0,.18);animation:float 6s ease-in-out infinite}
+.fbub i:nth-child(1){width:120px;height:120px;right:30px;top:30px}
+.fbub i:nth-child(2){width:64px;height:64px;right:160px;top:20px;animation-delay:-2s}
+.fbub i:nth-child(3){width:40px;height:40px;right:22px;top:100px;animation-delay:-4s}
+.fbub i:nth-child(4){width:28px;height:28px;right:200px;top:90px;animation-delay:-1s}
+@keyframes float{50%{transform:translateY(-14px) scale(1.04)}}
+.has3d .fbub{display:none}
+.htx{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(0deg,rgba(30,21,50,.88) 35%,transparent)}
+.pill{display:inline-flex;align-items:center;gap:7px;font:800 10.5px "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);padding:5px 10px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--sage);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(169,211,181,.8)}70%,100%{box-shadow:0 0 0 9px rgba(169,211,181,0)}}
+.hero h1{font:400 40px/1 "Instrument Serif",serif;margin:10px 0 6px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(24px);animation:rise .8s var(--spring) forwards}
+.hero h1 em{color:var(--blush)}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{font-size:13.5px;color:#e6dcf5}
+.big{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;border:0;border-radius:18px;padding:16px;font:800 16px "Plus Jakarta Sans";cursor:pointer;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--aub),var(--aub2));color:#fff;box-shadow:0 14px 30px rgba(46,35,70,.3);transition:transform .35s var(--spring)}
+.big:active{transform:scale(.95)}
+.big.light{background:#fff;color:var(--aub);box-shadow:0 12px 26px rgba(0,0,0,.2)}
+.big.light:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(203,184,240,.6),transparent);animation:shine 3s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.marq{margin:16px -16px 0;overflow:hidden;white-space:nowrap;background:var(--aub);color:var(--lilac);font:800 12px "Plus Jakarta Sans";letter-spacing:.1em;text-transform:uppercase;padding:10px 0}
+.marq div{display:inline-block;animation:marq 22s linear infinite}
+.marq span{margin:0 14px}
+@keyframes marq{to{transform:translateX(-50%)}}
+h2{font:400 30px/1.05 "Instrument Serif",serif;margin:22px 0 4px}
+.lead{color:var(--muted);font-size:13.5px;margin-bottom:12px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease),transform .8s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* now vs fixed */
+.nf{display:grid;gap:8px}
+.nf div{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;font-size:13px}
+.nf s{text-decoration:none;flex:none;font:800 10px "Plus Jakarta Sans";letter-spacing:.1em;padding:4px 7px;border-radius:8px;background:#fde6ec;color:#a3304f}
+.nf u{text-decoration:none;flex:none;font:800 10px "Plus Jakarta Sans";letter-spacing:.1em;padding:4px 7px;border-radius:8px;background:#e3f3e8;color:#1f7a45}
+/* service cards horizontal */
+.hs{display:flex;gap:12px;overflow-x:auto;margin:0 -16px;padding:6px 16px 14px;scroll-snap-type:x mandatory;scrollbar-width:none;perspective:800px}
+.hs::-webkit-scrollbar{display:none}
+.sc{flex:none;width:200px;scroll-snap-align:start;border-radius:24px;padding:16px;color:#fff;position:relative;overflow:hidden;cursor:pointer;border:0;text-align:left;font:inherit;transform-style:preserve-3d;transition:transform .25s ease-out;min-height:170px}
+.sc:nth-child(1){background:linear-gradient(150deg,#4b3a72,#8a6cc7)}
+.sc:nth-child(2){background:linear-gradient(150deg,#b44f72,#f09bb2)}
+.sc:nth-child(3){background:linear-gradient(150deg,#3f7a5c,#8fc9a3)}
+.sc:nth-child(4){background:linear-gradient(150deg,#6b4c2a,#d6a46a)}
+.sc .e{font-size:34px;display:block;transform:translateZ(30px)}
+.sc b{display:block;font:400 24px/1.05 "Instrument Serif",serif;margin-top:16px;transform:translateZ(24px)}
+.sc small{display:block;font-size:12px;opacity:.88;margin-top:4px;transform:translateZ(14px)}
+.sc .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.35),transparent 50%);pointer-events:none}
+.addons{display:flex;flex-wrap:wrap;gap:8px}
+.ch{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 13px;font:700 13px "Plus Jakarta Sans";color:var(--ink);cursor:pointer;transition:transform .3s var(--spring),background .3s,border-color .3s}
+.ch:active{transform:scale(.93)}
+.ch.sel{background:var(--aub);border-color:var(--aub);color:#fff}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.info div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px}
+.info small{color:var(--muted);font:800 10.5px "Plus Jakarta Sans";letter-spacing:.1em;text-transform:uppercase}
+.info b{display:block;font:400 21px "Instrument Serif";margin-top:2px}
+.note{background:#fff7e0;border:1px solid #efdca0;border-radius:14px;padding:10px 12px;font-size:12.5px;color:#6b5110;margin-top:10px}
+footer{padding:20px 4px 8px;text-align:center;font-size:12px;color:var(--muted)}
+footer a{color:var(--aub2);font-weight:800}
+/* booking */
+.steps{display:flex;gap:6px;margin:4px 0 14px}
+.steps span{flex:1;text-align:center;font:800 11px "Plus Jakarta Sans";color:var(--muted);padding-bottom:8px;border-bottom:3px solid var(--line);transition:color .3s,border-color .4s}
+.steps span.on{color:var(--aub);border-color:var(--aub)}
+.bs{display:none;animation:slide .45s var(--spring)}
+.bs.on{display:block}
+.svl{display:grid;gap:9px}
+.sv{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:13px;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.sv:active{transform:scale(.97)}
+.sv .d{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#f1ebfb;font-size:20px;flex:none}
+.sv b{display:block;font-size:14.5px}
+.sv small{color:var(--muted);font-size:12px}
+.sv .r{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;transition:all .3s var(--spring)}
+.sv.sel{border-color:var(--aub);background:#f7f3fd}
+.sv.sel .r{border:7px solid var(--aub)}
+.cal{background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px}
+.cal .mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font:800 14px "Plus Jakarta Sans"}
+.cal .mh small{color:var(--muted);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.grid .h{font:800 10.5px "Plus Jakarta Sans";color:var(--muted);padding:4px 0}
+.dd{aspect-ratio:1;border:0;border-radius:12px;background:#f6f2fb;font:800 14px "Plus Jakarta Sans";color:var(--ink);cursor:pointer;transition:transform .3s var(--spring),background .3s,color .3s}
+.dd:disabled{background:none;color:#c9c2d4;cursor:default}
+.dd.sel{background:var(--aub);color:#fff;transform:scale(1.08)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.sl{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:11px 0;font:800 14px "Plus Jakarta Sans";color:var(--ink);cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.sl.taken{color:#c9c2d4;text-decoration:line-through;cursor:default;background:#faf8fc}
+.sl.sel{background:var(--blush);border-color:#e78aa5;transform:scale(1.05)}
+label{display:block;font-size:12.5px;font-weight:800;margin:11px 0 5px}
+input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px "Plus Jakarta Sans";background:#fff;color:var(--ink);transition:border-color .3s,box-shadow .3s}
+input:focus{outline:0;border-color:var(--aub2);box-shadow:0 0 0 4px rgba(75,58,114,.14)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tog{display:flex;align-items:center;gap:10px;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-size:13.5px;cursor:pointer}
+.sw{flex:none;width:44px;height:26px;border-radius:13px;background:#d8d1e3;position:relative;transition:background .3s}
+.sw:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .4s var(--spring)}
+.tog.on .sw{background:var(--ok)}.tog.on .sw:after{transform:translateX(18px)}
+.nav{display:flex;gap:10px;margin-top:14px}
+.nav .big{margin-top:0}
+.ghost{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:0 18px;font:800 14px "Plus Jakarta Sans";color:var(--muted);cursor:pointer}
+.err{color:#b3304f;font-size:12.5px;min-height:1em;margin-top:8px}
+.demo{font-size:11.5px;color:#7a5a00;text-align:center;margin-top:12px;background:#fff6dc;border-radius:10px;padding:7px}
+/* reminders */
+.phone{background:linear-gradient(180deg,#f1edf7,#e9e3f3);border-radius:28px;padding:18px 14px;border:1px solid var(--line)}
+.phone .who{text-align:center;font-size:12px;color:var(--muted);margin-bottom:12px}
+.phone .who b{display:block;color:var(--ink);font-size:14px}
+.bub{max-width:85%;background:#fff;border-radius:20px 20px 20px 6px;padding:12px 14px;font-size:14px;box-shadow:0 6px 16px rgba(46,35,70,.08);animation:pop .6s var(--spring) both}
+.bub.me{margin:10px 0 0 auto;background:var(--aub);color:#fff;border-radius:20px 20px 6px 20px;max-width:40%;text-align:center}
+.bub time{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.94)}}
+/* owner */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:11px 4px;text-align:center;font-size:11.5px;color:var(--muted)}
+.stats strong{display:block;font:400 30px/1 "Instrument Serif";color:var(--aub)}
+.bk{background:#fff;border:1px solid var(--line);border-radius:20px;padding:13px;margin-bottom:10px;box-shadow:0 8px 18px rgba(46,35,70,.05)}
+.bk.fresh{animation:drop .7s var(--spring);border-color:#e78aa5;box-shadow:0 0 0 4px rgba(246,201,212,.5)}
+@keyframes drop{from{opacity:0;transform:translateY(-20px) scale(.95)}}
+.bk .t{display:flex;justify-content:space-between;align-items:center}
+.bk .t b{font:400 22px "Instrument Serif"}
+.tag{font:800 10.5px "Plus Jakarta Sans";padding:4px 9px;border-radius:999px;background:#e3f3e8;color:#1f7a45}
+.tag.n{background:#fde6ec;color:#a3304f}
+.bk .s{font-size:13px;margin-top:2px}
+.bk .c{font-size:12.5px;color:var(--muted);margin-top:3px}
+.ct{display:grid;grid-template-columns:1fr 1fr 1fr 1.3fr;gap:6px;margin-top:10px}
+.ct a,.ct button{text-align:center;text-decoration:none;font:800 12.5px "Plus Jakarta Sans";padding:10px 0;border-radius:12px;background:#f1ebfb;color:var(--aub);border:0;cursor:pointer;transition:transform .3s var(--spring)}
+.ct a:active,.ct button:active{transform:scale(.92)}
+.ct a.p{background:var(--aub);color:#fff}
+.ct button{background:#e3f3e8;color:#1f7a45}
+.ct button.done{background:#eee;color:#888}
+/* tab bar */
+.tabbar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:calc(100% - 24px);max-width:456px;z-index:40;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(46,35,70,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:24px;padding:6px;box-shadow:0 16px 40px rgba(20,12,35,.35)}
+.tabbar button{position:relative;z-index:1;border:0;background:none;color:#cfc4e6;font:800 10.5px "Plus Jakarta Sans";padding:7px 0 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:color .3s}
+.tabbar button span{font-size:18px;line-height:1;transition:transform .4s var(--spring)}
+.tabbar button.on{color:var(--aub)}
+.tabbar button.on span{transform:translateY(-2px) scale(1.12)}
+.tabbar .ind{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px)/4);border-radius:18px;background:linear-gradient(135deg,#fff,#efe7fb);transition:transform .55s var(--spring)}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(20,12,35,0);pointer-events:none;transition:background .4s}
+.sheet.show{background:rgba(20,12,35,.5);pointer-events:auto}
+.panel{width:100%;max-width:480px;background:#fff;border-radius:28px 28px 0 0;padding:10px 20px 24px;transform:translateY(105%);transition:transform .6s var(--spring);max-height:92vh;overflow:auto}
+.sheet.show .panel{transform:none}
+.grab{width:42px;height:5px;border-radius:3px;background:#e3dcec;margin:0 auto 10px}
+.tk{width:84px;height:84px;margin:6px auto 8px;display:block}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.sheet.show .tk circle{animation:draw .7s .2s var(--ease) forwards}.sheet.show .tk path{animation:draw .45s .75s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.panel h3{font:400 32px "Instrument Serif";text-align:center}
+.sum{background:var(--cream);border-radius:16px;padding:12px 14px;font-size:13.5px;margin:12px 0}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.sum span{color:var(--muted)}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-20px);opacity:0;pointer-events:none;background:var(--aub);color:#fff;font:700 13.5px "Plus Jakarta Sans";padding:11px 16px;border-radius:14px;z-index:70;transition:transform .45s var(--spring),opacity .3s;max-width:90%;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="appbar">
+    <div class="av">P</div>
+    <div><b>Pawtastic Boutique</b><small>Dog grooming · Radcliffe</small></div>
+    <button class="bell" id="bell" onclick="nav(2)" aria-label="Reminders">🔔<i></i></button>
+  </div>
+
+  <!-- HOME -->
+  <div class="scr on" id="s0">
+    <div class="hero" id="hero">
+      <canvas id="b3d"></canvas>
+      <div class="fbub" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="htx">
+        <span class="pill"><i></i>One-to-one grooming</span>
+        <h1 id="h1"></h1>
+        <p>Pick a groom, pick a slot, done. No calling, no waiting for a reply.</p>
+        <button class="big light" onclick="nav(1)" data-step="1">Book a slot</button>
+      </div>
+    </div>
+    <div class="marq" aria-hidden="true"><div><span>Full grooms</span><span>✦</span><span>Spa extras</span><span>✦</span><span>Teeth cleaning</span><span>✦</span><span>Calm, one dog at a time</span><span>✦</span><span>Full grooms</span><span>✦</span><span>Spa extras</span><span>✦</span><span>Teeth cleaning</span><span>✦</span><span>Calm, one dog at a time</span><span>✦</span></div></div>
+
+    <h2 class="rv">What this fixes</h2>
+    <p class="lead rv">How booking works today, and how it works in the app.</p>
+    <div class="nf">
+      <div class="rv"><s>NOW</s>Your site says "Message us on Facebook or Instagram to secure your appointment", so every booking waits for a reply.</div>
+      <div class="rv"><s>NOW</s>The phone number on the site still says "coming soon".</div>
+      <div class="rv"><u>FIXED</u>Owners see free slots and book in under a minute, day or night.</div>
+      <div class="rv"><u>FIXED</u>A reminder text goes out the day before, by itself.</div>
+    </div>
+
+    <h2 class="rv">Full grooms</h2>
+    <p class="lead rv">Tailored to every breed. Tap one to book it.</p>
+    <div class="hs">
+      <button class="sc tilt" onclick="bookSvc(0)"><div class="gl"></div><span class="e">🐶</span><b>Small breeds</b><small>Full groom</small></button>
+      <button class="sc tilt" onclick="bookSvc(1)"><div class="gl"></div><span class="e">🐕</span><b>Medium breeds</b><small>Full groom</small></button>
+      <button class="sc tilt" onclick="bookSvc(2)"><div class="gl"></div><span class="e">🦮</span><b>Large breeds</b><small>Full groom</small></button>
+      <button class="sc tilt" onclick="bookSvc(3)"><div class="gl"></div><span class="e">🐕‍🦺</span><b>Giant breeds</b><small>Full groom</small></button>
+    </div>
+
+    <h2 class="rv">Spa extras</h2>
+    <p class="lead rv">Tap to add any of these to a booking.</p>
+    <div class="addons rv" id="addHome">
+      <button class="ch" onclick="toggleAdd(this)">Blueberry Facial</button>
+      <button class="ch" onclick="toggleAdd(this)">Paw Balm</button>
+      <button class="ch" onclick="toggleAdd(this)">Nose Balm</button>
+      <button class="ch" onclick="toggleAdd(this)">Emmipet Teeth Cleaning</button>
+      <button class="ch" onclick="toggleAdd(this)">Full Spa Package</button>
+    </div>
+
+    <h2 class="rv">Where and when</h2>
+    <div class="info rv"><div><small>Area</small><b>Radcliffe, M26</b></div><div><small>Hours</small><b>Example</b></div></div>
+    <div class="note rv">Hours: example, to be confirmed. The real free slots come from your own diary.</div>
+    <button class="big rv" onclick="nav(1)">Book a slot</button>
+    <footer>Free preview made for Pawtastic Boutique by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener">bracketkw.com</a><br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <!-- BOOK -->
+  <div class="scr" id="s1">
+    <div class="steps" id="stp"><span class="on">Groom</span><span>Day and time</span><span>Details</span></div>
+    <div class="bs on" id="b1">
+      <h2 style="margin-top:4px">Choose a groom</h2><p class="lead">Your dog's size sets the time we need.</p>
+      <div class="svl" id="svl">
+        <button class="sv" onclick="pickSvc(0)"><span class="d">🐶</span><span><b>Full groom · Small breeds</b><small>e.g. Shih Tzu, Yorkie</small></span><span class="r"></span></button>
+        <button class="sv" onclick="pickSvc(1)" data-step="2"><span class="d">🐕</span><span><b>Full groom · Medium breeds</b><small>e.g. Cockapoo, Spaniel</small></span><span class="r"></span></button>
+        <button class="sv" onclick="pickSvc(2)"><span class="d">🦮</span><span><b>Full groom · Large breeds</b><small>e.g. Labrador, Doodle</small></span><span class="r"></span></button>
+        <button class="sv" onclick="pickSvc(3)"><span class="d">🐕‍🦺</span><span><b>Full groom · Giant breeds</b><small>e.g. Newfoundland</small></span><span class="r"></span></button>
+      </div>
+      <label>Spa extras (optional)</label>
+      <div class="addons" id="addBook">
+        <button class="ch" onclick="toggleAdd(this)">Blueberry Facial</button>
+        <button class="ch" onclick="toggleAdd(this)">Paw Balm</button>
+        <button class="ch" onclick="toggleAdd(this)">Nose Balm</button>
+        <button class="ch" onclick="toggleAdd(this)">Emmipet Teeth Cleaning</button>
+        <button class="ch" onclick="toggleAdd(this)">Full Spa Package</button>
+      </div>
+      <p class="err" id="e1"></p>
+      <div class="nav"><button class="big" onclick="bstep(2)" data-step="3">Next: day and time</button></div>
+    </div>
+    <div class="bs" id="b2">
+      <h2 style="margin-top:4px">Pick a slot</h2><p class="lead">Example availability: the app shows your real free slots.</p>
+      <div class="cal"><div class="mh"><span id="mon"></span><small>Next two weeks</small></div><div class="grid" id="grid"></div></div>
+      <div class="slots" id="slots"></div>
+      <p class="err" id="e2"></p>
+      <div class="nav"><button class="ghost" onclick="bstep(1)">Back</button><button class="big" onclick="bstep(3)" data-step="6">Next: details</button></div>
+    </div>
+    <div class="bs" id="b3">
+      <h2 style="margin-top:4px">About you and your dog</h2><p class="lead">So we can confirm and send your reminder.</p>
+      <div class="two"><div><label for="dog">Dog's name</label><input id="dog" placeholder="e.g. Bella" data-step="7" data-fill="Bella"></div><div><label for="breed">Breed</label><input id="breed" placeholder="e.g. Cockapoo"></div></div>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Your name">
+      <label for="ph">Mobile</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="07...">
+      <label for="em">Email</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+      <div class="tog on" id="rem" onclick="this.classList.toggle('on')" role="switch"><span class="sw"></span><span>Text me a reminder the day before</span></div>
+      <p class="err" id="e3"></p>
+      <div class="nav"><button class="ghost" onclick="bstep(2)">Back</button><button class="big" onclick="confirmB()" data-step="8">Confirm booking</button></div>
+    </div>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+
+  <!-- REMINDERS -->
+  <div class="scr" id="s2">
+    <h2 style="margin-top:4px">Reminder texts</h2>
+    <p class="lead">Sent by the app the day before each groom, so fewer missed appointments. You never type them.</p>
+    <div class="phone">
+      <div class="who"><b>Pawtastic Boutique</b>Text message</div>
+      <div class="bub" id="remTxt">Hi Customer, just a reminder: your dog's full groom at Pawtastic Boutique is tomorrow at 10:00. Reply YES to confirm or call us to change it. See you soon!<time>Sent automatically the day before</time></div>
+      <div class="bub me">YES 👍</div>
+    </div>
+    <p class="lead" style="margin-top:14px">Book a slot to see this text update with your own details.</p>
+    <button class="big" onclick="nav(1)">Book a slot</button>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+
+  <!-- OWNER -->
+  <div class="scr" id="s3">
+    <h2 style="margin-top:4px">Owner view</h2>
+    <p class="lead">Every booking arrives with the dog, the groom and the owner's name, mobile and email. Call, text or email in one tap.</p>
+    <div class="stats"><div><strong id="oT">3</strong>bookings</div><div><strong id="oN">0</strong>new today</div><div><strong id="oR">1</strong>reminders sent</div></div>
+    <div id="olist">
+      <div class="bk"><div class="t"><b>Thu, 09:30</b><span class="tag">Confirmed</span></div><div class="s">Full groom · Medium breeds · Paw Balm</div><div class="c">Customer 1 · 07700 900201 · customer1@example.com</div><div class="ct"><a class="p" href="tel:07700900201">Call</a><a href="sms:07700900201">Text</a><a href="mailto:customer1@example.com">Email</a><button onclick="remind(this)">Remind</button></div></div>
+      <div class="bk"><div class="t"><b>Fri, 11:00</b><span class="tag">Confirmed</span></div><div class="s">Full groom · Small breeds</div><div class="c">Customer 2 · 07700 900202 · customer2@example.com</div><div class="ct"><a class="p" href="tel:07700900202">Call</a><a href="sms:07700900202">Text</a><a href="mailto:customer2@example.com">Email</a><button class="done" onclick="remind(this)">Sent ✓</button></div></div>
+      <div class="bk"><div class="t"><b>Sat, 10:00</b><span class="tag">Confirmed</span></div><div class="s">Full groom · Large breeds · Full Spa Package</div><div class="c">Customer 3 · 07700 900203 · customer3@example.com</div><div class="ct"><a class="p" href="tel:07700900203">Call</a><a href="sms:07700900203">Text</a><a href="mailto:customer3@example.com">Email</a><button onclick="remind(this)">Remind</button></div></div>
+    </div>
+    <p class="demo">Example entries only (made-up numbers and emails). Demo only: nothing is sent or charged.</p>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar"><div class="ind" id="ind"></div>
+  <button class="on" onclick="nav(0)"><span>🏠</span>Home</button>
+  <button onclick="nav(1)"><span>📅</span>Book</button>
+  <button onclick="nav(2)"><span>💬</span>Reminders</button>
+  <button onclick="nav(3)"><span>👩‍💼</span>Owner</button>
+</nav>
+
+<div class="sheet" id="sheet" onclick="if(event.target===this)closeS()"><div class="panel">
+  <div class="grab"></div>
+  <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+  <h3>Booked ✓</h3>
+  <p class="lead" style="text-align:center">No calls, no waiting for a reply.</p>
+  <div class="sum" id="sum"></div>
+  <div class="phone" style="padding:12px"><div class="who"><b>Your reminder text</b>arrives the day before</div><div class="bub" id="remMini"></div></div>
+  <div class="nav"><button class="ghost" onclick="closeS();nav(2)">Reminder</button><button class="big" onclick="closeS();nav(3)" data-step="9">Owner view</button></div>
+  <p class="demo">Demo only: nothing is sent or charged.</p>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const SV=['Small breeds','Medium breeds','Large breeds','Giant breeds'];
+const B={svc:-1,day:null,time:'',adds:new Set()};
+(()=>{const W=[['Calm',0],['grooms,',0],['booked',1],['in',1],['a',1],['tap.',1]];$('h1').innerHTML=W.map(([w,e],i)=>'<span class="w" style="animation-delay:'+(.15+i*.09)+'s">'+(e?'<em>'+w+'</em>':w)+'</span>').join(' ')})();
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2000)}
+function nav(i){document.querySelectorAll('.scr').forEach((s,j)=>s.classList.toggle('on',j===i));document.querySelectorAll('.tabbar button').forEach((b,j)=>b.classList.toggle('on',j===i));$('ind').style.transform='translateX('+(i*100)+'%)';window.scrollTo({top:0});if(i===2)$('bell').classList.remove('dot');observe()}
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function observe(){document.querySelectorAll('.scr.on .rv:not(.in)').forEach(el=>io.observe(el))}observe();
+// tilt
+document.querySelectorAll('.tilt').forEach(c=>{const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*16)+'deg) rotateX('+((.5-py)*12)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+function syncAdds(){document.querySelectorAll('.ch').forEach(c=>c.classList.toggle('sel',B.adds.has(c.textContent)))}
+function toggleAdd(c){const n=c.textContent;B.adds.has(n)?B.adds.delete(n):B.adds.add(n);syncAdds();toast(B.adds.has(n)?n+' added':n+' removed')}
+function pickSvc(i){B.svc=i;document.querySelectorAll('.sv').forEach((s,j)=>s.classList.toggle('sel',j===i));$('e1').textContent=''}
+function bookSvc(i){pickSvc(i);nav(1);bstep(1);toast('Full groom · '+SV[i]+' selected')}
+// calendar: this week + next week, Mon to Sun; past days and Sundays off (example)
+const DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+(function(){const now=new Date();now.setHours(0,0,0,0);const mon=new Date(now);mon.setDate(now.getDate()-((now.getDay()+6)%7));
+ let h=DN.map(d=>'<div class="h">'+d.slice(0,2)+'</div>').join(''),first=true;
+ for(let k=0;k<14;k++){const d=new Date(mon);d.setDate(mon.getDate()+k);const off=d<=now||d.getDay()===0;
+  h+='<button class="dd" '+(off?'disabled ':'')+'data-d="'+d.toISOString()+'" onclick="pickDay(this)">'+d.getDate()+'</button>';if(!off)first=false}
+ $('grid').innerHTML=h;$('mon').textContent=MN[now.getMonth()]+' '+now.getFullYear()})();
+const TS=['09:00','10:00','11:30','13:00','14:30','16:00'];
+$('slots').innerHTML=TS.map((t,i)=>'<button class="sl'+(i===2?' taken':'')+'" '+(i===1?'data-step="5" ':'')+'onclick="pickTime(this)">'+t+'</button>').join('');
+function pickDay(b){document.querySelectorAll('.dd').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.day=new Date(b.dataset.d);
+ const seed=B.day.getDate();document.querySelectorAll('.sl').forEach((s,i)=>{s.classList.remove('sel');s.classList.toggle('taken',(i+seed)%4===0&&i!==1)});B.time='';$('e2').textContent=''}
+function pickTime(b){if(b.classList.contains('taken')){toast('That slot is taken, pick another');return}document.querySelectorAll('.sl').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');B.time=b.textContent;$('e2').textContent=''}
+function dayLabel(){return B.day?DN[(B.day.getDay()+6)%7]+' '+B.day.getDate()+' '+MN[B.day.getMonth()].slice(0,3):''}
+function bstep(n){
+ if(n===2&&B.svc<0){$('e1').textContent='Please choose a groom first.';return}
+ if(n===3&&(!B.day||!B.time)){$('e2').textContent='Please pick a day and a time.';return}
+ document.querySelectorAll('.bs').forEach((s,j)=>s.classList.toggle('on',j===n-1));if(n===2&&!B.day)pickDay(document.querySelector('.dd:not([disabled])'));document.querySelectorAll('#stp span').forEach((s,j)=>s.classList.toggle('on',j<n));window.scrollTo({top:0,behavior:'smooth'})}
+let added=0;
+function confirmB(){const dog=$('dog').value.trim();if(!dog){$('e3').textContent='Please add your dog\'s name.';return}$('e3').textContent='';
+ const nm=$('nm').value.trim()||'New customer',ph=$('ph').value.trim()||'07700 900456',em=$('em').value.trim()||'newcustomer@example.com',br=$('breed').value.trim();
+ const adds=[...B.adds].join(', ');const rem=$('rem').classList.contains('on');
+ $('sum').innerHTML='<div><span>Groom</span><b>Full groom · '+SV[B.svc]+'</b></div>'+(adds?'<div><span>Extras</span><b>'+esc(adds)+'</b></div>':'')+'<div><span>When</span><b>'+esc(dayLabel()+', '+B.time)+'</b></div><div><span>Dog</span><b>'+esc(dog+(br?' ('+br+')':''))+'</b></div><div><span>Reminder</span><b>'+(rem?'Text the day before':'Off')+'</b></div>';
+ const msg='Hi '+($('nm').value.trim()?esc(nm.split(' ')[0]):'there')+', just a reminder: '+esc(dog)+'\'s full groom at Pawtastic Boutique is tomorrow at '+esc(B.time)+'. Reply YES to confirm or call us to change it. See you soon!';
+ $('remMini').innerHTML=msg;$('remTxt').innerHTML=msg+'<time>Sent automatically the day before</time>';
+ const p=ph.replace(/\s/g,'');const e=document.createElement('div');e.className='bk fresh';
+ e.innerHTML='<div class="t"><b>'+esc(dayLabel()+', '+B.time)+'</b><span class="tag n">New · just now</span></div><div class="s">Full groom · '+SV[B.svc]+(adds?' · '+esc(adds):'')+' · '+esc(dog)+(br?' ('+esc(br)+')':'')+'</div><div class="c">'+esc(nm+' · '+ph+' · '+em)+'</div><div class="ct"><a class="p" href="tel:'+esc(p)+'">Call</a><a href="sms:'+esc(p)+'">Text</a><a href="mailto:'+esc(em)+'">Email</a><button onclick="remind(this)">'+(rem?'Remind':'Remind')+'</button></div>';
+ $('olist').prepend(e);added++;$('oT').textContent=3+added;$('oN').textContent=added;$('bell').classList.add('dot');
+ $('sheet').classList.add('show');
+ // reset form for a next booking
+ ['dog','breed','nm','ph','em'].forEach(i=>$(i).value='');}
+function closeS(){$('sheet').classList.remove('show');B.svc=-1;B.day=null;B.time='';B.adds.clear();syncAdds();document.querySelectorAll('.sv,.dd,.sl').forEach(x=>x.classList.remove('sel'));bstep(1)}
+function remind(b){if(b.classList.contains('done')){toast('Reminder already sent (demo)');return}b.classList.add('done');b.textContent='Sent ✓';$('oR').textContent=+$('oR').textContent+1;toast('Reminder text sent (demo: nothing is really sent)')}
+
+// 3D: iridescent soap bubbles + a grooming comb (three.js); CSS bubbles if this fails
+(function(){if(!window.THREE)return;try{const cv=$('b3d');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,0,10);
+ S.add(new THREE.AmbientLight(0xffffff,.55));const k=new THREE.DirectionalLight(0xffffff,1);k.position.set(3,5,5);S.add(k);
+ const l1=new THREE.PointLight(0xf6c9d4,1.4,15);l1.position.set(-3,-1,4);S.add(l1);const l2=new THREE.PointLight(0xa9d3b5,1.1,15);l2.position.set(4,2,3);S.add(l2);
+ // comb
+ const comb=new THREE.Group();const cm=new THREE.MeshStandardMaterial({color:0xcbb8f0,roughness:.25,metalness:.55});
+ const spine=new THREE.Mesh(new THREE.BoxGeometry(3.6,.45,.18),cm);spine.position.y=.55;comb.add(spine);
+ for(let i=0;i<17;i++){const t=new THREE.Mesh(new THREE.BoxGeometry(.09,i<8?1.0:.75,.12),cm);t.position.set(-1.6+i*.2,i<8?-.15:-.03,0);comb.add(t)}
+ comb.position.set(.5,1.75,0);comb.scale.setScalar(.72);comb.rotation.z=-.2;S.add(comb);
+ // bubbles
+ const bm=()=>new THREE.MeshPhongMaterial({color:0xffffff,specular:0xffffff,shininess:120,transparent:true,opacity:.32,emissive:0x5a3f8f,emissiveIntensity:.25});
+ const bubs=[];[[2.5,1.7,.75],[-2.2,2.1,.5],[3.0,.4,.38],[-1.3,1.2,.3],[.2,2.9,.26],[-2.9,.9,.22],[1.8,.5,.2]].forEach(([x,y,r],i)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(r,40,40),bm());m.position.set(x,y,0);m.userData={x,y,o:i};S.add(m);bubs.push(m);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(r*.98,r*.03,8,48),new THREE.MeshBasicMaterial({color:i%2?0xf6c9d4:0xa9d3b5,transparent:true,opacity:.7}));m.add(ring)});
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ $('hero').classList.add('has3d');const red=matchMedia('(prefers-reduced-motion: reduce)').matches;let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(cv);const slow=!!navigator.webdriver;if(slow)R.setPixelRatio(1);let fr=0;const clk=new THREE.Clock();
+ (function loop(){const t=red?0:clk.getElapsedTime();comb.rotation.y=Math.sin(t*.7)*.7+tx;comb.rotation.x=ty*.5;comb.position.y=1.75+Math.sin(t*1.2)*.1;
+  bubs.forEach(b=>{b.position.y=b.userData.y+Math.sin(t*.9+b.userData.o)*.25;b.position.x=b.userData.x+Math.cos(t*.6+b.userData.o)*.15;b.rotation.y=t*.5;b.children[0].rotation.x=t*.8+b.userData.o});
+  if(cv.offsetParent)if(vis&&(!slow||(fr++<4)))R.render(S,C);if(!red)requestAnimationFrame(loop)})();
+}catch(e){}})();
+</script>
+</body>
+</html>

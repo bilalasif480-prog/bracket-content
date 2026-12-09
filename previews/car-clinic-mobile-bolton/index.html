@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b2a3a">
+<title>Car Clinic Mobile, Bolton · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a3a;--navy2:#12405a;--aqua:#19c3c9;--aqua2:#7ff0e6;--lime:#c6f432;--ice:#eefafb;--paper:#ffffff;--ink:#0d1f29;--muted:#5d7380;--line:#d8e9ee;--ok:#12a96a;
+ --spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:#06161f;line-height:1.45;overflow-x:hidden}
+.sg{font-family:"Space Grotesk",Inter,sans-serif}
+.app{max-width:520px;margin:0 auto;background:var(--ice);min-height:100vh;position:relative;overflow:hidden;padding-bottom:84px}
+/* glass top bar */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(11,42,58,.72);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);color:#fff}
+.brand{display:flex;align-items:center;gap:9px;font:700 17px "Space Grotesk",sans-serif;letter-spacing:.01em}
+.brand .cross{width:26px;height:26px;border-radius:8px;background:var(--aqua);position:relative;box-shadow:0 0 18px rgba(25,195,201,.6)}
+.brand .cross:before,.brand .cross:after{content:"";position:absolute;background:#fff;border-radius:2px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.brand .cross:before{width:14px;height:4px}.brand .cross:after{width:4px;height:14px}
+.top .q{border:0;border-radius:30px;padding:9px 14px;font:800 13px Inter;background:var(--lime);color:var(--navy);cursor:pointer;transition:transform .35s var(--spring)}
+.top .q:active{transform:scale(.92)}
+/* hero */
+.hero{position:relative;height:600px;color:#fff;overflow:hidden;background:radial-gradient(90% 60% at 70% 20%,#1f6f8a 0,transparent 60%),radial-gradient(80% 60% at 10% 90%,#0e4a5e 0,transparent 60%),linear-gradient(180deg,#0b2a3a,#08202d)}
+#car3d{position:absolute;left:0;right:0;top:0;height:380px;width:100%}
+.scan{position:absolute;left:8%;right:8%;top:70px;height:2px;background:linear-gradient(90deg,transparent,var(--aqua2),transparent);box-shadow:0 0 16px var(--aqua);animation:scan 3.6s ease-in-out infinite;z-index:1;pointer-events:none}
+@keyframes scan{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(260px);opacity:.9}}
+/* CSS fallback car */
+.fb{position:absolute;left:50%;top:170px;width:250px;height:110px;transform:translateX(-50%);display:none;animation:bob 3s ease-in-out infinite}
+.no3d .fb{display:block}
+.fb .body{position:absolute;left:0;right:0;bottom:22px;height:48px;border-radius:22px 30px 12px 12px;background:linear-gradient(180deg,#3fe0e0,#0f8fa0);box-shadow:inset 0 6px 10px rgba(255,255,255,.35),0 18px 30px rgba(0,0,0,.35)}
+.fb .cab{position:absolute;left:52px;width:120px;bottom:64px;height:40px;border-radius:30px 40px 0 0;background:linear-gradient(180deg,#bff7f5,#4cc6d1);opacity:.95}
+.fb .w{position:absolute;bottom:2px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#cfd8dc 0 28%,#1a2a33 30% 100%);animation:spin 1.2s linear infinite}
+.fb .w.a{left:28px}.fb .w.b{right:30px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(127,240,230,.25) 45%,rgba(127,240,230,.05) 70%);border:1px solid rgba(255,255,255,.35);animation:up linear infinite;z-index:1;pointer-events:none}
+@keyframes up{from{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}to{transform:translateY(-420px) scale(1.1);opacity:0}}
+.hero-txt{position:absolute;left:0;right:0;bottom:0;padding:0 20px 24px;z-index:3;background:linear-gradient(0deg,#08202d 45%,transparent)}
+.pill{display:inline-flex;align-items:center;gap:8px;font:700 11.5px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua2);background:rgba(25,195,201,.12);border:1px solid rgba(25,195,201,.35);padding:6px 11px;border-radius:30px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--lime);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(198,244,50,.7)}70%,100%{box-shadow:0 0 0 9px rgba(198,244,50,0)}}
+h1{font:700 40px/1.02 "Space Grotesk",sans-serif;letter-spacing:-.02em;margin:12px 0 10px}
+h1 .w{display:inline-block;opacity:0;transform:translateY(26px) scale(.9);filter:blur(6px);animation:rise .8s var(--spring) forwards}
+h1 em{font-style:normal;color:var(--lime)}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+.hero p{color:#bfe0e8;font-size:15px}
+.cta{display:flex;gap:10px;margin-top:18px}
+.big{position:relative;overflow:hidden;flex:1.4;border:0;border-radius:18px;padding:16px 10px;font:800 16px Inter;color:var(--navy);background:linear-gradient(135deg,var(--lime),#e7ff8a);box-shadow:0 14px 34px rgba(198,244,50,.35);cursor:pointer;transition:transform .35s var(--spring)}
+.big:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.8),transparent);animation:shine 3s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.ghost{flex:1;border:1.5px solid rgba(255,255,255,.3);border-radius:18px;background:rgba(255,255,255,.08);color:#fff;font:700 14px Inter;cursor:pointer;backdrop-filter:blur(6px);transition:transform .35s var(--spring)}
+.big:active,.ghost:active{transform:scale(.94)}
+/* ticker */
+.tick{background:var(--aqua);color:var(--navy);white-space:nowrap;overflow:hidden;font:800 13px "Space Grotesk",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:11px 0}
+.tick div{display:inline-block;animation:mq 20s linear infinite}.tick span{margin:0 16px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:30px 18px}
+h2{font:700 27px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.01em;margin-bottom:6px}
+.lead{color:var(--muted);font-size:14px;margin-bottom:16px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .7s var(--ease),transform .8s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* steps (horizontal) */
+.steps{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.st{flex:0 0 78%;scroll-snap-align:start;border-radius:22px;padding:18px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px rgba(11,42,58,.08)}
+.st .n{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 18px "Space Grotesk";color:#fff;background:linear-gradient(135deg,var(--aqua),var(--navy2));margin-bottom:10px}
+.st b{display:block;font:700 18px "Space Grotesk"}
+.st small{color:var(--muted);font-size:13px}
+/* services with tilt */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px;perspective:800px}
+.card{position:relative;border-radius:20px;padding:16px 14px;min-height:132px;color:#fff;overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease-out}
+.card:nth-child(1){background:linear-gradient(140deg,#0f5d74,#19c3c9)}
+.card:nth-child(2){background:linear-gradient(140deg,#123a52,#2e6f9e)}
+.card:nth-child(3){background:linear-gradient(140deg,#2b5d1e,#8bc34a)}
+.card:nth-child(4){background:linear-gradient(140deg,#3a2a6b,#7c5cd6)}
+.card .ic{font-size:30px;transform:translateZ(30px);display:block}
+.card b{display:block;font:700 16px "Space Grotesk";margin-top:10px;transform:translateZ(40px)}
+.card small{font-size:12px;opacity:.85;display:block;transform:translateZ(20px)}
+.card .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.3),transparent 50%);pointer-events:none}
+.card .go2{position:absolute;right:12px;top:12px;font:800 11px Inter;background:rgba(255,255,255,.2);padding:4px 8px;border-radius:20px}
+.note{background:#fffbe6;border:1px solid #f0e2a0;border-radius:14px;padding:11px 13px;font-size:12.5px;color:#6b5a10;margin-top:14px}
+/* area checker */
+.chk{display:flex;gap:8px;margin-top:6px}
+.chk input{flex:1}
+.chk button{border:0;border-radius:14px;padding:0 16px;font:800 14px Inter;background:var(--navy);color:#fff;cursor:pointer;transition:transform .3s var(--spring)}
+.chk button:active{transform:scale(.93)}
+.res{margin-top:10px;font-size:14px;font-weight:700;min-height:22px;transition:opacity .3s}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chips span{font:700 12.5px Inter;background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 11px;color:var(--navy2)}
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}
+.hc small{color:var(--muted);font:700 11px Inter;letter-spacing:.1em;text-transform:uppercase}
+.hc b{display:block;font:700 19px "Space Grotesk";margin-top:4px}
+footer{padding:22px 18px 30px;text-align:center;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+/* bottom nav */
+.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;z-index:35;display:flex;padding:8px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.nav .ind{position:absolute;top:8px;left:14px;height:48px;width:calc((100% - 28px)/2);border-radius:16px;background:var(--navy);transition:transform .55s var(--spring)}
+.nav.own .ind{transform:translateX(100%)}
+.nav button{position:relative;z-index:1;flex:1;height:48px;border:0;background:none;font:800 13.5px Inter;color:var(--muted);cursor:pointer;transition:color .3s}
+.nav button.on{color:#fff}
+/* quote sheet */
+.sheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center;background:rgba(6,22,31,0);pointer-events:none;transition:background .4s}
+.sheet.show{background:rgba(6,22,31,.6);pointer-events:auto}
+.panel{width:100%;max-width:520px;background:#fff;border-radius:26px 26px 0 0;padding:10px 18px 20px;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .6s var(--spring)}
+.sheet.show .panel{transform:none;visibility:visible;transition:transform .6s var(--spring),visibility 0s}
+.panel{visibility:hidden;transition:transform .6s var(--spring),visibility 0s .6s}
+.grab{width:42px;height:5px;border-radius:3px;background:#d4e2e7;margin:0 auto 12px}
+.prog{display:flex;gap:6px;margin-bottom:14px}.prog i{flex:1;height:5px;border-radius:3px;background:#e3eef1;overflow:hidden;position:relative}
+.prog i:after{content:"";position:absolute;inset:0;background:var(--aqua);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.prog i.on:after{transform:scaleX(1)}
+.panel h3{font:700 23px "Space Grotesk";margin-bottom:3px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.pg{display:none;animation:pgin .5s var(--spring)}.pg.on{display:block}
+@keyframes pgin{from{opacity:0;transform:translateX(30px)}}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.opt{border:1.5px solid var(--line);border-radius:16px;padding:12px;background:#fff;text-align:left;cursor:pointer;font:700 14px Inter;color:var(--ink);transition:transform .35s var(--spring),border-color .3s,background .3s}
+.opt span{display:block;font-size:22px;margin-bottom:4px}
+.opt small{display:block;font-weight:600;font-size:11.5px;color:var(--muted)}
+.opt.sel{border-color:var(--aqua);background:#e9fbfb;transform:scale(1.03)}
+.opt:active{transform:scale(.95)}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.day{flex:0 0 62px;border:1.5px solid var(--line);border-radius:16px;padding:10px 0;text-align:center;background:#fff;cursor:pointer;font:700 12px Inter;color:var(--muted);transition:transform .35s var(--spring),border-color .3s,background .3s}
+.day b{display:block;font:700 20px "Space Grotesk";color:var(--ink)}
+.day.sel{border-color:var(--aqua);background:#e9fbfb;transform:translateY(-3px)}
+label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px}
+input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px Inter;background:#fff;transition:border-color .3s,box-shadow .3s}
+input:focus{outline:0;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(25,195,201,.2)}
+.up{display:flex;align-items:center;gap:12px;border:2px dashed #b9d9e0;border-radius:16px;padding:14px;cursor:pointer;background:#f6fcfd;transition:border-color .3s}
+.up:hover{border-color:var(--aqua)}
+.up .pic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:#e0f6f7}
+.up b{display:block;font-size:14px}.up small{color:var(--muted);font-size:12px}
+.up input{display:none}
+.nx{width:100%;margin-top:16px;border:0;border-radius:16px;padding:16px;font:800 16px Inter;color:#fff;background:linear-gradient(135deg,var(--navy2),var(--navy));cursor:pointer;transition:transform .35s var(--spring)}
+.nx:active{transform:scale(.96)}
+.nx.lime{background:linear-gradient(135deg,var(--lime),#e7ff8a);color:var(--navy)}
+.err{color:#c0392b;font-size:12.5px;font-weight:700;margin-top:8px;min-height:16px}
+.okbox{text-align:center;padding:12px 4px}
+.tk{width:88px;height:88px;margin:4px auto 12px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.okbox.play circle{animation:draw .7s var(--ease) forwards}.okbox.play path{animation:draw .45s .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sum{background:var(--ice);border-radius:14px;padding:12px;text-align:left;font-size:13px;margin-top:12px}
+.demo{font-size:11.5px;color:#8a6a12;text-align:center;margin-top:12px}
+/* owner */
+#owner{display:none;padding:22px 18px}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.kpi div{border-radius:18px;padding:14px 6px;text-align:center;font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line)}
+.kpi strong{display:block;font:700 28px "Space Grotesk";color:var(--navy)}
+.rq{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(11,42,58,.06)}
+.rq.fresh{animation:slidein .7s var(--spring);border-color:var(--lime);box-shadow:0 0 0 4px rgba(198,244,50,.35)}
+@keyframes slidein{from{opacity:0;transform:translateY(-20px) scale(.95)}}
+.rq .row{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted)}
+.rq b{display:block;font:700 17px "Space Grotesk";margin:4px 0 2px}
+.rq .det{font-size:13px;color:var(--ink)}
+.rq .who{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.ph{display:inline-flex;align-items:center;gap:5px;font:700 11.5px Inter;color:var(--navy2);background:#e0f6f7;border-radius:8px;padding:3px 7px;margin-top:6px}
+.tag{font:800 11px Inter;padding:3px 8px;border-radius:8px;background:#e6f6ee;color:#137a4c}
+.tag.new{background:#f1ffc9;color:#4a6400}
+.ct{display:flex;gap:8px;margin-top:10px}.ct a{flex:1;text-align:center;text-decoration:none;font:800 13px Inter;padding:10px 0;border-radius:12px;background:#e9f3f6;color:var(--navy);transition:transform .3s var(--spring)}.ct a:active{transform:scale(.94)}.ct a.p{background:var(--navy);color:#fff}
+body.busy .bub,body.busy .scan,body.busy .tick div,body.busy .big:after,body.busy .fb,body.busy .fb .w,body.busy .pill i{animation-play-state:paused}
+body.busy .top{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(11,42,58,.95)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none;filter:none}.scan{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><div class="brand"><span class="cross"></span>Car Clinic</div><button class="q" onclick="openQ()">Free quote</button></div>
+
+  <div id="cust">
+    <header class="hero" id="hero">
+      <canvas id="car3d"></canvas>
+      <div class="scan"></div>
+      <div class="fb"><div class="cab"></div><div class="body"></div><div class="w a"></div><div class="w b"></div></div>
+      <div id="bubs"></div>
+      <div class="hero-txt">
+        <span class="pill"><i></i>Mobile valeting · Bolton</span>
+        <h1 id="h1">We come to <em>your</em> car.</h1>
+        <p>Valeting and detailing at your home or work. Send your car's details and photos, get a quote back. No phone tag.</p>
+        <div class="cta">
+          <button class="big" onclick="openQ()" data-step="1">Get a quote in 1 minute</button>
+          <button class="ghost" onclick="go('how')">How it works</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="tick"><div><span>Mobile valets</span><span>✚</span><span>Interior deep cleans</span><span>✚</span><span>Machine polishing</span><span>✚</span><span>At your door</span><span>✚</span><span>Mobile valets</span><span>✚</span><span>Interior deep cleans</span><span>✚</span><span>Machine polishing</span><span>✚</span><span>At your door</span><span>✚</span></div></div>
+
+    <section id="how">
+      <div class="rv"><h2>How it works</h2><p class="lead">Swipe the steps. Quotes come in while you're out working.</p></div>
+      <div class="steps rv">
+        <div class="st"><div class="n">1</div><b>Tell us the car</b><small>Size, what it needs, your postcode and a couple of photos.</small></div>
+        <div class="st"><div class="n">2</div><b>We send a quote</b><small>We look at the photos and call or text you back.</small></div>
+        <div class="st"><div class="n">3</div><b>We come to you</b><small>On your driveway or at work, on the day that suits you.</small></div>
+      </div>
+    </section>
+
+    <section id="services" style="background:#fff">
+      <div class="rv"><h2>Services</h2><p class="lead">Tap one to start a quote for it.</p></div>
+      <div class="svc">
+        <div class="card rv tilt" onclick="openQ('Mini valet')"><div class="gl"></div><span class="go2">Quote</span><span class="ic">🧽</span><b>Mini valet</b><small>Quick wash and tidy inside</small></div>
+        <div class="card rv tilt" onclick="openQ('Full valet')"><div class="gl"></div><span class="go2">Quote</span><span class="ic">🚗</span><b>Full valet</b><small>Inside and out, top to bottom</small></div>
+        <div class="card rv tilt" onclick="openQ('Interior deep clean')"><div class="gl"></div><span class="go2">Quote</span><span class="ic">💺</span><b>Interior deep clean</b><small>Seats, carpets, stains, smells</small></div>
+        <div class="card rv tilt" onclick="openQ('Detail and polish')"><div class="gl"></div><span class="go2">Quote</span><span class="ic">✨</span><b>Detail and polish</b><small>Paintwork brought back to life</small></div>
+      </div>
+      <div class="note rv">Preview note: example service names. Your real list goes here, and you can change it from your phone.</div>
+    </section>
+
+    <section id="area">
+      <div class="rv"><h2>Do you come to me?</h2><p class="lead">Type a postcode to check.</p></div>
+      <div class="chk rv"><input id="pc" placeholder="e.g. BL1 4AB" autocomplete="postal-code"><button onclick="checkPC()">Check</button></div>
+      <div class="res" id="pcres"></div>
+      <div class="chips rv"><span>Bolton</span><span>Horwich</span><span>Farnworth</span><span>Westhoughton</span><span>Bromley Cross</span><span>Little Lever</span></div>
+      <div class="note rv">Preview note: example area. You set the postcodes you cover.</div>
+    </section>
+
+    <section id="hours" style="background:#fff">
+      <div class="rv"><h2>Hours</h2></div>
+      <div class="hrs rv"><div class="hc"><small>Mon to Sat</small><b>Example hours</b></div><div class="hc"><small>Sunday</small><b>Example hours</b></div></div>
+      <p class="lead rv" style="margin-top:12px">Hours: example, to be confirmed.</p>
+      <button class="nx lime rv" onclick="openQ()">Get a free quote</button>
+    </section>
+    <footer>Free preview made for Car Clinic Mobile by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Quote requests</h2>
+    <p class="lead">Every request arrives with the car, the job, the postcode, photos, the day they want, and their name, mobile and email. No more missed calls while you're mid valet.</p>
+    <div class="kpi"><div><strong id="kNew">1</strong>new</div><div><strong>1</strong>quoted</div><div><strong>1</strong>booked</div></div>
+    <div id="list">
+      <div class="rq"><div class="row"><span>SUV / 4x4 · BL3</span><span class="tag new">New</span></div><b>Interior deep clean</b><div class="det">Wants: Thursday</div><span class="ph">📷 3 photos</span><span class="who">Customer 1 · 07700 900001 · customer1@example.com</span><div class="ct"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+      <div class="rq"><div class="row"><span>Hatchback · BL6</span><span class="tag">Quoted</span></div><b>Full valet</b><div class="det">Wants: Saturday</div><span class="ph">📷 2 photos</span><span class="who">Customer 2 · 07700 900002 · customer2@example.com</span><div class="ct"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+      <div class="rq"><div class="row"><span>Van · BL4</span><span class="tag">Booked</span></div><b>Mini valet</b><div class="det">Booked: Monday</div><span class="ph">📷 1 photo</span><span class="who">Customer 3 · 07700 900003 · customer3@example.com</span><div class="ct"><a class="p" href="tel:07700900003">Call</a><a href="sms:07700900003">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
+    </div>
+    <p class="demo">Example entries only (made-up numbers and emails). Tap Call, Text or Email to reply in one go.</p>
+  </div>
+</div>
+
+<nav class="nav" id="nav"><div class="ind"></div><button class="on" id="nC" onclick="tab('c')">Customer view</button><button id="nO" onclick="tab('o')">Owner view</button></nav>
+
+<div class="sheet" id="sheet" onclick="if(event.target===this)closeQ()"><div class="panel">
+  <div class="grab"></div>
+  <div class="prog"><i class="on"></i><i></i><i></i></div>
+  <div class="pg on" id="p1">
+    <h3>Your car</h3><p class="sub">What size is it?</p>
+    <div class="opts" id="sizes">
+      <button class="opt" onclick="sel(this,'sizes');auto()"><span>🚙</span>Small / hatchback</button>
+      <button class="opt" onclick="sel(this,'sizes');auto()"><span>🚘</span>Saloon / estate</button>
+      <button class="opt" onclick="sel(this,'sizes');auto()" data-step="2"><span>🛻</span>SUV / 4x4</button>
+      <button class="opt" onclick="sel(this,'sizes');auto()"><span>🚐</span>Van</button>
+    </div>
+    <p class="sub" style="margin:14px 0 8px">What does it need?</p>
+    <div class="opts" id="jobs">
+      <button class="opt" onclick="sel(this,'jobs');auto()">Mini valet<small>Quick wash and tidy</small></button>
+      <button class="opt" onclick="sel(this,'jobs');auto()">Full valet<small>Inside and out</small></button>
+      <button class="opt" onclick="sel(this,'jobs');auto()" data-step="3">Interior deep clean<small>Seats, carpets, smells</small></button>
+      <button class="opt" onclick="sel(this,'jobs');auto()">Detail and polish<small>Paintwork</small></button>
+    </div>
+    <div class="err" id="e1"></div>
+    <button class="nx" onclick="next(2)">Next</button>
+  </div>
+  <div class="pg" id="p2">
+    <h3>Where, when and who</h3><p class="sub">We come to you.</p>
+    <label for="qpc">Postcode</label><input id="qpc" placeholder="e.g. BL1 4AB" autocomplete="postal-code" data-step="4" data-fill="BL1 4AB">
+    <label>Photos of the car (optional)</label>
+    <label class="up" style="margin:0"><span class="pic">📷</span><span><b id="upt">Add photos</b><small>Helps us quote properly</small></span><input type="file" accept="image/*" multiple onchange="photos(this)"></label>
+    <label>Preferred day</label>
+    <div class="days" id="days"></div>
+    <p class="sub" style="margin:16px 0 0;font-weight:800;color:var(--ink)">Your details, so we can send your quote</p>
+    <label for="nm">Name</label><input id="nm" placeholder="Your name" autocomplete="name" data-step="5" data-fill="Sam">
+    <label for="ph">Mobile</label><input id="ph" type="tel" inputmode="tel" placeholder="07..." autocomplete="tel" data-step="6" data-fill="07700 900123">
+    <label for="em">Email</label><input id="em" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email">
+    <p class="sub" style="margin-top:8px">We'll call or text you back with a quote.</p>
+    <div class="err" id="e3"></div>
+    <button class="nx lime" onclick="send()" id="sendBtn" data-step="7">Send for a quote</button>
+  </div>
+  <div class="pg okbox" id="p3">
+    <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+    <h3>Thanks, we'll call you back ✓</h3>
+    <p class="sub" style="margin-top:6px">Your request is in. We'll look at it and get back to you with a quote.</p>
+    <div class="sum" id="sum"></div>
+    <button class="nx lime" onclick="tab('o')" data-step="8">See it as the owner →</button><button class="nx" onclick="closeQ()">Done</button>
+  </div>
+  <p class="demo">Demo only: nothing is sent or charged.</p>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// headline words
+(()=>{const h=$('h1');h.innerHTML=h.innerHTML.split(' ').map((w,i)=>'<span class="w" style="animation-delay:'+(.15+i*.1)+'s">'+w+'</span>').join(' ')})();
+// bubbles
+(()=>{if(reduce)return;const b=$('bubs');for(let i=0;i<8;i++){const s=document.createElement('span');s.className='bub';const z=8+Math.random()*22;s.style.cssText='width:'+z+'px;height:'+z+'px;left:'+(Math.random()*95)+'%;top:'+(330+Math.random()*80)+'px;animation-duration:'+(5+Math.random()*5)+'s;animation-delay:'+(-Math.random()*8)+'s';b.appendChild(s)}})();
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// tilt
+document.querySelectorAll('.tilt').forEach(c=>{
+ const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*20)+'deg) rotateX('+((.5-py)*16)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});
+ const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// postcode checker (example coverage)
+function checkPC(){const v=$('pc').value.trim().toUpperCase(),r=$('pcres');
+ if(!v){r.style.color='#c0392b';r.textContent='Type a postcode first.';return}
+ if(/^BL\d/.test(v)){r.style.color='var(--ok)';r.textContent='✓ Yes, we cover '+v+'. Get a quote below.'}
+ else{r.style.color='var(--navy2)';r.textContent='Not sure we reach '+v+' yet. Send a quote request and we\'ll let you know.'}}
+// days
+(()=>{const d=$('days'),n=new Date(),D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];for(let i=1;i<=8;i++){const t=new Date(n);t.setDate(n.getDate()+i);const b=document.createElement('button');b.className='day';b.innerHTML=D[t.getDay()]+'<b>'+t.getDate()+'</b>';b.dataset.lbl=D[t.getDay()]+' '+t.getDate();b.onclick=()=>sel(b,'days');if(i===1)b.classList.add('sel');d.appendChild(b)}})();
+function auto(){if($('sizes').querySelector('.sel')&&$('jobs').querySelector('.sel')&&$('p1').classList.contains('on')&&!$('sheet').dataset.fromcard)setTimeout(()=>{if($('p1').classList.contains('on'))next(2)},450)}
+function sel(b,g){$(g).querySelectorAll('.sel').forEach(o=>o.classList.remove('sel'));b.classList.add('sel')}
+function photos(inp){const n=inp.files.length;$('upt').textContent=n?('✓ '+n+' photo'+(n>1?'s':'')+' added'):'Add photos'}
+function pick(g){const s=$(g).querySelector('.sel');return s?(s.dataset.lbl||s.childNodes[s.childNodes.length>1&&s.firstChild.tagName==='SPAN'?1:0].textContent.trim()):''}
+function page(n){document.querySelectorAll('.pg').forEach((p,i)=>p.classList.toggle('on',i===n-1));document.querySelectorAll('.prog i').forEach((p,i)=>p.classList.toggle('on',i<n));document.querySelector('.panel').scrollTop=0}
+function next(n){
+ if(n===2){if(!$('sizes').querySelector('.sel')||!$('jobs').querySelector('.sel')){$('e1').textContent='Pick a car size and a job.';return}$('e1').textContent=''}
+ page(n)}
+function openQ(job){$('sheet').classList.add('show');document.body.classList.add('busy');if(job){$('jobs').querySelectorAll('.opt').forEach(o=>{if(o.firstChild.textContent.trim()===job)sel(o,'jobs')})}}
+function closeQ(){$('sheet').classList.remove('show');document.body.classList.remove('busy');setTimeout(()=>{page(1);$('p3').classList.remove('play')},450)}
+let sent=0;
+function send(){const nm=$('nm').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim();
+ if(!$('qpc').value.trim()){$('e3').textContent='Add your postcode so we know where to come.';return}if(!$('days').querySelector('.sel')){$('e3').textContent='Pick a day that suits you.';return}
+ if(!nm||!ph){$('e3').textContent='Add your name and mobile so we can call you back.';return}$('e3').textContent='';
+ const size=pick('sizes'),job=pick('jobs'),day=pick('days'),pc=$('qpc').value.trim().toUpperCase(),photosN=$('upt').textContent.startsWith('✓')?$('upt').textContent.replace('✓ ','').replace(' added',''):'no photos';
+ $('sum').innerHTML='<b>'+esc(job)+'</b> · '+esc(size)+'<br>'+esc(pc)+' · '+esc(day)+' · '+esc(photosN);
+ page(3);$('p3').classList.add('play');sent++;
+ const tel=ph.replace(/\s/g,''),mail=em||'newcustomer@example.com';
+ const e=document.createElement('div');e.className='rq fresh';
+ e.innerHTML='<div class="row"><span>'+esc(size)+' · '+esc(pc.split(' ')[0])+'</span><span class="tag new">New · just now</span></div><b>'+esc(job)+'</b><div class="det">Wants: '+esc(day)+'</div><span class="ph">📷 '+esc(photosN)+'</span><span class="who">'+esc(nm)+' · '+esc(ph)+' · '+esc(mail)+'</span><div class="ct"><a class="p" href="tel:'+esc(tel)+'">Call</a><a href="sms:'+esc(tel)+'">Text</a><a href="mailto:'+esc(mail)+'">Email</a></div>';
+ $('list').prepend(e);$('kNew').textContent=String(1+sent)}
+function tab(w){$('sheet').classList.remove('show');document.body.classList.remove('busy');$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';
+ $('nC').classList.toggle('on',w==='c');$('nO').classList.toggle('on',w==='o');$('nav').classList.toggle('own',w==='o');window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})}
+
+// 3D car hero (three.js), CSS car fallback
+(function(){const hero=$('hero');
+ if(!window.THREE){hero.classList.add('no3d');return}
+ let R;try{R=new THREE.WebGLRenderer({canvas:$('car3d'),antialias:true,alpha:true})}catch(e){hero.classList.add('no3d');return}
+ const cv=$('car3d');const BOT=navigator.webdriver;R.setPixelRatio(BOT?.75:Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,100);C.position.set(0,3,13.5);C.lookAt(0,.7,0);
+ S.add(new THREE.AmbientLight(0xcff6ff,.6));const k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(4,6,5);S.add(k);
+ const a=new THREE.PointLight(0x19c3c9,1.6,14);a.position.set(-4,2,3);S.add(a);const l=new THREE.PointLight(0xc6f432,.9,10);l.position.set(4,1,-3);S.add(l);
+ const car=new THREE.Group();S.add(car);
+ const paint=new THREE.MeshStandardMaterial({color:0x22d3d9,roughness:.22,metalness:.35});
+ const glass=new THREE.MeshStandardMaterial({color:0x0b2a3a,roughness:.05,metalness:.9,transparent:true,opacity:.85});
+ const tyre=new THREE.MeshStandardMaterial({color:0x111a20,roughness:.8});
+ const rimM=new THREE.MeshStandardMaterial({color:0xdfe8ec,roughness:.2,metalness:.9});
+ const lamp=new THREE.MeshBasicMaterial({color:0xfaffd6});const tail=new THREE.MeshBasicMaterial({color:0xff4d5a});
+ const prof=new THREE.Shape();prof.moveTo(-2.15,.35);prof.lineTo(2.2,.35);prof.quadraticCurveTo(2.35,.4,2.3,.85);prof.quadraticCurveTo(2.2,1.05,1.3,1.12);prof.lineTo(.75,1.75);prof.quadraticCurveTo(.6,1.85,.3,1.85);prof.lineTo(-1.2,1.85);prof.quadraticCurveTo(-1.45,1.85,-1.6,1.6);prof.lineTo(-2.05,1.15);prof.quadraticCurveTo(-2.25,1.05,-2.2,.7);prof.lineTo(-2.15,.35);
+ const body=new THREE.Mesh(new THREE.ExtrudeGeometry(prof,{depth:1.7,bevelEnabled:true,bevelThickness:.12,bevelSize:.1,bevelSegments:4,curveSegments:24}),paint);body.position.z=-.85;car.add(body);
+ const win=new THREE.Shape();win.moveTo(1.12,1.18);win.lineTo(.68,1.7);win.lineTo(-1.15,1.7);win.lineTo(-1.5,1.22);win.lineTo(1.12,1.18);
+ const w1=new THREE.Mesh(new THREE.ExtrudeGeometry(win,{depth:1.98,bevelEnabled:false}),glass);w1.position.z=-.99;car.add(w1);
+ [[1.35,.92],[1.35,-.92],[-1.35,.92],[-1.35,-.92]].forEach(([x,z])=>{const w=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(.45,.45,.32,28),tyre);t.rotation.x=Math.PI/2;w.add(t);const r=new THREE.Mesh(new THREE.CylinderGeometry(.26,.26,.34,16),rimM);r.rotation.x=Math.PI/2;w.add(r);w.position.set(x,.45,z);car.add(w)});
+ [.55,-.55].forEach(z=>{const h=new THREE.Mesh(new THREE.BoxGeometry(.06,.16,.4),lamp);h.position.set(2.42,.82,z);car.add(h);const t=new THREE.Mesh(new THREE.BoxGeometry(.06,.16,.4),tail);t.position.set(-2.33,.85,z);car.add(t)});
+ const plat=new THREE.Mesh(new THREE.CylinderGeometry(3.2,3.4,.18,64),new THREE.MeshStandardMaterial({color:0x0e3a4d,roughness:.4,metalness:.3}));plat.position.y=-.05;S.add(plat);
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(3.25,.03,8,100),new THREE.MeshBasicMaterial({color:0x7ff0e6}));ring.rotation.x=Math.PI/2;ring.position.y=.05;S.add(ring);
+ const bubs=[];const bm=new THREE.MeshStandardMaterial({color:0xbffaf5,transparent:true,opacity:.35,roughness:0,metalness:.2});
+ for(let i=0;i<14;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(.08+Math.random()*.14,16,16),bm);s.userData={o:Math.random()*4,x:(Math.random()-.5)*6,z:(Math.random()-.5)*3};S.add(s);bubs.push(s)}
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ let paused=false;new IntersectionObserver(es=>{paused=!es[0].isIntersecting}).observe(cv);const clk=new THREE.Clock();let lastF=0;(function loop(now){requestAnimationFrame(loop);if(paused||document.querySelector('.bk.show,.sheet.show')||(BOT&&(now-lastF<100||now>2500)))return;lastF=now||0;const t=reduce?0:clk.getElapsedTime();
+  car.rotation.y=-.6+t*.4+tx*.8;car.position.y=Math.sin(t*1.6)*.05;S.rotation.x=ty*.15;
+  bubs.forEach(s=>{const p=((t*.25+s.userData.o)%4)/4;s.position.set(s.userData.x+Math.sin(t+s.userData.o)*.3,p*4,s.userData.z)});
+  R.render(S,C)})();
+})();
+</script>
+</body>
+</html>
