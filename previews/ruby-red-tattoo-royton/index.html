@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c0809">
+<title>Ruby Red Tattoo, Royton · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--bg:#0c0809;--bg2:#160e10;--card:#1d1315;--card2:#261a1c;--red:#c3122f;--red2:#ff3b55;--ruby:#8e0b22;--bone:#f3ece4;--muted:#a8999b;--line:rgba(255,255,255,.1);--ok:#2fd27f;
+ --spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--bone);background:#050304;line-height:1.45;overflow-x:hidden}
+.d{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.app{max-width:520px;margin:0 auto;background:var(--bg);min-height:100vh;position:relative;overflow:hidden;box-shadow:0 0 90px rgba(195,18,47,.18);padding-bottom:92px}
+/* glass bar */
+.bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(12,8,9,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;background:none;border:0;color:var(--bone);cursor:pointer;font:900 19px/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.logo i{width:24px;height:30px;display:block;background:radial-gradient(circle at 38% 62%,#ff8094 0 10%,transparent 11%),linear-gradient(160deg,var(--red2),var(--ruby));border-radius:50% 50% 50% 50%/62% 62% 40% 40%;clip-path:polygon(50% 0,100% 58%,92% 82%,50% 100%,8% 82%,0 58%);box-shadow:0 0 14px rgba(255,59,85,.6)}
+.bar .go{margin-left:auto;border:0;border-radius:30px;padding:9px 15px;font:700 13px Inter;background:var(--red);color:#fff;cursor:pointer;transition:transform .35s var(--spring)}
+.bar .go:active{transform:scale(.92)}
+/* hero */
+.hero{position:relative;min-height:640px;overflow:hidden;background:radial-gradient(80% 55% at 50% 22%,rgba(195,18,47,.42),transparent 65%),radial-gradient(60% 40% at 0% 90%,rgba(142,11,34,.35),transparent 70%),linear-gradient(180deg,#120a0c,var(--bg))}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:16px 16px;mask-image:linear-gradient(180deg,#000,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 80%)}
+#m3d{position:absolute;left:0;right:0;top:0;height:340px;width:100%}
+/* CSS fallback: a glossy ink drop with ripples */
+.fb{position:absolute;left:50%;top:70px;width:200px;height:240px;margin-left:-100px}
+.fb .drop{position:absolute;left:50px;top:20px;width:100px;height:140px;background:radial-gradient(circle at 36% 62%,rgba(255,170,180,.85) 0 7%,transparent 18%),linear-gradient(160deg,#ff3b55,#8e0b22 70%,#3d0410);clip-path:polygon(50% 0,80% 42%,96% 66%,90% 86%,70% 98%,50% 100%,30% 98%,10% 86%,4% 66%,20% 42%);animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,59,85,.5))}
+.fb .rip{position:absolute;left:50%;top:190px;width:60px;height:16px;margin-left:-30px;border-radius:50%;border:2px solid rgba(255,59,85,.6);animation:rip 2.6s ease-out infinite}
+.fb .rip.b{animation-delay:1.3s}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+@keyframes rip{from{transform:scale(.4);opacity:1}to{transform:scale(3);opacity:0}}
+.has3d .fb{display:none}
+.hero-in{position:relative;z-index:2;padding:318px 20px 30px}
+.chip{display:inline-flex;align-items:center;gap:8px;font:700 11px Inter;letter-spacing:.16em;text-transform:uppercase;color:#ffb3bf;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:7px 11px;border-radius:30px}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--red2);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,59,85,.7)}70%,100%{box-shadow:0 0 0 9px rgba(255,59,85,0)}}
+h1{font:900 60px/.9 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;margin:14px 0 12px}
+h1 .w{display:inline-block;opacity:0;transform:translateY(36px) skewY(6deg);animation:rise .85s var(--spring) forwards}
+h1 em{font-style:normal}h1 em .w{background:linear-gradient(90deg,var(--red2),#ff8a9a);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:3px}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{color:#cdbfc1;font-size:15.5px;max-width:30em}
+.cta{display:flex;gap:10px;margin-top:20px}
+.btn{position:relative;overflow:hidden;flex:1;border:0;border-radius:16px;padding:15px 8px;font:700 15px Inter;cursor:pointer;transition:transform .35s var(--spring)}
+.btn:active{transform:scale(.94)}
+.b-red{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;box-shadow:0 14px 34px rgba(195,18,47,.5)}
+.b-red:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 3s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.b-ghost{background:rgba(255,255,255,.06);color:var(--bone);border:1.5px solid rgba(255,255,255,.22)}
+/* ticker */
+.tick{background:var(--red);color:#fff;white-space:nowrap;overflow:hidden;font:900 16px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:10px 0;transform:rotate(-2deg);margin:-10px -10px 0;position:relative;z-index:3;box-shadow:0 10px 30px rgba(195,18,47,.35)}
+.tick div{display:inline-block;animation:mq 22s linear infinite}
+.tick span{margin:0 14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:38px 18px}
+h2{font:900 38px/.95 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;margin-bottom:8px}
+h2 b{color:var(--red2)}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s var(--ease),transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* filter tabs */
+.tabs{position:relative;display:flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:14px}
+.tabs button{position:relative;z-index:1;flex:1;border:0;background:none;color:var(--muted);padding:10px 0;font:700 12.5px Inter;cursor:pointer;transition:color .3s}
+.tabs button.on{color:#fff}
+.tabs .ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:10px;background:linear-gradient(135deg,var(--red),var(--ruby));transition:transform .5s var(--spring),width .5s var(--spring)}
+/* portfolio */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;perspective:900px}
+.art{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease-out,opacity .4s,scale .4s var(--spring);background:var(--card);padding:0;text-align:left;font-family:inherit;color:var(--bone)}
+.art.hide{display:none}
+.art .pa{position:absolute;inset:0}
+.art .lbl{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(12,8,9,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:11px;padding:7px 9px;font-size:11.5px;color:#e9dfe0}
+.art .lbl b{display:block;font:700 12.5px Inter;color:#fff}
+.art .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.18),transparent 50%)}
+/* abstract placeholder art (CSS only) */
+.p1{background:radial-gradient(circle at 50% 40%,transparent 0 26px,#f3ece4 27px 29px,transparent 30px 44px,#f3ece4 45px 46px,transparent 47px),conic-gradient(from 0deg at 50% 40%,#1d1315,#2b1d20,#1d1315)}
+.p2{background:radial-gradient(circle at 30% 35%,#ff3b55 0 18px,transparent 19px),radial-gradient(circle at 62% 50%,#c3122f 0 28px,transparent 29px),radial-gradient(circle at 45% 70%,#ff8a9a 0 14px,transparent 15px),linear-gradient(160deg,#21161a,#120b0d)}
+.p3{background:radial-gradient(circle at 50% 45%,#1d1315 0 34%,rgba(243,236,228,.85) 35% 36%,transparent 37%),repeating-linear-gradient(45deg,transparent 0 10px,rgba(243,236,228,.5) 10px 11px),linear-gradient(180deg,#2a1d20,#140c0e);background-blend-mode:normal}
+.p4{background:linear-gradient(90deg,transparent 49%,rgba(243,236,228,.8) 49% 51%,transparent 51%),radial-gradient(ellipse 30px 60px at 50% 45%,transparent 0 92%,rgba(243,236,228,.8) 94% 98%,transparent 100%),linear-gradient(170deg,#1a1113,#0f090a)}
+.p5{background:conic-gradient(from 40deg at 50% 45%,#c3122f,#ff3b55,#3d0410,#8e0b22,#c3122f);-webkit-mask:radial-gradient(circle at 50% 45%,#000 0 52px,transparent 53px);mask:radial-gradient(circle at 50% 45%,#000 0 52px,transparent 53px)}
+.p6{background:radial-gradient(circle at 50% 40%,#f3ece4 0 3px,transparent 4px),radial-gradient(circle at 35% 55%,#f3ece4 0 2px,transparent 3px),radial-gradient(circle at 66% 30%,#f3ece4 0 2px,transparent 3px),linear-gradient(120deg,transparent 45%,rgba(243,236,228,.7) 45% 46%,transparent 46%),linear-gradient(60deg,transparent 52%,rgba(243,236,228,.7) 52% 53%,transparent 53%),linear-gradient(180deg,#1a1113,#0d0809)}
+.art .p5bg{position:absolute;inset:0;background:linear-gradient(180deg,#1d1315,#0f090a)}
+.note{background:rgba(255,59,85,.08);border:1px solid rgba(255,59,85,.3);border-radius:14px;padding:11px 13px;font-size:12.8px;color:#ffc2cb;margin-top:14px}
+/* how it works */
+.steps{display:grid;gap:10px}
+.st{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px}
+.st .n{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font:900 24px "Big Shoulders Display",Impact,sans-serif;background:linear-gradient(135deg,var(--red),var(--ruby));color:#fff}
+.st b{display:block;font-size:15.5px}.st small{color:var(--muted);font-size:13px}
+/* visit */
+.visit{display:grid;gap:10px}
+.vc{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;text-decoration:none;color:inherit;cursor:pointer;font:inherit;text-align:left;width:100%;transition:transform .3s var(--spring)}
+.vc:active{transform:scale(.97)}
+.vc .ic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#2a1519;font-size:19px;flex:none}
+.vc b{display:block}.vc small{color:var(--muted);font-size:13px}
+footer{padding:26px 18px 10px;text-align:center;font-size:12.5px;color:var(--muted)}
+/* dock */
+.dock{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:35;width:min(360px,calc(100% - 28px));display:flex;padding:6px;border-radius:22px;background:rgba(29,19,21,.86);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.dock button{position:relative;z-index:1;flex:1;border:0;background:none;color:#cbbfc1;padding:12px 0;font:700 14px Inter;cursor:pointer;transition:color .3s}
+.dock button.on{color:#fff}
+.dock .pill{position:absolute;top:6px;bottom:6px;left:6px;width:calc(50% - 6px);border-radius:16px;background:linear-gradient(135deg,var(--red),var(--red2));transition:transform .55s var(--spring)}
+.dock.own .pill{transform:translateX(100%)}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,0);pointer-events:none;transition:background .4s}
+.sheet.show{background:rgba(0,0,0,.65);pointer-events:auto}
+.panel{width:100%;max-width:520px;background:var(--bg2);border:1px solid var(--line);border-bottom:0;border-radius:28px 28px 0 0;padding:10px 18px 22px;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .6s var(--spring)}
+.sheet.show .panel{transform:none}
+.sheet:not(.show) .panel{visibility:hidden;transition:transform .6s var(--spring),visibility 0s .6s}
+.grab{width:44px;height:5px;border-radius:3px;background:#3a2a2d;margin:0 auto 12px}
+.ph{display:flex;align-items:center;justify-content:space-between}
+.ph h3{font:900 28px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase}
+.x{border:0;background:var(--card2);color:var(--bone);width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer}
+.prog{height:6px;border-radius:4px;background:var(--card2);margin:12px 0 14px;overflow:hidden}
+.prog div{height:100%;width:33%;border-radius:4px;background:linear-gradient(90deg,var(--ruby),var(--red2));transition:width .5s var(--spring)}
+.stp{display:none;animation:slide .45s var(--spring)}
+.stp.on{display:block}
+@keyframes slide{from{opacity:0;transform:translateX(30px)}}
+.q{font-weight:700;margin:12px 0 7px;font-size:14.5px}
+.q small{color:var(--muted);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.c{border:1.5px solid var(--line);border-radius:30px;padding:9px 13px;background:var(--card);color:var(--bone);font:600 13.5px Inter;cursor:pointer;transition:transform .3s var(--spring),border-color .3s,background .3s}
+.c.sel{border-color:var(--red2);background:rgba(255,59,85,.16);transform:scale(1.05)}
+label.l{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+input,textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:15px Inter;color:var(--bone);background:var(--card);transition:border-color .3s,box-shadow .3s}
+input::placeholder,textarea::placeholder{color:#7d6e70}
+input:focus,textarea:focus{outline:0;border-color:var(--red2);box-shadow:0 0 0 4px rgba(255,59,85,.18)}
+.bad{border-color:var(--red2)!important;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed rgba(255,255,255,.25);border-radius:14px;padding:12px;cursor:pointer;background:var(--card)}
+.up .th{width:52px;height:52px;border-radius:10px;flex:none;display:grid;place-items:center;background:#2a1519;font-size:22px;background-size:cover;background-position:center}
+.up small{display:block;color:var(--muted);font-size:12px}
+.up input{display:none}
+.age{display:flex;gap:11px;align-items:flex-start;margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;font-size:14px}
+.age input{width:22px;height:22px;flex:none;accent-color:var(--red2);margin-top:1px;padding:0}
+.err{color:#ff7a8c;font-size:12.5px;margin-top:8px;min-height:16px}
+.nav{display:flex;gap:10px;margin-top:14px}
+.nx{flex:1;border:0;border-radius:16px;padding:15px;font:700 15.5px Inter;cursor:pointer;transition:transform .3s var(--spring)}
+.nx:active{transform:scale(.95)}
+.nx.pr{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff}
+.nx.bk{flex:.45;background:var(--card2);color:var(--bone)}
+.okbox{text-align:center;padding:10px 0}
+.tk{width:88px;height:88px;margin:4px auto 12px}
+.tk circle{stroke:var(--ok);stroke-width:5;fill:none;stroke-dasharray:240;stroke-dashoffset:240}
+.tk path{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.okbox.play circle{animation:draw .7s var(--ease) forwards}.okbox.play path{animation:draw .45s .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.demo{font-size:12px;color:#d9a3ac;text-align:center;margin-top:12px}
+/* owner */
+#owner{display:none;padding:24px 18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0 16px}
+.stats div{border-radius:18px;padding:13px 4px;text-align:center;font-size:12px;color:#e0cfd2;background:linear-gradient(160deg,var(--card2),var(--ruby))}
+.stats strong{display:block;font:900 32px "Big Shoulders Display",Impact,sans-serif;color:#fff}
+.req{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px}
+.req.fresh{animation:drop .7s var(--spring);border-color:var(--red2);box-shadow:0 0 0 4px rgba(255,59,85,.2)}
+@keyframes drop{from{opacity:0;transform:translateY(-22px) scale(.95)}}
+.req .top{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted)}
+.req b{display:block;font:900 22px/1.05 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;margin:5px 0 4px}
+.req .meta{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.req .meta span{font-size:11.5px;background:var(--card2);border-radius:8px;padding:3px 8px;color:#e0d3d5}
+.req .who{font-size:13px;margin-top:4px;color:#e0d3d5;word-break:break-word}
+.tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:8px;background:rgba(47,210,127,.15);color:#7fe8b0;white-space:nowrap}
+.tag.new{background:rgba(255,59,85,.18);color:#ffb3bf}
+.acts{display:flex;gap:8px;margin-top:10px}
+.acts a{flex:1;text-align:center;text-decoration:none;padding:10px 0;border-radius:12px;font:700 13.5px Inter;background:var(--card2);color:var(--bone);transition:transform .3s var(--spring)}
+.acts a:active{transform:scale(.94)}
+.acts a.p{background:var(--red);color:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="bar"><button class="logo" onclick="toTop()" aria-label="Back to top"><i></i>Ruby Red Tattoo</button><button class="go" onclick="openE()">Enquire</button></div>
+
+  <div id="cust">
+    <header class="hero" id="hero">
+      <canvas id="m3d" aria-hidden="true"></canvas>
+      <div class="fb" aria-hidden="true"><div class="drop"></div><div class="rip"></div><div class="rip b"></div></div>
+      <div class="hero-in">
+        <span class="chip"><i></i>Tattoo studio · Royton, Oldham</span>
+        <h1 id="h1">Your idea, <em>inked right.</em></h1>
+        <p>Ruby Red Tattoo on Middleton Road, Royton. Send your idea, placement and a reference photo in one go, and we'll come back to you with a date.</p>
+        <div class="cta"><button class="btn b-red" onclick="openE()" data-step="1">Start an enquiry</button><button class="btn b-ghost" onclick="go('work')">See the work</button></div>
+      </div>
+    </header>
+    <div class="tick" aria-hidden="true"><div><span>Custom designs</span><span>✦</span><span>Black and grey</span><span>✦</span><span>Colour</span><span>✦</span><span>Fine line</span><span>✦</span><span>Cover ups</span><span>✦</span><span>Royton</span><span>✦</span><span>Custom designs</span><span>✦</span><span>Black and grey</span><span>✦</span><span>Colour</span><span>✦</span><span>Fine line</span><span>✦</span><span>Cover ups</span><span>✦</span><span>Royton</span><span>✦</span></div></div>
+
+    <section id="work">
+      <div class="rv"><h2>The <b>work</b></h2><p class="lead">Your portfolio lives here, sorted by style. Tap a piece to enquire about something similar.</p></div>
+      <div class="tabs rv" id="tabs"><div class="ind" id="ind"></div><button class="on" onclick="flt(this,'all')">All</button><button onclick="flt(this,'bg')">Black &amp; grey</button><button onclick="flt(this,'col')">Colour</button><button onclick="flt(this,'fl')">Fine line</button></div>
+      <div class="grid" id="grid">
+        <button class="art tilt rv" data-k="bg" onclick="openE('Black and grey')"><div class="pa p1"></div><div class="gl"></div><span class="lbl"><b>Black and grey</b>Your work goes here</span></button>
+        <button class="art tilt rv" data-k="col" onclick="openE('Colour')"><div class="pa p2"></div><div class="gl"></div><span class="lbl"><b>Colour</b>Your work goes here</span></button>
+        <button class="art tilt rv" data-k="fl" onclick="openE('Fine line')"><div class="pa p4"></div><div class="gl"></div><span class="lbl"><b>Fine line</b>Your work goes here</span></button>
+        <button class="art tilt rv" data-k="bg" onclick="openE('Black and grey')"><div class="pa p3"></div><div class="gl"></div><span class="lbl"><b>Black and grey</b>Your work goes here</span></button>
+        <button class="art tilt rv" data-k="col" onclick="openE('Colour')"><div class="p5bg"></div><div class="pa p5"></div><div class="gl"></div><span class="lbl"><b>Colour</b>Your work goes here</span></button>
+        <button class="art tilt rv" data-k="fl" onclick="openE('Fine line')"><div class="pa p6"></div><div class="gl"></div><span class="lbl"><b>Fine line</b>Your work goes here</span></button>
+      </div>
+      <div class="note rv">Preview note: these tiles are placeholder art made in code, not real tattoos. Your own photos of your work go here, with styles you choose.</div>
+    </section>
+
+    <section id="how" style="background:linear-gradient(180deg,var(--bg),#140b0d)">
+      <div class="rv"><h2>How <b>booking</b> works</h2><p class="lead">No more back and forth in DMs to get the basics.</p></div>
+      <div class="steps">
+        <div class="st rv"><span class="n">1</span><div><b>Send your idea</b><small>What you want, where it goes, roughly how big, colour or black and grey, and a reference photo.</small></div></div>
+        <div class="st rv"><span class="n">2</span><div><b>We get back to you</b><small>The studio reads your idea and replies by call, text or email with a date.</small></div></div>
+        <div class="st rv"><span class="n">3</span><div><b>Come in and get inked</b><small>Over 18s only.</small></div></div>
+      </div>
+      <div class="cta rv"><button class="btn b-red" onclick="openE()">Send your idea</button></div>
+    </section>
+
+    <section id="visit">
+      <div class="rv"><h2>Find <b>us</b></h2><p class="lead">Middleton Road, Royton, Oldham.</p></div>
+      <div class="visit">
+        <button class="vc rv" onclick="openE()"><span class="ic">✍️</span><span><b>Tattoo enquiry</b><small>Idea, placement and photo in one go</small></span></button>
+        <a class="vc rv" href="https://www.google.com/maps/search/?api=1&query=Ruby+Red+Tattoo+Middleton+Road+Royton" target="_blank" rel="noopener"><span class="ic">📍</span><span><b>Directions</b><small>Opens Google Maps</small></span></a>
+        <a class="vc rv" href="https://www.instagram.com/rubyredtattoo_uk/" target="_blank" rel="noopener"><span class="ic">📸</span><span><b>Latest work</b><small>@rubyredtattoo_uk on Instagram</small></span></a>
+        <div class="vc rv" style="cursor:default"><span class="ic">🕘</span><span><b>Hours: example, to be confirmed</b><small>Your real opening hours go here</small></span></div>
+      </div>
+    </section>
+    <footer>Free preview made for Ruby Red Tattoo by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Tattoo <b>enquiries</b></h2>
+    <p class="lead">Every enquiry arrives with the idea, placement, size, style, reference photo and preferred days, plus the customer's name, mobile and email. 18+ confirmed. Call, text or email back in one tap.</p>
+    <div class="stats"><div><strong id="sNew">1</strong>new</div><div><strong>1</strong>date given</div><div><strong>1</strong>done</div></div>
+    <div id="list">
+      <div class="req"><div class="top"><span>Forearm · Black and grey</span><span class="tag new">New</span></div><b>Rose with lettering</b><div class="meta"><span>Medium, palm size</span><span>Reference photo ✓</span><span>Sat</span><span>18+ ✓</span></div><div class="who">Customer 1 · 07700 900001 · customer1@example.com</div><div class="acts"><a class="p" href="tel:07700900001">Call</a><a href="sms:07700900001">Text</a><a href="mailto:customer1@example.com">Email</a></div></div>
+      <div class="req"><div class="top"><span>Ankle · Fine line</span><span class="tag">Date given</span></div><b>Small moon and stars</b><div class="meta"><span>Small</span><span>No photo</span><span>Weekdays</span><span>18+ ✓</span></div><div class="who">Customer 2 · 07700 900002 · customer2@example.com</div><div class="acts"><a class="p" href="tel:07700900002">Call</a><a href="sms:07700900002">Text</a><a href="mailto:customer2@example.com">Email</a></div></div>
+      <div class="req"><div class="top"><span>Upper arm · Colour</span><span class="tag">Done</span></div><b>Cover up of old tattoo</b><div class="meta"><span>Large</span><span>Reference photo ✓</span><span>Any day</span><span>18+ ✓</span></div><div class="who">Customer 3 · 07700 900003 · customer3@example.com</div><div class="acts"><a class="p" href="tel:07700900003">Call</a><a href="sms:07700900003">Text</a><a href="mailto:customer3@example.com">Email</a></div></div>
+    </div>
+    <p class="demo">Example entries only (made-up numbers and emails). Demo only: nothing is sent or charged.</p>
+  </div>
+</div>
+
+<div class="dock" id="dock"><div class="pill"></div><button class="on" id="dC" onclick="tab('c')">Customer view</button><button id="dO" onclick="tab('o')">Owner view</button></div>
+
+<div class="sheet" id="sheet" onclick="if(event.target===this)closeE()"><div class="panel" role="dialog" aria-label="Tattoo enquiry">
+  <div class="grab"></div>
+  <div class="ph"><h3>Tattoo enquiry</h3><button class="x" onclick="closeE()" aria-label="Close">✕</button></div>
+  <div class="prog" id="prog"><div></div></div>
+
+  <div class="stp on" id="p1">
+    <label class="l" for="idea">Your idea</label>
+    <textarea id="idea" rows="2" placeholder="e.g. a small swallow with a date underneath" data-step="2" data-fill="Fine line swallow"></textarea>
+    <p class="q">Placement</p>
+    <div class="chips" data-g="place"><button class="c" onclick="pick(this)" data-step="3">Wrist</button><button class="c" onclick="pick(this)">Forearm</button><button class="c" onclick="pick(this)">Upper arm</button><button class="c" onclick="pick(this)">Leg</button><button class="c" onclick="pick(this)">Back</button><button class="c" onclick="pick(this)">Chest</button><button class="c" onclick="pick(this)">Other</button></div>
+    <p class="q">Approx size</p>
+    <div class="chips" data-g="size"><button class="c" onclick="pick(this)">Small, coin size</button><button class="c" onclick="pick(this)">Medium, palm size</button><button class="c" onclick="pick(this)">Large</button><button class="c" onclick="pick(this)">Not sure</button></div>
+    <div class="err" id="e1"></div>
+    <div class="nav"><button class="nx pr" onclick="next(2)" data-step="4">Next</button></div>
+  </div>
+
+  <div class="stp" id="p2">
+    <p class="q">Colour or black and grey?</p>
+    <div class="chips" data-g="style"><button class="c" onclick="pick(this)">Black and grey</button><button class="c" onclick="pick(this)">Colour</button><button class="c" onclick="pick(this)">Fine line</button><button class="c" onclick="pick(this)">Not sure yet</button></div>
+    <p class="q">Reference photo <small>(optional)</small></p>
+    <label class="up" for="ref"><span class="th" id="th">🖼️</span><span><b id="refN">Add a photo or sketch</b><small>Stays on your phone in this demo</small></span><input id="ref" type="file" accept="image/*" onchange="refPick(this)"></label>
+    <p class="q">Preferred days <small>(pick any)</small></p>
+    <div class="chips" data-g="days" data-multi="1"><button class="c" onclick="pick(this)">Weekdays</button><button class="c" onclick="pick(this)">Sat</button><button class="c" onclick="pick(this)">Sun</button><button class="c" onclick="pick(this)">Any day</button></div>
+    <div class="nav"><button class="nx bk" onclick="next(1)">Back</button><button class="nx pr" onclick="next(3)" data-step="5">Next</button></div>
+  </div>
+
+  <div class="stp" id="p3">
+    <label class="l" for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Your name" data-step="6" data-fill="Sam">
+    <label class="l" for="ph">Mobile</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="07..." data-step="7" data-fill="07700900456">
+    <label class="l" for="em">Email (optional)</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+    <label class="age" for="age" id="ageBox"><input id="age" type="checkbox" data-step="8"><span>I confirm I'm 18 or over.</span></label>
+    <div class="err" id="e3"></div>
+    <div class="nav"><button class="nx bk" onclick="next(2)">Back</button><button class="nx pr" onclick="send()" data-step="9">Send enquiry</button></div>
+  </div>
+
+  <div class="stp okbox" id="p4">
+    <svg class="tk" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 43l11 11 21-23"/></svg>
+    <h3 class="d" style="font-size:30px">Thanks, we'll be in touch ✓</h3>
+    <p class="lead" style="margin:6px 0 0">Ruby Red Tattoo will look at your idea and come back to you with a date.</p>
+    <div class="nav"><button class="nx bk" onclick="closeE()">Done</button><button class="nx pr" onclick="tab('o')" data-step="10">See it as the owner</button></div>
+  </div>
+  <p class="demo">Demo only: nothing is sent or charged.</p>
+</div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=t=>String(t).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+// headline rise
+(()=>{const h=$('h1');const parts=[];let i=0;h.childNodes.forEach(n=>{const txt=n.textContent.trim();if(!txt)return;const isEm=n.nodeName==='EM';txt.split(' ').forEach(w=>{const s='<span class="w" style="animation-delay:'+(.15+i++*.12)+'s">'+w+'</span>';parts.push(isEm?'<em>'+s+'</em>':s)})});h.innerHTML=parts.join(' ')})();
+function go(id){$(id).scrollIntoView({behavior:RM?'auto':'smooth'})}
+function toTop(){if($('owner').style.display==='block')tab('c');else window.scrollTo({top:0,behavior:RM?'auto':'smooth'})}
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// portfolio filter with sliding indicator
+function moveInd(b){const ind=$('ind');ind.style.width=b.offsetWidth+'px';ind.style.transform='translateX('+(b.offsetLeft-4)+'px)'}
+function flt(b,k){document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));moveInd(b);
+ document.querySelectorAll('.art').forEach(a=>{const show=k==='all'||a.dataset.k===k;a.classList.toggle('hide',!show);if(show)a.classList.add('in')})}
+addEventListener('load',()=>moveInd(document.querySelector('#tabs button.on')));addEventListener('resize',()=>moveInd(document.querySelector('#tabs button.on')));
+// tilt cards with glare
+document.querySelectorAll('.tilt').forEach(c=>{if(RM)return;
+ const mv=(x,y)=>{const r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;c.style.transform='rotateY('+((px-.5)*16)+'deg) rotateX('+((.5-py)*14)+'deg)';c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')};
+ c.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));c.addEventListener('touchmove',e=>{const t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});
+ const rs=()=>c.style.transform='';c.addEventListener('mouseleave',rs);c.addEventListener('touchend',rs)});
+// enquiry
+const E={place:'',size:'',style:'',days:[]};
+function pick(b){const box=b.parentNode,g=box.dataset.g;
+ if(box.dataset.multi){b.classList.toggle('sel');E[g]=[...box.querySelectorAll('.sel')].map(x=>x.textContent)}
+ else{box.querySelectorAll('.c').forEach(x=>x.classList.toggle('sel',x===b));E[g]=b.textContent}
+ $('e1').textContent=''}
+function setChip(g,val){const box=document.querySelector('[data-g="'+g+'"]');box.querySelectorAll('.c').forEach(x=>{const on=x.textContent===val;x.classList.toggle('sel',on);if(on)E[g]=val})}
+let refURL='';
+function refPick(inp){const f=inp.files&&inp.files[0];if(!f)return;$('refN').textContent=f.name.length>28?f.name.slice(0,25)+'…':f.name;
+ if(refURL)URL.revokeObjectURL(refURL);refURL=URL.createObjectURL(f);$('th').style.backgroundImage='url('+refURL+')';$('th').textContent=''}
+let cur=1;
+function show(n){cur=n;for(let i=1;i<=4;i++)$('p'+i).classList.toggle('on',i===n);$('prog').firstElementChild.style.width=(n*100/3)+'%';$('prog').style.visibility=n===4?'hidden':'visible';$('p4').classList.toggle('play',n===4);$('sheet').querySelector('.panel').scrollTop=0}
+function next(n){
+ if(n>cur&&cur===1){const idea=$('idea').value.trim();$('idea').classList.toggle('bad',!idea);
+  if(!idea||!E.place){$('e1').textContent=!idea?'Tell us your idea in a few words.':'Pick where it goes.';return}}
+ show(n)}
+function openE(style){$('sheet').classList.add('show');if(cur===4)reset();if(typeof style==='string')setChip('style',style);show(1)}
+function closeE(){$('sheet').classList.remove('show');if(cur===4)setTimeout(reset,450)}
+function reset(){E.place=E.size=E.style='';E.days=[];document.querySelectorAll('.c.sel').forEach(x=>x.classList.remove('sel'));
+ ['idea','nm','ph','em'].forEach(i=>{$(i).value='';$(i).classList.remove('bad')});$('age').checked=false;$('ageBox').classList.remove('bad');$('ref').value='';
+ $('th').style.backgroundImage='';$('th').textContent='🖼️';$('refN').textContent='Add a photo or sketch';$('e1').textContent=$('e3').textContent='';show(1)}
+let count=1;
+function send(){const nm=$('nm').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim(),okPh=ph.replace(/\D/g,'').length>=10,age=$('age').checked;
+ $('nm').classList.toggle('bad',!nm);$('ph').classList.toggle('bad',!okPh);$('ageBox').classList.toggle('bad',!age);
+ if(!nm||!okPh){$('e3').textContent='Please add your name and a mobile number so we can reply.';return}
+ if(!age){$('e3').textContent='Please confirm you are 18 or over.';return}
+ $('e3').textContent='';
+ const phc=ph.replace(/[^\d+]/g,''),meta=[E.size||'Size not sure',refURL?'Reference photo ✓':'No photo',E.days.length?E.days.join(', '):'Any day','18+ ✓'];
+ const e=document.createElement('div');e.className='req fresh';
+ e.innerHTML='<div class="top"><span>'+esc(E.place)+' · '+esc(E.style||'Style not sure')+'</span><span class="tag new">New · just now</span></div><b>'+esc($('idea').value.trim())+'</b><div class="meta">'+meta.map(m=>'<span>'+esc(m)+'</span>').join('')+'</div><div class="who">'+esc(nm)+' · '+esc(ph)+' · '+esc(em||'no email given')+'</div><div class="acts"><a class="p" href="tel:'+esc(phc)+'">Call</a><a href="sms:'+esc(phc)+'">Text</a>'+(em?'<a href="mailto:'+esc(em)+'">Email</a>':'')+'</div>';
+ $('list').prepend(e);$('sNew').textContent=++count;show(4)}
+function tab(w){$('sheet').classList.remove('show');$('cust').style.display=w==='c'?'block':'none';$('owner').style.display=w==='o'?'block':'none';
+ $('dC').classList.toggle('on',w==='c');$('dO').classList.toggle('on',w==='o');$('dock').classList.toggle('own',w==='o');window.scrollTo({top:0,behavior:RM?'auto':'smooth'});
+ if(w==='c')requestAnimationFrame(()=>moveInd(document.querySelector('#tabs button.on')))}
+
+// 3D: a tattoo machine with floating ink drops (three.js); CSS ink drop stays if WebGL or the CDN is missing
+function start3D(){try{if(!window.THREE)return;const cv=$('m3d');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});const AUTO=navigator.webdriver;R.setPixelRatio(AUTO?1:Math.min(devicePixelRatio,2));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,.3,10);C.lookAt(0,0,0);
+ S.add(new THREE.AmbientLight(0xffe6ea,.45));const k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(3,4,5);S.add(k);
+ const r1=new THREE.PointLight(0xff3b55,2,14);r1.position.set(-3,-1,3);S.add(r1);const r2=new THREE.PointLight(0xffc2cb,.9,14);r2.position.set(3,2,2);S.add(r2);
+ const g=new THREE.Group();S.add(g);
+ const steel=new THREE.MeshStandardMaterial({color:0xd8d2d4,metalness:.85,roughness:.25});
+ const red=new THREE.MeshStandardMaterial({color:0xc3122f,metalness:.4,roughness:.3});
+ const dark=new THREE.MeshStandardMaterial({color:0x1a1214,metalness:.5,roughness:.45});
+ // frame
+ const fr=new THREE.Mesh(new THREE.BoxGeometry(.5,2.2,.5),red);fr.position.set(-.55,.6,0);g.add(fr);
+ const arm=new THREE.Mesh(new THREE.BoxGeometry(1.8,.35,.5),red);arm.position.set(.1,1.55,0);g.add(arm);
+ // two coils
+ [[.05,.75],[.75,.75]].forEach(p=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,1.1,32),dark);c.position.set(p[0],p[1],0);g.add(c);
+  const cap=new THREE.Mesh(new THREE.CylinderGeometry(.33,.33,.12,32),steel);cap.position.set(p[0],p[1]+.6,0);g.add(cap)});
+ // grip tube + tip
+ const grip=new THREE.Mesh(new THREE.CylinderGeometry(.28,.28,1.6,32),steel);grip.position.set(.4,-.55,0);g.add(grip);
+ const rings=new THREE.Mesh(new THREE.TorusGeometry(.3,.05,10,40),red);rings.rotation.x=Math.PI/2;rings.position.set(.4,-.35,0);g.add(rings);
+ const tip=new THREE.Mesh(new THREE.ConeGeometry(.28,.7,32),steel);tip.rotation.x=Math.PI;tip.position.set(.4,-1.7,0);g.add(tip);
+ const needle=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,.5,8),steel);needle.position.set(.4,-2.2,0);g.add(needle);
+ g.position.set(-.2,.25,0);
+ // ink drops
+ const inkM=new THREE.MeshStandardMaterial({color:0xc3122f,metalness:.2,roughness:.08,emissive:0x3d0410});
+ const drops=[];for(let i=0;i<12;i++){const r=.1+Math.random()*.22;const d=new THREE.Mesh(new THREE.SphereGeometry(r,24,24),inkM);d.scale.y=1.25;d.userData={a:Math.random()*6.28,rad:2.3+Math.random()*1.2,y:(Math.random()-.5)*3,s:.25+Math.random()*.35};S.add(d);drops.push(d)}
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ $('hero').classList.add('has3d');
+ const clk=new THREE.Clock();function frame(){const t=RM?1:clk.getElapsedTime();
+  g.rotation.y=Math.sin(t*.6)*.8+tx*.9;g.rotation.z=-.35+Math.sin(t*.8)*.08;g.rotation.x=.1+ty*.4;g.position.y=.25+Math.sin(t*1.3)*.12;
+  needle.position.y=-2.2+Math.abs(Math.sin(t*30))*.08;
+  drops.forEach(d=>{const u=d.userData;const a=u.a+t*u.s;d.position.set(Math.cos(a)*u.rad,u.y+Math.sin(t*.9+u.a)*.3,Math.sin(a)*u.rad*.6)});
+  R.render(S,C);if(!RM){if(AUTO){if(clk.getElapsedTime()<1.2)setTimeout(frame,100)}else requestAnimationFrame(frame)}}frame();
+}catch(err){$('hero').classList.remove('has3d')}}
+// three.js loads after the page so it never slows first paint; the CSS ink drop shows until then (or for good if it can't load)
+addEventListener('load',()=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';sc.onload=start3D;document.head.appendChild(sc)});
+</script>
+</body>
+</html>
