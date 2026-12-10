@@ -54,7 +54,7 @@ More: bracketkw.com
 #ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterDentist
 ```
 
-Alt text: A woman asks an AI assistant for a dentist in Didsbury and walks past a dental clinic it didn't mention, because the clinic's website said almost nothing.
+Alt text: Three people ask an AI assistant for a dentist and all three book elsewhere; one walks past the dental clinic it never named, because the clinic's website didn't say what it does.
 
 ## 4. Fri 11 Dec · 04-takeaway-no-online-orders.mp4 · Comment ORDER
 

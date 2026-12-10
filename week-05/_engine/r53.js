@@ -1,5 +1,5 @@
 // WEEK-05 #3 · Thu 10 Dec · GEO · problem: not in AI answers (dental clinic)
-// Format: full-screen AI chat (dark) → street: she walks past his clinic → turn: his website says almost nothing →
+// Format: three people ask for a dentist, AI names others, "Customers lost" climbs → street: she walks past his clinic → turn: his website says almost nothing →
 // she books two miles away → payoff: pages that say what he does and where; she walks in his door → Comment AI (spoken).
 const { C, clamp, seg, eo, eb, f, confetti } = require('./lib');
 const Ch = require('./chars');
@@ -9,7 +9,7 @@ const M = require('./mk');
 const V = require('./w5');
 const { SKIN, HAIR, INK } = Ch;
 Ch.cfg.scale = 1.25;
-const DUR = 17.4, END = 13.85;
+const DUR = 17.6, END = 13.85;
 const STORY = 3.4, TURN = 6.1, CONS = 8.2, PAY = 10.1;
 const G = 1520;
 const CHAT = '#1e1f22';
@@ -41,17 +41,35 @@ function chat(t, a, y0, o = {}) {
 }
 const LIST = [['A clinic on the high road'], ['A clinic in West Didsbury'], ['A clinic in Withington']];
 
-// ---------- 0–3.4 HOOK ----------
+// ---------- 0–3.4 HOOK: three people wanted a dentist, all three booked elsewhere (10 Dec daily review) ----------
+const ASK = [
+  { who: { female: true, hair: 'afro', hairCol: HAIR.black, skin: SKIN[4], acc: { earrings: 1 } }, bg: '#f7c8dc', q: 'Good dentist near Didsbury?', r: 'Try the clinic in Withington', at: -1, st: .55 },
+  { who: { hair: 'short', hairCol: HAIR.ginger, skin: SKIN[0] }, bg: '#ffe0a3', q: 'Dentist open today? Toothache.', r: 'Try the one on the high road', at: .75, st: 1.35 },
+  { who: { female: true, hair: 'long', hairCol: HAIR.brown, skin: SKIN[2] }, bg: '#c9e8c5', q: 'Dentist for my two kids?', r: 'Try the one in West Didsbury', at: 1.55, st: 2.15 },
+];
+function docBust(x, y, t, mood, sc = 1) { // head + white tunic, for windows and panels
+  return `<path d="M${x - 125 * sc} ${y + 230 * sc} Q${x - 120 * sc} ${y + 95 * sc} ${x - 30 * sc} ${y + 85 * sc} H${x + 30 * sc} Q${x + 120 * sc} ${y + 95 * sc} ${x + 125 * sc} ${y + 230 * sc} Z" fill="#fff" stroke="${INK}" stroke-width="5"/><path d="M${x - 26 * sc} ${y + 86 * sc} L${x} ${y + 130 * sc} L${x + 26 * sc} ${y + 86 * sc}" fill="${SKIN[1]}" stroke="${INK}" stroke-width="4"/>` + Ch.head(x, y, t, { ...doc, mood, s: .95 * sc });
+}
 function hook(t) {
-  // every owner's customers ask AI now: the question flips café → plumber → dentist in the first second
-  const Q = t < .45 ? ['Best café in Ancoats?', 'Open now.'] : t < .9 ? ['Plumber near me tonight?', 'Boiler’s gone.'] : ['Good dentist near Didsbury?', 'Just moved here.'];
-  let s = chat(t, 1.3, 560, { list: LIST, q: Q[0], q2: Q[1] });
-  // the loss, growing: customers going elsewhere
-  if (t > 1.7) { const n = Math.min(3, 1 + Math.floor((t - 1.7) / .45));
-    s += W.pop(350, 1625, eb(seg(t, 1.7, 1.95)), `<rect x="70" y="1570" width="560" height="110" rx="55" fill="${C.red}"/>` + W.T("Booked elsewhere: " + n, 350, 1643, 46, '#fff', { ls: -.5 })); }
-  // small reaction window: the dentist, looking at the screen
-  s += `<rect x="740" y="1240" width="280" height="280" rx="40" fill="#cfe9f5" stroke="#fff" stroke-width="6"/>` + Ch.head(880, 1400, t, { ...doc, mood: t > 2.4 ? 'shock' : 'smile', s: .95 });
-  s += S.head(t, -2, 'They asked ChatGPT | who to book. It | *never* *named* *him.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
+  let s = `<rect width="1080" height="1920" fill="${CHAT}"/>`;
+  const n = ASK.filter(c => t >= c.st).length;
+  ASK.forEach((c, i) => {
+    if (t < c.at) return;
+    const y = 450 + i * 262, k = eb(seg(t, c.at, c.at + .25)), lost = t >= c.st, hit = seg(t, c.st, c.st + .22);
+    let g = `<rect x="50" y="${y}" width="980" height="240" rx="36" fill="#34363d" stroke="${lost ? C.red : '#34363d'}" stroke-width="6"/>`;
+    g += `<circle cx="150" cy="${y + 120}" r="82" fill="${c.bg}"/>` + Ch.head(150, y + 128, t + i, { ...c.who, mood: 'smile', s: .58 });
+    g += W.T(c.q, 262, y + 66, 44, '#fff', { a: 'start', ls: -1 });
+    if (t > c.at + .25 || i === 0) g += `<circle cx="282" cy="${y + 112}" r="16" fill="#6f6af8"/>` + W.T(c.r, 312, y + 125, 36, '#c9cad2', { a: 'start', w: 800, ls: -.5 });
+    if (lost) g += W.pop(480, y + 188, eb(hit) * (1 + .25 * (1 - hit)), `<rect x="262" y="${y + 152}" width="440" height="72" rx="36" fill="${C.red}"/>` + W.T('Booked elsewhere', 482, y + 202, 42, '#fff', { ls: -1 }));
+    s += W.pop(540, y + 120, k, g);
+  });
+  // his empty waiting room, watching the count climb
+  s += `<rect x="50" y="1248" width="980" height="330" rx="36" fill="#cfe9f5"/><rect x="50" y="1520" width="980" height="58" fill="#b4c9d4"/>`;
+  [700, 815, 930].forEach(x => s += `<rect x="${x - 42}" y="1400" width="84" height="76" rx="12" fill="#2a9d8f"/><rect x="${x - 48}" y="1470" width="96" height="22" rx="9" fill="#1f776c"/><path d="M${x - 36} 1490 V1544 M${x + 36} 1490 V1544" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>`);
+  s += `<clipPath id="dk"><rect x="50" y="1200" width="980" height="378" rx="36"/></clipPath><g clip-path="url(#dk)">` + docBust(230, 1390, t, n >= 2 ? 'sad' : 'smile', 1) + `</g>`;
+  if (n) { const last = ASK[n - 1].st, b = 1 + .18 * (1 - seg(t, last, last + .3));
+    s += W.pop(705, 1330, b, `<rect x="425" y="1278" width="560" height="104" rx="52" fill="${INK}"/>` + W.T('Customers lost: ' + n, 705, 1349, 54, '#fff', { ls: -1.5 })); }
+  s += S.head(t, -2, 'He lost three | customers today. | *He* *never* *knew.*', { col: '#fff', acc: C.peach, size: 88, y: 100 });
   return s;
 }
 
@@ -61,20 +79,19 @@ function clinic(t, o = {}) {
   s += `<rect x="80" y="620" width="760" height="${G - 620}" fill="#f3f2f2"/><rect x="70" y="590" width="780" height="44" rx="10" fill="${INK}"/>`;
   s += W.sign(460, 700, 600, 80, 'YOUR DENTAL CLINIC', { bg: '#2a9d8f', size: 40, ls: 2 });
   s += `<rect x="130" y="790" width="380" height="330" rx="12" fill="#e8f6fb" stroke="${INK}" stroke-width="6"/>`;
-  // tooth logo in the window
-  s += `<path d="M270 880 q50 -30 100 0 q20 40 -10 90 q-10 40 -25 60 q-10 -40 -15 -50 q-5 10 -15 50 q-15 -20 -25 -60 q-30 -50 -10 -90z" fill="#fff" stroke="${INK}" stroke-width="5"/>`;
   s += `<rect x="580" y="1150" width="160" height="${G - 1150}" rx="8" fill="#5b7c99"/>` + (o.open ? `<rect x="580" y="1150" width="50" height="${G - 1150}" fill="#3f5a73"/>` : '');
   s += `<rect y="${G - 20}" width="1080" height="420" fill="#9aa3ad"/><rect y="${G - 20}" width="1080" height="14" fill="#7d8794"/>`;
   return s;
 }
+const WIN = g => `<clipPath id="wn"><rect x="133" y="793" width="374" height="324" rx="10"/></clipPath><g clip-path="url(#wn)">${g}</g><rect x="130" y="790" width="380" height="330" rx="12" fill="none" stroke="${INK}" stroke-width="6"/>`;
 function story(t) {
   const lt = t - STORY;
   let s = clinic(t);
-  s += Ch.head(320, 1010, t, { ...doc, mood: lt > 1.4 ? 'sad' : 'smile', s: .75 });
-  if (lt > .3 && lt < 1.6) s += Ch.bubble(320, 860, 'Hello!', seg(lt, .3, .5), { tail: 0, size: 40 });
+  s += WIN(docBust(320, 975, t, lt > 1.5 ? 'sad' : 'smile', .85));
   const x = S.tw(t, STORY, STORY + 2.6, -150, 1250, k => k);
   s += Ch.person(x, G + 30, t, { ...her, pose: 'phone', mood: 'smile', s: .95, acc: { ...her.acc, phone: '#6f6af8' } });
-  s += S.head(t, STORY + .05, 'His clinic was | *right* *there.*', { col: INK, acc: C.red, size: 96, y: 160 });
+  if (lt > 1.15 && lt < 2.3) s += Ch.bubble(Math.min(x + 190, 820), 985, 'Withington, then.', seg(lt, 1.15, 1.35), { tail: -60, size: 42 });
+  s += S.head(t, STORY + .05, 'They asked ChatGPT. | *It* *never* *named* *him.*', { col: INK, acc: C.red, size: 84, y: 170 });
   return s;
 }
 
@@ -93,7 +110,7 @@ function turn(t) {
     const y = 1140 + i * 90;
     s += W.pop(540, y, eb(seg(lt, a, a + .25)), `<rect x="190" y="${y - 38}" width="700" height="76" rx="38" fill="#fde3df"/>` + W.T(m, 250, y + 14, 38, INK, { a: 'start', w: 800, ls: -.5 }) + `<circle cx="840" cy="${y}" r="26" fill="${C.red}"/><path d="M829 ${y - 11} l22 22 M851 ${y - 11} l-22 22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`);
   });
-  s += S.head(t, TURN + .05, 'His website didn’t say | *what* *he* *does.*', { col: INK, acc: C.red, size: 96, y: 170 });
+  s += S.head(t, TURN + .05, 'His website | didn’t say | *what* *he* *does.*', { col: INK, acc: C.red, size: 92, y: 130 });
   return s;
 }
 
@@ -121,7 +138,7 @@ function payoff(t) {
   } else {
     s = clinic(t, { open: 1 });
     s += Ch.person(S.tw(t, 12.5, 13.3, 1150, 760, k => k), G + 30, t, { ...her, pose: t < 13.3 ? 'walk' : 'wave', mood: 'happy', s: .95, dir: -1 });
-    s += Ch.head(320, 1010, t, { ...doc, mood: 'happy', s: .75 });
+    s += WIN(docBust(320, 975, t, 'happy', .85));
     s += confetti(600, 900, 12.9, t, 16);
     s += S.head(t, 12.5, 'Now ChatGPT can | *name* *his* *clinic.*', { col: INK, acc: C.red, size: 88, y: 160 });
   }
