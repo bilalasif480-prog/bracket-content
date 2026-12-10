@@ -1,7 +1,7 @@
 # Meta Pixel + website tracking plan (ads agent, 30 Nov 2026)
 
 For bracketkw.com (the final site; bug fixes only, so this is a small, approved add-on, not a redesign).
-**Nothing here is done yet.** The ads agent never edits or deploys the website. Flow: Bilal says yes → PM gives the change to `websitebuilder` → `websiteqa` (+ `bracket-hacker`) check it → `bracket-devops` deploys after Bilal's yes.
+**Nothing here is done yet.** The ads agent never edits or deploys the website. Flow: Bilal says yes → PM gives the change to `websitebuilder` → `bracket-qa-all` (+ `bracket-hacker`) check it → `bracket-devops` deploys after Bilal's yes.
 
 ## Why
 - Retargeting site visitors (warm/hot stages), and measuring which ads bring people who open service pages, tap WhatsApp/email/Instagram or send the contact form.
@@ -30,7 +30,7 @@ For bracketkw.com (the final site; bug fixes only, so this is a small, approved 
 - **No personal data in events**: no names, emails, phone numbers or form text, and no automatic advanced matching.
 - `noscript` fallback image only after consent (or leave it out).
 
-**3. QA checks (websiteqa):** no Meta request before Accept (network tab); after Accept, the events show in Meta Pixel Helper / Events Manager "Test events"; Reject → nothing loads; the banner works on phones; no layout shift; Lighthouse is still fine.
+**3. QA checks (bracket-qa-all):** no Meta request before Accept (network tab); after Accept, the events show in Meta Pixel Helper / Events Manager "Test events"; Reject → nothing loads; the banner works on phones; no layout shift; Lighthouse is still fine.
 
 ## Audiences this unlocks (built by the ads agent in Ads Manager; they don't spend)
 - Website: all visitors 30 days · service page viewers 30 days · `Contact`/`Lead` 30 days (exclude from cold) · contact-form leads 180 days (exclude: already talking).

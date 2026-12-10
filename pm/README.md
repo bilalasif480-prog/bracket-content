@@ -38,7 +38,7 @@ renders, reports, repo commits — it does without asking.
 | `instaupload` | `week-NN/SCHEDULED.md` | business profile, `week-NN/POSTING-PLAN.md` |
 | `salesman` | `sales/<slug>-leads.md` | business profile, `research/niche-report.md` |
 | `websitebuilder` | the website files | business profile, `research/niche-report.md` |
-| `websiteqa` | `qa/<slug>-report.md` | business profile, the website files, the agents |
+| `bracket-qa-all` | `qa/<slug>-report.md` (sites), `qa/<slug>-app-report.md` (apps) | business profile, the website or app files, the agents |
 | `bracket-devops` | `devops/<slug>-deploy.md` | business profile, QA + security reports, the `dist/` build |
 | `bracket-support` | `support/<slug>-health.md` | business profile, the live site, `devops/<slug>-deploy.md` |
 

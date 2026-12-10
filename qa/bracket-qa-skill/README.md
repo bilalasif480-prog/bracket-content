@@ -1,5 +1,7 @@
 # bracket-qa skill (website + app QA)
 
+> **Replaced on 10 Dec 2026 (Bilal):** QA now runs with `bracket-qa-all` (`qa/bracket-qa-all-skill/`). Don't run this skill. The scripts and checklist are kept here for reference.
+
 The full Bracket QA process. `SKILL.md` is the skill text (also pasted into bracket-qa on claude.ai). `website-basics.md` is the mandatory website basics checklist, and it's the single source: the builder and QA both use it.
 
 | File | What it is |

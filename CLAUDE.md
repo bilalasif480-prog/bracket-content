@@ -113,7 +113,7 @@ No agent may use a price, service or offer that is no longer on the live site.
 
 ## Skill changes go everywhere (Bilal, 1 Dec 2026)
 Whenever any agent's skill changes, the PM updates it in all three places in the same job:
-1. the repo copy (e.g. `qa/bracket-qa-skill/`), committed and pushed;
+1. the repo copy (e.g. `qa/bracket-qa-all-skill/`), committed and pushed;
 2. a skill card for claude.ai, for Bilal to save;
 3. a ready one-line prompt for Bilal to paste into Claude Code on his Mac, copying it into `~/.claude/skills/<skill>/`.
 Then it tells Bilal which places are done and which wait for him. The copies must never be left different.
@@ -130,7 +130,7 @@ Every agent also reads `business/<slug>.md` first.
 | Instaupload | with instamake | `week-NN/POSTING-PLAN.md` | `week-NN/SCHEDULED.md` |
 | Salesman | weekdays once a day: starts 09:47 UK, sends 10:00–11:30 UK, max 10 (Bilal 2 Dec 2026; batch 2 is off); emails 10:47 + 15:47 UK (no fixed number, spam safety first). Sends + replies without asking (Bilal 1 Dec 2026) | `research/niche-report.md` | `sales/<slug>-leads.md` |
 | Websitebuilder | on request | `research/niche-report.md` | the website files |
-| Websiteqa | after a build | the website files, `pm/briefs/qa-playwright-dashboard.md` | `qa/<slug>-report.md`, `qa/<slug>-tests/` (test cases + Playwright pack, since 1 Dec 2026), `qa-dashboard/` (client test dashboard) |
+| QA (`bracket-qa-all`; replaces websiteqa, bracket-qa and launch-check since 10 Dec 2026) | quick check after every change, full A-to-Z before launch or client handover; nothing is "ready" until it and `bracket-hacker` both pass | the website files, `pm/briefs/qa-playwright-dashboard.md` | `qa/<slug>-report.md`, `qa/<slug>-tests/` (test cases + Playwright pack, since 1 Dec 2026), `qa-dashboard/` (client test dashboard) |
 | DevOps (`bracket-devops`) | after QA + hacker PASS, on Bilal's yes | `dist/` build, QA + security reports | `devops/<slug>-deploy.md`, the host/domain setup |
 | Support (`bracket-support`) | weekly after launch | live site, `devops/<slug>-deploy.md` | `support/<slug>-health.md`, monthly client update draft |
 | Ads (Meta ads) | ⛔ PAUSED 30 Nov 2026 (was Thursday 20:23 weekly) | `pm/briefs/ads-meta.md`, `analytics/`, `research/*`, newest reel packs | `ads/` (plan, weekly reports); draft campaigns in Ads Manager. Never spends without Bilal's yes in that run's chat |

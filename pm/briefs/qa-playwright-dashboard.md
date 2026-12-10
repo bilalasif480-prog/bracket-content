@@ -2,8 +2,8 @@
 
 > "pm QA agent: for every client site, make test cases and a Playwright script, and build one dashboard with a separate login per client and a Run tests button that shows the browser live, plus a video and a pass/fail report."
 
-## Part 1 — standing rule for websiteqa (and bracket-qa for web parts)
-Every time websiteqa tests a client site (including Bracket's own), it ALSO writes a **test pack** in `qa/<slug>-tests/`:
+## Part 1 — standing rule for bracket-qa-all
+Every time bracket-qa-all tests a client site (including Bracket's own), it ALSO writes a **test pack** in `qa/<slug>-tests/`:
 - `TEST-CASES.md` — numbered test cases (ID, page, steps, expected result, priority), plain English a client can read.
 - `tests/<slug>.spec.ts` — a Playwright (1.64.1) script that runs those cases, one `test()` per case, case ID in the title. Base URL from `BASE_URL` env, never hard-coded staging passwords.
 - `playwright.config.ts` — video `on`, screenshot `on`, trace `retain-on-failure`, JSON + HTML reporters, desktop + phone (390x844) projects.
@@ -24,4 +24,4 @@ One app, one deploy, many clients.
 - **Demo:** prove it end to end on a small fictional demo site shipped inside `qa-dashboard/demo-site/` (clearly labelled demo, made-up business, not a real client) with its test pack in `qa/demo-salon-tests/`.
 
 ## Team order (PM rule)
-bracket-designer (short design spec) → websitebuilder (build) → websiteqa (QA incl. launch-check) → bracket-hacker (login/isolation/upload/command-injection attacks, since the app runs scripts) → fixes → retest. Not deployed until Bilal buys the server and says yes (bracket-devops).
+bracket-designer (short design spec) → websitebuilder (build) → bracket-qa-all (full A-to-Z check) → bracket-hacker (login/isolation/upload/command-injection attacks, since the app runs scripts) → fixes → retest. Not deployed until Bilal buys the server and says yes (bracket-devops).

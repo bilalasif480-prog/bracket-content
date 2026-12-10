@@ -32,7 +32,7 @@ Task: T-20261125-03. Business: `bracket` (read `business/bracket.md` first). Out
 - **The site is live at https://bracketkw.com** (29 Nov 2026). Links go only in replies, never in a first message: cafés → https://bracketkw.com/cafes.html; others → the websites page or the most relevant demo on bracketkw.com. Check a link opens before using it.
 
 ## 5. Demo flow
-- For the best leads, hand them to the **PM**, who has `websitebuilder` make a quick demo for that café, checked by `websiteqa` (and `bracket-hacker` per the PM's build rule), on a **private preview link clearly labelled as a free concept**. The salesman then drafts a message with the demo.
+- For the best leads, hand them to the **PM**, who has `websitebuilder` make a quick demo for that café, checked by `bracket-qa-all` (and `bracket-hacker` per the PM's build rule), on a **private preview link clearly labelled as a free concept**. The salesman then drafts a message with the demo.
 
 ## 6. Channels and rules
 - **Instagram DM first.** Email only to **limited companies**, with an easy opt-out. **No cold WhatsApp messages and no cold texts.**

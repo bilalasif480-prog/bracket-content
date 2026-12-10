@@ -50,7 +50,7 @@ Recommendation: run option 1 cold now; switch warm/hot to option 2 once Bilal ap
 **Exclusions (always):** warm/hot exclude existing clients and people already in a conversation; cold excludes warm/hot once they exist. Never upload customer lists with personal data without Bilal's yes.
 
 ## 6. Website tracking
-Full plan in `ads/pixel-plan.md`: Meta Pixel on bracketkw.com, events PageView / ViewContent / Contact / Lead, fired only after the visitor accepts a UK cookie banner. Bilal creates the pixel in Events Manager (steps in that file); the website change goes via the PM to websitebuilder + websiteqa and goes live only on Bilal's yes.
+Full plan in `ads/pixel-plan.md`: Meta Pixel on bracketkw.com, events PageView / ViewContent / Contact / Lead, fired only after the visitor accepts a UK cookie banner. Bilal creates the pixel in Events Manager (steps in that file); the website change goes via the PM to websitebuilder + bracket-qa-all and goes live only on Bilal's yes.
 
 ## 7. Budget and 4-week test plan (proposal; every step needs Bilal's yes)
 | Week | What | Daily budget |
