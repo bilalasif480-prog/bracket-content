@@ -26,6 +26,7 @@ MANUAL = {"A3": "nav labels clear and consistent (auto checks count only)", "C7"
 
 def fail(i, note): DONE.add(i); R[i].append(note)
 def ok(i): DONE.add(i)
+def note(i, msg): MANUAL[i] = msg   # could not check automatically: listed as MANUAL, not a crash or a fail
 
 class Page(HTMLParser):
     def __init__(self):
@@ -337,16 +338,26 @@ def runtime_checks(base, urls):
         # menu (A5) on a phone, once per few pages
         for u in [x for x in urls if x in ("/", "/contact", "/services")] or urls[:2]:
             pg = ctxs["phone"].new_page(); visit(pg, base + u)
-            if pg.locator("[aria-controls], .menu-btn, #menuToggle").count():
+            # find the real mobile menu button (any site, not only Bracket's own ids)
+            SEL = "#menuToggle, .menu-btn, .menu-toggle, .nav-toggle, .hamburger, header button[aria-controls], header button[aria-expanded], header [aria-label*='menu' i]"
+            try: btn = pg.locator(SEL).filter(visible=True)   # Playwright 1.51+
+            except TypeError: btn = pg.locator(SEL + " >> visible=true")
+            if btn.count() == 0 or not pg.query_selector("header"):
+                note("A5", f"{u}: no mobile menu button or <header> found; check the menu by hand")
+            else:
                 header_after_scroll(pg, 1500); time.sleep(1.0); y0 = pg.evaluate("Math.round(scrollY)")
-                btn = pg.locator("#menuToggle, .menu-btn").first; tap(pg, btn); time.sleep(0.6)   # a real tap, not a JS click
-                st = pg.evaluate("""(() => { const m = document.getElementById(document.querySelector('#menuToggle, .menu-btn').getAttribute('aria-controls')) || document.querySelector('.mobile-nav'); const r = m.getBoundingClientRect(), h = document.querySelector('header').getBoundingClientRect();
-                    return [getComputedStyle(m).visibility, Math.round(r.top), Math.round(r.bottom), innerHeight, Math.round(h.top)]; })()""")
-                if st[0] != "visible" or st[1] > 0 or abs(st[2] - st[3]) > 1 or st[4] != 0: fail("A5", f"{u}: menu {st}")
-                pg.keyboard.press("Escape"); time.sleep(0.5)
-                if pg.evaluate("document.querySelector('#menuToggle, .menu-btn').getAttribute('aria-expanded')") == "true": fail("A5", f"{u}: Esc doesn't close the menu")
-                if abs(pg.evaluate("Math.round(scrollY)") - y0) > 2: fail("A5", f"{u}: page moved after closing the menu")
-                ok("A5")
+                btn = btn.first; tap(pg, btn); time.sleep(0.6)   # a real tap, not a JS click
+                st = pg.evaluate("""(sel) => { const b = [...document.querySelectorAll(sel)].find(e => e.offsetParent !== null) || document.querySelector(sel);
+                    const id = b && b.getAttribute('aria-controls'); const m = (id && document.getElementById(id)) || document.querySelector('.mobile-nav, .mobile-menu, nav[aria-expanded="true"], [data-menu-open], header nav');
+                    if (!m) return null; const r = m.getBoundingClientRect(), h = document.querySelector('header').getBoundingClientRect();
+                    return [getComputedStyle(m).visibility, Math.round(r.top), Math.round(r.bottom), innerHeight, Math.round(h.top)]; }""", SEL)
+                if st is None: note("A5", f"{u}: menu opened but its panel couldn't be found; check by hand")
+                else:
+                    if st[0] != "visible" or st[1] > 0 or abs(st[2] - st[3]) > 1 or st[4] != 0: fail("A5", f"{u}: menu {st}")
+                    pg.keyboard.press("Escape"); time.sleep(0.5)
+                    if pg.evaluate("(sel) => { const b=[...document.querySelectorAll(sel)].find(e=>e.offsetParent!==null); return b ? b.getAttribute('aria-expanded') : null }", SEL) == "true": fail("A5", f"{u}: Esc doesn't close the menu")
+                    if abs(pg.evaluate("Math.round(scrollY)") - y0) > 2: fail("A5", f"{u}: page moved after closing the menu")
+                    ok("A5")
             pg.close()
         # consent (J1, J2): fresh visitor
         c = b.new_context(**phone); pg = c.new_page(); visit(pg, base + "/"); time.sleep(1.5)
