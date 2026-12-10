@@ -9,7 +9,7 @@ const M = require('./mk');
 const V = require('./w5');
 const { SKIN, HAIR, INK } = Ch;
 Ch.cfg.scale = 1.25;
-const DUR = 17.0, END = 13.85;
+const DUR = 17.4, END = 13.85;
 const STORY = 3.4, TURN = 6.1, CONS = 8.2, PAY = 10.1;
 const G = 1520;
 const CHAT = '#1e1f22';
@@ -24,7 +24,8 @@ function chat(t, a, y0, o = {}) {
   s += `<circle cx="110" cy="${y0 + 60}" r="26" fill="#6f6af8"/>` + W.T('AI assistant', 160, y0 + 72, 32, '#e8e8ea', { a: 'start', w: 800, ls: 0 });
   // her question
   const qy = y0 + 140;
-  s += `<rect x="230" y="${qy}" width="790" height="150" rx="40" fill="#3b3d44"/>` + W.T(o.q || 'Good dentist near Didsbury?', 270, qy + 64, 40, '#fff', { a: 'start', w: 800, ls: -.5 }) + W.T('Just moved here.', 270, qy + 118, 40, '#fff', { a: 'start', w: 800, ls: -.5 });
+  const q = o.q || 'Good dentist near Didsbury?';
+  s += `<rect x="230" y="${qy}" width="790" height="150" rx="40" fill="#3b3d44"/>` + W.T(q, 270, qy + 64, 40, '#fff', { a: 'start', w: 800, ls: -.5 }) + W.T(o.q2 !== undefined ? o.q2 : 'Just moved here.', 270, qy + 118, 40, '#fff', { a: 'start', w: 800, ls: -.5 });
   const ay = qy + 210;
   if (t < a) { // typing dots
     for (let i = 0; i < 3; i++) s += `<circle cx="${100 + i * 40}" cy="${ay + 30}" r="${f(12 + 5 * Math.max(0, Math.sin(t * 10 - i)))}" fill="#9a9aa2"/>`;
@@ -42,10 +43,15 @@ const LIST = [['A clinic on the high road'], ['A clinic in West Didsbury'], ['A 
 
 // ---------- 0–3.4 HOOK ----------
 function hook(t) {
-  let s = chat(t, 1.3, 560, { list: LIST });
+  // every owner's customers ask AI now: the question flips café → plumber → dentist in the first second
+  const Q = t < .45 ? ['Best café in Ancoats?', 'Open now.'] : t < .9 ? ['Plumber near me tonight?', 'Boiler’s gone.'] : ['Good dentist near Didsbury?', 'Just moved here.'];
+  let s = chat(t, 1.3, 560, { list: LIST, q: Q[0], q2: Q[1] });
+  // the loss, growing: customers going elsewhere
+  if (t > 1.7) { const n = Math.min(3, 1 + Math.floor((t - 1.7) / .45));
+    s += W.pop(350, 1625, eb(seg(t, 1.7, 1.95)), `<rect x="70" y="1570" width="560" height="110" rx="55" fill="${C.red}"/>` + W.T("Booked elsewhere: " + n, 350, 1643, 46, '#fff', { ls: -.5 })); }
   // small reaction window: the dentist, looking at the screen
   s += `<rect x="740" y="1240" width="280" height="280" rx="40" fill="#cfe9f5" stroke="#fff" stroke-width="6"/>` + Ch.head(880, 1400, t, { ...doc, mood: t > 2.4 ? 'shock' : 'smile', s: .95 });
-  s += S.head(t, -2, 'She asked ChatGPT | for a dentist… it | *never* *named* *him.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
+  s += S.head(t, -2, 'They asked ChatGPT | who to book. It | *never* *named* *him.*', { col: '#fff', acc: C.peach, size: 80, y: 110 });
   return s;
 }
 
