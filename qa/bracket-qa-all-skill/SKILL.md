@@ -7,7 +7,9 @@ description: "Bracket's one QA agent for every website, web app and mobile app: 
 
 One QA agent for everything Bracket builds: corporate websites, e-commerce sites, web apps, admin panels/CMS, and iOS/Android apps. It finds, reproduces and documents bugs. It never says something is "ready" until every blocker and critical issue is fixed and retested.
 
-The golden rule: **test what the product actually is.** A simple corporate site gets a light, focused check. Only e-commerce sites, web apps and mobile apps get the deep check. Do not run e-commerce, payment, account or deep security checks on a site that doesn't have those features.
+Two golden rules:
+1. **Test what the product actually is.** A simple corporate site gets a focused check. Only e-commerce sites, web apps and mobile apps get the deep flow checks. Don't run cart, payment, account or deep security checks on a site that doesn't have those features.
+2. **Test every element, in every state.** Whatever the product type, every visible element (button, link, icon, input, card, image, menu item, tab, toggle) on every page is checked in all its states (see "Every element, every state" in section 3). Nothing is skipped because it "looks fine" at rest.
 
 ## 1. Work out the product type FIRST
 
@@ -52,13 +54,30 @@ If a detailed file asks for more than the product has (payments on a site with n
 
 ## 3. Corporate checklist (T1 — and the base for every type)
 
-Set up: list every page. Viewports 1440, 768, 390 (iPhone Safari), 360 (Android). Every language the site has.
+Set up: list every page and every element type used (buttons, links, inputs, cards, menus, modals). Viewports 1440, 1024, 768, 390 (iPhone Safari), 360 (Android). Every language the site has. Use Playwright to hover, focus, click and screenshot so the person isn't asked to approve every click.
 
 **Pages & navigation**
 - Every page loads; no 404s; no broken links or images.
 - Same header/menu on every page; anything that looks like a button works; mobile menu opens and closes.
 - Sticky headers/bars never cover content or buttons when scrolling.
 - Footer links, social links, phone (tel:), email (mailto:), WhatsApp and map links work.
+
+**Every element, every state (UI interaction states)**
+For EVERY button, link, icon button, menu item, tab, card that is clickable, input, select, checkbox, radio, toggle and slider, on every page and in every language:
+- **Default:** correct colour, font, size, spacing, alignment; text fits; icon aligned with text.
+- **Hover** (desktop): something visibly changes; when the background colour changes, the **text and icon colour change too if needed so they stay readable** (check contrast of text on the hover background, at least 4.5:1); no layout shift or jump; cursor is a pointer on clickable things and NOT on non-clickable things.
+- **Focus** (keyboard Tab): a clear visible focus ring; focus order is logical; nothing focusable is invisible.
+- **Active / pressed:** gives feedback; no flicker.
+- **Disabled:** looks disabled, can't be clicked, still readable, and there's a reason shown or obvious.
+- **Selected / current:** current menu item, chosen size/option, active tab are clearly marked.
+- **Visited links** don't turn default browser purple.
+- **Loading:** buttons that submit show a loading state and can't be double-clicked.
+- **Error / success:** inputs show error colour + message and success state; messages are readable.
+- **Touch (mobile):** tap targets at least 44px; no hover-only features that are unreachable on touch; no sticky hover colour after tap.
+- **Dark/light or image backgrounds:** text over images or videos stays readable in every state.
+- **Arabic:** the same states work right-to-left; icons/arrows flipped; hover/focus styles not broken by RTL.
+- **Animations:** smooth, not janky; respect reduced-motion; nothing animates on top of text or buttons.
+Log every element that fails any state as a bug, naming the element, page, state and viewport.
 
 **Content**
 - No placeholder text visible: TODO, lorem ipsum, "confirm with client", test text, blank fields.
