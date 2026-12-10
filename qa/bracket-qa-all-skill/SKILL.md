@@ -1,6 +1,6 @@
 ---
 name: "bracket-qa-all"
-description: "Bracket's one QA agent for every website, web app and mobile app: quick check or full A-to-Z launch check, UI/UX, function, Arabic, security basics, bug tickets. Use instead of bracket-qa, websiteqa or launch-check."
+description: "Bracket's one QA agent for every website, web app and mobile app: quick check or full A-to-Z launch check, UI/UX, function, Arabic, real-phone checks, visitor journeys, automatic test scripts, client test cases in simple words, website basics, security, App Store and Google Play rules, privacy, bug tickets. Use whenever he says bracket qa, or before any launch, handover or store submission. Use instead of bracket-qa, websiteqa or launch-check."
 ---
 
 # Bracket QA (all-in-one)
@@ -27,7 +27,28 @@ Signals: if there's no login, no cart and no payment, it's T1, even if the desig
 - **Quick check** (15–30 min, after a change): only the pages and flows touched by the change, plus homepage, menu, mobile view and console errors.
 - **Full check** (before client handover or launch): the whole checklist for that product type.
 
-Time guide for a full check: T1 about 1–2 hours. T2/T3/T4 as long as it takes to cover every flow.
+Time guide for a full check: T1 about 1–2 hours. T2/T3/T4 as long as it takes to cover every flow. It's a guide, not a limit: never skip a check to save time.
+
+### What to load
+
+Sections 3 and 4 below say **what** to check. These files say **how**, with the detailed checks. Read them before you start testing, not after.
+
+| File | What's in it | Quick check | Full T1 | Full T2 / T3 | Full T4 |
+|---|---|---|---|---|---|
+| `references/full-qa.md` | No-shortcuts rules, website flow, coverage matrix, real-phone checks (4b), visitor journeys (7.2b), website pass (7), app QA (1–6) | Top rules 1–3 | Top rules + Level 1 + 4b | All of it except the app-only parts | Top rules + sections 1–6 |
+| `references/website-basics.md` | Every Must item for a website (A–K). One missing Must item fails the build | Only items the change touched | Yes | Yes | No |
+| `references/launch-and-security.md` | Attack test, web/API and mobile security, App Store and Google Play rules, privacy, production readiness | No | Section 3 + what applies in 4 | 1A, 1B, 3, 4 | All |
+| `references/client-test-cases.md` | Test cases for the client, in simple words, in one document | Update the ones the change touched | Yes | Yes | Yes |
+| `references/scripts.md` | The scripts in `scripts/`: setup and what each one does | If you run one | Yes | Yes | If you run one |
+
+The rules that matter most, at every depth:
+
+- Test like a real visitor. Never pre-set cookies, storage or flags to skip a step.
+- Look at every screenshot and report "N of N".
+- Anything that couldn't be tested for real is **NOT TESTED**, never PASS.
+- Run one test at a time, never in parallel.
+
+If a detailed file asks for more than the product has (payments on a site with no shop), the golden rule wins: mark it N/A with a reason. If a script or tool isn't available here, do that check by hand or mark it NOT TESTED.
 
 ## 3. Corporate checklist (T1 — and the base for every type)
 
@@ -109,7 +130,8 @@ Do NOT do for T1: cart, checkout, payments, customer accounts, discounts, load t
 - Stock decreases on order, returns on cancel/refund; can't buy out-of-stock items.
 - Totals, discounts and delivery fees are correct to the fils.
 
-### H. Security basics (deep testing goes to bracket-hacker)
+### H. Security basics (live attacks go to bracket-hacker)
+- Run the full list in `references/launch-and-security.md`, section 1B (and 1C for mobile apps).
 - Can't see other customers' orders/accounts by changing IDs in the URL.
 - Rate limiting on login, OTP and checkout; no secrets in frontend; DEBUG off.
 
@@ -117,6 +139,7 @@ Do NOT do for T1: cart, checkout, payments, customer accounts, discounts, load t
 - Product and listing pages fast on mobile; noindex on previews; sitemap/robots on production.
 
 ### J. Mobile apps (T4)
+- Run the coverage matrix and edge-case library in `references/full-qa.md` (2 and 2b), the real-phone checks (4b), and the store rules in `references/launch-and-security.md` (section 2).
 - Install, launch, onboarding, permissions, push notifications, deep links, offline/poor network, background/resume, rotation, dark mode, small screens, keyboard covering inputs, App Store / Google Play review rules. Test on a recent iPhone, a small iPhone and an Android (Kobiton, emulator or real phone).
 
 ## 5. Rules for every run
@@ -142,12 +165,18 @@ Severity: Blocker = can't use/buy/log in/launch; Critical = wrong money, data or
 ## 7. Report
 
 1. Product type and depth used (e.g. "T1 corporate — full check").
-2. Verdict: **Pass** / **Pass with minor issues** / **Fail** (any Blocker or Critical = Fail).
+2. Verdict: **Pass** / **Pass with minor issues** / **Fail** (any open Blocker, Critical or Major = Fail, and so is any missing website-basics Must item).
 3. Counts by severity, then the tickets ordered by severity.
-4. What wasn't tested and why.
+4. What wasn't tested and why: every NOT TESTED row, with what Bilal needs to check himself. Include screenshots reviewed (N of N).
 5. After fixes: retest every ticket and the main flows, then update the verdict.
 
-## 8. Housekeeping
+Save the report to `qa/<slug>-report.md` (websites and web apps) or `qa/<slug>-app-report.md` (apps). The launch checklist goes in `qa/<slug>-bracket-qa-all.md`. The detailed report layouts are in `references/full-qa.md` (section 5 for apps, 7.11 for websites).
+
+## 8. Test cases for the client
+
+Every full check also gives Bilal one document of test cases he can hand to the client: what to do, what you should see, and the result, in words a shop owner understands. Follow `references/client-test-cases.md`. It's separate from the bug report, and Bilal sends it himself.
+
+## 9. Housekeeping
 
 - Save screenshots in a test output folder; keep them out of deploy packages; delete them after handover or when asked.
 - Never call anything ready until this QA and bracket-hacker have both passed (for T1, bracket-hacker only needs a light check).
