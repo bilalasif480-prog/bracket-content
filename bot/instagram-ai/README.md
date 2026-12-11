@@ -1,0 +1,21 @@
+# Bracket AI message bot (Instagram + Facebook)
+
+Answers DMs to @bracketkw and the Bracket Facebook page with Claude, in Bracket's voice (rules: `worker.js` SYSTEM, from `business/bracket.md`).
+
+- Replies to new messages and to people who comment a reel word and then message.
+- Gives only official "from" prices; never quotes, discounts or invented results.
+- Hands to Bilal (and then stays quiet in that thread for 30 days) on pay / quote / contract / complaint / unsure.
+- Stays quiet for 24 h in any thread where Bilal (or the salesman) writes himself, so it never talks over a lead conversation.
+- Checks Meta's webhook signature; ignores duplicates; keeps the last 10 messages per person for 7 days (Cloudflare KV).
+- Tests: `node bot/instagram-ai/test.mjs` (fake Meta + Claude, no keys needed).
+
+Running cost (estimate, 11 Dec 2026): Meta API free, Cloudflare Workers free tier, Claude Haiku a fraction of a penny per reply.
+
+## Setup (once)
+1. **Instagram app → Settings → Messages and content → Connected tools → Allow access to messages: ON** (Bilal, on his phone).
+2. **Meta app "Bracket poster"** (developers.facebook.com): add the Messenger product with Instagram, permissions `instagram_manage_messages`, `pages_messaging`, `pages_manage_metadata`; generate a long-lived page token with them.
+3. **Claude API key** at console.anthropic.com (Bilal adds billing himself).
+4. Put PAGE_TOKEN, APP_SECRET, ANTHROPIC_API_KEY and a random VERIFY_TOKEN in Bilal's private Doc "bracket-meta-token (PRIVATE)" (never in this repo).
+5. Deploy: `npx wrangler kv namespace create STATE` (paste the id into wrangler.toml), `npx wrangler secret put …` for each secret, `npx wrangler deploy`.
+6. Meta app → Webhooks: callback `https://bracket-ig-bot.<account>.workers.dev/`, verify token = VERIFY_TOKEN, subscribe Instagram `messages` and Page `messages`; subscribe the page to the app.
+7. While the app is in development mode it only answers people with a role on the app (test with Bilal's own account). **App Review** for `instagram_manage_messages` + `pages_messaging` (needs business verification, privacy policy URL bracketkw.com/privacy, a short screen recording) makes it answer everyone.
