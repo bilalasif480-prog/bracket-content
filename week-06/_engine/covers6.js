@@ -1,0 +1,21 @@
+// week-06 covers: a reel frame (NOHEAD) + the hook in big text on a band + small [ BRACKET ] mark. COVER=61..67
+const { C } = require('./lib');
+const SET = {
+  61: { r: 'r61', t: 2.5, l1: 'Four jobs lost.', l2: 'Hands full.', bg: C.ink, c1: '#fff', c2: C.peach, s: 120 },
+  62: { r: 'r62', t: 1.3, l1: 'Three quotes.', l2: 'Never arrived.', bg: '#3f8f5a', c1: '#fff', c2: '#ffe28a', s: 118 },
+  63: { r: 'r63', t: 2.45, l1: 'Five tried.', l2: 'All gave up.', bg: C.red, c1: '#fff', c2: C.ink, s: 132 },
+  64: { r: 'r64', t: 2.0, l1: 'Nine customers.', l2: 'Gone opposite.', bg: '#8fd0c0', c1: C.ink, c2: C.red, s: 112 },
+  65: { r: 'r65', t: 2.9, l1: 'Twelve wanted.', l2: 'None sold.', bg: '#1d1b3a', c1: '#fff', c2: '#f5c451', s: 120 },
+  66: { r: 'r66', t: 2.6, l1: 'Forty searched.', l2: 'None found him.', bg: '#2a7f8f', c1: '#fff', c2: '#ffe28a', s: 112 },
+  67: { r: 'r67', t: 2.6, l1: 'Twenty looked.', l2: 'Nobody called.', bg: '#6b7a3a', c1: '#fff', c2: '#ffe28a', s: 116, band: 870 },
+};
+const cfg = SET[process.env.COVER];
+const reel = require('./' + cfg.r + '.js');
+const T = (s, y, size, col) => `<text x="540" y="${y}" font-family="Archivo" font-weight="900" font-size="${size}" fill="${col}" text-anchor="middle" letter-spacing="-4">${s}</text>`;
+module.exports = { dur: 1, frame() {
+  let s = reel.frame(cfg.t);
+  const top = 300, band = cfg.band || 800;
+  s += `<rect x="0" y="0" width="1080" height="${band}" fill="${cfg.bg}"/><rect x="0" y="${band}" width="1080" height="12" fill="${C.ink}" opacity=".25"/>`;
+  s += T(cfg.l1, top + 240, cfg.s, cfg.c1) + T(cfg.l2, top + 240 + cfg.s * 1.1, cfg.s, cfg.c2);
+  s += `<rect x="370" y="322" width="340" height="62" rx="31" fill="${C.ink}"/><text x="540" y="366" font-family="Archivo" font-weight="900" font-size="40" text-anchor="middle" letter-spacing="-1" fill="#fff"><tspan fill="${C.peach}">[</tspan> BRACKET <tspan fill="${C.peach}">]</tspan></text>`;
+  return s; } };

@@ -1,0 +1,4 @@
+{"dur": 17.4, "music": ["pluck", 9602], "gb": true,
+ "lines": [[0.05, "Three people asked her for a quote. She never knew."], [3.45, "Her inbox stayed empty all week."], [6.2, "Her website said sent. It never reached her."], [8.4, "So they asked another florist."], [10.25, "Now every message lands on her phone."], [12.75, "I can fix this for you."], [14.05, "Comment FORM. Free check, no sales call."]],
+ "sfx": {"tap": [0.0, 0.95, 1.9, 6.4], "whoosh": [0.2, 1.1, 2.05, 3.15, 5.95, 6.75, 8.05, 10.0, 13.85], "pop": [3.6, 8.9, 9.15, 9.4, 10.55, 11.25, 11.95], "sting": [6.05], "thud": [7.5], "ding": [12.6]},
+ "gain": {"sting": 1.0, "thud": 0.6, "tap": 0.7}}

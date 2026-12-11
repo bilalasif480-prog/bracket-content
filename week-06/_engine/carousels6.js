@@ -1,0 +1,73 @@
+// week-06 carousels (1080x1350 PNG). Run from week-06/_engine: node carousels6.js  -> ../carousels/<name>/slide-K.png
+const path = require('path');
+const fs = require('fs');
+const { chromium } = require('playwright');
+const FS = path.resolve(__dirname, 'node_modules/@fontsource');
+const b64 = p => fs.readFileSync(path.join(FS, p)).toString('base64');
+const css = `
+@font-face{font-family:Archivo;font-weight:800;src:url(data:font/woff2;base64,${b64('archivo/files/archivo-latin-800-normal.woff2')})}
+@font-face{font-family:Archivo;font-weight:900;src:url(data:font/woff2;base64,${b64('archivo/files/archivo-latin-900-normal.woff2')})}
+@font-face{font-family:JB;font-weight:700;src:url(data:font/woff2;base64,${b64('jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2')})}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:Archivo;color:#201e1d;background:#f3f2f2;overflow:hidden}
+.s{position:absolute;inset:0;padding:110px 90px 0;display:flex;flex-direction:column}
+.top{font:700 28px JB;letter-spacing:2px;text-transform:uppercase;opacity:.8;display:flex;justify-content:space-between}
+.top b{color:#ec3013}
+h1{font-weight:900;font-size:112px;line-height:1.02;letter-spacing:-3px;margin-top:110px}
+h1 em{font-style:normal;color:#ec3013}
+h2{font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px;margin-top:50px}
+h2 em{font-style:normal;color:#ec3013}
+.n{font:700 170px JB;color:#ec3013;margin-top:90px;line-height:1}
+p{font-weight:800;font-size:54px;line-height:1.28;margin-top:56px;opacity:.9}
+.box{margin-top:50px;border:5px solid #201e1d;border-radius:28px;padding:34px 40px;font-weight:800;font-size:38px;line-height:1.3;background:#fff}
+.box b{color:#ec3013}
+.foot{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;align-items:center;font:700 28px JB}
+.logo{font-weight:900;font-family:Archivo;font-size:42px;letter-spacing:1px}
+.logo span{color:#ec3013}
+.dark{background:#201e1d;color:#f3f2f2}.dark .logo span,.dark .top b,.dark h1 em,.dark h2 em,.dark .n{color:#ff8360}
+.red{background:#ec3013;color:#fff}.red .logo span,.red .top b{color:#201e1d}.red h1 em{color:#201e1d}
+.peach{background:#ff8360}.peach .n,.peach h2 em{color:#201e1d}.peach .logo span,.peach .top b{color:#fff}
+.cta{margin-top:90px;background:#201e1d;color:#fff;border-radius:34px;padding:60px 60px;font-weight:900;font-size:76px;line-height:1.1}
+.cta small{display:block;font:800 48px Archivo;margin-top:22px;color:#ff8360}
+.swipe{position:absolute;right:90px;bottom:170px;font:700 30px JB;opacity:.8}
+`;
+const foot = (k, n) => `<div class="foot"><div class="logo"><span>[</span> BRACKET <span>]</span></div><div>${k}/${n}</div></div>`;
+const slide = (label, cls, inner, k, n, swipe) => `<div class="s ${cls}"><div class="top"><div><b>[</b> ${label} <b>]</b></div><div>save this</div></div>${inner}${swipe ? '<div class="swipe">swipe →</div>' : ''}${foot(k, n)}</div>`;
+
+const SETS = {
+  'christmas-hours': { label: 'Christmas hours', slides: [
+    ['dark', `<h1>A customer turns up on Boxing Day. <em>Your door is locked.</em></h1><p>Wrong hours send people away annoyed. Check these four places before the 24th.</p>`, 1],
+    ['', `<div class="n">01</div><h2>Your <em>Google listing</em></h2><p>Add “special hours” for 24, 25, 26 and 31 December and 1 January. Your normal hours don’t cover bank holidays.</p>`, 1],
+    ['', `<div class="n">02</div><h2>Your <em>website</em></h2><p>Put your Christmas hours near the top of the home page. Not hidden in an old news post.</p>`, 1],
+    ['', `<div class="n">03</div><h2>Instagram and <em>Facebook</em></h2><p>Pin a post with your hours, add a line to your bio, and update the hours on your Facebook page.</p>`, 1],
+    ['', `<div class="n">04</div><h2>Booking pages and <em>directories</em></h2><p>Your booking page, delivery apps and directories keep the old hours until you change them.</p>`, 1],
+    ['peach', `<div class="n">✓</div><h2>The <em>two-minute</em> test</h2><p>Search your business name on your phone, like a customer would. Do all four places show the same Christmas hours?</p>`, 1],
+    ['red', `<h1>I can fix this <em>for you.</em></h1><div class="cta">Comment HOURS for a free check.<small>No sales call.</small></div>`, 0],
+  ] },
+  'take-card-payments': { label: 'Getting paid', slides: [
+    ['red', `<h1>“Cash or bank transfer only.” <em>The customer walks next door.</em></h1><p>People expect to pay by card or phone. Five ways to make paying you easy.</p>`, 1],
+    ['', `<div class="n">01</div><h2>Let them pay <em>when they book</em></h2><p>Card or phone payment right on your booking or order page, set up in your own name.</p>`, 1],
+    ['', `<div class="n">02</div><h2>Send a <em>payment link</em></h2><p>For quotes and jobs: one link by text or email. They pay in a minute, you don’t chase.</p>`, 1],
+    ['', `<div class="n">03</div><h2>Take a <em>deposit</em> for big jobs</h2><p>Part up front for large orders or long appointments, so a no-show doesn’t cost you.</p>`, 1],
+    ['', `<div class="n">04</div><h2>Say it <em>everywhere</em></h2><p>“We take cards” on your website, your listing and your door. People check before they come.</p>`, 1],
+    ['peach', `<div class="n">05</div><h2>Receipts <em>by themselves</em></h2><p>The customer gets a receipt, you get a record of every payment. Less paperwork at the end of the month.</p>`, 1],
+    ['dark', `<h1>I can fix this <em>for you.</em></h1><div class="cta" style="background:#ec3013">Comment PAY for a free check.<small style="color:#201e1d">No sales call.</small></div>`, 0],
+  ] },
+};
+
+(async () => {
+  const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
+  const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
+  for (const [name, set] of Object.entries(SETS)) {
+    const dir = path.resolve(__dirname, '../carousels', name); fs.mkdirSync(dir, { recursive: true });
+    const n = set.slides.length;
+    for (let i = 0; i < n; i++) {
+      const [cls, inner, swipe] = set.slides[i];
+      await page.setContent(`<html><head><style>${css}</style></head><body>${slide(set.label, cls, inner, i + 1, n, swipe)}</body></html>`);
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({ path: `${dir}/slide-${i + 1}.png` });
+    }
+    console.log(name, n);
+  }
+  await browser.close();
+})();

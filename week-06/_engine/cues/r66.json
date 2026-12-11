@@ -1,0 +1,4 @@
+{"dur": 17.4, "music": ["lofi", 9606], "gb": true,
+ "lines": [[0.05, "Forty people needed him today. Not one found him."], [3.45, "He was open all day. Nobody came in."], [6.2, "On her map, his shop wasn't there."], [8.4, "So she walked right past his door."], [10.25, "Now locals find him when they search."], [12.75, "I can fix this for you."], [14.05, "Comment MAP. Free check, no sales call."]],
+ "sfx": {"ping": [0.0, 0.32, 0.64, 0.96, 1.28, 1.6, 1.92, 2.24, 2.56, 2.88], "whoosh": [3.15, 5.95, 8.05, 10.0, 13.85], "sting": [6.05], "pop": [6.3, 6.5, 6.7, 10.5, 11.7, 12.1, 12.5, 12.9, 13.3], "ding": [10.85]},
+ "gain": {"sting": 1.0, "ping": 0.35}}

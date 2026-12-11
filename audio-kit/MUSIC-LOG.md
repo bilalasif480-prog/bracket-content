@@ -86,3 +86,10 @@ week-05 (built 5 Dec 2026, illustrated rehook stories, one a day 8–14 Dec)
 | 2026-12-05 | week-05 05-nails-no-show | ambient | 9505 |
 | 2026-12-05 | week-05 06-cafe-stamp-card | pluck | 9506 |
 | 2026-12-05 | week-05 07-electrician-page-3 | lofi | 9507 |
+| 2026-12-11 | week-06 01-plumber-missed-calls | house | 9601 |
+| 2026-12-11 | week-06 02-florist-form-not-sending | pluck | 9602 |
+| 2026-12-11 | week-06 03-barber-broken-on-phone | lofi | 9603 |
+| 2026-12-11 | week-06 04-cafe-old-reviews | piano | 9604 |
+| 2026-12-11 | week-06 05-salon-gift-vouchers | ambient | 9605 |
+| 2026-12-11 | week-06 06-bike-shop-not-on-map | lofi | 9606 |
+| 2026-12-11 | week-06 07-decorator-old-website | piano | 9607 |

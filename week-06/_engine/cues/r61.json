@@ -1,0 +1,4 @@
+{"dur": 17.4, "music": ["house", 9601], "gb": true,
+ "lines": [[0.05, "He lost four jobs today. Both hands under a sink."], [3.45, "Burst pipe. Cold boiler. Nobody answered."], [6.2, "By then, all four had booked someone else."], [8.4, "Four jobs. Gone by lunch."], [10.25, "Now missed calls get a reply, by themselves."], [12.75, "I can fix this for you."], [14.05, "Comment REPLY. Free check, no sales call."]],
+ "sfx": {"buzz": [0.0, 0.8, 1.6, 2.4, 10.35], "whoosh": [3.15, 5.95, 8.05, 10.0, 13.85], "pop": [3.5, 4.05, 4.6, 5.15, 6.55, 6.95, 7.35, 7.75, 10.55, 10.95, 11.65, 12.25, 12.85], "sting": [6.05], "thud": [8.5, 8.8, 9.1, 9.4], "ding": [13.3]},
+ "gain": {"buzz": 0.6, "sting": 1.0, "thud": 0.45}}
