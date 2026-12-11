@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1c120c">
+<title>Cafeteria Cortado · Salford · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--esp:#1c120c;--roast:#3b2416;--crema:#c98b4e;--latte:#e8cfae;--milk:#f7efe4;--foam:#fffaf3;--sage:#6f8f6a;--ink:#2a1a10;--muted:#8a705c;--line:#eadbc8;--ok:#2e9e6a;--spring:cubic-bezier(.2,.9,.25,1.15);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Space Grotesk",system-ui,sans-serif;background:#120b07;color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text}
+.wrap{max-width:560px;margin:0 auto;background:var(--milk);min-height:100vh;position:relative;overflow:hidden}
+.serif{font-family:"DM Serif Display",Georgia,serif}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:90;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='200'><text x='20' y='120' transform='rotate(-28 130 100)' font-family='Arial' font-weight='900' font-size='22' fill='rgba(42,26,16,0.07)'>[ BRACKET ] preview</text></svg>")}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:95;display:flex;gap:8px;background:rgba(32,30,29,.92);color:#fff;font:700 12px "Space Grotesk";padding:9px 14px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.35);white-space:nowrap;text-decoration:none}
+.badge b i{color:#ec3013;font-style:normal}.badge span{opacity:.7;font-weight:500}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:rgba(28,18,12,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--latte)}
+.logo{font:400 21px "DM Serif Display";color:#fff}.logo i{color:var(--crema)}
+.seg{display:flex;background:rgba(255,255,255,.08);border-radius:12px;padding:3px;position:relative}
+.seg button{position:relative;z-index:1;border:0;background:none;color:var(--latte);font:600 12px "Space Grotesk";padding:7px 12px;border-radius:10px;cursor:pointer}
+.seg button.on{color:var(--esp)}
+.seg .k{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:10px;background:var(--latte);transition:transform .5s var(--spring)}
+.seg.own .k{transform:translateX(100%)}
+/* hero */
+.hero{position:relative;height:620px;background:radial-gradient(80% 60% at 50% 30%,#5a3520 0,transparent 70%),linear-gradient(180deg,#1c120c,#2b1a10);color:var(--foam);overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.open{position:absolute;top:18px;left:18px;z-index:3;display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 12px;border-radius:20px;font-size:12px;font-weight:600}
+.open i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+.open.shut i{background:#ff7a59;box-shadow:0 0 0 4px rgba(255,122,89,.2)}
+.ht{position:absolute;left:0;right:0;bottom:0;padding:0 22px 26px;z-index:2;background:linear-gradient(0deg,#1c120c 40%,transparent)}
+.ht small{letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:var(--crema);font-weight:700}
+.ht h1{font:400 50px/1 "DM Serif Display";margin:8px 0}
+.ht h1 span{display:block;overflow:hidden}.ht h1 span b{display:block;font-weight:400;transform:translateY(105%);animation:up 1s var(--spring) forwards}
+.ht h1 span:nth-child(2) b{animation-delay:.15s;font-style:italic;color:var(--crema)}
+@keyframes up{to{transform:none}}
+.ht p{color:var(--latte);font-size:14.5px;max-width:330px}
+.hb{display:flex;gap:9px;margin-top:18px}
+.btn{flex:1;text-align:center;text-decoration:none;border:0;border-radius:14px;padding:14px 8px;font:700 14px "Space Grotesk";cursor:pointer;transition:transform .3s var(--spring)}
+.btn:active{transform:scale(.95)}
+.b1{background:var(--crema);color:var(--esp);box-shadow:0 12px 28px rgba(201,139,78,.35);position:relative;overflow:hidden}
+.b1:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45),transparent 70%);transform:translateX(-120%);animation:sh 3.2s ease-in-out infinite}
+@keyframes sh{55%,100%{transform:translateX(120%)}}
+.b2{background:transparent;color:var(--foam);border:1.5px solid rgba(255,255,255,.3)}
+/* ticker */
+.tick{display:flex;overflow:hidden;background:var(--roast);color:var(--latte);font:600 13px "Space Grotesk";padding:12px 0;white-space:nowrap}
+.tick div{animation:mq 26s linear infinite;display:flex;gap:28px;padding-right:28px}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:34px 20px}
+h2{font:400 34px/1.05 "DM Serif Display";margin-bottom:6px}
+.lead{color:var(--muted);font-size:14px;margin-bottom:16px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s var(--ease),transform .9s var(--spring)}.rv.in{opacity:1;transform:none}
+/* how it works strip */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.how div{background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:14px 10px;text-align:center}
+.how b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 8px;border-radius:50%;background:var(--esp);color:var(--latte);font-size:14px}
+.how span{font-size:12.5px;font-weight:600}
+/* menu */
+.cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:56px;z-index:30;background:var(--milk);padding:10px 0}.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;border:1.5px solid var(--line);background:var(--foam);border-radius:30px;padding:9px 15px;font:600 13px "Space Grotesk";cursor:pointer;transition:all .3s var(--spring)}
+.cat.on{background:var(--esp);color:var(--latte);border-color:var(--esp)}
+.items{display:grid;gap:10px;margin-top:6px}
+.it{display:flex;gap:12px;align-items:center;background:var(--foam);border:1px solid var(--line);border-radius:20px;padding:12px;animation:pop .45s var(--spring) both}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.it .art{flex:none;width:62px;height:62px;border-radius:16px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--latte),#f3e3cd)}
+.it .tx{flex:1;min-width:0}.it b{display:block;font-size:15px}.it small{color:var(--muted);font-size:12.5px}
+.add{flex:none;width:40px;height:40px;border-radius:12px;border:0;background:var(--esp);color:var(--latte);font:700 20px "Space Grotesk";cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.add.done{background:var(--ok);color:#fff}
+.add:active{transform:scale(.85)}
+/* cart bar */
+.cart{position:fixed;left:50%;bottom:58px;transform:translate(-50%,160%);width:min(530px,calc(100% - 24px));z-index:70;background:var(--esp);color:var(--foam);border-radius:20px;padding:12px 12px 12px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px rgba(0,0,0,.4);transition:transform .55s var(--spring)}
+.cart.on{transform:translate(-50%,0)}
+.cart .n{width:30px;height:30px;border-radius:50%;background:var(--crema);color:var(--esp);display:grid;place-items:center;font-weight:700}
+.cart .n.bump{animation:bump .4s var(--spring)}@keyframes bump{50%{transform:scale(1.35)}}
+.cart div{flex:1;font-size:13px}.cart div b{display:block;font-size:15px}
+.cart button{border:0;background:var(--crema);color:var(--esp);font:700 14px "Space Grotesk";padding:12px 16px;border-radius:14px;cursor:pointer}
+/* sheet */
+.veil{position:fixed;inset:0;background:rgba(18,11,7,.6);opacity:0;pointer-events:none;transition:opacity .4s;z-index:80}.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;width:min(560px,100%);transform:translate(-50%,110%);background:var(--foam);border-radius:28px 28px 0 0;padding:22px 20px 84px;z-index:81;transition:transform .6s var(--spring);max-height:92vh;overflow:auto}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:44px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 14px}
+.sheet h3{font:400 28px "DM Serif Display"}
+.line{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.lbl{font:700 11.5px "Space Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.times{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.times::-webkit-scrollbar{display:none}
+.tm{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 13px;font:700 13.5px "Space Grotesk";cursor:pointer;transition:all .3s var(--spring)}
+.tm.on{background:var(--esp);color:var(--latte);border-color:var(--esp)}
+.fld{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;font:500 15px "Space Grotesk";margin-top:8px;background:#fff;outline:none}.fld:focus{border-color:var(--crema)}
+.go{width:100%;margin-top:14px;border:0;border-radius:16px;padding:15px;font:700 15px "Space Grotesk";background:var(--crema);color:var(--esp);cursor:pointer}
+.err{color:#c2412d;font-size:12.5px;min-height:16px;margin-top:6px}
+.done{text-align:center}
+.cup{width:90px;height:90px;margin:4px auto 10px;border-radius:50%;background:var(--ok);display:grid;place-items:center;transform:scale(0);transition:transform .6s var(--spring) .1s}
+.sheet.ok .cup{transform:scale(1)}
+.cup svg path{stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .5s ease .5s}.sheet.ok .cup svg path{stroke-dashoffset:0}
+.code{display:inline-block;margin-top:10px;font:700 28px "Space Grotesk";letter-spacing:.2em;background:var(--milk);border:1.5px dashed var(--crema);padding:8px 16px;border-radius:14px}
+.demo{font-size:11.5px;color:var(--muted);text-align:center;margin-top:10px}
+/* visit */
+.visit{background:var(--esp);color:var(--latte);border-radius:26px;padding:20px;position:relative;overflow:hidden}
+.visit h2{color:var(--foam)}
+.vrow{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}
+.vrow.today{color:var(--crema);font-weight:700}
+.pill{display:inline-flex;gap:6px;align-items:center;margin:12px 6px 0 0;background:rgba(255,255,255,.08);padding:8px 12px;border-radius:20px;font-size:12.5px}
+.gift{margin-top:12px;display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--crema),#e2a96a);color:var(--esp);border-radius:20px;padding:16px}
+.gift b{font-size:16px;display:block}.gift small{font-size:12.5px}
+footer{padding:26px 20px 110px;text-align:center;font-size:12px;color:var(--muted)}
+footer b{color:var(--ink)}
+/* owner */
+#owner{display:none;padding:22px 20px 110px}
+.kpi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:12px 0 16px}
+.kpi div{background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:12px;text-align:center}
+.kpi b{display:block;font:700 24px "Space Grotesk";color:var(--roast)}.kpi small{font-size:11.5px;color:var(--muted)}
+.ord{background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px;animation:pop .5s var(--spring) both}
+.ord.new{border-color:var(--crema);box-shadow:0 10px 24px rgba(201,139,78,.25)}
+.ord .r{display:flex;justify-content:space-between;align-items:center}
+.ord .st{font:700 10.5px "Space Grotesk";letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:20px;background:#eef6ee;color:var(--ok)}
+.ord.new .st{background:#fbecdc;color:var(--roast)}
+.ord small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
+.ord .acts{display:flex;gap:8px;margin-top:10px}
+.ord .acts button{flex:1;border:1px solid var(--line);background:var(--milk);border-radius:12px;padding:9px 0;font:700 12.5px "Space Grotesk";cursor:pointer}
+.ord .acts button.rdy{background:var(--esp);color:var(--latte);border-color:var(--esp)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.ht h1 span b{transform:none}}
+</style>
+</head>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false">
+<div class="wm"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener"><b><i>[</i> BRACKET <i>]</i></b><span>free preview · bracketkw.com</span></a>
+<div class="wrap">
+  <div class="top"><div class="logo">Cortado<i>.</i></div><div class="seg" id="seg"><div class="k"></div><button class="on" id="tC" onclick="tab('c')">Customer</button><button id="tO" data-step="9" onclick="tab('o')">Owner</button></div></div>
+
+  <div id="client">
+  <header class="hero">
+    <canvas id="gl"></canvas>
+    <div class="open" id="openNow"><i></i><span>Open now</span></div>
+    <div class="ht">
+      <small>Specialty coffee · Salford</small>
+      <h1><span><b>Order ahead,</b></span><span><b>skip the queue.</b></span></h1>
+      <p>Coffee, matcha, cakes and toasties at Cafeteria Cortado, Eccles Old Road. Order on your phone, pick it up hot.</p>
+      <div class="hb"><a class="btn b1" href="#menu" data-step="1">Order now</a><a class="btn b2" href="#visit">Visit us</a></div>
+    </div>
+  </header>
+  <div class="tick"><div><span>☕ Specialty coffee</span><span>🍵 Matcha</span><span>🥐 Cakes &amp; pastries</span><span>🥪 Toasties</span><span>🍳 Spanish omelette</span><span>🐶 Dog friendly</span><span>☕ Specialty coffee</span><span>🍵 Matcha</span><span>🥐 Cakes &amp; pastries</span><span>🥪 Toasties</span><span>🍳 Spanish omelette</span><span>🐶 Dog friendly</span></div></div>
+
+  <section class="rv">
+    <h2>Three taps, no queue</h2>
+    <p class="lead">Your morning order, ready when you walk in.</p>
+    <div class="how"><div><b>1</b><span>Pick from the menu</span></div><div><b>2</b><span>Choose a pick-up time</span></div><div><b>3</b><span>Collect it hot</span></div></div>
+  </section>
+
+  <section id="menu" style="padding-top:0">
+    <h2 class="rv">The menu</h2>
+    <p class="lead rv">Now on your phone, not just in the highlights.</p>
+    <div class="cats" id="cats"></div>
+    <div class="items" id="items"></div>
+    <div class="demo">Menu items from your Instagram. Prices are added once you send them.</div>
+  </section>
+
+  <section id="visit" class="rv">
+    <div class="visit">
+      <h2>Come say hi</h2>
+      <p style="font-size:14px;margin-bottom:10px">209 Eccles Old Road, Salford M6 8HA</p>
+      <div id="hrs"></div>
+      <span class="pill">🐶 Dogs welcome</span><span class="pill">📍 Tap for directions</span>
+    </div>
+    <div class="gift"><span style="font-size:30px">🎁</span><div><b>Gift cards</b><small>Give someone their next coffee. Linked to your existing gift card page.</small></div></div>
+  </section>
+
+  <footer>Free preview made for <b>Cafeteria Cortado</b> by <b>Bracket</b> · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+  </div>
+
+  <div id="owner">
+    <h2>Today's orders</h2>
+    <p class="lead">What you'd see on the counter tablet. New orders appear by themselves with a ding.</p>
+    <div class="kpi"><div><b id="kN">3</b><small>Orders today</small></div><div><b id="kP">1</b><small>To prepare</small></div><div><b>0</b><small>Phone calls</small></div></div>
+    <div id="olist"></div>
+    <div class="demo">Demo only. In the real version payment is taken online and the customer gets a text when it's ready.</div>
+  </div>
+</div>
+
+<div class="cart" id="cart"><span class="n" id="cn">0</span><div><b>Your order</b><span id="csum">Nothing yet</span></div><button data-step="4" onclick="openSheet()">Checkout</button></div>
+<div class="veil" id="veil" onclick="closeSheet()"></div>
+<div class="sheet" id="sheet"><div class="grab"></div><div id="sbody"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const MENU={Coffee:[['☕','Cortado','Short, strong, silky'],['☕','Flat white','Double shot, velvety milk'],['🥛','Latte','Mellow and milky'],['🫖','Americano','Long black, hot water']],
+Matcha:[['🍵','Matcha latte','Whisked and smooth'],['🧋','Iced matcha','Over ice, oat or dairy']],
+Food:[['🍳','Spanish omelette','Tortilla, made in house'],['🥪','Toastie','Hot, melty, pressed'],['🥣','Granola bowl','Yoghurt, fruit, crunch']],
+Sweet:[['🍰','Cake of the day','Ask what\'s on today'],['🥐','Pastries','Fresh every morning']],
+Smoothies:[['🥤','Smoothie','Blended fresh to order']]};
+const cart=[];const cats=document.getElementById('cats'),items=document.getElementById('items');
+Object.keys(MENU).forEach((c,i)=>{const b=document.createElement('button');b.className='cat'+(i===0?' on':'');b.textContent=c;b.onclick=()=>{[...cats.children].forEach(x=>x.classList.toggle('on',x===b));draw(c)};cats.appendChild(b)});
+function draw(c){items.innerHTML='';MENU[c].forEach((m,i)=>{const d=document.createElement('div');d.className='it';d.style.animationDelay=(i*.06)+'s';d.innerHTML='<div class="art">'+m[0]+'</div><div class="tx"><b>'+m[1]+'</b><small>'+m[2]+'</small></div>';const a=document.createElement('button');a.className='add';a.textContent='+';a.setAttribute('aria-label','Add '+m[1]);if(c==='Coffee'&&i===0)a.dataset.step='2';if(c==='Coffee'&&i===1)a.dataset.step='3';a.onclick=()=>add(m[1],a);d.appendChild(a);items.appendChild(d)})}
+draw('Coffee');
+function add(n,a){cart.push(n);a.classList.add('done');a.textContent='✓';setTimeout(()=>{a.classList.remove('done');a.textContent='+'},900);const cn=document.getElementById('cn');cn.textContent=cart.length;cn.classList.remove('bump');void cn.offsetWidth;cn.classList.add('bump');document.getElementById('csum').textContent=summary();document.getElementById('cart').classList.add('on')}
+function summary(){const c={};cart.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).map(([k,v])=>v+'× '+k).join(', ')}
+const now=new Date();const st={t:null};
+function slots(){const out=[];const d=new Date(now.toLocaleString('en-US',{timeZone:'Europe/London'}));const r0=H[(d.getDay()+6)%7][2],mm=d.getHours()*60+d.getMinutes();if(!(r0&&mm>=r0[0]&&mm<r0[1]-20)){do{d.setDate(d.getDate()+1)}while(!H[(d.getDay()+6)%7][2]);const o=H[(d.getDay()+6)%7][2][0];d.setHours(Math.floor(o/60),o%60-10,0,0)}d.setMinutes(Math.ceil((d.getMinutes()+10)/5)*5,0,0);for(let i=0;i<6;i++){out.push(d.toTimeString().slice(0,5));d.setMinutes(d.getMinutes()+10)}return out}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function openSheet(){if(!cart.length)return;const c={};cart.forEach(x=>c[x]=(c[x]||0)+1);
+ let h='<h3>Your order</h3>';Object.entries(c).forEach(([k,v])=>h+='<div class="line"><span>'+v+'× '+esc(k)+'</span><span>✓</span></div>');
+ h+='<div class="lbl">Pick-up time</div><div class="times">'+slots().map((t,i)=>'<button class="tm" '+(i===1?'data-step="5"':'')+' onclick="pick(this)">'+t+'</button>').join('')+'</div>';
+ h+='<div class="lbl">Your details</div><input class="fld" id="nm" placeholder="Name for the cup" data-step="6" data-fill="Sam"><input class="fld" id="ph" placeholder="Mobile (we text when ready)" inputmode="tel" data-step="7" data-fill="07700 900456"><input class="fld" id="em" placeholder="Email for your receipt (optional)" inputmode="email"><div class="err" id="err"></div><button class="go" data-step="8" onclick="place()">Place order</button><div class="demo">Demo only: nothing is sent or charged.</div>';
+ document.getElementById('sbody').innerHTML=h;st.t=null;document.getElementById('sheet').classList.remove('ok');document.getElementById('veil').classList.add('on');document.getElementById('sheet').classList.add('on');
+ document.querySelectorAll('.sheet [data-step]').forEach(el=>{});}
+function pick(b){st.t=b.textContent;document.getElementById('err').textContent='';document.querySelectorAll('.tm').forEach(x=>x.classList.toggle('on',x===b))}
+function closeSheet(){document.getElementById('veil').classList.remove('on');document.getElementById('sheet').classList.remove('on')}
+const orders=[{c:'A12',w:'Flat white, Pastries',t:'07:40',n:'Ordered online',s:'Collected'},{c:'A13',w:'2× Latte, Toastie',t:'08:15',n:'Ordered online',s:'Collected'},{c:'A14',w:'Iced matcha',t:'09:05',n:'Ordered online',s:'Ready'}];
+function place(){const nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value.trim(),em=document.getElementById('em').value.trim(),e=document.getElementById('err');
+ if(!st.t){e.textContent='Pick a pick-up time.';return}if(nm.length<2){e.textContent='Add a name for the cup.';return}if(ph.replace(/\D/g,'').length<10){e.textContent='Add your mobile so we can text you.';return}if(em&&!/^\S+@\S+\.\S+$/.test(em)){e.textContent='That email looks wrong.';return}
+ const code='A'+(15+orders.length-3);orders.unshift({c:code,w:summary(),t:st.t,n:nm+' · '+ph+(em?' · '+em:''),s:'New',isNew:true});drawOwner();
+ document.getElementById('kN').textContent=orders.length;document.getElementById('kP').textContent=orders.filter(o=>o.s==='New').length;
+ document.getElementById('sbody').innerHTML='<div class="done"><div class="cup"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M11 23l8 8 15-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Order in! ☕</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Ready for '+esc(st.t)+'. We\'ll text you when it\'s on the counter.</p><div class="code">'+code+'</div><button class="go" onclick="closeSheet();tab(\'o\')">See it in the Owner view →</button></div>';
+ document.getElementById('sheet').classList.add('ok');cart.length=0;document.getElementById('cart').classList.remove('on')}
+function drawOwner(){const o=document.getElementById('olist');o.innerHTML='';orders.forEach((r,i)=>{const d=document.createElement('div');d.className='ord'+(r.isNew?' new':'');d.innerHTML='<div class="r"><b>#'+esc(r.c)+' · '+esc(r.t)+'</b><span class="st">'+esc(r.s)+'</span></div><small>'+esc(r.w)+'</small><small>'+esc(r.n)+'</small>'+(r.s==='New'?'<div class="acts"><button class="rdy" onclick="ready('+i+')">Mark ready · text customer</button></div>':'');o.appendChild(d)})}
+function ready(i){orders[i].s='Ready';orders[i].isNew=false;drawOwner();document.getElementById('kP').textContent=orders.filter(o=>o.s==='New').length}
+drawOwner();
+// hours from their Instagram: Mon–Fri 6:30–4:30, Sat 8–4
+const H=[['Monday','6:30–4:30',[390,990]],['Tuesday','6:30–4:30',[390,990]],['Wednesday','6:30–4:30',[390,990]],['Thursday','6:30–4:30',[390,990]],['Friday','6:30–4:30',[390,990]],['Saturday','8:00–4:00',[480,960]],['Sunday','Closed',null]];
+const td=(now.getDay()+6)%7;document.getElementById('hrs').innerHTML=H.map((h,i)=>'<div class="vrow'+(i===td?' today':'')+'"><span>'+h[0]+'</span><span>'+h[1]+'</span></div>').join('');
+const uk=new Date(now.toLocaleString('en-US',{timeZone:'Europe/London'}));const m=uk.getHours()*60+uk.getMinutes();const r=H[(uk.getDay()+6)%7][2];
+if(!(r&&m>=r[0]&&m<r[1])){const o=document.getElementById('openNow');o.classList.add('shut');o.querySelector('span').textContent='Closed now · order ahead for tomorrow'}
+function tab(w){const o=w==='o';document.getElementById('seg').classList.toggle('own',o);document.getElementById('tC').classList.toggle('on',!o);document.getElementById('tO').classList.toggle('on',o);document.getElementById('client').style.display=o?'none':'block';document.getElementById('owner').style.display=o?'block':'none';document.getElementById('cart').style.visibility=o?'hidden':'visible';window.scrollTo({top:0,behavior:'smooth'})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// 3D: a cortado glass with steam and floating beans
+(function(){if(!window.THREE)return;const cv=document.getElementById('gl');const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(2,devicePixelRatio));
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(34,1,.1,100);C.position.set(0,2.4,14);C.lookAt(0,1.2,0);
+ S.add(new THREE.AmbientLight(0xffe9d2,.6));const k=new THREE.DirectionalLight(0xffffff,1);k.position.set(4,7,6);S.add(k);const w=new THREE.PointLight(0xffa860,1.3,20);w.position.set(-4,3,3);S.add(w);
+ const g=new THREE.Group();g.position.y=2.2;S.add(g);
+ const saucer=new THREE.Mesh(new THREE.CylinderGeometry(2.2,1.9,.18,64),new THREE.MeshPhongMaterial({color:0xf7efe4,shininess:80}));saucer.position.y=-1.35;g.add(saucer);
+ const prof=[[0,-1.2],[1.05,-1.2],[1.2,-1.05],[1.35,.9],[1.32,1]].map(a=>new THREE.Vector2(a[0],a[1]));
+ const cup=new THREE.Mesh(new THREE.LatheGeometry(prof,64),new THREE.MeshPhongMaterial({color:0xfffaf3,shininess:90,side:THREE.DoubleSide}));g.add(cup);
+ const handle=new THREE.Mesh(new THREE.TorusGeometry(.48,.12,16,40,Math.PI*1.3),new THREE.MeshPhongMaterial({color:0xfffaf3,shininess:90}));handle.position.set(1.45,.05,0);handle.rotation.z=-Math.PI*.65;g.add(handle);
+ const coffee=new THREE.Mesh(new THREE.CircleGeometry(1.26,64),new THREE.MeshPhongMaterial({color:0x6b3f22,shininess:60}));coffee.rotation.x=-Math.PI/2;coffee.position.y=.78;g.add(coffee);
+ const art=new THREE.Mesh(new THREE.CircleGeometry(.5,48),new THREE.MeshPhongMaterial({color:0xe8cfae,shininess:40}));art.rotation.x=-Math.PI/2;art.position.y=.79;art.scale.set(1,1.4,1);g.add(art);
+ const steam=[];for(let i=0;i<18;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(.18,12,10),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.0}));s.userData={o:i/18,x:(Math.random()-.5)*.9};g.add(s);steam.push(s)}
+ const beans=[];const bm=new THREE.MeshPhongMaterial({color:0x4a2a15,shininess:70});for(let i=0;i<8;i++){const b=new THREE.Mesh(new THREE.SphereGeometry(.28,18,14),bm);b.scale.set(1,.7,.55);b.userData={a:i/8*Math.PI*2,r:3.4+(i%2)*.6,y:(i%3)*.8};S.add(b);beans.push(b)}
+ function size(){const W=cv.clientWidth,Hh=cv.clientHeight;R.setSize(W,Hh,false);C.aspect=W/Hh;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+ let mx=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5});const t0=performance.now();const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function loop(t){const s=(t-t0)/1000;g.rotation.y=Math.sin(s*.5)*.5+mx*.6;g.rotation.x=.18;art.rotation.z=s*.3;
+  steam.forEach(p=>{const k=(s*.35+p.userData.o)%1;p.position.set(p.userData.x+Math.sin(s*2+p.userData.o*9)*.25,1+k*3.2,0);p.scale.setScalar(.6+k*1.6);p.material.opacity=.32*Math.sin(k*Math.PI)});
+  beans.forEach((b,i)=>{const a=b.userData.a+s*.3;b.position.set(Math.cos(a)*b.userData.r,1.6+b.userData.y+Math.sin(s*1.4+i)*.25,Math.sin(a)*b.userData.r*.5-1);b.rotation.set(s*.8+i,s+i,0)});
+  R.render(S,C);if(!reduce)requestAnimationFrame(loop)}requestAnimationFrame(loop)})();
+setInterval(()=>{if(!document.querySelector('.badge')||!document.querySelector('.wm'))location.reload()},3000);
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['s','u','c','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+</script>
+</body>
+</html>
