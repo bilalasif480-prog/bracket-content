@@ -39,3 +39,12 @@ Channel "Bracket" @bracketkw (bracketkw@gmail.com). All 7 reels uploaded as Shor
 - 9 Dec 2026 21:00 Kuwait (PM, daily API task): reel 2 (02-bakery-wrong-hours, DEPOSIT) **posted via the API**: Instagram https://www.instagram.com/reel/DgvK2TIAWtG/ , Facebook https://www.facebook.com/reel/2201415870454518/ (post 122117778021540614). Both confirmed live by the API. schedule.json entry 2 = posted.
 - 10 Dec 2026 ~12:00 Kuwait (PM daily review): reel 3 (03-dentist-not-in-ai) mp4 + cover replaced (new hook "He lost three customers today. He never knew."); same file names, caption and CTA. The API task posts it at 21:00. YouTube Studio's Short for today was not touched; per the 8 Dec note it is an older version.
 - 10 Dec 2026 21:00 Kuwait (PM, daily API task): reel 3 (03-dentist-not-in-ai, AI) **posted via the API**: Instagram https://www.instagram.com/reel/DgxvpKxvSuy/ , Facebook https://www.facebook.com/reel/1149762261310978/ (post 122118045225540614). Both confirmed live by the API. schedule.json entry 3 = posted.
+
+## YouTube Shorts replaced with the current (fixed) files · 11 Dec 2026 18:10 Kuwait (PM, via YouTube API)
+The Shorts scheduled on 6 Dec were the pre-fix versions. New uploads scheduled 21:00 Kuwait (18:00 UTC); the old uploads were set to Private (unscheduled, not deleted).
+| Date | New Short (scheduled) | Old Short (now Private) |
+|---|---|---|
+| Fri 11 Dec (takeaway, rebuilt today) | https://youtube.com/shorts/RTEcC3j9_-Q | xMRVMca6klE |
+| Sat 12 Dec (nails no-show) | https://youtube.com/shorts/j5MT5D-30Ls | ob9fejJYngw |
+| Sun 13 Dec (café stamp card) | https://youtube.com/shorts/woOVZgMWGX0 | ICWq1CVfs_U |
+| Mon 14 Dec (electrician page 3) | https://youtube.com/shorts/ZbKvyGCx8hw | zv5P20WpRqA |

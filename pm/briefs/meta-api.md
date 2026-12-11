@@ -20,7 +20,7 @@ Why: posting and stats through the API cost far fewer tokens than Chrome + scree
 
 ## YouTube Shorts (Bilal, 6 Dec 2026)
 - Google Cloud project bracket-api, OAuth app "Bracket YouTube" (published, unverified: fine for Bilal's own channel), client type Desktop. Channel: Bracket, UCq7Hq1pgJFvBY-yfWB2vcqA. Sign-in tested 6 Dec 2026.
-- Secrets live only in Bilal's private Doc (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN). Access token: `POST https://oauth2.googleapis.com/token` (grant_type=refresh_token).
+- **Fixed 11 Dec 2026** (the 6 Dec setup never saved a refresh token). Google Cloud project id `bracket-api-516913` on bracketkw@gmail.com (Chrome authuser=1). Secrets live only in Bilal's private Drive docs: YT_CLIENT_SECRET in "bracket-meta-token (PRIVATE)"; YT_CLIENT_ID + YT_REFRESH_TOKEN in "bracket-youtube-token (PRIVATE)". Scopes: youtube.upload, youtube.readonly, yt-analytics.readonly (tested 11 Dec: channel stats + per-video views read OK, uploads + publishAt scheduling OK). These scopes can't edit or unschedule an existing video: do that in YouTube Studio (Chrome, authuser=1). Access token: `POST https://oauth2.googleapis.com/token` (grant_type=refresh_token). Never print the tokens.
 - Upload a Short: resumable `POST https://www.googleapis.com/upload/youtube/v3/videos?part=snippet,status`, title ≤100 chars ending "#Shorts", description = caption + "More: bracketkw.com", selfDeclaredMadeForKids=false, privacyStatus=private + publishAt (18:30 Kuwait) to schedule. ~1,600 of 10,000 daily quota units per upload.
 - Allowed domains: oauth2.googleapis.com, www.googleapis.com.
 
