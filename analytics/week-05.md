@@ -118,3 +118,22 @@ Facebook gives almost nothing yet (2 page followers): 47 views in total, 0 for t
 ### Repeat / drop
 - **Repeat:** "<number> lost today" first line, counted on screen; the owner's hands busy (dye, wok, sink); missed messages or calls; the plain "booked the place next door" turn. Remake the 4 Dec shape on a NEW problem every day (rule 9), always phrased as lost customers/bookings.
 - **Drop:** one-trade-only losses (cake collection, a groomer's Instagram); clinics/health; brand names (ChatGPT, Google) as the hook; hooks that need a step worked out; anything below ~8 s hold in the first hours is not boosted.
+
+### Fri 11 Dec 2026, 21:13 Kuwait — evening check (read-only, Meta Graph API)
+| Followers IG | Posts IG | Followers FB page | Comments IG (3 d) | Comments FB reels (3 d) | CTA-word comments | Questions |
+|---|---|---|---|---|---|---|
+| 5 (+1) | 25 | – (FB /posts needs pages_read_user_content; not read) | 0 | n/a | 0 | 0 |
+
+Tonight's reel 04-takeaway-no-online-orders (Comment ORDER) went live at 21:00 Kuwait on Instagram and the Facebook page; too new for numbers.
+
+| Reel | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~0 h | 0 | 0 | 0 | 0 | 0 | 0 | – | too new |
+| Dentist not in AI (AI) | Thu 10 Dec 21:00 | ~24 h | 0 | 0 | 0 | 0 | 0 | 0 | 6.7 s | 0 reach after 24 h (mistake 19, already logged) |
+| Bakery cake never collected (DEPOSIT) | Wed 9 Dec 21:00 | ~48 h | 132 | 121 | 1 | 0 | 0 | 0 | 6.4 s | <7 s: weak hook; no new views in 24 h |
+| Groomer v2 (GOOGLE) | Tue 8 Dec 22:09 | ~71 h | 108 | 102 | 1 | 0 | 0 | 0 | 6.0 s | <7 s: weak hook; flat |
+| Barber reviews (REVIEWS) | Mon 7 Dec 21:00 | ~96 h | 148 | 138 | 1 | 0 | 0 | 0 | 8.2 s | – |
+| Salon Maps (MAP) | Sun 6 Dec 21:00 | ~120 h | 223 | 166 | 2 | 0 | 0 | 0 | 7.9 s | – |
+| "11 pm" winner | Sat 5 Dec 21:00 | ~144 h | 1,581 | 1,093 | 9 | 0 | 0 | 1 | 10.1 s | – |
+
+Facebook reels (views): takeaway 0, dentist 0, bakery 0, groomer v2 0, groomer v1 0, barber 34, salon Maps 15.
