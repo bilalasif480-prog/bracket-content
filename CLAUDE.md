@@ -105,7 +105,7 @@ If any item fails, fix it or drop that piece. Never post "nearly right".
 2. Feeling: write in one line what the owner FEELS in this moment (embarrassed, panicking, gutted, tired, losing money) and what the customer feels; the hook and the turn must make the viewer feel it, not just read it.
 3. Story on paper first: 5 beats (hook loss today → how it happened → the turn, shown happening → what it cost → the fix working by itself), each one plain enough for a non-tech owner (items 13, 15).
 4. Build fresh, then watch the WHOLE reel frame by frame (every second, not 5 frames), read every word as a busy owner, and run the full Past-mistakes list.
-5. Only then post. If there is no time to do all five properly, keep the old reel or skip the slot: never post a rushed one.
+5. Only then post. **Never skip a slot (Bilal, 11 Dec 2026 18:11: "you have from 11 o'clock to 9, there's enough time"):** the 11:47 daily review has about 9 hours, so a reel that isn't good enough is rebuilt properly with all five steps and still posts at 21:00. Never post a rushed one; never skip. Only if something outside our control blocks it (API or platform down) does the slot move, and Bilal is told at once.
 Never take shortcuts in any task, business or personal: searching, building, messaging, calling or anything else. Do everything fully and properly, and never reuse the same template just because it's quicker. Every reel is built fresh in its own format (no shared layout, no repeated headline-over-screen + red-cross list + same end card).
 
 ## Website changes keep the profile current (Bilal, 1 Dec 2026)
