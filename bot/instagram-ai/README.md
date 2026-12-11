@@ -19,3 +19,8 @@ Running cost (estimate, 11 Dec 2026): Meta API free, Cloudflare Workers free tie
 5. Deploy: `npx wrangler kv namespace create STATE` (paste the id into wrangler.toml), `npx wrangler secret put …` for each secret, `npx wrangler deploy`.
 6. Meta app → Webhooks: callback `https://bracket-ig-bot.<account>.workers.dev/`, verify token = VERIFY_TOKEN, subscribe Instagram `messages` and Page `messages`; subscribe the page to the app.
 7. While the app is in development mode it only answers people with a role on the app (test with Bilal's own account). **App Review** for `instagram_manage_messages` + `pages_messaging` (needs business verification, privacy policy URL bracketkw.com/privacy, a short screen recording) makes it answer everyone.
+
+## Meta status (checked 11 Dec 2026)
+- App "Bracket poster" (2041103389887164) already has the use case "Manage messaging and content on Instagram"; app is Unpublished; privacy policy page bracketkw.com/privacy exists.
+- Meta's Instagram docs: an app only for your own business needs Standard Access, no App Review. Meta's messaging docs: Standard Access only reaches people with a role on the app, and some features need Advanced Access. So: publish the app, test with a real outside account; only submit App Review (needs a screen recording of the bot working) if outsiders get no reply.
+- Either way the bot must be running first (needs the Claude key). Bilal (11 Dec 17:41): waiting on this for now.
