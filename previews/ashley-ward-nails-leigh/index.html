@@ -146,7 +146,7 @@ footer b{color:var(--ink)}
 <div class="wm"></div>
 <a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener"><b><i>[</i> BRACKET <i>]</i></b><span>free preview · bracketkw.com</span></a>
 <div class="wrap">
-  <div class="tabs" id="tabs"><div class="pillbg"></div><button class="on" id="tC" data-step="9" onclick="tab('c')">Client view</button><button id="tO" onclick="tab('o')">Owner view</button></div>
+  <div class="tabs" id="tabs"><div class="pillbg"></div><button class="on" id="tC" onclick="tab('c')">Client view</button><button id="tO" onclick="tab('o')">Owner view</button></div>
 
   <div id="client">
   <header class="hero">
@@ -237,7 +237,7 @@ footer b{color:var(--ink)}
   <h3>You're booked! 💅</h3>
   <p>Ashley gets your booking straight away. You'll get a reminder the day before.</p>
   <div class="sum" id="sum"></div>
-  <button class="cta" onclick="closeS();tab('o')">See it in the Owner view →</button>
+  <button class="cta" data-step="9" onclick="closeS();tab('o')">See it in the Owner view →</button>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>

@@ -129,7 +129,7 @@ footer b{color:var(--ink)}
 <div class="wm"></div>
 <a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener"><b><i>[</i> BRACKET <i>]</i></b><span>free preview · bracketkw.com</span></a>
 <div class="wrap">
-  <div class="top"><div class="logo">Cortado<i>.</i></div><div class="seg" id="seg"><div class="k"></div><button class="on" id="tC" onclick="tab('c')">Customer</button><button id="tO" data-step="9" onclick="tab('o')">Owner</button></div></div>
+  <div class="top"><div class="logo">Cortado<i>.</i></div><div class="seg" id="seg"><div class="k"></div><button class="on" id="tC" onclick="tab('c')">Customer</button><button id="tO" onclick="tab('o')">Owner</button></div></div>
 
   <div id="client">
   <header class="hero">
@@ -213,7 +213,7 @@ function place(){const nm=document.getElementById('nm').value.trim(),ph=document
  if(!st.t){e.textContent='Pick a pick-up time.';return}if(nm.length<2){e.textContent='Add a name for the cup.';return}if(ph.replace(/\D/g,'').length<10){e.textContent='Add your mobile so we can text you.';return}if(em&&!/^\S+@\S+\.\S+$/.test(em)){e.textContent='That email looks wrong.';return}
  const code='A'+(15+orders.length-3);orders.unshift({c:code,w:summary(),t:st.t,n:nm+' · '+ph+(em?' · '+em:''),s:'New',isNew:true});drawOwner();
  document.getElementById('kN').textContent=orders.length;document.getElementById('kP').textContent=orders.filter(o=>o.s==='New').length;
- document.getElementById('sbody').innerHTML='<div class="done"><div class="cup"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M11 23l8 8 15-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Order in! ☕</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Ready for '+esc(st.t)+'. We\'ll text you when it\'s on the counter.</p><div class="code">'+code+'</div><button class="go" onclick="closeSheet();tab(\'o\')">See it in the Owner view →</button></div>';
+ document.getElementById('sbody').innerHTML='<div class="done"><div class="cup"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M11 23l8 8 15-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Order in! ☕</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Ready for '+esc(st.t)+'. We\'ll text you when it\'s on the counter.</p><div class="code">'+code+'</div><button class="go" data-step="9" onclick="closeSheet();tab(\'o\')">See it in the Owner view →</button></div>';
  document.getElementById('sheet').classList.add('ok');cart.length=0;document.getElementById('cart').classList.remove('on')}
 function drawOwner(){const o=document.getElementById('olist');o.innerHTML='';orders.forEach((r,i)=>{const d=document.createElement('div');d.className='ord'+(r.isNew?' new':'');d.innerHTML='<div class="r"><b>#'+esc(r.c)+' · '+esc(r.t)+'</b><span class="st">'+esc(r.s)+'</span></div><small>'+esc(r.w)+'</small><small>'+esc(r.n)+'</small>'+(r.s==='New'?'<div class="acts"><button class="rdy" onclick="ready('+i+')">Mark ready · text customer</button></div>':'');o.appendChild(d)})}
 function ready(i){orders[i].s='Ready';orders[i].isNew=false;drawOwner();document.getElementById('kP').textContent=orders.filter(o=>o.s==='New').length}

@@ -30,18 +30,22 @@ const path = require('path');
   const page = await ctx.newPage();
   await page.goto(file);
   await page.waitForTimeout(1500);
-  const steps = await page.$$eval('[data-step]', els => els.map(e => +e.dataset.step).sort((a, b) => a - b));
-  const uniq = [...new Set(steps)];
-  for (const n of uniq) {
-    const els = await page.$$(`[data-step="${n}"]`);
-    for (const el of els) {
-      if (!(await el.isVisible())) { await el.scrollIntoViewIfNeeded().catch(() => {}); }
+  // steps are re-read before each one, so steps inside sheets opened by earlier steps work too
+  const allSteps = () => page.$$eval('[data-step]', els => [...new Set(els.map(e => +e.dataset.step))].sort((a, b) => a - b));
+  let done = 0, uniq = [];
+  for (let guard = 0; guard < 40; guard++) {
+    const next = (await allSteps()).find(n => n > done);
+    if (next === undefined) break;
+    uniq.push(next);
+    for (const el of await page.$$(`[data-step="${next}"]`)) {
       await el.scrollIntoViewIfNeeded().catch(() => {});
+      if (!(await el.isVisible())) continue;
       const fill = await el.getAttribute('data-fill');
-      if (fill !== null) { await el.click(); await el.type(fill, { delay: 45 }); }
-      else { await el.click(); }
+      await el.click();
+      if (fill !== null) await el.type(fill, { delay: 45 });
       await page.waitForTimeout(900);
     }
+    done = next;
   }
   await page.waitForTimeout(1800);
   const video = page.video();
