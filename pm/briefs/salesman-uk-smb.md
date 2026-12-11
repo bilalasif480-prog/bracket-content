@@ -348,3 +348,12 @@ Every preview from now on (and any old preview before it is sent to a lead) is b
 ## 29. Only businesses with a real problem, on every channel (Bilal, 8 Dec 2026 18:51)
 Before ANY contact (comment, DM, email, contact form, forum reply), check the business and write the problem in its lead row: website (none / broken / not secure / slow or bad on a phone), booking or ordering online (none / only by phone or DM), Google listing (missing hours, few photos, few or unanswered reviews), AI answers (not found). No checked problem = no contact. Skip polished brands, chains and anyone whose site and booking already work well.
 To convince honestly: open with the exact problem you saw ("I couldn't book online from your Instagram"), say what it costs them in plain words (missed bookings, people going elsewhere), show the free preview that fixes it, answer the usual worry before they ask (cost → official prices only when asked; time → "I do the work, you just approve it"; trust → their own preview, no invented clients), and end with one easy yes/no question. Follow-ups add one new helpful point each time, never pressure, and stop at "no".
+
+## 30. Full scan before any message (Bilal, 11 Dec 2026: "scan everything, no shortcuts")
+Before ANY comment, DM, email or contact form: read the whole public picture of the business, not one post.
+1. Instagram: full bio ("more"), link in bio, every highlight title, open the booking / prices / hours / availability / reviews highlights.
+2. The last 9–12 posts: captions and ALL comments. Look for customers asking to book, asking prices, "is this free?", "do you have a website?", complaints about slow replies, and how the owner answers.
+3. Website (WebFetch from the cloud only, never Chrome): booking, prices, hours, mobile layout clues, contact form.
+4. Google / Facebook / directory listings and reviews (cloud only): hours, reviews mentioning booking or replies, owner replies to reviews.
+5. Log in sales/bracket-leads.md: "scan <date>:" + 3–5 short lines of evidence (no names, no copied text).
+6. The message names ONLY a problem this scan found, in plain words. If the scan finds no real problem Bracket fixes, skip the business.
