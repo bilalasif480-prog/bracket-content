@@ -1,0 +1,31 @@
+# Week 06: scheduled posts (Tue 15 – Mon 21 Dec 2026)
+
+Approved by the PM on Fri 11 Dec 2026 under Bilal's standing approval (8 Dec 10:28 Kuwait: "say yes to everything yourself"). No boosts.
+
+## Instagram + Facebook page (Meta API, daily task "Bracket: post today's reel via Meta API", 12:57 + 20:57 Kuwait)
+Not scheduled in Business Suite (that would post twice). The daily task posts each approved `schedule.json` entry at its time and logs the links below.
+
+| # | Date | Kuwait time | Type | Item | CTA | Status |
+|---|---|---|---|---|---|---|
+| C1 | Tue 15 Dec | 13:00 | carousel | christmas-hours (7 slides) | HOURS | approved, API |
+| 1 | Tue 15 Dec | 21:00 | reel | 01-plumber-missed-calls | REPLY | approved, API |
+| 2 | Wed 16 Dec | 21:00 | reel | 02-florist-form-not-sending | FORM | approved, API |
+| C2 | Thu 17 Dec | 13:00 | carousel | take-card-payments (7 slides) | PAY | approved, API |
+| 3 | Thu 17 Dec | 21:00 | reel | 03-barber-broken-on-phone | MOBILE | approved, API |
+| 4 | Fri 18 Dec | 21:00 | reel | 04-cafe-old-reviews | REVIEWS | approved, API |
+| 5 | Sat 19 Dec | 21:00 | reel | 05-salon-gift-vouchers | GIFT | approved, API |
+| 6 | Sun 20 Dec | 21:00 | reel | 06-bike-shop-not-on-map | MAP | approved, API |
+| 7 | Mon 21 Dec | 21:00 | reel | 07-decorator-old-website | SITE | approved, API |
+
+## YouTube Shorts (YouTube upload API, Fri 11 Dec ~20:15 Kuwait)
+Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each date, Not made for kids, title = the hook + " #Shorts", description = the caption ending "More: bracketkw.com".
+
+| # | Date | Reel | Short | Status |
+|---|---|---|---|---|
+| 1 | 2026-12-15 | 01-plumber-missed-calls | https://youtube.com/shorts/WL4CrvGomow | scheduled 2026-12-15T18:00:00Z |
+| 2 | 2026-12-16 | 02-florist-form-not-sending | https://youtube.com/shorts/b9f0g-CdB3Y | scheduled 2026-12-16T18:00:00Z |
+| 3 | 2026-12-17 | 03-barber-broken-on-phone | https://youtube.com/shorts/g3-eWFMxsto | scheduled 2026-12-17T18:00:00Z |
+| 4 | 2026-12-18 | 04-cafe-old-reviews | https://youtube.com/shorts/EMMIhFlDBq8 | scheduled 2026-12-18T18:00:00Z |
+| 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/qq1Fg9Fsif8 | scheduled 2026-12-19T18:00:00Z |
+| 6 | 2026-12-20 | 06-bike-shop-not-on-map | https://youtube.com/shorts/1tVtsbGvp4s | scheduled 2026-12-20T18:00:00Z |
+| 7 | 2026-12-21 | 07-decorator-old-website | not yet | YouTube's daily upload limit hit on 11 Dec; upload on Sat 12 Dec (PM follow-up in this session) |
