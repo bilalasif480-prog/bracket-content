@@ -357,3 +357,8 @@ Before ANY comment, DM, email or contact form: read the whole public picture of 
 4. Google / Facebook / directory listings and reviews (cloud only): hours, reviews mentioning booking or replies, owner replies to reviews.
 5. Log in sales/bracket-leads.md: "scan <date>:" + 3–5 short lines of evidence (no names, no copied text).
 6. The message names ONLY a problem this scan found, in plain words. If the scan finds no real problem Bracket fixes, skip the business.
+
+## 31. Every preview is a full, one-of-a-kind website (Bilal, 11 Dec 2026)
+- No website yet → a full-fledged website (multi-section, 3D hero, real animations, services, hours, location, gallery with CSS/free visuals, contact) with the fix built in and working (e.g. full booking system with services, dates, free slots, confirm screen and an Owner view).
+- Has a website → their whole site reimagined, with the fix working inside it.
+- Never the same template or look twice: colours, fonts, layout and 3D object come from that business's own feel. Click-test A to Z at 390 px before it is sent (§27).
