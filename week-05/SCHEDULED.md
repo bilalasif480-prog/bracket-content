@@ -48,3 +48,4 @@ The Shorts scheduled on 6 Dec were the pre-fix versions. New uploads scheduled 2
 | Sat 12 Dec (nails no-show) | https://youtube.com/shorts/j5MT5D-30Ls | ob9fejJYngw |
 | Sun 13 Dec (café stamp card) | https://youtube.com/shorts/woOVZgMWGX0 | ICWq1CVfs_U |
 | Mon 14 Dec (electrician page 3) | https://youtube.com/shorts/ZbKvyGCx8hw | zv5P20WpRqA |
+- 11 Dec 2026 21:00 Kuwait (PM, daily API task): reel 4 (04-takeaway-no-online-orders, ORDER) **posted via the API**: Instagram https://www.instagram.com/reel/Dg0UobIBgqt/ , Facebook https://www.facebook.com/reel/3366889283698559/ (post 122118345705540614). Both confirmed live by the API at 21:05. schedule.json entry 4 = posted.
