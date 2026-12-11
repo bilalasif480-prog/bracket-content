@@ -362,3 +362,4 @@ Before ANY comment, DM, email or contact form: read the whole public picture of 
 - No website yet → a full-fledged website (multi-section, 3D hero, real animations, services, hours, location, gallery with CSS/free visuals, contact) with the fix built in and working (e.g. full booking system with services, dates, free slots, confirm screen and an Owner view).
 - Has a website → their whole site reimagined, with the fix working inside it.
 - Never the same template or look twice: colours, fonts, layout and 3D object come from that business's own feel. Click-test A to Z at 390 px before it is sent (§27).
+- Branding so it can't be copied (Bilal, 11 Dec): a visible "Preview by [ BRACKET ] · bracketkw.com" badge always on screen, a soft diagonal Bracket watermark, right-click/select/copy off, no downloadable source images. The clean site is only handed over to a paying client.
