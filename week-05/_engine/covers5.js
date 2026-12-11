@@ -4,7 +4,7 @@ const SET = {
   51: { r: 'r51', t: 1.6, l1: 'Loads of likes.', l2: 'Empty diary.', bg: C.ink, c1: '#fff', c2: C.peach, s: 128 },
   52: { r: 'r52', t: 1.2, l1: 'Cake baked.', l2: 'Never collected.', bg: C.red, c1: '#fff', c2: C.ink, s: 108 },
   53: { r: 'r53', t: 3.1, l1: 'Three customers', l2: 'lost. Today.', bg: '#2a9d8f', c1: '#fff', c2: '#ffe28a', s: 104, band: 696 },
-  54: { r: 'r54', t: 1.1, l1: 'Friday night.', l2: 'Losing orders.', bg: C.ink, c1: '#fff', c2: C.red, s: 124 },
+  54: { r: 'r54', t: 2.0, l1: 'Six missed calls.', l2: 'Six lost orders.', bg: C.ink, c1: '#fff', c2: C.red, s: 124 },
   55: { r: 'r55', t: 1.3, l1: 'Empty chair.', l2: 'Again.', bg: '#8e7cc3', c1: '#fff', c2: C.ink, s: 140 },
   56: { r: 'r56', t: 6.9, l1: 'Stamp card?', l2: 'In the wash.', bg: C.red, c1: '#fff', c2: '#ffe28a', s: 134 },
   57: { r: 'r57', t: 0.9, l1: 'On Google.', l2: 'Page 3.', bg: C.ink, c1: '#fff', c2: C.peach, s: 150 },
