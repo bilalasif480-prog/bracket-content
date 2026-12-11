@@ -13,7 +13,7 @@ const path = require('path');
   if (!slug) throw new Error('slug required');
   const dir = path.join(__dirname, slug);
   const file = 'file://' + path.join(dir, 'index.html');
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM, args: ['--use-gl=swiftshader','--enable-unsafe-swiftshader'] } : {});
 
   // 1. Screenshot (first screen, phone size)
   const shotCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
