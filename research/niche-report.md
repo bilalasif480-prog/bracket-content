@@ -1,6 +1,53 @@
 Hooks bank: see research/hooks-bank.md (added 26 Nov from @theo.vizuals).
 
-# Niche report for instamake (last updated 2026-12-04)
+# Niche report for instamake (last updated 2026-12-11)
+
+## This week (11 Dec): new outliers + trends
+How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views are the numbers on each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels. Accounts checked (13 of 16): @febtech.in, @makeuforward, @alphaagency1 (Bilal's 3 refs), @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. @saoudalajme and @linekwt not re-checked (no reels / grid didn't load last two weeks). **UK/Manchester:** #manchesterwebdesign shows mostly old carousels (2020–2026), no recent reels, so **no UK small-business reel outliers again** (third week running; Instagram doesn't surface UK reels to this Kuwait-based browser).
+
+| Account | URL | Date | Views (x median) | Likes / comments | Hook (frame 1 / caption) | Beats | Seen |
+|---|---|---|---|---|---|---|---|
+| febtech.in (India web/app seller) | https://www.instagram.com/reel/DgpnFFaTCyx/ | 7 Dec | 1,283 (~4x of ~300) | 35 / 5 | Illustrated bedroom at night, wall clock, caption "Raat 11:47." The owner of a small car-service garage is asleep | 2 missed calls + 1 WhatsApp overnight → 9:10 a.m. the customer says he booked elsewhere ("one customer gone") → **"Same night, with [their AI]":** 11:48 the AI answers, books a 9 a.m. pickup, summary on the owner's phone in the morning → **"Comment DEMO, our AI will call you to show you"** | first frame + caption |
+| aiwithhazim | https://www.instagram.com/reel/DguWwkDoUoa/ | 9 Dec | 181K (~7x of ~25K) | 3,475 / 3,127 | Big on-screen words "image → vector, free, $0" | Free open-source tool news → what it does in 3 lines → "comment the word and I'll send the link" | first frame + caption; **not a format for Bracket** (tool news), but shows the comment-for-something-you-get engine again |
+| theo.vizuals | https://www.instagram.com/reel/DgqLulUAyKO/ | 7 Dec | 147K (~6x of ~23K) | 1,981 / 13 | Real street footage already moving at 0 s with a text hook over it | Text-hook template; lead magnet in bio | first frame; needs filming, so **not for Bracket** (no filming) |
+| makeuforward · alphaagency1 · genesisworks.jo · moujtabakhalifa · honeywavecreative · trywebsight · codefactorykw · madeinkwt_ · tocaan | – | – | no new reel ≥3x since 27 Nov | – | alphaagency1 posts most days (1–3.6K, all near its median); genesisworks.jo DgAPHWvRXwb has grown 44K → 52K | – | – |
+
+**Trends this week**
+1. **Bracket's winning shape is now being copied:** febtech's best reel in two weeks is the same story as Bracket's 5 Dec winner ("Eleven p.m. Three new customers. All three missed."): night, owner asleep, missed calls, lost by morning, then the fix answering by itself. The story works across markets. Rule 9 still allows only one replies/missed-messages reel a week (week 06 reel 1 already has it).
+2. **An exact clock time as the first frame** ("Raat 11:47", then "9:10", then "11:48"). The timestamps tell the story without explaining. Use it for other problems too, e.g. "11:52 p.m." for the gift-voucher reel.
+3. **"Same night, twice":** febtech replays the exact same moment with the fix in place. It's a clear way to show beat 4 ("the fix working by itself") without a feature list (format card N).
+4. **Comment words that promise something you receive** keep driving comments on big accounts (aiwithhazim 3,127 comments). Bracket's free check fits this; the caption should say exactly what arrives (e.g. "a short screenshot report") so the comment feels worth it.
+5. **UK searches this week (from part C):** gift voucher searches in the UK rose about 4x from September to 8 Dec (Google Trends), and "call answering service for small business" is a Breakout query. Christmas = vouchers, and the busy season = missed calls.
+
+### Format card M: "The clock tells the story" (febtech.in DgpnFFaTCyx)
+- **Hook (0 s):** a big exact time on a still-moving illustrated scene ("11:52 p.m.") + the counted loss as the first line.
+- **Beats:** time 1 = the customer tries (phone in hand) → time 2 = it fails / no way to do it → time 3 (next morning) = they went elsewhere → fix → "I can fix this for you." + CTA.
+- **Fits the locked shape** (loss today → feeling → turn ~6 s → fix by itself → spoken ending). Only the clock is added.
+
+### Format card N: "Same moment, replayed with the fix" (febtech.in DgpnFFaTCyx)
+- **Beat 4 only:** after the loss, rewind to the same time stamp ("Same night. 11:52 p.m.") and play it again with the fix: the voucher page sells and emails the voucher, the booking goes in, the call is answered. No feature list, no price.
+- **Why:** shows the fix working by itself (Past mistakes 14 and 15) in the viewer's own memory of the scene they just saw.
+
+### Answers to the strategy brief's asks (11 Dec)
+1. **Reel 5 (gift vouchers) needed a sourced sheet row:** added as **row 51** (High: Google Trends "gift vouchers" UK rose from ~27 in Sept to 100 on 8 Dec; autocomplete "salon gift voucher online", "digital gift vouchers uk", "gift card system for small business"; AnswerThePublic "sell gift vouchers uk"). Restaurant vouchers are row 52.
+2. Rows for the other week-06 reels: plumber missed jobs → rows 53–54 (call answering service, missed call text back) + row 9; florist form → row 32 (+ row 64 spam); barber phone site → row 34 (now High); cafés' reviews → row 18/20; bike shop not on Maps/search → rows 2 and 55; painter old website → row 63.
+
+### 10 reel ideas for next week (UK, British spelling, no price, locked winning shape, counted loss a plumber AND a salon owner would feel, a different problem each, CTA word + "no sales call")
+| # | Business type | Problem (rule 9) | First line (0 s) → turn at ~6 s | Service | CTA | Website fact | Sheet row |
+|---|---|---|---|---|---|---|---|
+| 1 | Hair salon (cafés, shops feel it too) | Can't buy gift vouchers online | "Twelve people wanted her gift vouchers tonight. She sold none." → 11:52 p.m., phone in hand, no "Buy" button; they buy next door's voucher in one tap | Websites | GIFT | Websites include card payments for your customers (Stripe, PayPal, Square) | 51 |
+| 2 | Plumber | Calls missed mid-job (the week's one replies reel) | "He lost four jobs today. Both hands under a sink." → the phone buzzes 1→4 on the floor; each caller books the next plumber | AI agents ("AI receptionist & booking") | REPLY | "Answers customers on WhatsApp, day and night, and books appointments" | 53, 54, 9 |
+| 3 | Bike shop / gift shop | Not showing in Google search | "Forty people searched for his shop today. Nobody found it." → results fill up; his name isn't there; they walk to a shop that is | SEO | GOOGLE | SEO page: Google Business Profile; "Why isn't my business showing on Google Maps?" FAQ | 55, 2 |
+| 4 | Painter & decorator | Old website that looks closed | "Twenty people looked at his website today. Nobody called." → newest thing on it is from 2019; visitor thinks he's closed | Websites | SITE | "I write the text from one short call"; built for phones first | 63 |
+| 5 | Florist | Contact form sends nowhere | "Three people asked her for a quote. She never knew." → customer taps Send, "Sent!", message goes nowhere | Websites | FORM | "Checked on real phones before launch"; contact or booking built in | 32, 64 |
+| 6 | Barber | Site broken on a phone | "Five people tried to book him today. All five gave up." → menu covers "Book"; thumb gives up | Websites | MOBILE | "Design for phone and desktop (phones first)" | 34 |
+| 7 | Two cafés, one street | Unanswered / few Google reviews | "Same street. Same coffee. Only one got customers today." → customer compares the two review pages | SEO | REVIEWS | SEO FAQ "How do I get more Google reviews?" | 18, 20 |
+| 8 | Cleaner / any appointment business | No reminders, empty slots | "Six empty slots this week. Not one reminder went out." → clients simply forget; slots go to waste | AI agents ("books and confirms appointments") | REMIND | Customer agent books and confirms | 60 |
+| 9 | DIY-site café | Own website not on Google | "His website went live in May. Google still can't find it." → he searches his own name, finds nothing | SEO (Websites "ready for Google") | FOUND | "Every site is built ready for Google" | 56 |
+| 10 | Salon | Regulars stop rebooking | "Three regulars didn't come back this month. Nobody reminded them." → their usual week passes, they book elsewhere | Websites (booking) / App | BACK | Café FAQ "How can my café get regulars to come back?" | 59 |
+Spares: online booking for small business (row 68), unpaid jobs → payment at booking (row 61, check Past-mistakes item 14 first), cleaner not found (row 65). Hold "not in AI answers" (row 57) until views recover (item 19).
+
+---
 
 ## This week (4 Dec): new outliers + trends
 How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views are the numbers on each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels. Accounts checked (11 of the 16): @febtech.in, @makeuforward, @alphaagency1 (Bilal's 3 refs), @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. @saoudalajme's grid didn't load; @linekwt has posted no reels since 2023. **UK/Manchester:** the #manchestersmallbusiness tag shows product photos (bakes, gifts, candles), not reels, and Instagram's keyword search returned nothing, so **no UK small-business reel outliers were found again** (carried to next week). Several videos wouldn't play in the desktop viewer; those rows are caption + first frame only.
