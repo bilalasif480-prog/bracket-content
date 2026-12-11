@@ -363,3 +363,5 @@ Before ANY comment, DM, email or contact form: read the whole public picture of 
 - Has a website → their whole site reimagined, with the fix working inside it.
 - Never the same template or look twice: colours, fonts, layout and 3D object come from that business's own feel. Click-test A to Z at 390 px before it is sent (§27).
 - Branding so it can't be copied (Bilal, 11 Dec): a visible "Preview by [ BRACKET ] · bracketkw.com" badge always on screen, a soft diagonal Bracket watermark, right-click/select/copy off, no downloadable source images. The clean site is only handed over to a paying client.
+
+- **App offer line (Bilal, 11 Dec 2026 17:24):** every first DM/email with a preview also says, in one plain line, that if they'd rather have an app instead of a website, or both, Bracket can make that too.
