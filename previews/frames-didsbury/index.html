@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Frames · West Didsbury · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f2ec;--paper2:#efe8de;--ink:#1d1b18;--soft:#6c655c;--oak:#b37a44;--oak2:#d9a46b;--sage:#5f6f5a;--line:rgba(29,27,24,.12);--white:#fffdf9;--spring:cubic-bezier(.34,1.56,.64,1);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+img{pointer-events:none}
+.cg{font-family:"Cormorant Garamond",Georgia,serif}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:90;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='200'><text x='10' y='120' transform='rotate(-28 130 100)' font-family='Arial' font-weight='900' font-size='22' fill='rgba(29,27,24,0.055)'>[ BRACKET ] preview</text></svg>")}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:95;display:flex;gap:8px;align-items:center;background:rgba(29,27,24,.93);color:#fff;font:600 12px Manrope;padding:9px 15px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3);white-space:nowrap;text-decoration:none}
+.badge b i{color:#ec3013;font-style:normal}.badge span{opacity:.7;font-weight:400}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:rgba(246,242,236,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{line-height:1}.logo b{font:600 25px "Cormorant Garamond";letter-spacing:.12em}.logo small{display:block;font-size:9.5px;letter-spacing:.28em;color:var(--soft);margin-top:4px}
+.tabs{position:relative;display:flex;background:var(--paper2);border-radius:30px;padding:3px}
+.tabs button{position:relative;z-index:1;border:0;background:none;font:600 12.5px Manrope;padding:8px 12px;border-radius:30px;color:var(--soft);cursor:pointer;transition:color .3s}
+.tabs button.on{color:#fff}
+.tabs i{position:absolute;top:3px;bottom:3px;border-radius:30px;background:var(--ink);transition:all .45s var(--spring)}
+main{padding-bottom:70px}
+.hero{position:relative;padding:22px 20px 26px;overflow:hidden}
+.hero .kick{font-size:11px;letter-spacing:.3em;color:var(--oak);font-weight:700;display:flex;align-items:center;gap:10px}
+.hero .kick:before{content:"";width:26px;height:1px;background:var(--oak)}
+#stage{height:300px;margin:6px -20px 0;position:relative}
+#stage canvas{width:100%!important;height:100%!important;display:block}
+#fb{display:none;position:absolute;left:50%;top:50%;width:170px;height:220px;transform:translate(-50%,-50%) rotate(-4deg);border:16px solid var(--oak);background:#f3ede3;box-shadow:0 30px 60px rgba(0,0,0,.25);padding:18px}
+#fb div{width:100%;height:100%;background:linear-gradient(160deg,#c9b9a3,#6f7d6a 60%,#2d3a35)}
+h1{font:500 47px/1.02 "Cormorant Garamond";margin-top:4px}
+h1 em{color:var(--oak);font-style:italic}
+h1 .w{display:inline-block;opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.lead{color:var(--soft);font-size:15.5px;line-height:1.55;margin:14px 0 20px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:16px;padding:16px;font:700 15px Manrope;cursor:pointer;transition:transform .35s var(--spring),box-shadow .3s;text-decoration:none}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--ink);color:#fff;box-shadow:0 14px 30px rgba(29,27,24,.25)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-top:10px}
+.btn.oak{background:linear-gradient(135deg,var(--oak2),var(--oak));color:#fff;box-shadow:0 14px 30px rgba(179,122,68,.35)}
+.open{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;color:var(--soft)}
+.dot{width:9px;height:9px;border-radius:50%;background:#3d9a5c;box-shadow:0 0 0 0 rgba(61,154,92,.6);animation:pulse 2s infinite}
+.dot.off{background:#b9483a;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,154,92,0)}100%{box-shadow:0 0 0 0 rgba(61,154,92,0)}}
+.tick{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white);padding:12px 0}
+.tick div{display:flex;gap:28px;white-space:nowrap;width:max-content;animation:tk 26s linear infinite;font:500 19px "Cormorant Garamond";font-style:italic;color:var(--soft)}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:40px 20px}
+.sh{font-size:11px;letter-spacing:.28em;color:var(--oak);font-weight:700;margin-bottom:8px}
+h2{font:500 34px/1.08 "Cormorant Garamond";margin-bottom:10px}
+.sub{color:var(--soft);font-size:14.5px;line-height:1.55;margin-bottom:20px}
+.rv{opacity:0;transform:translateY(26px);transition:all .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.cards{display:grid;gap:14px}
+.card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:20px;cursor:pointer;overflow:hidden;transform-style:preserve-3d;transition:transform .25s,box-shadow .3s;box-shadow:0 8px 24px rgba(29,27,24,.06)}
+.card:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.75),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover:after{opacity:1}
+.card .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--paper2);font-size:22px;margin-bottom:12px}
+.card h3{font:600 23px "Cormorant Garamond"}
+.card p{color:var(--soft);font-size:14px;line-height:1.5;margin:5px 0 10px}
+.card span{font-weight:700;font-size:13.5px;color:var(--oak)}
+/* builder */
+.builder{background:var(--ink);color:#fff;border-radius:28px;margin:0 12px;padding:30px 18px}
+.builder h2{color:#fff}.builder .sub{color:#bdb5aa}
+.prev{display:grid;place-items:center;height:290px;background:radial-gradient(circle at 50% 40%,#3a352f,#1d1b18 70%);border-radius:20px;margin-bottom:18px;perspective:800px}
+.pf{transition:all .6s var(--spring);box-shadow:0 28px 50px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.08);transform:rotateY(-10deg) rotateX(4deg);animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotateY(8deg) rotateX(-2deg)}}
+.pf .mt{transition:all .5s var(--ease);height:100%;display:grid;place-items:center}
+.pf .art{transition:all .5s var(--ease);background-size:cover;background-position:center;position:relative;overflow:hidden}
+.pf .art:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,var(--gl,.28)) 0%,transparent 40%);transition:all .5s}
+.lbl{font-size:12px;letter-spacing:.18em;color:#bdb5aa;font-weight:700;margin:16px 0 9px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;border-radius:30px;padding:9px 13px;font:600 13px Manrope;cursor:pointer;display:flex;gap:7px;align-items:center;transition:all .35s var(--spring)}
+.chip i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.3)}
+.chip.on{background:#fff;color:var(--ink);border-color:#fff;transform:scale(1.04)}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed rgba(255,255,255,.3);border-radius:16px;padding:14px;cursor:pointer;margin-top:4px}
+.up b{font-size:14px}.up small{display:block;color:#bdb5aa;font-size:12px;margin-top:2px}
+.up input{display:none}
+.summary{margin-top:16px;font-size:13.5px;color:#d9d1c5;line-height:1.5;background:rgba(255,255,255,.06);border-radius:14px;padding:12px 14px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gi{background:var(--white);border-radius:16px;padding:14px;border:1px solid var(--line);cursor:pointer;transition:transform .35s var(--spring)}
+.gi:active{transform:scale(.96)}
+.gi .f{aspect-ratio:4/5;padding:9px;box-shadow:0 10px 22px rgba(0,0,0,.14)}
+.gi .f div{width:100%;height:100%;padding:12px;background:#f4efe6}
+.gi .f div div{padding:0}
+.gi p{font-size:12.5px;font-weight:700;margin-top:10px}.gi small{color:var(--soft);font-size:11.5px}
+.visit{background:var(--white);border-radius:22px;border:1px solid var(--line);padding:20px}
+.addr{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.addr b{display:block;font-size:14.5px}.addr small{color:var(--soft);font-size:13px;line-height:1.45}
+.hrs{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+.hrs td{padding:7px 0;border-bottom:1px dashed var(--line)}.hrs td:last-child{text-align:right;color:var(--soft)}
+.hrs tr.today td{font-weight:800;color:var(--ink)}
+footer{padding:28px 20px 90px;text-align:center;font-size:12.5px;color:var(--soft);line-height:1.7}
+footer b{color:var(--ink)}
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(20,18,15,.5);opacity:0;pointer-events:none;transition:opacity .35s;z-index:60}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--paper);border-radius:26px 26px 0 0;max-height:88vh;overflow:auto;transform:translateY(105%);transition:transform .55s var(--spring);padding:10px 20px 30px}
+.sheet.on{transform:none}
+.grab{width:42px;height:5px;border-radius:5px;background:#cfc6ba;margin:4px auto 12px}
+.sheet h3{font:600 28px "Cormorant Garamond";margin-bottom:4px}
+.x{position:absolute;right:16px;top:14px;width:34px;height:34px;border-radius:50%;border:0;background:var(--paper2);font-size:15px;cursor:pointer}
+.pill{display:inline-block;background:var(--paper2);border-radius:20px;padding:6px 11px;font-size:12.5px;font-weight:700;margin:8px 0 6px}
+.f2{display:grid;gap:10px;margin-top:12px}
+.f2 textarea,.f2 input{width:100%;border:1.5px solid var(--line);background:var(--white);border-radius:14px;padding:13px 14px;font:500 15px Manrope;color:var(--ink);outline:none;transition:border .25s}
+.f2 textarea{min-height:84px;resize:none}
+.f2 textarea:focus,.f2 input:focus{border-color:var(--oak)}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 0 6px}
+.day{flex:none;border:1.5px solid var(--line);background:var(--white);border-radius:14px;padding:10px 12px;text-align:center;cursor:pointer;font:600 13px Manrope;transition:all .3s var(--spring)}
+.day small{display:block;color:var(--soft);font-weight:500;font-size:11px;margin-top:2px}
+.day.on{background:var(--ink);color:#fff;border-color:var(--ink)}.day.on small{color:#cfc6ba}
+.note{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.err{color:#b9483a;font-size:13px;font-weight:600;min-height:18px}
+.done{text-align:center;padding:16px 0}
+.done svg{width:86px;height:86px}
+.done circle{stroke:var(--sage);stroke-width:4;fill:none;stroke-dasharray:240;stroke-dashoffset:240;animation:dr 1s var(--ease) forwards}
+.done path{stroke:var(--sage);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;animation:dr .6s .6s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+/* owner */
+#owner{display:none;padding:24px 18px 90px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.st{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px}
+.st b{font:600 30px "Cormorant Garamond";display:block}.st small{font-size:11.5px;color:var(--soft)}
+.rq{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+.rq.new{border-color:var(--oak);box-shadow:0 0 0 3px rgba(179,122,68,.15);animation:pop .7s var(--spring)}
+@keyframes pop{from{transform:scale(.92);opacity:0}}
+.rq .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rq b{font-size:15.5px}.tag{font-size:10.5px;letter-spacing:.12em;font-weight:800;color:var(--oak);background:rgba(179,122,68,.12);padding:5px 9px;border-radius:20px;white-space:nowrap}
+.rq p{font-size:13.5px;color:var(--soft);margin:8px 0 12px;line-height:1.5}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.acts a{text-align:center;text-decoration:none;background:var(--paper2);color:var(--ink);border-radius:12px;padding:11px;font:700 13px Manrope}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-20px);opacity:0;z-index:99;background:var(--ink);color:#fff;font:600 13px Manrope;padding:11px 16px;border-radius:30px;transition:all .45s var(--spring);pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener"><b>Preview by <i>[</i> BRACKET <i>]</i></b><span>· bracketkw.com</span></a>
+<div class="toast" id="toast"></div>
+<header>
+ <div class="logo"><b>FRAMES</b><small>WEST DIDSBURY</small></div>
+ <div class="tabs" id="tabs"><i></i><button class="on" data-v="site">Website</button><button data-v="owner">Owner view</button></div>
+</header>
+
+<main id="site">
+ <div class="hero">
+  <div class="kick">WEST DIDSBURY · FRAMING · GLASS · MIRRORS</div>
+  <div id="stage"><div id="fb"><div></div></div></div>
+  <h1><span class="w">Your</span> <span class="w" style="animation-delay:.08s">picture,</span> <span class="w" style="animation-delay:.16s"><em>framed</em></span> <span class="w" style="animation-delay:.24s">to</span> <span class="w" style="animation-delay:.32s">last.</span></h1>
+  <p class="lead">Framing, conservation framing, art glass and made to measure mirrors, from our shop on Lapwing Lane. Try a frame on your own picture, then send it to us for a quote.</p>
+  <button class="btn main" data-step="1" data-go="#builder">Design your frame</button>
+  <a class="btn ghost" href="#visit">Visit the shop</a>
+  <div class="open"><span class="dot" id="odot"></span><span id="otxt">Checking today's hours…</span></div>
+ </div>
+ <div class="tick"><div>Framing ✦ Conservation framing ✦ Art glass ✦ Made to measure mirrors ✦ Box frames ✦ Medals and keepsakes ✦ Framing ✦ Conservation framing ✦ Art glass ✦ Made to measure mirrors ✦ Box frames ✦ Medals and keepsakes ✦</div></div>
+
+ <section>
+  <div class="sh rv">WHAT WE DO</div>
+  <h2 class="rv">Made in our own workshop.</h2>
+  <p class="sub rv">Tap a service to start designing. No need to ring first to explain what you have.</p>
+  <div class="cards">
+   <div class="card rv" data-preset="oak"><div class="ic">🖼️</div><h3>Framing</h3><p>Prints, photos, posters and originals, with the moulding and mount chosen with you.</p><span>Start a frame →</span></div>
+   <div class="card rv" data-preset="cons"><div class="ic">🌿</div><h3>Conservation framing</h3><p>Acid free mounts and UV glass, so precious work is protected for the future.</p><span>Protect a piece →</span></div>
+   <div class="card rv" data-preset="glass"><div class="ic">✨</div><h3>Art glass</h3><p>Invisible picture framing glass, so you see the picture, not the reflection.</p><span>See the difference →</span></div>
+   <div class="card rv" data-preset="mirror"><div class="ic">🪞</div><h3>Made to measure mirrors</h3><p>Any size, framed to match your room.</p><span>Plan a mirror →</span></div>
+  </div>
+ </section>
+
+ <div class="builder" id="builder">
+  <div class="sh">FRAME BUILDER</div>
+  <h2>Try it on your picture.</h2>
+  <p class="sub">Add a photo of your picture, choose a frame, mount and glass, and send it to us. We reply with a quote.</p>
+  <div class="prev"><div class="pf" id="pf"><div class="mt" id="mt"><div class="art" id="art"></div></div></div></div>
+  <label class="up" data-step="2"><input type="file" accept="image/*" id="file"><span style="font-size:26px">📷</span><div><b id="upb">Add a photo of your picture</b><small>It stays on your phone in this preview</small></div></label>
+  <div class="lbl">FRAME</div>
+  <div class="chips" id="mould">
+   <button class="chip on" data-m="oak"><i style="background:#b37a44"></i>Natural oak</button>
+   <button class="chip" data-m="black" data-step="3"><i style="background:#1f1f1f"></i>Black</button>
+   <button class="chip" data-m="white"><i style="background:#f3f0ea"></i>White</button>
+   <button class="chip" data-m="walnut"><i style="background:#5a3a24"></i>Walnut</button>
+   <button class="chip" data-m="gilt"><i style="background:linear-gradient(135deg,#f2d488,#a87b2c)"></i>Gilt</button>
+  </div>
+  <div class="lbl">MOUNT</div>
+  <div class="chips" id="mount">
+   <button class="chip on" data-t="#f4efe6">Soft white</button>
+   <button class="chip" data-t="#e2d6c3" data-step="4">Antique cream</button>
+   <button class="chip" data-t="#2a2825">Charcoal</button>
+   <button class="chip" data-t="none">No mount</button>
+  </div>
+  <div class="lbl">GLASS</div>
+  <div class="chips" id="glass">
+   <button class="chip on" data-g=".3">Standard</button>
+   <button class="chip" data-g=".04" data-step="5">Art glass</button>
+   <button class="chip" data-g=".16">Conservation UV</button>
+  </div>
+  <div class="lbl">ROUGH SIZE</div>
+  <div class="chips" id="size">
+   <button class="chip" data-s="s">A4 or smaller</button>
+   <button class="chip on" data-s="m">Up to A2</button>
+   <button class="chip" data-s="l">Larger</button>
+  </div>
+  <div class="summary" id="sum"></div>
+  <button class="btn oak" style="margin-top:16px" data-step="6" id="toQuote">Send it for a quote</button>
+  <p class="note" style="color:#9d958a">Example frames only. We'll show you the real mouldings in the shop.</p>
+ </div>
+
+ <section>
+  <div class="sh rv">FROM THE SHOP</div>
+  <h2 class="rv">A few ways to frame it.</h2>
+  <p class="sub rv">Example styles. Tap one to try it in the frame builder.</p>
+  <div class="gal">
+   <div class="gi rv" data-pick="oak|#f4efe6"><div class="f" style="background:#b37a44"><div><div style="height:100%;background:linear-gradient(160deg,#d9c3a1,#7d8c74)"></div></div></div><p>Natural oak</p><small>soft white mount</small></div>
+   <div class="gi rv" data-pick="black|#f4efe6"><div class="f" style="background:#1f1f1f"><div><div style="height:100%;background:linear-gradient(200deg,#e8e2d8,#3b4048)"></div></div></div><p>Gallery black</p><small>for prints and photos</small></div>
+   <div class="gi rv" data-pick="gilt|#e2d6c3"><div class="f" style="background:linear-gradient(135deg,#f2d488,#a87b2c)"><div style="background:#e2d6c3"><div style="height:100%;background:linear-gradient(170deg,#c08e5d,#4b3226)"></div></div></div><p>Gilt</p><small>for originals</small></div>
+   <div class="gi rv" data-pick="walnut|#2a2825"><div class="f" style="background:#5a3a24"><div style="background:#2a2825"><div style="height:100%;background:linear-gradient(140deg,#b8c4c8,#5f6f5a)"></div></div></div><p>Walnut</p><small>charcoal mount</small></div>
+  </div>
+ </section>
+
+ <section id="visit">
+  <div class="sh rv">VISIT US</div>
+  <h2 class="rv">Come in and talk to our design team.</h2>
+  <div class="visit rv">
+   <div class="addr"><span style="font-size:22px">🏪</span><div><b>The shop</b><small>33 Lapwing Lane, West Didsbury, Manchester M20 2NT</small></div></div>
+   <div class="addr" style="border:0"><span style="font-size:22px">🔨</span><div><b>The workshop</b><small>Unit 15, Wearlee Works, Longley Lane, Sharston M22 4WT · by appointment</small></div></div>
+   <table class="hrs" id="hrs"></table>
+   <a class="btn main" href="tel:01614452354">Call the shop</a>
+   <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=33+Lapwing+Lane+Manchester+M20+2NT" target="_blank" rel="noopener">Get directions</a>
+  </div>
+ </section>
+ <footer><b>Frames</b> · 33 Lapwing Lane, West Didsbury M20 2NT<br>Free preview made for Frames, West Didsbury by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+</main>
+
+<div id="owner">
+ <div class="sh">OWNER VIEW · TODAY</div>
+ <h2>Quote requests</h2>
+ <p class="sub">Each request arrives with the photo, the frame they tried and the best way to reply. Tap to call, text or email.</p>
+ <div class="stats"><div class="st"><b id="sNew">2</b><small>new requests</small></div><div class="st"><b>1</b><small>drop in today</small></div><div class="st"><b>4</b><small>ready to collect</small></div></div>
+ <div id="list">
+  <div class="rq"><div class="top"><b>Customer 1</b><span class="tag">FRAMING</span></div><p>Wedding photo, natural oak, soft white mount, art glass, up to A2 · photo attached · drop in Thu</p><div class="acts"><a href="tel:07700900121">Call</a><a href="sms:07700900121">Text</a><a href="mailto:name@example.com">Email</a></div></div>
+  <div class="rq"><div class="top"><b>Customer 2</b><span class="tag">CONSERVATION</span></div><p>Watercolour, gilt, antique cream mount, conservation UV glass · photo attached · drop in Sat</p><div class="acts"><a href="tel:07700900122">Call</a><a href="sms:07700900122">Text</a><a href="mailto:name@example.com">Email</a></div></div>
+ </div>
+ <button class="btn ghost" id="back">Back to the website</button>
+ <p class="note">Example requests. Contact details are made up.</p>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet">
+ <div class="grab"></div><button class="x" id="x" aria-label="Close">✕</button>
+ <div id="form">
+  <h3>Your quote request</h3>
+  <span class="pill" id="pill"></span>
+  <div class="f2">
+   <textarea id="what" placeholder="Tell us about it, e.g. 'Wedding photo for the living room'" data-step="7" data-fill="Wedding photo for the living room"></textarea>
+   <input id="nm" placeholder="Your name" data-step="8" data-fill="Sam">
+   <input id="mob" type="tel" placeholder="Mobile, e.g. 07700 900123" data-step="9" data-fill="07700 900123">
+   <input id="em" type="email" placeholder="Email, e.g. name@example.com" data-step="10" data-fill="name@example.com">
+  </div>
+  <div class="lbl" style="color:var(--soft)">WHEN COULD YOU DROP IT IN?</div>
+  <div class="days" id="days"></div>
+  <p class="note" style="text-align:left;margin:0 0 10px">Only real opening days are shown. We're closed on Sundays.</p>
+  <div class="err" id="err"></div>
+  <button class="btn main" id="send" data-step="12">Send my request</button>
+  <p class="note">Demo only: nothing is sent or charged.</p>
+ </div>
+ <div id="ok" style="display:none" class="done">
+  <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38"/><path d="M28 46l12 12 22-25"/></svg>
+  <h3 style="margin-top:10px">Request sent</h3>
+  <p class="sub" style="margin:6px 0 18px">The shop gets your photo and frame choices straight away and replies by text or email with a quote.</p>
+  <button class="btn oak" id="seeOwner" data-step="13">See what the owner sees</button>
+  <button class="btn ghost" id="okDone">Done</button>
+ </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.addEventListener('contextmenu',e=>e.preventDefault());
+['copy','cut','dragstart'].forEach(t=>document.addEventListener(t,e=>{if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()}));
+function toast(t){const x=$('#toast');x.textContent=t;x.classList.add('on');clearTimeout(x._t);x._t=setTimeout(()=>x.classList.remove('on'),1800)}
+// tabs
+const tabs=$('#tabs'),ind=tabs.querySelector('i');
+function placeInd(){const b=tabs.querySelector('.on');ind.style.left=b.offsetLeft+'px';ind.style.width=b.offsetWidth+'px'}
+function view(v){tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));placeInd();$('#site').style.display=v==='site'?'block':'none';$('#owner').style.display=v==='owner'?'block':'none';scrollTo(0,0)}
+tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>view(b.dataset.v));
+addEventListener('load',placeInd);setTimeout(placeInd,300);
+$('#back').onclick=()=>view('site');
+$$('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:'smooth'}));
+// hours
+const H=[null,['9:30','17:30'],['9:30','17:30'],['9:30','17:30'],['9:30','17:30'],['9:30','17:30'],['9:30','17:30']];
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+(function(){const now=new Date(),d=now.getDay();let h='';for(let i=1;i<=7;i++){const k=i%7;h+=`<tr class="${k===d?'today':''}"><td>${DN[k]}</td><td>${H[k]?H[k][0]+' to '+H[k][1]:'Closed'}</td></tr>`}$('#hrs').innerHTML=h;
+ const m=now.getHours()*60+now.getMinutes(),t=H[d];const mins=s=>{const[a,b]=s.split(':');return a*60+ +b};
+ if(t&&m>=mins(t[0])&&m<mins(t[1])){$('#otxt').textContent='Open now · until '+t[1]}else{$('#odot').classList.add('off');let n=d,j=0;do{n=(n+1)%7;j++}while(!H[n]);$('#otxt').textContent='Closed now · opens '+(t&&m<mins(t[0])?'today':(j===1?'tomorrow':DN[n]))+' at '+H[t&&m<mins(t[0])?d:n][0]}})();
+// reveal + tilt
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.rv').forEach(e=>io.observe(e));
+$$('.card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(700px) rotateY(${(x-.5)*8}deg) rotateX(${(.5-y)*8}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+// builder
+const M={oak:{n:'Natural oak',c:'linear-gradient(135deg,#d9a46b,#9c6534)'},black:{n:'Black',c:'linear-gradient(135deg,#3a3a3a,#111)'},white:{n:'White',c:'linear-gradient(135deg,#fff,#e4dfd6)'},walnut:{n:'Walnut',c:'linear-gradient(135deg,#7a5236,#3e2716)'},gilt:{n:'Gilt',c:'linear-gradient(135deg,#f6dd96,#b0842f 55%,#f0d17f)'}};
+const S={s:[150,190],m:[180,232],l:[210,262]};
+let st={m:'oak',t:'#f4efe6',g:'.3',s:'m',photo:null,svc:'Framing'};
+const art=$('#art');art.style.background='linear-gradient(160deg,#d9c3a1,#a9a089 45%,#5f6f5a 75%,#2f3b36)';
+function render(){const[w,h]=S[st.s],pf=$('#pf'),mt=$('#mt');pf.style.width=w+'px';pf.style.height=h+'px';pf.style.padding=(st.m==='gilt'?17:14)+'px';pf.style.background=M[st.m].c;
+ const noM=st.t==='none';mt.style.background=noM?'transparent':st.t;mt.style.padding=noM?'0':'18px';art.style.width='100%';art.style.height='100%';art.style.setProperty('--gl',st.g);
+ if(st.photo)art.style.background=`center/cover url(${st.photo})`;
+ const gl={'.3':'standard glass','.04':'art glass','.16':'conservation UV glass'}[st.g];const sz={s:'A4 or smaller',m:'up to A2',l:'larger than A2'}[st.s];const mn=noM?'no mount':$(`#mount [data-t="${st.t}"]`).textContent.toLowerCase()+' mount';
+ const s=`${st.svc}: ${M[st.m].n.toLowerCase()} frame, ${mn}, ${gl}, ${sz}${st.photo?', your photo added':''}.`;$('#sum').textContent='Your choice · '+s;$('#pill').textContent=s;}
+function group(id,key){$$('#'+id+' .chip').forEach(b=>b.onclick=()=>{$$('#'+id+' .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[key]=b.dataset[key];render()})}
+group('mould','m');group('mount','t');group('glass','g');group('size','s');
+function setChip(id,attr,val){$$('#'+id+' .chip').forEach(x=>x.classList.toggle('on',x.dataset[attr]===val));}
+const P={oak:['Framing','oak','#f4efe6','.3'],cons:['Conservation framing','gilt','#e2d6c3','.16'],glass:['Framing with art glass','black','#f4efe6','.04'],mirror:['Made to measure mirror','walnut','none','.3']};
+$$('.card').forEach(c=>c.onclick=()=>{const p=P[c.dataset.preset];st.svc=p[0];st.m=p[1];st.t=p[2];st.g=p[3];setChip('mould','m',p[1]);setChip('mount','t',p[2]);setChip('glass','g',p[3]);
+ if(c.dataset.preset==='mirror'){art.style.background='linear-gradient(135deg,#eef2f3,#b9c4c9 50%,#f7f9fa)';st.photo=null}render();$('#builder').scrollIntoView({behavior:'smooth'});toast(p[0]+' set up for you')});
+$$('.gi').forEach(g=>g.onclick=()=>{const[m,t]=g.dataset.pick.split('|');st.m=m;st.t=t;setChip('mould','m',m);setChip('mount','t',t);render();$('#builder').scrollIntoView({behavior:'smooth'});toast(M[m].n+' frame tried on')});
+$('#file').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{st.photo=r.result;$('#upb').textContent='Photo added ✓';render()};r.readAsDataURL(f)};
+// demo: clicking the upload in the automatic walkthrough adds an example picture
+$('.up').addEventListener('click',e=>{if(navigator.webdriver){e.preventDefault();st.photo='data:image/svg+xml;utf8,'+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='300' height='380'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f3c9a0'/><stop offset='.55' stop-color='#e48d6a'/><stop offset='1' stop-color='#4b5a6b'/></linearGradient></defs><rect width='300' height='380' fill='url(#g)'/><circle cx='150' cy='170' r='46' fill='#fff2d6' opacity='.85'/><path d='M0 300 Q80 250 150 290 T300 270 V380 H0Z' fill='#2f3b48'/></svg>");$('#upb').textContent='Photo added ✓';render()}});
+render();
+// sheet
+const days=$('#days');(function(){const now=new Date();let n=0,h='';for(let i=0;n<6;i++){const d=new Date(now);d.setDate(now.getDate()+i);if(!H[d.getDay()])continue;h+=`<button class="day" ${n===1?'data-step="11"':''} data-d="${DN[d.getDay()].slice(0,3)} ${d.getDate()}">${i===0?'Today':DN[d.getDay()].slice(0,3)}<small>${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})}</small></button>`;n++}days.innerHTML=h;
+ $$('.day').forEach(b=>b.onclick=()=>{$$('.day').forEach(x=>x.classList.remove('on'));b.classList.add('on')})})();
+function openS(){$('#form').style.display='block';$('#ok').style.display='none';$('#err').textContent='';$('#sheet').classList.add('on');$('#scrim').classList.add('on')}
+function closeS(){$('#sheet').classList.remove('on');$('#scrim').classList.remove('on')}
+$('#toQuote').onclick=openS;$('#x').onclick=closeS;$('#scrim').onclick=closeS;$('#okDone').onclick=closeS;
+let n=2;
+$('#send').onclick=()=>{const nm=$('#nm').value.trim(),mob=$('#mob').value.trim(),em=$('#em').value.trim(),d=$('.day.on');
+ if(!nm){$('#err').textContent='Please add your name.';return}if(!mob&&!em){$('#err').textContent='Please add a mobile or an email so we can reply.';return}if(!d){$('#err').textContent='Please pick a day to drop it in.';return}
+ n++;const tel=mob.replace(/\s/g,'');const card=document.createElement('div');card.className='rq new';
+ card.innerHTML=`<div class="top"><b></b><span class="tag">${st.svc.toUpperCase().slice(0,22)}</span></div><p></p><div class="acts"><a href="tel:${tel}">Call</a><a href="sms:${tel}">Text</a><a href="mailto:${em||'name@example.com'}">Email</a></div>`;
+ card.querySelector('b').textContent=nm;card.querySelector('p').textContent=`${$('#what').value.trim()||'Framing request'} · ${$('#pill').textContent.replace(/^.*?: /,'').replace(/\.$/,'').replace(', your photo added','')}${st.photo?' · photo attached':''} · drop in ${d.dataset.d}`;
+ $('#list').prepend(card);$('#sNew').textContent=n;$('#form').style.display='none';$('#ok').style.display='block'};
+$('#seeOwner').onclick=()=>{closeS();view('owner')};
+// 3D hero frame
+(function(){try{if(!window.THREE)throw 0;const host=$('#stage');const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));const W=host.clientWidth,Hh=host.clientHeight;r.setSize(W,Hh);host.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,W/Hh,.1,100);cam.position.set(0,0,9);
+ sc.add(new THREE.AmbientLight(0xffffff,.6));const l=new THREE.PointLight(0xfff0dc,1.1);l.position.set(4,5,7);sc.add(l);const l2=new THREE.PointLight(0xc8d6ff,.4);l2.position.set(-5,-3,4);sc.add(l2);
+ const g=new THREE.Group(),wood=new THREE.MeshPhongMaterial({color:0xb37a44,shininess:30,specular:0x553311});
+ const fw=2.6,fh=3.3,t=.34,d=.32;[[0,fh/2,fw+t,t],[0,-fh/2,fw+t,t],[-fw/2,0,t,fh+t],[fw/2,0,t,fh+t]].forEach(a=>{const m=new THREE.Mesh(new THREE.BoxGeometry(a[2],a[3],d),wood);m.position.set(a[0],a[1],0);g.add(m)});
+ const mount=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),new THREE.MeshPhongMaterial({color:0xf4efe6}));mount.position.z=-.05;g.add(mount);
+ const cv=document.createElement('canvas');cv.width=256;cv.height=320;const x=cv.getContext('2d');const gr=x.createLinearGradient(0,0,0,320);gr.addColorStop(0,'#f3c9a0');gr.addColorStop(.55,'#e48d6a');gr.addColorStop(1,'#4b5a6b');x.fillStyle=gr;x.fillRect(0,0,256,320);x.fillStyle='rgba(255,242,214,.85)';x.beginPath();x.arc(128,140,38,0,7);x.fill();x.fillStyle='#2f3b48';x.beginPath();x.moveTo(0,250);x.quadraticCurveTo(70,205,128,240);x.quadraticCurveTo(190,275,256,225);x.lineTo(256,320);x.lineTo(0,320);x.fill();
+ const pic=new THREE.Mesh(new THREE.PlaneGeometry(fw*.68,fh*.7),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(cv)}));pic.position.z=-.03;g.add(pic);
+ const glass=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),new THREE.MeshPhongMaterial({color:0xffffff,transparent:true,opacity:.07,shininess:120,specular:0xffffff}));glass.position.z=.1;g.add(glass);
+ sc.add(g);let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=e.beta/120-.3}});
+ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ (function loop(tm){g.rotation.y=(reduce?0:Math.sin(tm*.0007)*.45)+tx*.6;g.rotation.x=(reduce?0:Math.sin(tm*.0005)*.08)+ty*.3;g.position.y=reduce?0:Math.sin(tm*.001)*.08;r.render(sc,cam);requestAnimationFrame(loop)})(0);
+}catch(e){$('#fb').style.display='block'}})();
+</script>
+</body>
+</html>
