@@ -70,7 +70,7 @@ function story(t) {
       `<rect x="${x + 60}" y="${y - 20}" width="50" height="90" rx="10" fill="${INK}"/><rect x="${x + 66}" y="${y - 12}" width="38" height="70" rx="6" fill="#bfe3f2"/>` +
       `<rect x="${x - 135}" y="${y + 170}" width="270" height="70" rx="35" fill="${red ? C.red : '#fff'}"/>` + W.T(`On hold ${mm}:${ss}`, x, y + 218, 34, red ? '#fff' : INK, { mono: 1, w: 700, ls: 0 }));
   });
-  s += digital(t, 540, 1560, 6 + lt * 3, { col: C.peach });
+  s += digital(t, 540, 1560, 13 + lt * 3, { col: C.peach });
   s += S.head(t, STORY + .05, 'Every caller | *on* *hold.*', { col: '#fff', acc: C.peach, size: 100, y: 150 });
   return s;
 }
