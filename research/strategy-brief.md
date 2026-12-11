@@ -1,4 +1,41 @@
-# Strategy brief (Instapulse) · updated Fri 4 Dec 2026, 18:15 Kuwait
+# Strategy brief (Instapulse) · updated Fri 11 Dec 2026, 17:43 Kuwait (Meta Graph API)
+
+## Next week's plan (week 06: Tue 15 – Mon 21 Dec 2026): for instamake (the 19:37 reel task), the PM and research
+Follows CLAUDE.md: 7 reels, **one a day at 21:00 Kuwait (18:00 UK)** on Instagram + Facebook + YouTube Shorts, illustrated story style, reel rules 1–10, the locked winning shape (loss today → feeling → real turn ~6 s → fix working by itself → "I can fix this for you." + CTA), every Past-mistakes item (esp. 13, 14, 16, 17, 19). No panel test, no filming. Full numbers: `analytics/week-05.md` (Friday report).
+
+### What the numbers say (14 days, 15 reels, 4,426 views)
+- **Worked:** salon "She lost five bookings today. With her hands full of hair dye." **1,711 views, 10.3 s**; "Eleven p.m. Three new customers. All three missed." **1,581, 10.1 s**. Older: "Lost 3 customers. Asleep." 252, 11.7 s; "Lost by one button." 145, 10.8 s.
+- **Average:** salon not on Maps 223, 7.9 s; barber reviews 148, 8.2 s.
+- **Flopped:** groomer v2 108, **6.0 s**; bakery cake 132, **6.4 s** (one-trade losses); dentist/ChatGPT **0 reach** at 0.9 d; stopwatch 6; cartoon 4.
+- Every reel since 6 Dec held ≤ 8.2 s and stopped at 100–220 views. Only "counted lost customers + nobody answered" reels have broken out.
+- 0 comments, 0 CTA words, 0 saves, 1 share. Followers 2 → **5**. Facebook: 47 views total. YouTube: no token, can't read. Countries: not available (<100 followers).
+
+### The rule for week 06
+Every first line = **a counted loss today that a plumber AND a salon owner would both feel** (customers, bookings, orders, jobs), 6–11 words, the count visibly growing in the first 3 s. The problem changes every day (rule 9); only reel 1 is about missed messages (the one allowed this week). No clinics, no brand name as the hook. Each problem needs its research-sheet row (item 16): instamake writes the row number in POSTING-PLAN.md; reel 5 (gift vouchers) has no row yet, so research adds a sourced one tonight or instamake swaps in a spare.
+
+| # | Day (21:00 Kuwait / 18:00 UK) | Business | Problem (rule 9) | First line (0 s) | Turn at ~6 s (shown happening) | Fix working by itself | CTA |
+|---|---|---|---|---|---|---|---|
+| 1 | Tue 15 | Plumber | Enquiries missed while on a job (this week's only replies reel; sheet: AI receptionist / missed messages rows) | "He lost four jobs today. Both hands under a sink." | the phone buzzes 1→4 on the floor; by the time he looks, all four booked the next plumber | an instant reply answers and books the job while he works | REPLY |
+| 2 | Wed 16 | Florist | Contact form doesn't send (4 Dec top 5 #4) | "Three people asked her for a quote. She never knew." | a customer types, taps Send, "Sent!" — the message lands nowhere; customer orders elsewhere | a working form: message lands in her phone, auto-reply to the customer | FORM |
+| 3 | Thu 17 | Barber | Site broken on a phone | "Five people tried to book him today. All five gave up." | on a phone the menu covers "Book", the page jumps, the thumb gives up and books the shop next door | a phone-first site, "Book" in one tap | MOBILE |
+| 4 | Fri 18 | Two cafés, same street | Few / unanswered Google reviews (row 20, High) | "Same street. Same coffee. Only one got customers today." | a customer compares: 3 old reviews, none answered vs a busy, answered page; walks to the other one | after each visit a review request goes out by itself; replies drafted | REVIEWS |
+| 5 | Sat 19 | Hair salon (works for cafés, shops) | Can't buy gift vouchers online at Christmas (**needs a sheet row**) | "Twelve people wanted her gift vouchers tonight. She sold none." | 11 pm searches "gift voucher", no way to buy, buys the salon next door's voucher | a voucher page sells and emails the voucher by itself at any hour | GIFT |
+| 6 | Sun 20 | Bike repair / gift shop | Not on Google Maps (4 Dec top 5 #1; last Maps reel 6 Dec, so allowed) | "Forty people searched for his shop today. Nobody found it." | "near me" map fills with pins; his shop isn't one; they walk to a pin | complete Google listing; his pin appears, someone walks in | MAP |
+| 7 | Mon 21 | Painter & decorator | Old website that looks closed | "Twenty people looked at his website today. Nobody called." | the site shows an old offer and a dead number; visitor thinks he's closed, calls the next one | a fresh site with a working call button, current work | SITE |
+Services: AI agents 1 · websites 4 · SEO 2. Spares if a reel can't pass Past mistakes: can't pay online, prices hard to find, booking only by phone (counts as the replies topic, so not this week).
+
+### Keep / drop
+- **Keep:** the locked shape; a counted loss growing on screen in the first 3 s; busy hands; "booked the place next door"; 21:00 Kuwait; UK-keyword captions.
+- **Drop:** one-trade-only losses; clinics; ChatGPT/Google as the hook word; hooks that need a step worked out.
+- **Boost:** only a reel holding ~9 s+ in its first hours (item 19). None of 8–10 Dec qualifies.
+
+### Needs Bilal
+1. A YouTube token (YT_REFRESH_TOKEN in the private Doc) so Shorts views can be read from the cloud.
+2. Optional: add `read_insights` to the Meta app so Facebook reel watch time can be read.
+
+---
+
+# Earlier brief · Fri 4 Dec 2026, 18:15 Kuwait (week 05 plan; superseded above)
 
 ## Next week's plan (Tue 8 – Mon 14 Dec 2026): for instamake, the PM and the research agent
 Follows `business/bracket.md` and the CLAUDE.md reel rules 1–9 (no price, a free-check CTA word per problem with "no sales call", story fits the business type, no ad-looking cartoon, no "WAIT…", honest generic names, AI-panel pass ≥ 11/20, UK-keyword first caption line, every reel a different problem). **Early-stage mode** (2 followers, 17 posts). Full numbers: `analytics/week-04.md` (Friday weekly report).

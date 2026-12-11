@@ -126,3 +126,34 @@ Distilled from the reels above (visual hooks) and turned into Bracket formulas. 
 3. **Expectation vs reality** — e.g. "Not secure" warning → fixed padlock page.
 4. **Satisfying build** — e.g. a website assembling block by block in 7 s (demo).
 5. **Challenge question** — e.g. "Can you book a table on this website in under 10 seconds?"
+
+---
+
+## Bracket's own results (instapulse, updated Fri 11 Dec 2026, Meta Graph API)
+Judged mainly on average watch time (winners 10–12 s) and views. Full table: `analytics/week-05.md`.
+
+### Worked
+- "She lost five bookings today. With her hands full of hair dye." (salon, REPLY, 4 Dec): 1,711 views, 10.3 s.
+- "Eleven p.m. Three new customers. All three missed." (REPLY, 5 Dec): 1,581 views, 10.1 s.
+- "Lost 3 customers. Asleep." (1 Dec): 252 views, 11.7 s.
+- "Lost by one button." (contact form, 1 Dec): 145 views, 10.8 s.
+- Pattern: a counted loss today + nobody answered + "booked the place next door".
+
+### Average
+- "A new client stood outside her salon, and booked one a mile down the road." (Maps, 6 Dec): 223, 7.9 s. Too long (16 words).
+- "One bad review. Two years old. Still costing him clients." (reviews, 7 Dec): 148, 8.2 s. Old cause, not today's loss.
+
+### Flopped
+- "Her dog photos get loads of likes. Her diary's empty." (groomer, 8 Dec): 108, 6.0 s. One-trade, no counted loss.
+- "She baked his birthday cake. He never came." (bakery deposit, 9 Dec): 132, 6.4 s. One-trade problem.
+- "He lost three customers today. He never knew." / ChatGPT dentist (10 Dec): 0 reach at 0.9 d. Clinic + brand name.
+- "5.2s / No number. No 'Book'. Gone." (3 Dec): 6, 7.1 s · "Booked at 11:48 pm." (2 Dec): 16, 9.8 s · "Still loading…" cartoon: 4, 7.5 s.
+
+### To try next (week 06)
+- "He lost four jobs today. Both hands under a sink." (REPLY)
+- "Three people asked her for a quote. She never knew." (FORM)
+- "Five people tried to book him today. All five gave up." (MOBILE)
+- "Same street. Same coffee. Only one got customers today." (REVIEWS)
+- "Twelve people wanted her gift vouchers tonight. She sold none." (GIFT)
+- "Forty people searched for his shop today. Nobody found it." (MAP)
+- "Twenty people looked at his website today. Nobody called." (SITE)
