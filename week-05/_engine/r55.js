@@ -41,6 +41,12 @@ function hook(t) {
   // foot tap
   if ((t * 4) % 1 < .5) s += `<path d="M90 ${G + 20} q-20 -14 -34 0" stroke="${INK}" stroke-width="5" fill="none"/>`;
   s += Ch.impact(960, 960, (t % 1.1) / 1.1, 'EMPTY', { r: 70, fill: '#fff', stroke: C.red, col: C.red });
+  // daily review 12 Dec: a counted loss growing in the first 2.5 s (lesson from 9–11 Dec reels)
+  const hits = [0.3, 1.0, 1.7, 2.4], n = hits.filter(h => t >= h).length;
+  if (n > 0) {
+    const last = hits[n - 1], b = n === 1 ? eb(seg(t, last, last + .25)) : 1 + .12 * Math.sin(Math.PI * clamp((t - last) / .25));
+    s += W.pop(800, 775, b, `<rect x="560" y="675" width="480" height="200" rx="32" fill="${INK}"/>` + W.T('No-shows this month', 800, 732, 40, '#fff', { ls: -.5 }) + W.T(String(n), 800, 850, 120, C.red, { ls: 0 }));
+  }
   s += S.head(t, -2, 'Saturday, 10 a.m. | Her best slot… | *empty.* *Again.*', { col: INK, acc: C.red, size: 80, y: 110 });
   return s;
 }
