@@ -28,4 +28,4 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 4 | 2026-12-18 | 04-cafe-old-reviews | https://youtube.com/shorts/EMMIhFlDBq8 | scheduled 2026-12-18T18:00:00Z |
 | 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/qq1Fg9Fsif8 | scheduled 2026-12-19T18:00:00Z |
 | 6 | 2026-12-20 | 06-bike-shop-not-on-map | https://youtube.com/shorts/1tVtsbGvp4s | scheduled 2026-12-20T18:00:00Z |
-| 7 | 2026-12-21 | 07-decorator-old-website | not yet | YouTube's daily upload limit hit on 11 Dec; upload on Sat 12 Dec (PM follow-up in this session) |
+| 7 | 2026-12-21 | 07-decorator-old-website | not yet | YouTube upload limit still blocked it at 10:30 Kuwait on 12 Dec; retry 21:30 Kuwait 12 Dec |
