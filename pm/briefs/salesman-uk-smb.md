@@ -365,3 +365,5 @@ Before ANY comment, DM, email or contact form: read the whole public picture of 
 - Branding so it can't be copied (Bilal, 11 Dec): a visible "Preview by [ BRACKET ] · bracketkw.com" badge always on screen, a soft diagonal Bracket watermark, right-click/select/copy off, no downloadable source images. The clean site is only handed over to a paying client.
 
 - **App offer line (Bilal, 11 Dec 2026 17:24):** every first DM/email with a preview also says, in one plain line, that if they'd rather have an app instead of a website, or both, Bracket can make that too.
+
+- **§32 Automatic replies (Bilal, 12 Dec 2026):** an auto-reply is not a reply. Answer it once with what it asks for (name, the 'service' = the free preview, link again, one question), weekdays 10:00–17:00 UK. No phone number unless Bilal sets one. Due Mon 14 Dec: #73 Wigan nails & spa, plus Cucina Cafe Leigh and Steam Cafe (auto-replies on 10 Dec).
