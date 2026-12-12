@@ -417,3 +417,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-12 23:28 Kuwait · pm: #87 (Leigh nail artist) said not interested; Bilal replied politely, closed. No more messages to her. Preview still live on bracketkw.com + pages.dev; copy kept in previews/ashley-ward-nails-leigh/.
 - 2026-12-12 23:37 Kuwait · pm: #87 preview taken offline (Bilal): removed from bracketkw.com (moved to cPanel trash) and from Cloudflare Pages (folder moved to archive/closed-previews/, not hosted). Both links now dead; copy kept.
 - 2026-12-12 23:45 Kuwait · pm: new lead source added (Bilal): UK web designers' followers/commenters on Instagram, within the same 10 DMs/day (brief §34).
+- 2026-12-13 00:08 Kuwait · pm: new rule (Bilal): human writing on Instagram, no dashes, max one emoji, no bullets/· in DMs/comments (CLAUDE.md + brief §35). Captions for 13–21 Dec checked: no emojis or dashes.
