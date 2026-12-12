@@ -415,3 +415,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-12 23:20 Kuwait · pm: domain verified by Bilal; bracketkw.com back (nameservers DNS1/DNS2.HOSTERPK.COM). All 3 previews live at bracketkw.com/preview/<slug>/ (200, no errors, 3D loads, noindex); homepage 200. Corrected links for all 3 due Mon 14 Dec (Bilal added Ashley).
 - 2026-12-12 23:16 Kuwait · pm: Ashley (#87) corrected link: Bilal sends it himself; salesman skips her. Café + Wigan corrected links still due Mon 14 Dec.
 - 2026-12-12 23:28 Kuwait · pm: #87 (Leigh nail artist) said not interested; Bilal replied politely, closed. No more messages to her. Preview still live on bracketkw.com + pages.dev; copy kept in previews/ashley-ward-nails-leigh/.
+- 2026-12-12 23:37 Kuwait · pm: #87 preview taken offline (Bilal): removed from bracketkw.com (moved to cPanel trash) and from Cloudflare Pages (folder moved to archive/closed-previews/, not hosted). Both links now dead; copy kept.
