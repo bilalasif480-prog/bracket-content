@@ -316,3 +316,4 @@ Checked and skipped: Loose Button Upholstery, Salford (contact form with photo u
 - #73 · 12 Dec 2026: only their automatic welcome reply came back (no human reply yet). #87, #83: no reply yet. Follow-up due Wed 16 Dec if still silent.
 - #87 · 12 Dec 2026: Bilal: leave for now (no corrected link, no follow-up until he says).
 - #83, #73 · 12 Dec 2026: pages.dev link likely blocked in Instagram; corrected bracketkw.com/preview link due Mon 14 Dec.
+- #87 · 12 Dec 2026: said not interested; Bilal replied politely. CLOSED: no follow-up, no more messages.
