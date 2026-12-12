@@ -313,3 +313,4 @@ Checked and skipped: Loose Button Upholstery, Salford (contact form with photo u
 - #87 · DM sent 11 Dec 2026 17:30 Kuwait with own premium preview link + app-offer line; comment nudge posted under our warm-up comment. Next: follow up in 3 weekdays if no reply.
 - #83 · DM sent 11 Dec 2026 17:30 Kuwait with own premium preview link + app-offer line; comment nudge posted under our warm-up comment. Next: follow up in 3 weekdays if no reply.
 - #73 · DM sent 11 Dec 2026 17:30 Kuwait with own premium preview link + app-offer line; comment nudge posted under our warm-up comment. Next: follow up in 3 weekdays if no reply.
+- #73 · 12 Dec 2026: only their automatic welcome reply came back (no human reply yet). #87, #83: no reply yet. Follow-up due Wed 16 Dec if still silent.
