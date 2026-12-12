@@ -418,3 +418,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-12 23:37 Kuwait · pm: #87 preview taken offline (Bilal): removed from bracketkw.com (moved to cPanel trash) and from Cloudflare Pages (folder moved to archive/closed-previews/, not hosted). Both links now dead; copy kept.
 - 2026-12-12 23:45 Kuwait · pm: new lead source added (Bilal): UK web designers' followers/commenters on Instagram, within the same 10 DMs/day (brief §34).
 - 2026-12-13 00:08 Kuwait · pm: new rule (Bilal): human writing on Instagram, no dashes, max one emoji, no bullets/· in DMs/comments (CLAUDE.md + brief §35). Captions for 13–21 Dec checked: no emojis or dashes.
+- 2026-12-13 00:12 Kuwait · pm: new rule (Bilal): every preview message says the preview is free to look at and the real site is a paid build; old 'no cost' email/form lines reworded (CLAUDE.md + brief §24, §36).
