@@ -367,3 +367,5 @@ Before ANY comment, DM, email or contact form: read the whole public picture of 
 - **App offer line (Bilal, 11 Dec 2026 17:24):** every first DM/email with a preview also says, in one plain line, that if they'd rather have an app instead of a website, or both, Bracket can make that too.
 
 - **§32 Automatic replies (Bilal, 12 Dec 2026):** an auto-reply is not a reply. Answer it once with what it asks for (name, the 'service' = the free preview, link again, one question), weekdays 10:00–17:00 UK. Give Bilal's phone (BRACKET_PHONE in his private Drive doc "bracket-contact (PRIVATE)", never in the repo) and hello@bracketkw.com; email only if the phone line is missing. Due Mon 14 Dec: #73 Wigan nails & spa, plus Cucina Cafe Leigh and Steam Cafe (auto-replies on 10 Dec).
+
+- **§33 Preview hosting moved (Bilal, 12 Dec 2026):** links go out as https://bracketkw.com/preview/<slug>/ (cPanel upload, check live first); pages.dev is blocked inside Instagram. Mon 14 Dec: corrected links to #83 café and #73 Wigan (also answers Wigan's auto-reply in the same message). #87 Ashley: hold, nothing more for now.
