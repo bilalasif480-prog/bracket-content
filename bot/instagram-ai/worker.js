@@ -111,9 +111,12 @@ export async function askClaude(env, messages) {
 }
 
 export async function send(env, user, text) {
-  const r = await fetch(`${GRAPH}/me/messages?access_token=${encodeURIComponent(env.PAGE_TOKEN)}`, {
+  // Instagram-login tokens (start with IG) use graph.instagram.com; page tokens use graph.facebook.com.
+  const ig = String(env.PAGE_TOKEN || '').startsWith('IG');
+  const base = ig ? 'https://graph.instagram.com/v21.0' : GRAPH;
+  const r = await fetch(`${base}/me/messages`, {
     method: 'POST',
-    headers: { 'content-type': 'application/json' },
+    headers: { 'content-type': 'application/json', authorization: 'Bearer ' + env.PAGE_TOKEN },
     body: JSON.stringify({ recipient: { id: user }, messaging_type: 'RESPONSE', message: { text } }),
   });
   if (r.ok) await env.STATE.put('bot:' + user, text, { expirationTtl: 3600 });
