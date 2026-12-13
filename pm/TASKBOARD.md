@@ -420,3 +420,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-13 00:08 Kuwait · pm: new rule (Bilal): human writing on Instagram, no dashes, max one emoji, no bullets/· in DMs/comments (CLAUDE.md + brief §35). Captions for 13–21 Dec checked: no emojis or dashes.
 - 2026-12-13 00:13 Kuwait · pm: Bilal: don't add the 'real site is paid' line; §36 and the §24 rewording undone, messages stay as before.
 - 2026-12-13 09:20 Kuwait · pm: AI DM bot LIVE on @bracketkw (Cloudflare worker bracket-ig-bot + Claude API credit, expires 25 Dec). Bilal's test DM answered. Next: test from an outside account; FB page DMs later.
+- 2026-12-13 09:30 Kuwait · pm: bot works for outside accounts (Bilal's friends). New: salesman offers the Instagram AI agent to DM-booking leads, @bracketkw as live demo (brief §36).
