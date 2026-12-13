@@ -29,3 +29,8 @@ Running cost (estimate, 11 Dec 2026): Meta API free, Cloudflare Workers free tie
 - Worker `bracket-ig-bot` is live at https://bracket-ig-bot.bilalasif480.workers.dev/ (Bilal's Cloudflare account, current worker.js uploaded), KV namespace `bracket-ig-bot-STATE` bound as `STATE` (id in wrangler.toml).
 - Waiting for Bilal to add the 4 secrets himself in Cloudflare (Worker > Settings > Variables and secrets > Add > type Secret): ANTHROPIC_API_KEY, APP_SECRET, PAGE_TOKEN, VERIFY_TOKEN. Then the Meta webhook (step 6) and the Instagram "Allow access to messages" switch (step 1).
 - Claude API credit ($100) expires 25 Dec 2026, so the bot should go live this week.
+
+## LIVE (13 Dec 2026 09:17 Kuwait)
+- All 4 secrets set by Bilal; Instagram webhook verified and subscribed (field `messages`) for @bracketkw via the app's Unified login (config 1120878564284495, never-expiring system-user token). Bilal's test DM got a reply.
+- Still to do: check a DM from an account with no role on the app gets a reply; if not, publish the app / App Review. Facebook page DMs not connected yet (needs the Messenger use case).
+- Claude API credit expires 25 Dec 2026; after that the bot needs paid credit or it hands every message to Bilal.
