@@ -421,3 +421,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-13 00:13 Kuwait · pm: Bilal: don't add the 'real site is paid' line; §36 and the §24 rewording undone, messages stay as before.
 - 2026-12-13 09:20 Kuwait · pm: AI DM bot LIVE on @bracketkw (Cloudflare worker bracket-ig-bot + Claude API credit, expires 25 Dec). Bilal's test DM answered. Next: test from an outside account; FB page DMs later.
 - 2026-12-13 09:30 Kuwait · pm: bot works for outside accounts (Bilal's friends). New: salesman offers the Instagram AI agent to DM-booking leads, @bracketkw as live demo (brief §36).
+- 2026-12-13 11:05 Kuwait · pm: extra AI-agent DM reel built (week-05/08-extra-salon-ai-dm.mp4, row 58, CTA DEMO), frame-by-frame checked vs Past mistakes 1-19; posts 23:30 Kuwait (IG+FB+YouTube). Plumber (15→21 Dec) and decorator (21→15 Dec) swapped on IG/FB schedule and in YouTube Studio. AI agent story (3 slides) posts 20:00 Kuwait.

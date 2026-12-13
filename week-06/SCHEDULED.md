@@ -22,10 +22,10 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 
 | # | Date | Reel | Short | Status |
 |---|---|---|---|---|
-| 1 | 2026-12-15 | 01-plumber-missed-calls | https://youtube.com/shorts/WL4CrvGomow | scheduled 2026-12-15T18:00:00Z |
+| 1 | 2026-12-21 | 01-plumber-missed-calls | https://youtube.com/shorts/WL4CrvGomow | scheduled 2026-12-21T18:00:00Z (moved in Studio 13 Dec) |
 | 2 | 2026-12-16 | 02-florist-form-not-sending | https://youtube.com/shorts/b9f0g-CdB3Y | scheduled 2026-12-16T18:00:00Z |
 | 3 | 2026-12-17 | 03-barber-broken-on-phone | https://youtube.com/shorts/g3-eWFMxsto | scheduled 2026-12-17T18:00:00Z |
 | 4 | 2026-12-18 | 04-cafe-old-reviews | https://youtube.com/shorts/EMMIhFlDBq8 | scheduled 2026-12-18T18:00:00Z |
 | 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/qq1Fg9Fsif8 | scheduled 2026-12-19T18:00:00Z |
 | 6 | 2026-12-20 | 06-bike-shop-not-on-map | https://youtube.com/shorts/1tVtsbGvp4s | scheduled 2026-12-20T18:00:00Z |
-| 7 | 2026-12-21 | 07-decorator-old-website | https://youtube.com/shorts/y2-GqOYBddA | scheduled 2026-12-21T18:00:00Z (uploaded 12 Dec 21:30 Kuwait, after YouTube's upload limit cleared) |
+| 7 | 2026-12-15 | 07-decorator-old-website | https://youtube.com/shorts/y2-GqOYBddA | scheduled 2026-12-15T18:00:00Z (moved in Studio 13 Dec) (uploaded 12 Dec 21:30 Kuwait, after YouTube's upload limit cleared) |
