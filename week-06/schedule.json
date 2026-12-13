@@ -40,7 +40,7 @@
     "type": "reel",
     "file": "week-06/01-plumber-missed-calls.mp4",
     "cover": "week-06/covers/cover-01-plumber-missed-calls.jpg",
-    "date": "2026-12-15",
+    "date": "2026-12-21",
     "time": "21:00",
     "tz": "Asia/Kuwait",
     "uk_time": "18:00",
@@ -58,7 +58,8 @@
     "style": "illustrated rehook story",
     "cta": "REPLY",
     "post_via": "api",
-    "status": "approved"
+    "status": "approved",
+    "note": "moved from 15 Dec (Bilal, 13 Dec: extra AI DM reel on 13 Dec, same replies topic)"
   },
   {
     "n": 2,
@@ -226,7 +227,7 @@
     "type": "reel",
     "file": "week-06/07-decorator-old-website.mp4",
     "cover": "week-06/covers/cover-07-decorator-old-website.jpg",
-    "date": "2026-12-21",
+    "date": "2026-12-15",
     "time": "21:00",
     "tz": "Asia/Kuwait",
     "uk_time": "18:00",
@@ -244,6 +245,7 @@
     "style": "illustrated rehook story",
     "cta": "SITE",
     "post_via": "api",
-    "status": "approved"
+    "status": "approved",
+    "note": "moved from 21 Dec (swap with plumber)"
   }
 ]

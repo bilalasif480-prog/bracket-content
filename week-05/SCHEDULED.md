@@ -50,3 +50,19 @@ The Shorts scheduled on 6 Dec were the pre-fix versions. New uploads scheduled 2
 | Mon 14 Dec (electrician page 3) | https://youtube.com/shorts/ZbKvyGCx8hw | zv5P20WpRqA |
 - 11 Dec 2026 21:00 Kuwait (PM, daily API task): reel 4 (04-takeaway-no-online-orders, ORDER) **posted via the API**: Instagram https://www.instagram.com/reel/Dg0UobIBgqt/ , Facebook https://www.facebook.com/reel/3366889283698559/ (post 122118345705540614). Both confirmed live by the API at 21:05. schedule.json entry 4 = posted.
 - 12 Dec 2026 21:00 Kuwait (PM, daily API task): reel 5 (05-nails-no-show, REMIND) **posted via the API**: Instagram https://www.instagram.com/reel/Dg25bdYh-r5/ , Facebook https://www.facebook.com/reel/1425966322669676/ (post 122118617979540614). Both confirmed live by the API at 21:05. schedule.json entry 5 = posted.
+
+## Extra (Bilal, Sun 13 Dec 2026 10:45: "make a reel for AI agents today, extra")
+| # | Date | Kuwait / UK | File | Problem (research row) | CTA | Status |
+|---|---|---|---|---|---|---|
+| E1 | Sun 13 Dec | 23:30 / 20:30 | 08-extra-salon-ai-dm.mp4 (cover 08-extra-salon-ai-dm-cover.jpg) | Booking DMs left unanswered while working (row 58, research/uk-problems.md) | DEMO | built + frame-by-frame checked against Past mistakes 1–19; posts 23:30 Kuwait via API to IG + FB + YouTube Short |
+
+Caption (E1):
+Manchester salons, barbers and small businesses: how many booking messages did you miss today while you were working?
+
+Hands full, phone buzzing, and by the time you reply they've booked somewhere else. An AI assistant can answer your Instagram DMs in seconds and book them in for you, day and night.
+
+Comment DEMO and I'll show you it answering a message like yours. Free, no sales call. Or send us a DM and try it yourself.
+
+More: bracketkw.com
+
+#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #SalonOwner

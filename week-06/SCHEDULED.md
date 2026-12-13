@@ -8,14 +8,14 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 | # | Date | Kuwait time | Type | Item | CTA | Status |
 |---|---|---|---|---|---|---|
 | C1 | Tue 15 Dec | 13:00 | carousel | christmas-hours (7 slides) | HOURS | approved, API |
-| 1 | Tue 15 Dec | 21:00 | reel | 01-plumber-missed-calls | REPLY | approved, API |
+| 1 | Mon 21 Dec | 21:00 | reel | 01-plumber-missed-calls | REPLY | approved, API (moved from Tue 15, 13 Dec) |
 | 2 | Wed 16 Dec | 21:00 | reel | 02-florist-form-not-sending | FORM | approved, API |
 | C2 | Thu 17 Dec | 13:00 | carousel | take-card-payments (7 slides) | PAY | approved, API |
 | 3 | Thu 17 Dec | 21:00 | reel | 03-barber-broken-on-phone | MOBILE | approved, API |
 | 4 | Fri 18 Dec | 21:00 | reel | 04-cafe-old-reviews | REVIEWS | approved, API |
 | 5 | Sat 19 Dec | 21:00 | reel | 05-salon-gift-vouchers | GIFT | approved, API |
 | 6 | Sun 20 Dec | 21:00 | reel | 06-bike-shop-not-on-map | MAP | approved, API |
-| 7 | Mon 21 Dec | 21:00 | reel | 07-decorator-old-website | SITE | approved, API |
+| 7 | Tue 15 Dec | 21:00 | reel | 07-decorator-old-website | SITE | approved, API (moved from Mon 21, 13 Dec) |
 
 ## YouTube Shorts (YouTube upload API, Fri 11 Dec ~20:15 Kuwait)
 Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each date, Not made for kids, title = the hook + " #Shorts", description = the caption ending "More: bracketkw.com".

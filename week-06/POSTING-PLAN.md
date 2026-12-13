@@ -46,3 +46,5 @@ Neither carousel's problem is used by this week's reels. Slides are 1080x1350 PN
 - C2: A seven-slide guide to five ways to let customers pay by card or phone.
 
 Engine: `_engine/` (week-05 engine + `w6.js` counters/stamps/chat rows, `r61.js`–`r67.js`, `covers6.js`, `carousels6.js`, `cues/r6N.json`). Render steps: `_engine/README.md`.
+
+- **Swap (13 Dec 2026, Bilal):** an extra AI-agent DM reel posted on Sun 13 Dec (week-05/08-extra-salon-ai-dm.mp4, replies topic), so the plumber missed-calls reel moved to Mon 21 Dec and the decorator reel to Tue 15 Dec (rule 9 spacing).
