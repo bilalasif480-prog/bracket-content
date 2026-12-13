@@ -35,7 +35,10 @@ function hook(t) {
   const x = S.tw(t, 0, 3.3, 150, 1150, k => k);
   s += Ch.person(x, G + 30, t, { ...reg, pose: 'walk', mood: 'smile', s: .95 });
   s += cup(x + 70, G - 330, '#fff', C.red);
-  s += S.head(t, -2, 'Her best regular | walked *straight* *past…* | for *three* *weeks.*', { col: INK, acc: C.red, size: 82, y: 110 });
+  // counted loss, growing from frame 1: days since she came in, 1 -> 21 by ~2.5 s (13 Dec daily review)
+  const days = Math.max(1, Math.min(21, Math.floor(1 + 20 * seg(t, .1, 2.4))));
+  s += W.pop(540, 485, 1, `<rect x="270" y="400" width="540" height="170" rx="24" fill="${INK}"/>` + W.T('Days since she came in', 540, 452, 34, '#fff', { w: 800, ls: 0 }) + W.T(String(days), 540, 548, 92, days >= 21 ? '#ff4d3d' : '#ffb3a8', { ls: -2 }));
+  s += S.head(t, -2, 'His best regular | walked *straight* *past…* | for *three* *weeks.*', { col: INK, acc: C.red, size: 82, y: 110 });
   return s;
 }
 
@@ -44,9 +47,9 @@ function story(t) {
   const lt = t - STORY;
   let s = `<rect width="1080" height="1920" fill="#e8f0ff"/>`;
   let inner = `<rect x="292" y="474" width="656" height="1000" fill="#20243d"/>` + W.T('9:41', 620, 620, 120, '#fff', { ls: -3 }) + W.T('Sunday', 620, 680, 34, '#c8cbe0', { w: 800, ls: 0 });
-  const notes = [['Coffee chain app', 'Your free coffee is waiting ☕'], ['Coffee chain app', '2 more stamps to a free drink'], ['Coffee chain app', 'Missed you! Double stamps today']];
+  const notes = [['Coffee chain app', 'Your free coffee is waiting'], ['Coffee chain app', '2 more stamps to a free drink'], ['Coffee chain app', 'Missed you! Double stamps']];
   notes.forEach(([a, b], i) => { const at = STORY + .3 + i * .55; if (t < at) return;
-    s; inner += W.pop(620, 790 + i * 170, eb(seg(t, at, at + .3)), `<rect x="312" y="${730 + i * 170}" width="616" height="150" rx="30" fill="#ffffffe6"/><rect x="336" y="${760 + i * 170}" width="56" height="56" rx="14" fill="#3f9a5c"/>` + W.T(a, 410, 782 + i * 170, 26, '#5f6368', { a: 'start', mono: 1, w: 700, ls: 0 }) + W.T(b, 410, 830 + i * 170, 31, INK, { a: 'start', w: 800, ls: -.5 })); });
+    s; inner += W.pop(620, 800 + i * 230, eb(seg(t, at, at + .3)), `<rect x="312" y="${725 + i * 230}" width="616" height="150" rx="30" fill="#ffffffe6"/><rect x="336" y="${755 + i * 230}" width="56" height="56" rx="14" fill="#3f9a5c"/>` + W.T(a, 410, 777 + i * 230, 26, '#5f6368', { a: 'start', mono: 1, w: 700, ls: 0 }) + W.T(b, 410, 830 + i * 230, 34, INK, { a: 'start', w: 800, ls: -.5 })); });
   s += W.phone(270, 410, 700, 1100, inner, { k: eb(seg(lt, 0, .3)), demo: false });
   s += `<circle cx="160" cy="1560" r="115" fill="#fff" stroke="${INK}" stroke-width="6"/>` + Ch.head(160, 1570, t, { ...reg, mood: 'smile', s: .9 });
   s += S.head(t, STORY + .05, 'The big chain’s app | *kept* *pinging* *her.*', { col: INK, acc: C.red, size: 90, y: 150 });
