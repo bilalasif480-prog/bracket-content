@@ -56,7 +56,7 @@ The Shorts scheduled on 6 Dec were the pre-fix versions. New uploads scheduled 2
 ## Extra (Bilal, Sun 13 Dec 2026 10:45: "make a reel for AI agents today, extra")
 | # | Date | Kuwait / UK | File | Problem (research row) | CTA | Status |
 |---|---|---|---|---|---|---|
-| E1 | Sun 13 Dec | 23:30 / 20:30 | 08-extra-salon-ai-dm.mp4 (cover 08-extra-salon-ai-dm-cover.jpg) | Booking DMs left unanswered while working (row 58, research/uk-problems.md) | DEMO | built + frame-by-frame checked against Past mistakes 1–19; posts 23:30 Kuwait via API to IG + FB + YouTube Short |
+| E1 | Sun 13 Dec | 23:30 / 20:30 | 08-extra-salon-ai-dm.mp4 (cover 08-extra-salon-ai-dm-cover.jpg) | Booking DMs left unanswered while working (row 58, research/uk-problems.md) | DEMO | built + frame-by-frame checked against Past mistakes 1–19; **posted 13 Dec 23:28 Kuwait via API**: IG https://www.instagram.com/reel/Dg5vHeIptg2/ · FB https://www.facebook.com/reel/4592656247684589/ (post 122118885147540614) · YouTube https://youtube.com/shorts/ZQMipeGsIPs |
 
 Caption (E1):
 Manchester salons, barbers and small businesses: how many booking messages did you miss today while you were working?
