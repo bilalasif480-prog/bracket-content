@@ -51,6 +51,8 @@ The Shorts scheduled on 6 Dec were the pre-fix versions. New uploads scheduled 2
 - 11 Dec 2026 21:00 Kuwait (PM, daily API task): reel 4 (04-takeaway-no-online-orders, ORDER) **posted via the API**: Instagram https://www.instagram.com/reel/Dg0UobIBgqt/ , Facebook https://www.facebook.com/reel/3366889283698559/ (post 122118345705540614). Both confirmed live by the API at 21:05. schedule.json entry 4 = posted.
 - 12 Dec 2026 21:00 Kuwait (PM, daily API task): reel 5 (05-nails-no-show, REMIND) **posted via the API**: Instagram https://www.instagram.com/reel/Dg25bdYh-r5/ , Facebook https://www.facebook.com/reel/1425966322669676/ (post 122118617979540614). Both confirmed live by the API at 21:05. schedule.json entry 5 = posted.
 
+- 13 Dec 2026 21:00 Kuwait (PM, daily API task): reel 6 (06-cafe-stamp-card, LOYAL) **posted via the API**: Instagram https://www.instagram.com/reel/Dg5eN_atYyh/ , Facebook https://www.facebook.com/reel/2071699916830953/ (post 122118859335540614). Both confirmed live by the API at 21:04. schedule.json entry 6 = posted.
+
 ## Extra (Bilal, Sun 13 Dec 2026 10:45: "make a reel for AI agents today, extra")
 | # | Date | Kuwait / UK | File | Problem (research row) | CTA | Status |
 |---|---|---|---|---|---|---|
