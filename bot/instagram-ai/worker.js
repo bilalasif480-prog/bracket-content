@@ -112,7 +112,8 @@ export async function askClaude(env, messages) {
 
 export async function send(env, user, text, sideId) {
   // Works with either an Instagram-login token (IG...) or a Facebook/system-user token (EAA...).
-  const token = String(env.PAGE_TOKEN || '').trim().replace(/^["']|["']$/g, '');
+  let token = String(env.PAGE_TOKEN || '').trim().replace(/^["']|["']$/g, '');
+  if (token.startsWith('AA')) token = 'E' + token; // first letter often lost when copying a Meta token
   const body = JSON.stringify({ recipient: { id: user }, messaging_type: 'RESPONSE', message: { text } });
   const ig = token.startsWith('IG');
   const tries = ig
@@ -121,7 +122,8 @@ export async function send(env, user, text, sideId) {
   for (const url of tries.filter(Boolean)) {
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token }, body });
     if (r.ok) { await env.STATE.put('bot:' + user, text, { expirationTtl: 3600 }); return true; }
-    console.log('send error', ig ? 'ig' : 'fb', token.slice(0, 3), token.length, r.status, (await r.text()).slice(0, 160));
+    const err = (await r.text()).replace(/[A-Za-z0-9]{40,}/g, '[redacted]').slice(0, 160); // Meta echoes tokens in errors
+    console.log('send error', ig ? 'ig' : 'fb', r.status, err);
   }
   return false;
 }
