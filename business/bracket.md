@@ -13,6 +13,7 @@ Last updated: 2026-11-27 by Bilal (via PM): **founding client offer PAUSED** and
 - **WhatsApp:** +965 9949 4186 (wa.me/96599494186) — Bilal, 18 Nov 2026
 - **Email:** bracketkw@gmail.com (never hello@bracket.studio)
 - **Website:** https://bracketkw.com — live since 1 Dec 2026 (use this, never a placeholder)
+- **AI agent live demo page:** https://bracketkw.com/ai-agent/ — live since 13 Dec 2026 (Bilal). A working chat with a made-up UK salon, plus a phone mock-up; ends with "message @bracketkw on Instagram" and the contact form. Runs on the free Cloudflare AI, not the Claude credit. Link to it in DMs and emails when selling the AI agent.
 
 ## 2. What it sells
 - **What it is (Bilal, 26 Nov 2026):** "Bracket is me, Bilal: a freelance web developer." Use this wording on the website, in sales messages, DMs and emails. Never call Bracket a "studio" or "agency", and no longer "software house".
