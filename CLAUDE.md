@@ -3,7 +3,7 @@
 This public repo is the single place where Bilal's agents keep their files.
 
 ## The business: "me, Bilal: a freelance web developer" (changed 26 Nov 2026; was "software house")
-Bracket is **Bilal, a freelance web developer** working remotely from Kuwait (never "studio" or "agency"; no longer "software house"). Websites first. **Reels, covers, end cards and reel captions never use the "freelance web developer" wording** (Bilal, 26 Nov 2026). Since 22 Nov 2026 it targets **UK businesses, Manchester first**, English only (British spelling, £). It sells five services:
+Bracket is **Bilal, a freelance web developer** working remotely from Kuwait (never "studio" or "agency"; no longer "software house"). **AI agents first since 13 Dec 2026** (homepage leads with them; websites still sold, see `business/bracket.md`). **Reels, covers, end cards and reel captions never use the "freelance web developer" wording** (Bilal, 26 Nov 2026). Since 22 Nov 2026 it targets **UK businesses, Manchester first**, English only (British spelling, £). It sells five services:
 **websites, mobile apps, AI agents, SEO and GEO**. QA testing is not sold on its own.
 The full, current list lives in `business/bracket.md` — always read it.
 
