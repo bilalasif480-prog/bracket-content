@@ -59,3 +59,6 @@ Local rig only, mock AI. Files kept outside the repo (videos are big): `scratchp
 
 ### Final re-run on the last code (desktop Chrome emulation)
 axe: only the site-wide WhatsApp-button landmark note; no tap targets under 44 px on the page; typing, limits UI, offline, slow network, reduced motion, no-JS: unchanged and passing.
+
+## Homepage hero + Instagram section + /dev/ copy (13 Dec 2026, quick check)
+Homepage and /ai-agent/ at 390 and 1366 px (local, then on the /dev/ link): no sideways scroll, nothing clipped, 0 broken internal links, mobile menu opens and Esc closes it, console clean, JSON-LD valid, axe 0 (only the site-wide WhatsApp-button landmark note). Wording fixed: the section says "messages" only, no comments. /dev/ copy: every link stays in /dev/ except the real /contact form and the live chat script; the demo opens and answers (uses the live demo endpoint); noindex meta on all 31 pages plus X-Robots-Tag header. NOT TESTED: real iPhone/Android on the dev link.
