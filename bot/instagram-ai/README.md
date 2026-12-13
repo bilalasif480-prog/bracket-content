@@ -24,3 +24,8 @@ Running cost (estimate, 11 Dec 2026): Meta API free, Cloudflare Workers free tie
 - App "Bracket poster" (2041103389887164) already has the use case "Manage messaging and content on Instagram"; app is Unpublished; privacy policy page bracketkw.com/privacy exists.
 - Meta's Instagram docs: an app only for your own business needs Standard Access, no App Review. Meta's messaging docs: Standard Access only reaches people with a role on the app, and some features need Advanced Access. So: publish the app, test with a real outside account; only submit App Review (needs a screen recording of the bot working) if outsiders get no reply.
 - Either way the bot must be running first (needs the Claude key). Bilal (11 Dec 17:41): waiting on this for now.
+
+## Deploy status (13 Dec 2026, PM)
+- Worker `bracket-ig-bot` is live at https://bracket-ig-bot.bilalasif480.workers.dev/ (Bilal's Cloudflare account, current worker.js uploaded), KV namespace `bracket-ig-bot-STATE` bound as `STATE` (id in wrangler.toml).
+- Waiting for Bilal to add the 4 secrets himself in Cloudflare (Worker > Settings > Variables and secrets > Add > type Secret): ANTHROPIC_API_KEY, APP_SECRET, PAGE_TOKEN, VERIFY_TOKEN. Then the Meta webhook (step 6) and the Instagram "Allow access to messages" switch (step 1).
+- Claude API credit ($100) expires 25 Dec 2026, so the bot should go live this week.
