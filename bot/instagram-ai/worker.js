@@ -74,7 +74,7 @@ export async function handle(body, env) {
 
       const text = (msg.text || '').slice(0, 2000);
       if (!text) {
-        await send(env, user, "Thanks! I can only read text here. What's your business called, and what's giving you trouble?");
+        await send(env, user, "Thanks! I can only read text here. What's your business called, and what's giving you trouble?", pageSideId);
         continue;
       }
       const history = await loadHistory(env, user);
@@ -83,7 +83,7 @@ export async function handle(body, env) {
       let handoff = false;
       if (/\[HANDOFF\]\s*$/.test(reply)) { handoff = true; reply = reply.replace(/\s*\[HANDOFF\]\s*$/, ''); }
       reply = reply.replace(/\s+[—–-]\s+/g, ', ').trim().slice(0, 900);
-      await send(env, user, reply);
+      await send(env, user, reply, pageSideId);
       history.push({ role: 'assistant', content: reply });
       await env.STATE.put('hist:' + user, JSON.stringify(history.slice(-10)), { expirationTtl: 7 * 86400 });
       if (handoff) await env.STATE.put('handoff:' + user, '1', { expirationTtl: 30 * 86400 });
@@ -110,17 +110,20 @@ export async function askClaude(env, messages) {
     "Thanks for your message! Bilal will reply personally soon. [HANDOFF]";
 }
 
-export async function send(env, user, text) {
-  // Instagram-login tokens (start with IG) use graph.instagram.com; page tokens use graph.facebook.com.
-  const ig = String(env.PAGE_TOKEN || '').startsWith('IG');
-  const base = ig ? 'https://graph.instagram.com/v21.0' : GRAPH;
-  const r = await fetch(`${base}/me/messages`, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json', authorization: 'Bearer ' + env.PAGE_TOKEN },
-    body: JSON.stringify({ recipient: { id: user }, messaging_type: 'RESPONSE', message: { text } }),
-  });
-  if (r.ok) await env.STATE.put('bot:' + user, text, { expirationTtl: 3600 });
-  if (!r.ok) console.log('send error', r.status, (await r.text()).slice(0, 200));
+export async function send(env, user, text, sideId) {
+  // Works with either an Instagram-login token (IG...) or a Facebook/system-user token (EAA...).
+  const token = String(env.PAGE_TOKEN || '').trim().replace(/^["']|["']$/g, '');
+  const body = JSON.stringify({ recipient: { id: user }, messaging_type: 'RESPONSE', message: { text } });
+  const ig = token.startsWith('IG');
+  const tries = ig
+    ? ['https://graph.instagram.com/v21.0/me/messages', sideId && `https://graph.instagram.com/v21.0/${sideId}/messages`]
+    : [sideId && `${GRAPH}/${sideId}/messages`, `${GRAPH}/me/messages`];
+  for (const url of tries.filter(Boolean)) {
+    const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token }, body });
+    if (r.ok) { await env.STATE.put('bot:' + user, text, { expirationTtl: 3600 }); return true; }
+    console.log('send error', ig ? 'ig' : 'fb', token.slice(0, 3), token.length, r.status, (await r.text()).slice(0, 160));
+  }
+  return false;
 }
 
 async function validSignature(raw, header, secret) {
