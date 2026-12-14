@@ -174,3 +174,25 @@ Tonight's reel 06-cafe-stamp-card (LOYAL) went live at 21:00 Kuwait; too new for
 | Bakery cake never collected (DEPOSIT) | Wed 9 Dec 21:00 | ~96 h | 132 | 121 | 1 | 0 | 0 | 0 | 6.4 s | flat |
 | Groomer v2 (GOOGLE) | Tue 8 Dec 22:09 | ~119 h | 108 | 102 | 1 | 0 | 0 | 0 | 6.0 s | flat |
 | Barber reviews (REVIEWS) | Mon 7 Dec 21:00 | ~144 h | 148 | 138 | 1 | 0 | 0 | 0 | 8.2 s | – |
+
+## Evening check Mon 14 Dec 2026, 21:13 Kuwait (instapulse, API)
+
+| Followers | Media | IG comments (3 d) | CTA comments | FB comments |
+|---|---|---|---|---|
+| 6 (=) | 29 | 0 | 0 | 0 (via /video_reels) |
+
+Tonight's reel 07-electrician-page-3 (PAGE) went live at 21:00 Kuwait; too new for numbers.
+
+| Reel | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Electrician page 3 (PAGE) | Mon 14 Dec 21:00 | ~0 h | 0 | 0 | 0 | 0 | 0 | 0 | – | too new |
+| Extra salon AI DM (AI) | Sun 13 Dec 23:28 | ~22 h | 153 | 147 | 0 | 0 | 0 | 0 | 6.0 s | <7 s: weak hook |
+| Café stamp card (LOYAL) | Sun 13 Dec 21:00 | ~24 h | 1,017 | 942 | 4 | 0 | 0 | 0 | 7.7 s | best reach since 5 Dec winner |
+| Nails no-show (REMIND) | Sat 12 Dec 21:00 | ~48 h | 568 | 519 | 7 | 0 | 0 | 0 | 10.6 s | >10 s: strong hook, repeat (stalled since 24 h) |
+| Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~72 h | 341 | 322 | 1 | 0 | 1 | 0 | 6.5 s | <7 s: weak hook |
+| Dentist not in AI (AI) | Thu 10 Dec 21:00 | ~96 h | 0 | 0 | 0 | 0 | 0 | 0 | 5.2 s | still 0 reach |
+| Bakery cake never collected (DEPOSIT) | Wed 9 Dec 21:00 | ~120 h | 132 | 121 | 1 | 0 | 0 | 0 | 6.3 s | flat |
+| Groomer v2 (GOOGLE) | Tue 8 Dec 22:09 | ~143 h | 108 | 102 | 1 | 0 | 0 | 0 | 6.0 s | flat |
+| Barber reviews (REVIEWS) | Mon 7 Dec 21:00 | ~168 h | 148 | 138 | 1 | 0 | 0 | 0 | 8.2 s | – |
+
+Facebook reels: 0 comments on all 10 recent reels.
