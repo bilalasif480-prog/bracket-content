@@ -31,7 +31,7 @@ nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-con
 .tabs button{border:0;background:none;font:700 12px 'DM Sans';padding:7px 12px;border-radius:20px;cursor:pointer;color:var(--muted)}
 .tabs button.on{background:var(--ink);color:#fff}
 /* hero */
-.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 40px;overflow:hidden}
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 120px;overflow:hidden}
 #bubbles{position:absolute;inset:0;width:100%;height:100%}
 .issue{position:relative;font:700 11px 'DM Sans';letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .hero h1{position:relative;font-size:clamp(46px,13vw,96px);line-height:.92;font-weight:900}
@@ -111,6 +111,26 @@ footer{padding:40px 22px 90px;font-size:13px;color:var(--muted);text-align:cente
 .bk{background:#fff;border-radius:18px;padding:14px 16px;border:1px solid #eee5da;margin-bottom:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .bk small{color:var(--muted)}
 .bk .new{background:var(--coral);color:#fff;font:700 11px 'DM Sans';padding:4px 8px;border-radius:10px}
+.ai-fab{position:fixed;right:16px;bottom:64px;z-index:45;width:62px;height:62px;border-radius:50%;border:0;background:var(--ink);color:#fff;font:900 13px 'DM Sans';cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:fab 2.4s ease-in-out infinite}
+@keyframes fab{50%{box-shadow:0 10px 26px rgba(0,0,0,.3),0 0 0 10px rgba(255,90,95,.25)}}
+.ai-fab i{position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:var(--coral);border:3px solid var(--cream)}
+.ai{position:fixed;right:12px;bottom:64px;z-index:46;width:min(360px,calc(100vw - 24px));background:#fff;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2)}
+.ai.open{transform:none;opacity:1;pointer-events:auto}
+.ai-h{background:var(--ink);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.ai-h b{font:900 17px 'Playfair Display'}.ai-h small{display:block;font-size:11px;color:#cfc7bf}
+.ai-h button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.ai-b{padding:14px;display:flex;flex-direction:column;gap:8px;min-height:230px;max-height:52vh;overflow:auto;background:var(--cream)}
+.m{max-width:82%;padding:10px 13px;border-radius:18px;font-size:14px;line-height:1.4;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--coral);color:#fff;border-bottom-right-radius:6px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid #eee5da;border-bottom-left-radius:6px}
+.m.a small{display:block;font-size:10px;color:var(--coral);font-weight:700;letter-spacing:.5px;margin-top:4px}
+.typing{align-self:flex-start;background:#fff;border:1px solid #eee5da;border-radius:18px;padding:10px 14px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#bdb4aa;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:2px solid var(--ink);background:#fff;border-radius:16px;padding:7px 12px;font:700 13px 'DM Sans';cursor:pointer}
+.ai-f{padding:10px 14px;font-size:12px;color:var(--muted);border-top:1px solid #eee5da;text-align:center}
 </style>
 </head>
 <body>
@@ -172,9 +192,11 @@ footer{padding:40px 22px 90px;font-size:13px;color:var(--muted);text-align:cente
   <h2 style="font-size:34px">Today at Canine Vogue</h2>
   <div class="kpis"><div class="kpi"><b id="kBook">3</b><span>booked online</span></div><div class="kpi"><b>0</b><span>missed messages</span></div><div class="kpi"><b>24/7</b><span>booking open</span></div></div>
   <div id="list"></div>
-  <p class="demo">Each booking arrives with the service, coat size, time and the owner's contact details. Demo only.</p>
+  <p class="demo">Bookings arrive from the website and from the AI assistant, with the service, coat size, time and contact details. Demo only.</p>
 </div>
 
+<button class="ai-fab" id="aiFab" data-step="11" aria-label="Chat with our assistant">Chat<i></i></button>
+<div class="ai" id="ai"><div class="ai-h"><div><b>Canine Vogue</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close">×</button></div><div class="ai-b" id="aiB"></div><div class="ai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
 <div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
 
 <script>
@@ -223,6 +245,27 @@ render();
 const tS=document.getElementById('tSite'),tO=document.getElementById('tOwner');
 tO.onclick=()=>{close();tO.classList.add('on');tS.classList.remove('on');document.getElementById('site').style.display='none';document.getElementById('owner').classList.add('on');scrollTo(0,0)};
 tS.onclick=()=>{tS.classList.add('on');tO.classList.remove('on');document.getElementById('site').style.display='';document.getElementById('owner').classList.remove('on')};
+
+// AI assistant demo chat (scripted, no AI service is called)
+(function(){
+ const fab=document.getElementById('aiFab'),box=document.getElementById('ai'),body=document.getElementById('aiB');let started=false;
+ const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const typing=()=>{const d=document.createElement('div');d.className='typing';d.innerHTML='<span></span><span></span><span></span>';body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(html,ms=900){const t=typing();await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;
+  await wait(300);add('c','Hi, can I book a full groom for my cockapoo this week? It\'s 10.30pm, sorry!');
+  await bot('No problem at all, I\'m here 24/7. Is she small, medium or large?');
+  await wait(500);add('c','Medium');
+  await bot('Lovely. For a medium Full Groom I have Wednesday at 11:00 or Thursday at 9:30. Which suits you?');
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button data-step="12">Wed 11:00</button><button>Thu 9:30</button>';body.appendChild(q);body.scrollTop=body.scrollHeight;
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('c',b.textContent);
+   await bot('Booked! Full Groom for a medium dog, '+b.textContent.replace('Wed','Wednesday').replace('Thu','Thursday')+' at 66 Market Street. I\'ll text you a reminder the day before 🐾',1100);
+   bks.unshift(['Full Groom','Medium',b.textContent.startsWith('Wed')?'Wed 18':'Thu 19',b.textContent.split(' ')[1],'AI assistant',1]);render();});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
+ document.getElementById('aiX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+})();
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
