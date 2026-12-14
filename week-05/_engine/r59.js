@@ -1,7 +1,8 @@
 // WEEK-05 #7 REBUILD · Mon 14 Dec 2026 · SEO · problem: customers search for a trade and can't find him, so they call someone else
 // (research: week-05 #7 row, "where do you show up when people search for your trade").
 // NEW FORMAT (Bilal 14 Dec: "no same-same copies"): split screen, the customer on top and him underneath at the same moment,
-// subtitles on the seam between them (no headline at the top, no counter box), night-navy + electric-yellow palette, split end card.
+// subtitles on a red seam between them (no headline at the top, no counter box), split end card.
+// Colours: Bracket's own brand only (Bilal 14 Dec: keep my black and red logo theme): ink, red, paper, peach.
 const { C, clamp, seg, eo, eb, f } = require('./lib');
 const Ch = require('./chars');
 const W = require('./w4');
@@ -10,7 +11,7 @@ Ch.cfg.scale = 1.25;
 
 const DUR = 17.6, END = 13.85;
 const STORY = 3.3, TURN = 6.1, CONS = 8.1, PAY = 10.1;
-const NAVY = '#24305e', NAVY2 = '#1a2347', YEL = '#ffd23f', YEL2 = '#f2b705', SEAM_Y = 900, SEAM_H = 150, BOT = SEAM_Y + SEAM_H;
+const NAVY = '#201e1d', NAVY2 = '#2c2826', YEL = C.red, YEL2 = C.red, PAPER = C.paper, PEACH = C.peach, SEAM_Y = 900, SEAM_H = 150, BOT = SEAM_Y + SEAM_H;
 const GROUND = 1800;
 
 const sparky = { hair: 'short', hairCol: HAIR.brown, skin: SKIN[1], top: '#ff7a1a', bottom: '#2f3a4a', acc: { beard: 1 }, blinkPh: .5 };
@@ -32,20 +33,19 @@ const SUBS = [ // [show from, voice end, hide at, text] (voice times from cues/r
   [12.95, 14.15, 13.86, 'I can fix this for you.'],
 ];
 function seam(t) {
-  let s = `<rect x="0" y="${SEAM_Y}" width="1080" height="${SEAM_H}" fill="${INK}"/>`;
-  s += `<rect x="0" y="${SEAM_Y}" width="1080" height="8" fill="${YEL}"/><rect x="0" y="${SEAM_Y + SEAM_H - 8}" width="1080" height="8" fill="${YEL}"/>`;
+  let s = `<rect x="0" y="${SEAM_Y}" width="1080" height="${SEAM_H}" fill="${C.red}"/>`;
   const cur = SUBS.find(([a, , h]) => t >= a && t < h); if (!cur) return s;
   const words = cur[3].split(' '), step = (cur[1] - cur[0]) * .85 / words.length, shown = Math.min(words.length, Math.floor((t - cur[0]) / step) + 1);
   const size = Math.min(62, Math.floor(1000 / (cur[3].length * 0.53)));
   s += W.T(words.slice(0, shown).join(' '), 540, SEAM_Y + SEAM_H / 2 + size * .36, size, '#fff', { ls: -1 });
   return s;
 }
-const tagL = (x, y, txt, col) => `<rect x="${x}" y="${y}" width="${txt.length * 19 + 44}" height="52" rx="26" fill="${col}"/>` + W.T(txt, x + 22, y + 36, 30, col === YEL ? INK : '#fff', { a: 'start', mono: 1, w: 700, ls: 1 });
+const tagL = (x, y, txt, col) => `<rect x="${x}" y="${y}" width="${txt.length * 19 + 44}" height="52" rx="26" fill="${col}"/>` + W.T(txt, x + 22, y + 36, 30, '#fff', { a: 'start', mono: 1, w: 700, ls: 1 });
 
 // ---------- top half: the customer and their phone ----------
 function resultRow(x, y, w, name, sub, o = {}) {
   const hi = o.hi;
-  let s = `<rect x="${x}" y="${y}" width="${w}" height="104" rx="18" fill="${hi ? '#fff6cc' : '#fff'}" stroke="${hi ? YEL2 : '#e3dfdb'}" stroke-width="${hi ? 6 : 3}"/>`;
+  let s = `<rect x="${x}" y="${y}" width="${w}" height="104" rx="18" fill="${hi ? '#ffe9e3' : '#fff'}" stroke="${hi ? YEL2 : '#e3dfdb'}" stroke-width="${hi ? 6 : 3}"/>`;
   s += W.T(name, x + 24, y + 46, 32, hi ? INK : '#2b4bb8', { a: 'start', ls: -.3 }) + W.T(sub, x + 24, y + 84, 24, '#77716c', { a: 'start', w: 700, ls: 0 });
   s += `<rect x="${x + w - 112}" y="${y + 28}" width="92" height="50" rx="25" fill="${o.callCol || '#e9e6e2'}"/>` + W.T('Call', x + w - 66, y + 62, 28, o.callCol ? '#fff' : INK, { ls: 0 });
   return s;
@@ -64,14 +64,14 @@ const rot = i => [0, 1, 2, 3].map(j => OTHERS[(i + j) % OTHERS.length]);
 function topBg(t, dim = 0) {
   let s = `<rect width="1080" height="${SEAM_Y}" fill="${NAVY}"/>`;
   for (let i = 0; i < 18; i++) s += `<circle cx="${(i * 197) % 1080}" cy="${40 + (i * 131) % 820}" r="${2 + i % 3}" fill="#fff" opacity=".25"/>`;
-  s += W.windowNight(60, 120, 220, 190, t, { sky: NAVY2, frame: '#3a4678' });
+  s += W.windowNight(60, 120, 220, 190, t, { sky: NAVY2, frame: '#4a4441' });
   // lamp glow
-  s += `<circle cx="320" cy="650" r="260" fill="${YEL}" opacity=".08"/>`;
-  s += tagL(40, 30, 'THE CUSTOMER', YEL);
+  s += `<circle cx="320" cy="650" r="260" fill="${PEACH}" opacity=".07"/>`;
+  s += tagL(40, 30, 'THE CUSTOMER', C.red);
   return s + (dim ? `<rect width="1080" height="${SEAM_Y}" fill="#000" opacity="${f(dim)}"/>` : '');
 }
 function customer(t, who, mood, k = 1) {
-  return W.pop(290, 600, k, `<circle cx="290" cy="600" r="190" fill="#33407a"/>` + Ch.head(290, 640, t, { ...who, mood, s: 1.45 }));
+  return W.pop(290, 600, k, `<circle cx="290" cy="600" r="190" fill="#3a3532"/>` + Ch.head(290, 640, t, { ...who, mood, s: 1.45 }));
 }
 
 // ---------- bottom half: him, his van, his phone ----------
@@ -85,8 +85,8 @@ function van(x, y, o = {}) {
   return s;
 }
 function botBg(t, dim = 0) {
-  let s = `<rect x="0" y="${BOT}" width="1080" height="${1920 - BOT}" fill="${YEL}"/>`;
-  for (let x = -40; x < 1080; x += 160) s += `<path d="M${x} ${BOT} L${x + 80} ${BOT} L${x - 120} ${GROUND} L${x - 200} ${GROUND} Z" fill="${YEL2}" opacity=".35"/>`;
+  let s = `<rect x="0" y="${BOT}" width="1080" height="${1920 - BOT}" fill="${PAPER}"/>`;
+  for (let x = -40; x < 1080; x += 160) s += `<path d="M${x} ${BOT} L${x + 80} ${BOT} L${x - 120} ${GROUND} L${x - 200} ${GROUND} Z" fill="${PEACH}" opacity=".16"/>`;
   s += `<rect x="0" y="${GROUND}" width="1080" height="${1920 - GROUND}" fill="#8f9aa6"/><rect x="0" y="${GROUND}" width="1080" height="10" fill="rgba(0,0,0,.12)"/>`;
   s += tagL(40, BOT + 26, 'HIM', INK);
   return s + (dim ? `<rect x="0" y="${BOT}" width="1080" height="${1920 - BOT}" fill="#000" opacity="${f(dim)}"/>` : '');
@@ -99,7 +99,7 @@ function hisPhone(t, state, k = 1) {
     s = `<g transform="translate(${f(sh)} 0)">${s}<rect x="${x + 14}" y="${y + 14}" width="${w - 28}" height="${h - 28}" rx="20" fill="${C.green}"/>` + W.T('Incoming call…', x + w / 2, y + 100, 40, '#fff', { ls: -.5 }) + W.T('New customer', x + w / 2, y + 160, 32, '#e6fff0', { w: 700, ls: 0 }) + '</g>';
     for (let i = 0; i < 3; i++) { const p = (t * 1.6 + i / 3) % 1; s += `<path d="M${f(x + w + 20 + p * 60)} ${y + 60} q${f(30 + p * 30)} 60 0 120" stroke="${INK}" stroke-width="6" fill="none" opacity="${f(1 - p)}"/>`; }
   } else {
-    s += `<rect x="${x + 14}" y="${y + 14}" width="${w - 28}" height="${h - 28}" rx="20" fill="#2d3340"/>` + W.T('Calls today', x + w / 2, y + 90, 34, '#c9d1e3', { w: 800, ls: 0 }) + W.T(String(state.calls ?? 0), x + w / 2, y + 190, 96, state.calls ? C.green : '#ff6b5b', { ls: 0 });
+    s += `<rect x="${x + 14}" y="${y + 14}" width="${w - 28}" height="${h - 28}" rx="20" fill="#2c2826"/>` + W.T('Calls today', x + w / 2, y + 90, 34, '#c9d1e3', { w: 800, ls: 0 }) + W.T(String(state.calls ?? 0), x + w / 2, y + 190, 96, state.calls ? C.green : C.red, { ls: 0 });
   }
   return W.pop(x + w / 2, y + h / 2, k, s);
 }
@@ -114,7 +114,7 @@ function hook(t) {
   s += topPhone(t, rot(i).map((r, j) => [r[0], r[1], j === 0 && lt > callAt ? { callCol: C.green } : {}]), { tap: [934, 90 + 190 + 52, tapK] });
   // tally of people who called someone else
   const n = Math.min(4, Math.floor((t - callAt) / .8) + 1);
-  if (t > callAt) s += `<rect x="40" y="820" width="440" height="64" rx="32" fill="${INK}"/>` + W.T(`Called someone else: ${n}`, 260, 864, 32, YEL, { ls: 0 });
+  if (t > callAt) s += `<rect x="40" y="820" width="440" height="64" rx="32" fill="${C.red}"/>` + W.T(`Called someone else: ${n}`, 260, 864, 32, '#fff', { ls: 0 });
   s += botBg(t) + van(480, GROUND) + him(t, 'phoneIdle', t > .8 ? 'sad' : 'tired') + hisPhone(t, { calls: 0 });
   return s;
 }
@@ -140,7 +140,7 @@ function turn(t) {
   const rows = OTHERS.concat([['Watts Electric', 'Open now · 7 mi'], ['Live Wire', 'Open now · 8 mi']]).map(r => [r[0], r[1]]);
   s += topPhone(t, rows, { scroll });
   // "where is he?" ghost slot that never fills
-  if (lt > 1.3) s += W.pop(290, 852, eb(seg(lt, 1.3, 1.55)), `<rect x="60" y="816" width="460" height="72" rx="36" fill="#ff6b5b"/>` + W.T('He’s not on the list', 290, 864, 36, '#fff', { ls: 0 }));
+  if (lt > 1.3) s += W.pop(290, 852, eb(seg(lt, 1.3, 1.55)), `<rect x="60" y="816" width="460" height="72" rx="36" fill="${PEACH}"/>` + W.T('He’s not on the list', 290, 864, 36, INK, { ls: 0 }));
   s += botBg(t) + van(480, GROUND) + him(t, 'shrug', 'sad') + hisPhone(t, { calls: 0 });
   return s;
 }
@@ -170,7 +170,7 @@ function payoff(t) {
   s += customer(t, people[1], lt > 1.3 ? 'happy' : 'smile');
   const rows = [['Your Electrical', 'Top result · 1 mi', { hi: true, callCol: lt > 1 ? C.green : null }]].concat(OTHERS.slice(0, 3).map(r => [r[0], r[1]]));
   s += topPhone(t, rows, { tap: [934, 90 + 190 + 52, seg(lt, 1, 1.3)] });
-  if (lt > .3) s += W.pop(270, 858, eb(seg(lt, .3, .55)), `<rect x="60" y="826" width="420" height="64" rx="32" fill="${YEL}"/>` + W.T('He’s the first she sees', 270, 870, 34, INK, { ls: 0 }));
+  if (lt > .3) s += W.pop(270, 858, eb(seg(lt, .3, .55)), `<rect x="60" y="826" width="420" height="64" rx="32" fill="${C.red}"/>` + W.T('He’s the first she sees', 270, 870, 34, '#fff', { ls: 0 }));
   s += botBg(t) + van(480, GROUND);
   const ring = lt > 1.3;
   s += him(t, ring && lt > 2 ? 'thumbs' : 'phoneIdle', ring ? 'happy' : 'smile');
@@ -182,13 +182,13 @@ function payoff(t) {
 function endSplit(t) {
   const lt = t - END; if (lt < 0) return '';
   const k1 = eo(seg(lt, 0, .3)), k2 = eo(seg(lt, .08, .38));
-  let s = `<rect x="0" y="${f(-960 + 960 * k1)}" width="1080" height="960" fill="${NAVY}"/><rect x="0" y="${f(1920 - 960 * k2)}" width="1080" height="960" fill="${YEL}"/>`;
+  let s = `<rect x="0" y="${f(-960 + 960 * k1)}" width="1080" height="960" fill="${PAPER}"/><rect x="0" y="${f(1920 - 960 * k2)}" width="1080" height="960" fill="${INK}"/>`;
   const kb = eb(seg(lt, .2, .55)), sp = (1 - eo(seg(lt, .25, .6))) * 120;
   s += `<g opacity="${f(clamp((lt - .2) / .15))}"><text x="${f(150 + sp)}" y="760" font-family="Archivo" font-weight="900" font-size="170" fill="${YEL}" text-anchor="middle">[</text><text x="${f(930 - sp)}" y="760" font-family="Archivo" font-weight="900" font-size="170" fill="${YEL}" text-anchor="middle">]</text>`;
-  s += `<text x="540" y="750" font-family="Archivo" font-weight="900" font-size="${f(128 * kb)}" fill="#fff" text-anchor="middle" letter-spacing="-4">BRACKET</text></g>`;
+  s += `<text x="540" y="750" font-family="Archivo" font-weight="900" font-size="${f(128 * kb)}" fill="${INK}" text-anchor="middle" letter-spacing="-4">BRACKET</text></g>`;
   const kc = eb(seg(lt, .45, .8)) * (1 + .03 * Math.sin(lt * 7));
-  s += W.pop(540, 1130, kc, `<rect x="250" y="1060" width="580" height="140" rx="70" fill="${INK}"/>` + W.T('Comment PAGE', 540, 1153, 66, YEL, { ls: -1 }));
-  s += W.T('Free check · no sales call', 540, 1290, 46, INK, { w: 800, ls: -.5, op: clamp((lt - .85) / .3) });
+  s += W.pop(540, 1130, kc, `<rect x="250" y="1060" width="580" height="140" rx="70" fill="${C.red}"/>` + W.T('Comment PAGE', 540, 1153, 66, '#fff', { ls: -1 }));
+  s += W.T('Free check · no sales call', 540, 1290, 46, PAPER, { w: 800, ls: -.5, op: clamp((lt - .85) / .3) });
   return s;
 }
 
