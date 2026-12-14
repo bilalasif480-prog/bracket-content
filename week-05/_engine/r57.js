@@ -30,15 +30,19 @@ function result(x, y, w, title, sub, o = {}) {
 }
 
 // ---------- 0–3.3 HOOK ----------
+// 14 Dec daily review: counted loss from frame 1 (jobs lost this week 1 -> 4), each lost job lands as a card; silent phone.
 function hook(t) {
   let s = `<rect width="1080" height="1920" fill="#dceefa"/>` + W.cloud(240, 560, .6, '#fff') + `<rect y="${G - 20}" width="1080" height="440" fill="#9aa3ad"/>`;
   s += van(t, 360);
-  s += Ch.person(220, G + 30, t, { ...spark, pose: 'celebrate', mood: 'happy', s: 1, acc: { ...spark.acc, phone: '#bfe3f2' } });
-  s += Ch.bubble(320, 760, 'We’re on|Google!', clamp(t / .25), { tail: -60, size: 52 });
-  // the thumbs-up search card next to him
-  s += W.pop(800, 860, eb(seg(t, .4, .7)), `<rect x="600" y="790" width="400" height="140" rx="24" fill="#fff" stroke="${INK}" stroke-width="5"/>` + W.T('Google', 640, 845, 30, '#4285f4', { a: 'start', ls: 0 }) + W.T('Your Electrical ✓', 640, 900, 34, INK, { a: 'start', w: 800, ls: -.5 }));
-  if (t > 2.1) s += M.qmarks(800, 760, t, 2.1, 3);
-  s += S.head(t, -2, 'He’s on Google. | Nobody’s *ever* | *found* *him* *there.*', { col: INK, acc: C.red, size: 86, y: 110 });
+  s += Ch.person(220, G + 30, t, { ...spark, pose: 'phoneIdle', mood: t > 1.2 ? 'sad' : 'tired', s: 1, acc: { ...spark.acc, phone: '#bfe3f2' } });
+  const ticks = [.3, 1.0, 1.7, 2.4];
+  const n = ticks.filter(a => t >= a).length;
+  s += `<rect x="270" y="400" width="540" height="170" rx="24" fill="${INK}"/>` + W.T('Jobs lost this week', 540, 452, 34, '#fff', { w: 800, ls: 0 }) + W.T(String(Math.max(1, n)), 540, 548, 92, n >= 4 ? '#ff4d3d' : '#ffb3a8', { ls: -2 });
+  const who = ['Electrician one', 'Electrician two', 'Electrician three', 'Electrician one'];
+  ticks.forEach((a, i) => { if (t < a) return; const y = 640 + i * 100;
+    s += W.pop(780, y + 40, eb(seg(t, a, a + .25)), `<rect x="560" y="${y}" width="440" height="80" rx="40" fill="#fff" stroke="${C.red}" stroke-width="5"/>` + W.T('Booked ' + who[i], 780, y + 52, 30, INK, { w: 800, ls: -.5 })); });
+  if (t > 2.6) s += M.qmarks(330, 820, t, 2.6, 2);
+  s += S.head(t, -2, 'He lost *four* *jobs* | *this* *week.*', { col: INK, acc: C.red, size: 96, y: 120 });
   return s;
 }
 

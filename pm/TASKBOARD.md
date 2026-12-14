@@ -63,6 +63,7 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 | T-20261111-01 | rental-app | research | Research how rental apps (tenant applications with salary/doc upload, owner listings) structure every screen | `clients/rental-app/research/screens.md` — 44 screens, 26 sources | 2026-11-11 |
 
 ## Log
+- 2026-12-14 11:55 Kuwait · daily review: 06-cafe-stamp-card 233 views/7.5 s (extra AI-DM reel 123/6.3 s; nails now 568/10.6 s); lesson: count lost jobs/bookings in frame 1, not a slow drift, one reel per evening; today's reel changed: yes (07-electrician-page-3 hook → "He lost four jobs this week." + jobs-lost counter 1→4).
 
 (Agents append one line per run: `YYYY-MM-DD HH:MM <agent> <task-id> — what happened`.)
 2026-11-11 19:13 research T-20261111-01 — wrote clients/rental-app/research/screens.md: 44 screens (tenant 17, owner 17, shared 10), application fields, owner review, UX patterns, sourced Kuwait notes; 26 sources
