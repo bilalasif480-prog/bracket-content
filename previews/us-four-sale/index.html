@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Us Four · Sale · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Rubik:wght@400;500;700;800&family=Monoton&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cherry:#d7263d; --cherry2:#a3122a; --mint:#7fd8c8; --mint2:#3fb4a2; --cream:#fff6e6;
+  --butter:#ffd166; --chrome:#c9d2db; --ink:#1d1b26; --night:#15131d; --pink:#ff8fb1;
+  --paper:#fffdf8; --muted:#5e5a6b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Rubik,system-ui,sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;line-height:1.5}
+input,textarea,select{-webkit-user-select:text;user-select:text;font:inherit}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3{font-family:Shrikhand,cursive;font-weight:400;line-height:1.05}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* watermark + badge */
+.wm{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.055;transform:rotate(-28deg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Ctext x='0' y='60' font-family='Arial' font-weight='700' font-size='22' fill='%23000'%3EBRACKET PREVIEW%3C/text%3E%3C/svg%3E");}
+.badge{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:95;
+  background:rgba(21,19,29,.92);color:#fff;font-size:12px;font-weight:600;padding:7px 13px;border-radius:999px;
+  text-decoration:none;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+.badge b{color:#ec3013}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(21,19,29,.94);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-family:Monoton,cursive;font-size:24px;letter-spacing:2px;color:var(--pink);text-shadow:0 0 8px rgba(255,143,177,.8);text-decoration:none}
+.nav{display:flex;gap:6px}
+.nav a{font-size:13px;font-weight:700;text-decoration:none;padding:7px 10px;border-radius:999px}
+.nav a:hover{background:rgba(255,255,255,.1)}
+.nav .hide-s{display:none}
+@media(min-width:700px){.nav .hide-s{display:inline-block}}
+.owner-btn{background:var(--mint);color:var(--night)!important}
+
+/* checker strip */
+.checker{height:22px;background:conic-gradient(var(--ink) 25%,#fff 0 50%,var(--ink) 0 75%,#fff 0) 0 0/22px 22px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 70% 20%,#3a1f3d 0%,var(--night) 60%);color:#fff;overflow:hidden;min-height:640px}
+#gl{position:absolute;left:0;top:14px;width:100%;height:350px;display:block}
+.fallback{position:absolute;right:50%;transform:translateX(50%);top:110px;width:120px;height:250px;display:none}
+.fallback .cup{position:absolute;bottom:0;left:15px;width:90px;height:150px;background:linear-gradient(90deg,#ff9ebc,#ffc2d4,#ff8fb1);border-radius:6px 6px 26px 26px}
+.fallback .cream{position:absolute;bottom:140px;left:10px;width:100px;height:60px;background:#fff;border-radius:50px 50px 20px 20px}
+.fallback .cherry{position:absolute;bottom:192px;left:48px;width:26px;height:26px;background:var(--cherry);border-radius:50%}
+.no-gl .fallback{display:block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateX(50%) translateY(-10px) rotate(3deg)}}
+.hero-copy{position:relative;z-index:2;padding-top:350px;padding-bottom:44px}
+.neon{font-family:Monoton,cursive;color:var(--mint);font-size:14px;letter-spacing:3px;text-shadow:0 0 10px var(--mint);margin-bottom:10px;animation:flick 4s infinite}
+@keyframes flick{0%,19%,21%,60%,62%,100%{opacity:1}20%,61%{opacity:.4}}
+.hero h1{font-size:44px;margin-bottom:14px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:rise .8s cubic-bezier(.2,1.4,.4,1) forwards}
+.hero h1 .pink{color:var(--pink)}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p.lead{color:#e6e1f0;max-width:460px;font-size:16px;margin-bottom:22px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:800;
+  font-size:15px;text-decoration:none;transition:transform .35s cubic-bezier(.2,1.6,.4,1),box-shadow .3s}
+.btn:active{transform:scale(.94)}
+.btn:hover{transform:translateY(-3px)}
+.btn.red{background:var(--cherry);color:#fff;box-shadow:0 6px 0 var(--cherry2)}
+.btn.mint{background:var(--mint);color:var(--night);box-shadow:0 6px 0 var(--mint2)}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.3)}
+.btn.dark{background:var(--ink);color:#fff;box-shadow:0 6px 0 #000}
+.btn.full{width:100%}
+@media(min-width:860px){
+  #gl{width:55%;height:560px;top:30px;left:auto;right:0}
+  .hero-copy{padding-top:120px;padding-bottom:90px;max-width:540px;margin-left:max(18px,calc((100% - 1080px)/2))}
+  .hero h1{font-size:64px}
+  .fallback{right:22%;top:160px}
+}
+
+/* ticker */
+.ticker{background:var(--butter);overflow:hidden;white-space:nowrap;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.ticker div{display:inline-block;padding:10px 0;font-weight:800;font-size:15px;animation:tick 26s linear infinite}
+.ticker span{margin:0 18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:64px 0}
+.kicker{font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--cherry);margin-bottom:8px}
+h2{font-size:36px;margin-bottom:12px}
+.sub{color:var(--muted);max-width:560px;margin-bottom:26px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,1.2,.4,1)}
+.rv.in{opacity:1;transform:none}
+
+/* about */
+.about-grid{display:grid;gap:14px}
+@media(min-width:760px){.about-grid{grid-template-columns:repeat(3,1fr)}}
+.pill-card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px;box-shadow:6px 6px 0 var(--ink)}
+.pill-card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:10px}
+.pill-card h3{font-size:22px;margin-bottom:6px}
+.pill-card p{color:var(--muted);font-size:15px}
+
+/* events */
+#events{background:var(--night);color:#fff}
+#events .sub{color:#cfc9dc}
+.ev-list{display:grid;gap:16px}
+@media(min-width:760px){.ev-list{grid-template-columns:repeat(3,1fr)}}
+.ticket{position:relative;background:linear-gradient(160deg,#2a2438,#1f1a2b);border-radius:20px;padding:20px 20px 18px;border:2px solid rgba(127,216,200,.35);
+  transform-style:preserve-3d;transition:transform .3s}
+.ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--night);transform:translateY(-50%)}
+.ticket:before{left:-12px}.ticket:after{right:-12px}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:10px}
+.tag.real{background:var(--mint);color:var(--night)}
+.tag.ex{background:var(--butter);color:var(--night)}
+.ticket h3{font-size:24px;margin-bottom:6px}
+.ticket .meta{color:#cfc9dc;font-size:14px;margin-bottom:6px}
+.ticket .left{font-size:13px;color:var(--pink);font-weight:700;margin-bottom:14px}
+.dash{border-top:2px dashed rgba(255,255,255,.2);margin:12px 0 14px}
+
+/* menu */
+.menu-grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.menu-grid{grid-template-columns:1fr 1fr}}
+.mi{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:14px;border:2px solid #f0dfc4}
+.mi .dot{flex:none;width:52px;height:52px;border-radius:16px}
+.mi h4{font-size:16px}
+.mi p{font-size:14px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+
+/* tea + functions */
+.duo{display:grid;gap:18px}
+@media(min-width:860px){.duo{grid-template-columns:1fr 1fr}}
+.panel{background:#fff;border-radius:24px;padding:22px;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--cherry)}
+.panel.mintsh{box-shadow:8px 8px 0 var(--mint2)}
+.panel h3{font-size:26px;margin-bottom:8px}
+.panel p{color:var(--muted);margin-bottom:16px}
+label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+.inp{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #e3d6c3;background:var(--paper);font-size:16px;color:var(--ink);outline:none}
+.inp:focus{border-color:var(--mint2)}
+textarea.inp{min-height:80px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:var(--cherry);font-size:13px;font-weight:700;min-height:18px;margin-top:8px}
+.demo{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+
+/* hours + location */
+.hours{background:#fff;border-radius:22px;border:3px solid var(--ink);overflow:hidden}
+.hours div{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1px solid #f0e6d6;font-size:15px}
+.hours div:last-child{border:0}
+.hours .today{background:var(--mint);font-weight:800}
+.map{position:relative;height:230px;border-radius:22px;overflow:hidden;border:3px solid var(--ink);
+  background:linear-gradient(90deg,transparent 46%,#fff 46% 54%,transparent 54%),linear-gradient(0deg,transparent 40%,#fff 40% 47%,transparent 47%),linear-gradient(35deg,transparent 60%,#f7e8cf 60% 64%,transparent 64%),#e9f6ef}
+.pin{position:absolute;left:50%;top:44%;width:34px;height:34px;background:var(--cherry);border-radius:50% 50% 50% 0;transform:translate(-50%,-50%) rotate(-45deg);animation:pin 1.6s ease-in-out infinite;box-shadow:0 0 0 0 rgba(215,38,61,.5)}
+@keyframes pin{50%{transform:translate(-50%,-70%) rotate(-45deg)}}
+.map .lbl{position:absolute;left:50%;top:64%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,1fr)}}
+.g{aspect-ratio:1;border-radius:22px;position:relative;overflow:hidden;border:3px solid var(--ink);transition:transform .4s cubic-bezier(.2,1.5,.4,1)}
+.g:hover{transform:rotate(-2deg) scale(1.03)}
+.g span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px}
+.g1{background:radial-gradient(circle at 50% 35%,#fff 0 18%,transparent 19%),radial-gradient(circle at 50% 22%,var(--cherry) 0 7%,transparent 8%),linear-gradient(180deg,#ffd1de 0 40%,var(--pink) 40% 100%)}
+.g2{background:repeating-radial-gradient(circle at 50% 50%,#e9a85a 0 10px,#d58a3a 10px 14px),#e9a85a}
+.g3{background:conic-gradient(var(--ink) 25%,#fff 0 50%,var(--ink) 0 75%,#fff 0) 0 0/40px 40px}
+.g3:after{content:"";position:absolute;inset:25%;border-radius:50%;background:var(--cherry);box-shadow:0 0 0 10px var(--chrome)}
+.g4{background:linear-gradient(180deg,var(--night),#3a1f3d)}
+.g4:after{content:"OPEN";position:absolute;inset:0;display:grid;place-items:center;font-family:Monoton,cursive;font-size:30px;color:var(--pink);text-shadow:0 0 12px var(--pink)}
+
+/* contact + footer */
+.contact{background:var(--cherry);color:#fff;text-align:center}
+.contact h2{font-size:40px}
+.contact p{color:#ffe2e6;margin:0 auto 20px;max-width:520px}
+footer{background:var(--night);color:#bdb6cc;text-align:center;font-size:13px;padding:28px 18px 70px}
+
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(10,8,16,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:70;max-width:560px;margin:0 auto;background:var(--paper);border-radius:28px 28px 0 0;
+  max-height:90vh;overflow:auto;transform:translateY(110%);visibility:hidden;transition:transform .55s cubic-bezier(.2,1.25,.35,1),visibility 0s .55s;padding:10px 20px 80px}
+.sheet.on{transform:none;visibility:visible;transition:transform .55s cubic-bezier(.2,1.25,.35,1),visibility 0s}
+.grab{width:46px;height:5px;border-radius:9px;background:#d9cbb6;margin:4px auto 12px}
+.sh-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.sh-head h3{font-size:24px}
+.x{width:38px;height:38px;border-radius:50%;background:#efe4d2;font-size:20px;font-weight:700}
+.stepper{display:flex;gap:6px;margin-bottom:16px}
+.stepper i{flex:1;height:5px;border-radius:9px;background:#eadcc6;transition:background .4s}
+.stepper i.on{background:var(--cherry)}
+.pane{display:none;animation:pin2 .45s cubic-bezier(.2,1.3,.4,1)}
+.pane.on{display:block}
+@keyframes pin2{from{opacity:0;transform:translateX(30px)}}
+.ev-pick{display:block;width:100%;text-align:left;padding:14px;border-radius:16px;border:2px solid #eadcc6;margin-bottom:10px;background:#fff}
+.ev-pick.sel{border-color:var(--cherry);background:#fff0f2}
+.ev-pick b{display:block;font-size:16px}
+.ev-pick small{color:var(--muted)}
+.screen{height:26px;border-radius:50% 50% 0 0/100% 100% 0 0;background:linear-gradient(180deg,var(--mint),transparent);text-align:center;font-size:11px;font-weight:800;letter-spacing:3px;color:var(--night);padding-top:4px;margin-bottom:14px}
+.seats{display:grid;grid-template-columns:18px repeat(8,1fr);gap:6px;align-items:center}
+.seats .rl{font-size:11px;font-weight:800;color:var(--muted)}
+.seat{aspect-ratio:1;border-radius:8px 8px 4px 4px;background:#fff;border:2px solid var(--mint2);transition:transform .3s cubic-bezier(.2,1.8,.4,1),background .2s}
+.seat.sel{background:var(--cherry);border-color:var(--cherry2);transform:scale(1.15)}
+.seat.taken{background:#d8d2c6;border-color:#c9c1b2;cursor:not-allowed}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin:12px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chip{flex:none;padding:10px 14px;border-radius:14px;border:2px solid #eadcc6;background:#fff;font-weight:700;font-size:14px;text-align:center}
+.chip.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cnt{display:flex;align-items:center;gap:14px}
+.cnt button{width:42px;height:42px;border-radius:12px;background:#efe4d2;font-size:22px;font-weight:800}
+.cnt b{font-size:20px;min-width:24px;text-align:center}
+.summary{background:#fff;border:2px dashed #e3d6c3;border-radius:14px;padding:12px 14px;font-size:14px;margin:12px 0}
+.done{text-align:center;padding:10px 0}
+.tick{width:110px;height:110px;margin:6px auto 12px}
+.tick circle{stroke:var(--mint2);stroke-width:6;fill:none;stroke-dasharray:300;stroke-dashoffset:300}
+.tick path{stroke:var(--cherry);stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80}
+.pane.on .tick circle{animation:draw .7s ease forwards}
+.pane.on .tick path{animation:draw .5s .55s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.done h3{font-size:30px;margin-bottom:6px}
+.done p{color:var(--muted);margin-bottom:16px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:80}
+/* owner */
+.tabs{display:flex;gap:6px;background:#efe4d2;border-radius:14px;padding:4px;margin-bottom:14px}
+.tabs button{flex:1;padding:9px 4px;border-radius:11px;font-weight:700;font-size:13px}
+.tabs button.on{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.entry{background:#fff;border-radius:16px;border:2px solid #eee2cf;padding:12px 14px;margin-bottom:10px}
+.entry.new{border-color:var(--mint2);animation:flash 1.2s}
+@keyframes flash{0%{background:#dff7f2}}
+.entry b{display:block}
+.entry small{color:var(--muted);display:block;margin-bottom:8px}
+.acts{display:flex;gap:8px}
+.acts a{flex:1;text-align:center;padding:8px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;background:var(--ink);color:#fff}
+.acts a:nth-child(2){background:var(--mint);color:var(--night)}
+.acts a:nth-child(3){background:var(--cherry)}
+.stat{display:flex;gap:10px;margin-bottom:14px}
+.stat div{flex:1;background:var(--night);color:#fff;border-radius:14px;padding:10px;text-align:center}
+.stat b{display:block;font-size:22px;font-family:Shrikhand,cursive;color:var(--mint)}
+.stat small{font-size:11px;color:#cfc9dc}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 .w{opacity:1;transform:none}
+  .tick circle,.tick path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false">
+<div class="wm" aria-hidden="true"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">US FOUR</a>
+    <nav class="nav">
+      <a href="#events">Events</a>
+      <a class="hide-s" href="#tea">Afternoon tea</a>
+      <a class="hide-s" href="#visit">Visit</a>
+      <button class="nav-o owner-btn" style="font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px" onclick="openOwner()">Owner view</button>
+    </nav>
+  </div>
+</header>
+
+<div id="top" class="hero">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="fallback" aria-hidden="true"><div class="cup"></div><div class="cream"></div><div class="cherry"></div></div>
+  <div class="wrap hero-copy">
+    <div class="neon">BAR · CAFÉ · DINER · SALE</div>
+    <h1><span class="w" style="animation-delay:.1s">Shakes,</span> <span class="w" style="animation-delay:.22s">stacks</span> <span class="w pink" style="animation-delay:.34s">&amp; movie</span> <span class="w pink" style="animation-delay:.46s">nights.</span></h1>
+    <p class="lead">Us Four is the retro diner-style bar and café on Marsland Road, Sale, near Brooklands. Pancakes, waffles, milkshakes and cocktails, plus events, afternoon tea and private functions you can now book right here.</p>
+    <div class="ctas">
+      <button class="btn red" onclick="openSeats()">Book event seats</button>
+      <a class="btn ghost" href="#tea">Afternoon tea</a>
+    </div>
+  </div>
+</div>
+<div class="checker"></div>
+<div class="ticker" aria-hidden="true"><div>
+  <span>★ Pancakes</span><span>★ Waffles</span><span>★ Milkshakes</span><span>★ Cocktails</span><span>★ Afternoon cream tea</span><span>★ Movie nights</span><span>★ Private functions</span><span>★ Dogs welcome</span>
+  <span>★ Pancakes</span><span>★ Waffles</span><span>★ Milkshakes</span><span>★ Cocktails</span><span>★ Afternoon cream tea</span><span>★ Movie nights</span><span>★ Private functions</span><span>★ Dogs welcome</span>
+</div></div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="kicker rv">What we do</div>
+    <h2 class="rv">A little diner with a big calendar</h2>
+    <p class="sub rv">Breakfast through to evening drinks, with something on most weeks. Here is what Us Four is known for.</p>
+    <div class="about-grid">
+      <div class="pill-card rv tilt"><div class="ic" style="background:var(--pink)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d1b26" stroke-width="2.2"><path d="M6 8h12l-1.5 13h-9z"/><path d="M13 8l3-6"/></svg></div><h3>Diner food &amp; shakes</h3><p>Pancakes, waffles, hot dogs, thick shakes and coffee, from morning onwards.</p></div>
+      <div class="pill-card rv tilt"><div class="ic" style="background:var(--mint)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d1b26" stroke-width="2.2"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><h3>Events &amp; movie nights</h3><p>Festive film showings and social nights. Pick your seats online, no waiting for a reply.</p></div>
+      <div class="pill-card rv tilt"><div class="ic" style="background:var(--butter)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d1b26" stroke-width="2.2"><path d="M4 10h13v4a6 6 0 01-6 6h-1a6 6 0 01-6-6z"/><path d="M17 11h2a2 2 0 010 4h-2"/></svg></div><h3>Afternoon tea &amp; functions</h3><p>Afternoon cream tea for a catch-up, and the whole place for your birthday, shower or work do.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <div class="kicker rv" style="color:var(--mint)">What's on</div>
+    <h2 class="rv">Events · book your seats</h2>
+    <p class="sub rv">Booking essential? Now it's one tap. Choose the event, tap your seats on the map, done. Event names marked "example event" are placeholders until Us Four adds its real line-up.</p>
+    <div class="ev-list">
+      <div class="ticket rv tilt"><span class="tag real">Christmas</span><h3>Christmas movie night</h3><div class="meta">Festive film on the big screen · film title, date and time: example</div><div class="left" id="left-0">Seats left: 26 of 40</div><div class="dash"></div><button class="btn mint full" data-step="1" onclick="openSeats(0)">Choose seats</button></div>
+      <div class="ticket rv tilt"><span class="tag ex">Example event</span><h3>Festive cocktail evening</h3><div class="meta">Example event · date and time: example</div><div class="left" id="left-1">Seats left: 31 of 40</div><div class="dash"></div><button class="btn mint full" onclick="openSeats(1)">Choose seats</button></div>
+      <div class="ticket rv tilt"><span class="tag ex">Example event</span><h3>New Year pancake brunch</h3><div class="meta">Example event · date and time: example</div><div class="left" id="left-2">Seats left: 22 of 40</div><div class="dash"></div><button class="btn mint full" onclick="openSeats(2)">Choose seats</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="kicker rv">On the menu</div>
+    <h2 class="rv">Diner favourites</h2>
+    <p class="sub rv">A taste of what's served, from items listed publicly for Us Four. Ask in the café for today's full menu.</p>
+    <div class="menu-grid">
+      <div class="mi rv"><div class="dot" style="background:radial-gradient(circle at 50% 40%,#ffe2a3 0 30%,#e0a24b 31% 60%,#c47d2c 61%)"></div><div><h4>Pancakes</h4><p>Stacked high, the diner classic.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:repeating-linear-gradient(45deg,#e9b264 0 6px,#cf9142 6px 9px)"></div><div><h4>Waffles</h4><p>Golden and crisp, sweet toppings.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:linear-gradient(180deg,#fff 0 30%,var(--pink) 30%)"></div><div><h4>Milkshakes</h4><p>Including a chocolate bar shake.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:linear-gradient(90deg,#f2c27a 0 20%,#c2452d 20% 80%,#f2c27a 80%)"></div><div><h4>Hot dogs</h4><p>Proper diner dogs.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:radial-gradient(circle at 50% 50%,#fff9ec 0 35%,#d9b27c 36% 55%,#fff 56%)"></div><div><h4>Afternoon cream tea</h4><p>Tea and scones, booked below.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:linear-gradient(160deg,#a8e6cf,#3fb4a2)"></div><div><h4>Cocktails, gin &amp; coolers</h4><p>Gin and tonic, Irish coffee and fresh coolers.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:radial-gradient(circle,#f3d27a 0 40%,#e8b64a 41%)"></div><div><h4>Coffee &amp; turmeric latte</h4><p>Cappuccinos, lattes and smoothies.</p></div></div>
+      <div class="mi rv"><div class="dot" style="background:radial-gradient(circle at 50% 50%,#b8452f 0 30%,#d9a066 31%)"></div><div><h4>Jacket potato with chilli</h4><p>Something hearty for lunch.</p></div></div>
+    </div>
+    <p class="note rv">No prices shown in this preview. Menu items from public listings; the real site would use Us Four's own menu.</p>
+  </div>
+</section>
+
+<div class="checker"></div>
+
+<section id="tea">
+  <div class="wrap">
+    <div class="kicker rv">Book &amp; enquire</div>
+    <h2 class="rv">Afternoon tea &amp; private functions</h2>
+    <p class="sub rv">No more scrolling through highlights or waiting on a DM. Book afternoon tea in a few taps, or send a proper functions enquiry the owner can call back from.</p>
+    <div class="duo">
+      <div class="panel rv">
+        <h3>Afternoon tea</h3>
+        <p>Pick a day, a time and how many of you.</p>
+        <button class="btn red full" onclick="openTea()">Book afternoon tea</button>
+        <div class="demo">Demo only: nothing is sent or charged.</div>
+      </div>
+      <div class="panel mintsh rv" id="fnPanel">
+        <h3>Private functions</h3>
+        <p>Birthdays, baby showers, work dos, wakes. Tell us what you're planning.</p>
+        <form id="fnForm" onsubmit="return sendFn(event)" novalidate>
+          <label class="f" for="fType">Type of event</label>
+          <select class="inp" id="fType"><option>Birthday party</option><option>Baby shower</option><option>Work do</option><option>Christmas party</option><option>Other</option></select>
+          <div class="row2">
+            <div><label class="f" for="fDate">Date</label><input class="inp" id="fDate" type="date"></div>
+            <div><label class="f" for="fGuests">Guests</label><input class="inp" id="fGuests" type="number" min="1" placeholder="e.g. 25"></div>
+          </div>
+          <label class="f" for="fDetails">Details</label>
+          <textarea class="inp" id="fDetails" placeholder="Food, drinks, timings, anything else"></textarea>
+          <label class="f" for="fName">Your name</label><input class="inp" id="fName" placeholder="Your name">
+          <div class="row2">
+            <div><label class="f" for="fMob">Mobile</label><input class="inp" id="fMob" type="tel" placeholder="07700 900123"></div>
+            <div><label class="f" for="fEmail">Email</label><input class="inp" id="fEmail" type="email" placeholder="name@example.com"></div>
+          </div>
+          <div class="err" id="fErr"></div>
+          <button class="btn dark full" type="submit">Send enquiry</button>
+          <div class="demo">Demo only: nothing is sent or charged.</div>
+        </form>
+        <div class="done" id="fnDone" style="display:none">
+          <svg class="tick" viewBox="0 0 110 110"><circle cx="55" cy="55" r="46"/><path d="M34 57l14 14 28-30"/></svg>
+          <h3>Thanks ✓</h3><p>Your enquiry is with Us Four. They'll call or email you back.</p>
+          <button class="btn mint" onclick="resetFn()">Send another</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="background:#fff">
+  <div class="wrap">
+    <div class="kicker rv">Visit</div>
+    <h2 class="rv">Hours &amp; where to find us</h2>
+    <div class="duo">
+      <div class="hours rv" id="hours">
+        <div data-d="1"><span>Monday</span><span>8:30am – 5pm</span></div>
+        <div data-d="2"><span>Tuesday</span><span>8:30am – 5pm</span></div>
+        <div data-d="3"><span>Wednesday</span><span>8:30am – 5pm</span></div>
+        <div data-d="4"><span>Thursday</span><span>8:30am – 5pm</span></div>
+        <div data-d="5"><span>Friday</span><span>8:30am – 7pm</span></div>
+        <div data-d="6"><span>Saturday</span><span>9:30am – 7pm</span></div>
+        <div data-d="0"><span>Sunday</span><span>9:30am – 5pm</span></div>
+      </div>
+      <div class="rv">
+        <div class="map"><div class="pin"></div><div class="lbl">Us Four · Marsland Road</div></div>
+        <p style="margin:14px 0 12px">245 Marsland Road, Sale M33 7UJ. A short walk from Brooklands Metrolink. Dogs welcome.</p>
+        <a class="btn red" href="https://www.google.com/maps/search/?api=1&query=Us+Four+Marsland+Road+Sale" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <p class="note">Hours as listed publicly; event and holiday hours may differ.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="kicker rv">The vibe</div>
+    <h2 class="rv">Retro, bright, made for photos</h2>
+    <div class="gal">
+      <div class="g g1 rv"><span>Shakes</span></div>
+      <div class="g g2 rv"><span>Stacks</span></div>
+      <div class="g g3 rv"><span>Diner floor</span></div>
+      <div class="g g4 rv"><span>Neon nights</span></div>
+    </div>
+    <p class="note">Illustrations only. The real site would use Us Four's own photos.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2 class="rv">Come and see us</h2>
+    <p class="rv">Book a seat, book afternoon tea or ask about a private do. Or just pop in for a shake.</p>
+    <div class="ctas" style="justify-content:center">
+      <button class="btn dark" onclick="openSeats()">Book event seats</button>
+      <a class="btn mint" href="#fnPanel">Functions enquiry</a>
+    </div>
+  </div>
+</section>
+
+<footer>Free preview made for Us Four by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+
+<!-- sheet -->
+<div class="scrim" id="scrim" onclick="closeSheet()"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+
+  <!-- seats flow -->
+  <div id="seatFlow" class="flow">
+    <div class="sh-head"><h3 id="seatTitle">Book event seats</h3><button class="x" onclick="closeSheet()" aria-label="Close">×</button></div>
+    <div class="stepper"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="pane on" data-p="0">
+      <p style="margin-bottom:10px;color:var(--muted)">1. Pick an event</p>
+      <button class="ev-pick" onclick="pickEv(0)"><b>Christmas movie night</b><small>Film, date and time: example</small></button>
+      <button class="ev-pick" onclick="pickEv(1)"><b>Festive cocktail evening</b><small>Example event</small></button>
+      <button class="ev-pick" onclick="pickEv(2)"><b>New Year pancake brunch</b><small>Example event</small></button>
+    </div>
+    <div class="pane" data-p="1">
+      <p style="margin-bottom:10px;color:var(--muted)">2. Tap your seats <span id="evName" style="font-weight:700;color:var(--ink)"></span></p>
+      <div class="screen">SCREEN</div>
+      <div class="seats" id="seatGrid"></div>
+      <div class="legend"><span><i style="background:#fff;border:2px solid var(--mint2)"></i>Free</span><span><i style="background:var(--cherry)"></i>Yours</span><span><i style="background:#d8d2c6"></i>Taken</span></div>
+      <div class="summary" id="seatSum">No seats picked yet.</div>
+      <div class="err" id="sErr"></div>
+      <button class="btn red full" data-step="5" onclick="toDetails()">Continue</button>
+    </div>
+    <div class="pane" data-p="2">
+      <p style="margin-bottom:6px;color:var(--muted)">3. Your details</p>
+      <div class="summary" id="seatSum2"></div>
+      <label class="f" for="sName">Name</label><input class="inp" id="sName" placeholder="Your name" data-step="6" data-fill="Customer 4">
+      <label class="f" for="sMob">Mobile</label><input class="inp" id="sMob" type="tel" placeholder="07700 900123" data-step="7" data-fill="07700 900404">
+      <label class="f" for="sEmail">Email</label><input class="inp" id="sEmail" type="email" placeholder="name@example.com" data-step="8" data-fill="name@example.com">
+      <div class="err" id="dErr"></div>
+      <button class="btn red full" data-step="9" onclick="confirmSeats()">Confirm seats</button>
+      <div class="demo">Demo only: nothing is sent or charged.</div>
+    </div>
+    <div class="pane" data-p="3">
+      <div class="done">
+        <svg class="tick" viewBox="0 0 110 110"><circle cx="55" cy="55" r="46"/><path d="M34 57l14 14 28-30"/></svg>
+        <h3>Booked ✓</h3>
+        <p id="bookedTxt">Your seats are saved. A confirmation would go to your phone and email.</p>
+        <button class="btn mint full" data-step="10" onclick="openOwner()">See it in the Owner view</button>
+        <div style="height:10px"></div>
+        <button class="btn dark full" onclick="closeSheet()">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- tea flow -->
+  <div id="teaFlow" class="flow" style="display:none">
+    <div class="sh-head"><h3>Afternoon tea</h3><button class="x" onclick="closeSheet()" aria-label="Close">×</button></div>
+    <div class="stepper"><i class="on"></i><i></i><i></i></div>
+    <div class="pane on" data-p="0">
+      <label class="f">Day</label><div class="chips" id="teaDays"></div>
+      <label class="f">Time</label><div class="chips" id="teaTimes"></div>
+      <label class="f">Guests</label>
+      <div class="cnt"><button onclick="guests(-1)" aria-label="Fewer">−</button><b id="gNum">2</b><button onclick="guests(1)" aria-label="More">+</button></div>
+      <div class="err" id="tErr"></div>
+      <button class="btn red full" onclick="teaNext()">Continue</button>
+    </div>
+    <div class="pane" data-p="1">
+      <div class="summary" id="teaSum"></div>
+      <label class="f" for="tName">Name</label><input class="inp" id="tName" placeholder="Your name">
+      <label class="f" for="tMob">Mobile</label><input class="inp" id="tMob" type="tel" placeholder="07700 900123">
+      <label class="f" for="tEmail">Email</label><input class="inp" id="tEmail" type="email" placeholder="name@example.com">
+      <label class="f" for="tNote">Anything we should know?</label><input class="inp" id="tNote" placeholder="Birthday, allergies, dog coming too">
+      <div class="err" id="t2Err"></div>
+      <button class="btn red full" onclick="teaConfirm()">Book afternoon tea</button>
+      <button class="btn dark full" style="margin-top:10px" onclick="teaBack()">Back</button>
+      <div class="demo">Demo only: nothing is sent or charged.</div>
+    </div>
+    <div class="pane" data-p="2">
+      <div class="done">
+        <svg class="tick" viewBox="0 0 110 110"><circle cx="55" cy="55" r="46"/><path d="M34 57l14 14 28-30"/></svg>
+        <h3>Booked ✓</h3><p id="teaDone">Your table is booked.</p>
+        <button class="btn mint full" onclick="openOwner('tea')">See it in the Owner view</button>
+        <div style="height:10px"></div>
+        <button class="btn dark full" onclick="closeSheet()">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- owner -->
+  <div id="ownerFlow" class="flow" style="display:none">
+    <div class="sh-head"><h3>Owner view</h3><button class="x" onclick="closeSheet()" aria-label="Close">×</button></div>
+    <p style="color:var(--muted);font-size:14px;margin-bottom:12px">Today's demo bookings and enquiries. Only the owner would see this.</p>
+    <div class="stat"><div><b id="stSeats">0</b><small>seat bookings</small></div><div><b id="stTea">0</b><small>afternoon teas</small></div><div><b id="stFn">0</b><small>enquiries</small></div></div>
+    <div class="tabs"><button class="on" data-t="seats" onclick="tab('seats')">Event seats</button><button data-t="tea" onclick="tab('tea')">Afternoon tea</button><button data-t="fn" onclick="tab('fn')">Functions</button></div>
+    <div id="ownerList"></div>
+    <div class="demo">Demo entries only. Example contact details are not real.</div>
+  </div>
+</div>
+
+<canvas class="confetti" id="conf"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = s => document.querySelector(s);
+const EVENTS = ['Christmas movie night','Festive cocktail evening (example event)','New Year pancake brunch (example event)'];
+const ROWS = 'ABCDE';
+const seatState = [0,1,2].map(i => {
+  const taken = new Set(), n = [14,9,18][i];
+  for (let k = 0; k < 40 && taken.size < n; k++) { const s = (k * 7 + i * 5 + 3) % 40; if (Math.floor(s / 8) !== 2 || s % 8 > 3) taken.add(s); }
+  return taken;
+});
+const DATA = {
+  seats: [
+    {who:'Customer 1', tel:'07700 900111', mail:'name@example.com', what:'Christmas movie night · seats B3, B4'},
+    {who:'Customer 2', tel:'07700 900222', mail:'name@example.com', what:'Christmas movie night · seats D6, D7, D8'}
+  ],
+  tea: [{who:'Customer 3', tel:'07700 900333', mail:'name@example.com', what:'Afternoon tea · Sat 2pm · 4 guests'}],
+  fn: [{who:'Customer 5', tel:'07700 900555', mail:'name@example.com', what:'Birthday party · 30 guests · example date'}]
+};
+let cur = {ev:null, seats:[]}, curTab = 'seats', newKey = null;
+
+/* sheet */
+function showFlow(id){
+  document.querySelectorAll('.flow').forEach(f => f.style.display = f.id === id ? 'block' : 'none');
+  $('#scrim').classList.add('on'); $('#sheet').classList.add('on'); $('#sheet').scrollTop = 0;
+}
+function closeSheet(){ $('#scrim').classList.remove('on'); $('#sheet').classList.remove('on'); if (window.kick3d) kick3d(); }
+function pane(flow, p){
+  const f = $('#' + flow);
+  f.querySelectorAll('.pane').forEach(x => x.classList.toggle('on', +x.dataset.p === p));
+  f.querySelectorAll('.stepper i').forEach((x, i) => x.classList.toggle('on', i <= p));
+  $('#sheet').scrollTop = 0;
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+
+/* seats */
+function openSeats(i){
+  cur = {ev:null, seats:[]};
+  showFlow('seatFlow'); pane('seatFlow', 0);
+  document.querySelectorAll('.ev-pick').forEach(b => b.classList.remove('sel'));
+  if (typeof i === 'number') pickEv(i);
+}
+function pickEv(i){
+  cur.ev = i; cur.seats = [];
+  document.querySelectorAll('.ev-pick').forEach((b, k) => b.classList.toggle('sel', k === i));
+  $('#evName').textContent = '· ' + EVENTS[i];
+  buildGrid(); setTimeout(() => pane('seatFlow', 1), typeof i === 'number' ? 250 : 0);
+}
+function buildGrid(){
+  const g = $('#seatGrid'); g.innerHTML = ''; $('#sErr').textContent = '';
+  const taken = seatState[cur.ev];
+  let firstFree = 0;
+  for (let r = 0; r < 5; r++){
+    const l = document.createElement('div'); l.className = 'rl'; l.textContent = ROWS[r]; g.appendChild(l);
+    for (let c = 0; c < 8; c++){
+      const idx = r * 8 + c, b = document.createElement('button');
+      b.className = 'seat' + (taken.has(idx) ? ' taken' : '');
+      b.setAttribute('aria-label', 'Seat ' + ROWS[r] + (c + 1) + (taken.has(idx) ? ' taken' : ''));
+      if (taken.has(idx)) b.disabled = true;
+      else {
+        if (r >= 1 && firstFree < 2 && (r === 2)) { firstFree++; b.dataset.step = firstFree === 1 ? '3' : '4'; }
+        b.onclick = () => toggleSeat(idx, b);
+      }
+      g.appendChild(b);
+    }
+  }
+  sumSeats();
+}
+function seatName(i){ return ROWS[Math.floor(i / 8)] + (i % 8 + 1); }
+function toggleSeat(i, b){
+  const k = cur.seats.indexOf(i);
+  if (k >= 0) cur.seats.splice(k, 1); else { if (cur.seats.length >= 6) { $('#sErr').textContent = 'Up to 6 seats per booking.'; return; } cur.seats.push(i); }
+  b.classList.toggle('sel'); $('#sErr').textContent = ''; sumSeats();
+}
+function sumSeats(){
+  const t = cur.seats.length ? cur.seats.length + ' seat' + (cur.seats.length > 1 ? 's' : '') + ': ' + cur.seats.map(seatName).join(', ') : 'No seats picked yet.';
+  $('#seatSum').textContent = t;
+}
+function toDetails(){
+  if (!cur.seats.length){ $('#sErr').textContent = 'Tap at least one free seat.'; shake('#seatGrid'); return; }
+  $('#seatSum2').textContent = EVENTS[cur.ev] + ' · ' + cur.seats.map(seatName).join(', ');
+  pane('seatFlow', 2);
+}
+function okMob(v){ return /^0\d{4}\s?\d{6}$/.test(v.replace(/\s+/g, ' ').trim()) || /^\+?\d[\d\s]{9,14}$/.test(v.trim()); }
+function okMail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }
+function confirmSeats(){
+  const n = $('#sName').value.trim(), m = $('#sMob').value.trim(), e = $('#sEmail').value.trim();
+  if (!n || !okMob(m) || !okMail(e)){ $('#dErr').textContent = !n ? 'Please add your name.' : !okMob(m) ? 'Please add a UK mobile number.' : 'Please add a valid email.'; shake('#seatFlow .pane.on'); return; }
+  $('#dErr').textContent = '';
+  cur.seats.forEach(s => seatState[cur.ev].add(s));
+  const left = 40 - seatState[cur.ev].size; const el = $('#left-' + cur.ev); if (el) el.textContent = 'Seats left: ' + left + ' of 40';
+  DATA.seats.unshift({who:n, tel:m, mail:e, what:EVENTS[cur.ev] + ' · seats ' + cur.seats.map(seatName).join(', '), fresh:true});
+  newKey = 'seats';
+  $('#bookedTxt').textContent = cur.seats.length + ' seat' + (cur.seats.length > 1 ? 's' : '') + ' (' + cur.seats.map(seatName).join(', ') + ') saved for ' + n + '. A confirmation would go to your phone and email.';
+  ['#sName','#sMob','#sEmail'].forEach(s => $(s).value = '');
+  pane('seatFlow', 3); confetti();
+}
+
+/* afternoon tea */
+const tea = {day:null, time:null, g:2};
+function openTea(){
+  tea.day = null; tea.time = null; tea.g = 2; $('#gNum').textContent = 2; $('#tErr').textContent = '';
+  const days = $('#teaDays'); days.innerHTML = '';
+  const d0 = new Date();
+  for (let i = 1; i <= 7; i++){
+    const d = new Date(d0); d.setDate(d0.getDate() + i);
+    const lbl = d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
+    const b = document.createElement('button'); b.className = 'chip'; b.textContent = lbl;
+    b.onclick = () => { tea.day = lbl; days.querySelectorAll('.chip').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); $('#tErr').textContent = ''; };
+    days.appendChild(b);
+  }
+  const times = $('#teaTimes'); times.innerHTML = '';
+  ['12:00','13:00','14:00','15:00'].forEach((t, k) => {
+    const b = document.createElement('button'); b.className = 'chip'; b.textContent = t;
+    if (k === 1){ b.disabled = true; b.style.opacity = .4; b.title = 'Fully booked'; b.textContent = t + ' full'; }
+    else b.onclick = () => { tea.time = t; times.querySelectorAll('.chip').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); $('#tErr').textContent = ''; };
+    times.appendChild(b);
+  });
+  showFlow('teaFlow'); pane('teaFlow', 0);
+}
+function guests(d){ tea.g = Math.max(1, Math.min(12, tea.g + d)); $('#gNum').textContent = tea.g; const b = $('#gNum'); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); }
+function teaNext(){
+  if (!tea.day || !tea.time){ $('#tErr').textContent = !tea.day ? 'Pick a day first.' : 'Pick a time.'; shake('#teaFlow .pane.on'); return; }
+  $('#teaSum').textContent = 'Afternoon tea · ' + tea.day + ' · ' + tea.time + ' · ' + tea.g + ' guest' + (tea.g > 1 ? 's' : '');
+  pane('teaFlow', 1);
+}
+function teaBack(){ pane('teaFlow', 0); }
+function teaConfirm(){
+  const n = $('#tName').value.trim(), m = $('#tMob').value.trim(), e = $('#tEmail').value.trim();
+  if (!n || !okMob(m) || !okMail(e)){ $('#t2Err').textContent = !n ? 'Please add your name.' : !okMob(m) ? 'Please add a UK mobile number.' : 'Please add a valid email.'; shake('#teaFlow .pane.on'); return; }
+  $('#t2Err').textContent = '';
+  DATA.tea.unshift({who:n, tel:m, mail:e, what:'Afternoon tea · ' + tea.day + ' ' + tea.time + ' · ' + tea.g + ' guests', fresh:true});
+  newKey = 'tea';
+  $('#teaDone').textContent = 'Table for ' + tea.g + ' on ' + tea.day + ' at ' + tea.time + '. A confirmation would go to your phone and email.';
+  ['#tName','#tMob','#tEmail','#tNote'].forEach(s => $(s).value = '');
+  pane('teaFlow', 2); confetti();
+}
+
+/* functions */
+function sendFn(ev){
+  ev.preventDefault();
+  const n = $('#fName').value.trim(), m = $('#fMob').value.trim(), e = $('#fEmail').value.trim(), g = $('#fGuests').value, d = $('#fDate').value;
+  let msg = '';
+  if (!d) msg = 'Pick a date.'; else if (!g || +g < 1) msg = 'How many guests?'; else if (!n) msg = 'Please add your name.'; else if (!okMob(m)) msg = 'Please add a UK mobile number.'; else if (!okMail(e)) msg = 'Please add a valid email.';
+  if (msg){ $('#fErr').textContent = msg; shake('#fnPanel'); return false; }
+  const date = new Date(d).toLocaleDateString('en-GB', {day:'numeric', month:'short'});
+  DATA.fn.unshift({who:n, tel:m, mail:e, what:$('#fType').value + ' · ' + g + ' guests · ' + date, fresh:true});
+  newKey = 'fn';
+  $('#fnForm').style.display = 'none'; $('#fnDone').style.display = 'block';
+  $('#fnDone').classList.add('pane','on'); confetti();
+  return false;
+}
+function resetFn(){ $('#fnForm').reset(); $('#fErr').textContent = ''; $('#fnDone').style.display = 'none'; $('#fnDone').classList.remove('on'); $('#fnForm').style.display = 'block'; }
+
+/* owner */
+function openOwner(t){ showFlow('ownerFlow'); tab(t || newKey || 'seats'); }
+function tab(t){
+  curTab = t;
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  $('#stSeats').textContent = DATA.seats.length; $('#stTea').textContent = DATA.tea.length; $('#stFn').textContent = DATA.fn.length;
+  const L = $('#ownerList'); L.innerHTML = '';
+  DATA[t].forEach(x => {
+    const raw = x.tel.replace(/\s/g, '');
+    const d = document.createElement('div'); d.className = 'entry' + (x.fresh ? ' new' : '');
+    d.innerHTML = '<b></b><small></small><div class="acts"><a>Call</a><a>Text</a><a>Email</a></div>';
+    d.querySelector('b').textContent = x.who + (x.fresh ? '  · new' : '');
+    d.querySelector('small').textContent = x.what + ' · ' + x.tel;
+    const a = d.querySelectorAll('a');
+    a[0].href = 'tel:' + raw; a[1].href = 'sms:' + raw; a[2].href = 'mailto:' + x.mail;
+    L.appendChild(d);
+  });
+}
+
+/* helpers */
+function shake(sel){ const el = $(sel); if (!el) return; el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); }
+function confetti(){
+  if (reduce) return;
+  const c = $('#conf'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#d7263d','#7fd8c8','#ffd166','#ff8fb1','#1d1b26'];
+  const P = Array.from({length:90}, () => ({x:innerWidth / 2, y:innerHeight * .45, vx:(Math.random() - .5) * 12, vy:-Math.random() * 12 - 4, r:Math.random() * 6 + 3, c:cols[Math.random() * 5 | 0], a:Math.random() * 6}));
+  let f = 0;
+  (function loop(){
+    x.clearRect(0, 0, c.width, c.height);
+    P.forEach(p => { p.x += p.vx; p.y += p.vy; p.vy += .35; p.a += .2; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.c; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); });
+    if (++f < 110) requestAnimationFrame(loop); else x.clearRect(0, 0, c.width, c.height);
+  })();
+}
+// today in hours
+const td = new Date().getDay(); const hr = document.querySelector('#hours [data-d="' + td + '"]'); if (hr) hr.classList.add('today');
+// reveal
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12}) : null;
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io ? io.observe(el) : el.classList.add('in'); });
+// tilt cards
+if (!reduce) document.querySelectorAll('.tilt').forEach(c => {
+  c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(700px) rotateY(${px * 10}deg) rotateX(${-py * 10}deg)`; });
+  c.addEventListener('pointerleave', () => c.style.transform = '');
+});
+
+/* three.js milkshake */
+(function(){
+  const cv = $('#gl');
+  try {
+    if (!window.THREE) throw 0;
+    const R = new THREE.WebGLRenderer({canvas:cv, antialias:true, alpha:true});
+    R.setPixelRatio(Math.min(devicePixelRatio, 2));
+    const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(35, 1, .1, 100); C.position.set(0, .9, 10.5);
+    S.add(new THREE.AmbientLight(0xffffff, .55));
+    const k = new THREE.DirectionalLight(0xffffff, .9); k.position.set(3, 5, 4); S.add(k);
+    const pinkL = new THREE.PointLight(0xff8fb1, 1.2, 20); pinkL.position.set(-3, 1, 3); S.add(pinkL);
+    const mintL = new THREE.PointLight(0x7fd8c8, 1.1, 20); mintL.position.set(3, -1, 2); S.add(mintL);
+    const G = new THREE.Group(); S.add(G);
+    // glass
+    const pts = []; [[.55,-1.6],[.62,-1.5],[.7,-.4],[1.0,.6],[1.15,1.2],[1.18,1.25]].forEach(p => pts.push(new THREE.Vector2(p[0], p[1])));
+    const glass = new THREE.Mesh(new THREE.LatheGeometry(pts, 48), new THREE.MeshPhongMaterial({color:0xeaf6ff, transparent:true, opacity:.28, shininess:120, side:THREE.DoubleSide}));
+    G.add(glass);
+    const sp = []; [[.5,-1.5],[.6,-.45],[.92,.6],[1.05,1.05],[0,1.05]].forEach(p => sp.push(new THREE.Vector2(p[0], p[1])));
+    sp.unshift(new THREE.Vector2(0, -1.5));
+    const shake = new THREE.Mesh(new THREE.LatheGeometry(sp, 48), new THREE.MeshPhongMaterial({color:0xff8fb1, shininess:40}));
+    G.add(shake);
+    // base
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(.85, .95, .18, 40), new THREE.MeshPhongMaterial({color:0xc9d2db, shininess:150, specular:0xffffff}));
+    base.position.y = -1.7; G.add(base);
+    const stem = new THREE.Mesh(new THREE.CylinderGeometry(.18, .25, .2, 24), base.material); stem.position.y = -1.55; G.add(stem);
+    // cream swirls
+    const cm = new THREE.MeshPhongMaterial({color:0xfffaf0, shininess:20});
+    [[0,1.25,0,.85],[.35,1.55,.1,.6],[-.3,1.6,-.1,.58],[0,1.9,0,.5],[0,2.2,0,.32]].forEach(c => { const m = new THREE.Mesh(new THREE.SphereGeometry(c[3], 32, 24), cm); m.position.set(c[0], c[1], c[2]); m.scale.y = .8; G.add(m); });
+    // cherry
+    const ch = new THREE.Mesh(new THREE.SphereGeometry(.24, 32, 24), new THREE.MeshPhongMaterial({color:0xd7263d, shininess:120, specular:0xffffff}));
+    ch.position.set(.05, 2.55, 0); G.add(ch);
+    const stc = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, .5, 8), new THREE.MeshPhongMaterial({color:0x4a7a2a}));
+    stc.position.set(.15, 2.85, 0); stc.rotation.z = -.4; G.add(stc);
+    // striped straw
+    const tc = document.createElement('canvas'); tc.width = 64; tc.height = 256; const tx = tc.getContext('2d');
+    for (let i = 0; i < 16; i++){ tx.fillStyle = i % 2 ? '#ffffff' : '#d7263d'; tx.fillRect(0, i * 16, 64, 16); }
+    const straw = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, 3.4, 16), new THREE.MeshPhongMaterial({map:new THREE.CanvasTexture(tc)}));
+    straw.position.set(-.5, 1.9, .2); straw.rotation.z = .3; G.add(straw);
+    // sprinkles
+    const cols = [0xffd166, 0x7fd8c8, 0xd7263d, 0x3fb4a2];
+    for (let i = 0; i < 26; i++){ const s = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, .16, 6), new THREE.MeshPhongMaterial({color:cols[i % 4]}));
+      const a = Math.random() * Math.PI * 2, r = Math.random() * .7; s.position.set(Math.cos(a) * r, 1.55 + Math.random() * .7, Math.sin(a) * r + .25); s.rotation.set(Math.random() * 3, Math.random() * 3, Math.random() * 3); G.add(s); }
+    // floating orbs
+    const orbs = [];
+    for (let i = 0; i < 7; i++){ const o = new THREE.Mesh(new THREE.SphereGeometry(.12 + Math.random() * .12, 16, 12), new THREE.MeshPhongMaterial({color:cols[i % 4], emissive:cols[i % 4], emissiveIntensity:.25})); o.position.set((Math.random() - .5) * 6, (Math.random() - .5) * 4, (Math.random() - .5) * 2 - 1); o.userData.p = Math.random() * 6; S.add(o); orbs.push(o); }
+    G.position.y = -.2;
+    let tx2 = 0, ty2 = 0;
+    addEventListener('pointermove', e => { tx2 = (e.clientX / innerWidth - .5); ty2 = (e.clientY / innerHeight - .5); });
+    addEventListener('deviceorientation', e => { if (e.gamma != null){ tx2 = e.gamma / 60; ty2 = (e.beta - 45) / 90; } });
+    function size(){ const w = cv.clientWidth, h = cv.clientHeight; R.setSize(w, h, false); C.aspect = w / h; C.updateProjectionMatrix(); }
+    size(); addEventListener('resize', size);
+    let t = 0, heroVis = true, running = false;
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { heroVis = es[0].isIntersecting; kick(); }).observe(cv);
+    window.kick3d = kick;
+    function kick(){ if (!running && heroVis && !$('#sheet').classList.contains('on')) { running = true; requestAnimationFrame(loop); } }
+    function loop(){
+      if (!heroVis || $('#sheet').classList.contains('on')) { running = false; return; }
+      t += reduce ? 0 : .01;
+      G.rotation.y = t * .6 + tx2 * .8; G.rotation.x = ty2 * .3; G.position.y = -.2 + Math.sin(t * 1.5) * .12;
+      orbs.forEach(o => { o.position.y += Math.sin(t * 2 + o.userData.p) * .004; });
+      R.render(S, C); requestAnimationFrame(loop);
+    }
+    kick();
+  } catch (e) { console.warn('3D fallback', e && e.message); document.querySelector('.hero').classList.add('no-gl'); cv.style.display = 'none'; }
+})();
+</script>
+</body>
+</html>

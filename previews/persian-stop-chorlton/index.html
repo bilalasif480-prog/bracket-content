@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d2a33">
+<title>The Persian Stop · Chorlton · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--lapis:#0d2a33;--teal:#12606b;--turq:#2fa7a0;--saffron:#f2a51a;--gold:#d9b35b;--pom:#b3203a;--rose:#e9c3b6;--cream:#fbf5ea;--paper:#f4ead8;--ink:#1d1a17;--muted:#6f6457;--line:#e3d5bd;--ok:#2a9d6b;--spring:cubic-bezier(.2,.9,.25,1.2);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--lapis);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text;font-family:inherit}
+.site{max-width:560px;margin:0 auto;background:var(--cream);position:relative;overflow:hidden;padding-bottom:70px}
+h1,h2,h3,.mar{font-family:Marcellus,Georgia,serif;font-weight:400}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:90;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='210'><text x='10' y='130' transform='rotate(-30 140 105)' font-family='Arial' font-weight='900' font-size='21' fill='rgba(13,42,51,0.07)'>BRACKET PREVIEW</text></svg>")}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:95;display:flex;gap:7px;align-items:center;background:rgba(20,18,16,.93);color:#fff;font:600 12px Outfit;padding:9px 15px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.35);white-space:nowrap;text-decoration:none}
+.badge i{color:#ec3013;font-style:normal;font-weight:800}.badge span{opacity:.7;font-weight:400}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:rgba(13,42,51,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--paper)}
+.brand{font:20px Marcellus;color:#fff;letter-spacing:.3px}.brand b{color:var(--saffron);font-weight:400}
+.nav-r{display:flex;gap:8px}
+.chip{border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font:500 13px Outfit;padding:8px 12px;border-radius:20px;cursor:pointer;transition:transform .35s var(--spring),background .2s}
+.chip:active{transform:scale(.92)}
+.chip.gold{background:var(--saffron);border-color:var(--saffron);color:var(--lapis);font-weight:700}
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 50% 0%,#1b4f5a 0%,var(--lapis) 65%);color:#fff;padding:22px 20px 34px;overflow:hidden}
+.hero>*{position:relative}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='M30 4 L36 24 L56 30 L36 36 L30 56 L24 36 L4 30 L24 24 Z' fill='none' stroke='%23d9b35b' stroke-width='1.2'/></svg>")}
+.arch{position:relative;margin:4px auto 0;width:min(300px,78vw);height:min(330px,86vw);border-radius:150px 150px 18px 18px;border:2px solid var(--gold);background:radial-gradient(circle at 50% 40%,rgba(242,165,26,.25),transparent 60%),linear-gradient(#173f49,#0b222a);overflow:hidden;box-shadow:0 0 0 7px rgba(217,179,91,.15),0 30px 60px rgba(0,0,0,.4)}
+#c3d{position:absolute;inset:0;width:100%;height:100%}
+.fallback{position:absolute;left:50%;top:48%;width:130px;height:130px;margin:-65px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e3485f,var(--pom) 55%,#5c0d1c);animation:bob 4s ease-in-out infinite;display:none}
+.fallback:after{content:"";position:absolute;left:50%;top:-16px;margin-left:-16px;border:16px solid transparent;border-bottom:24px solid #8b1a2c}
+.nogl .fallback{display:block}
+@keyframes bob{50%{transform:translateY(-10px) rotate(6deg)}}
+.kicker{font:600 11px Outfit;letter-spacing:2.6px;text-transform:uppercase;color:var(--saffron);text-align:center;margin-top:22px}
+.hero h1{font-size:38px;line-height:1.08;text-align:center;margin-top:8px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(26px);animation:rise .9s var(--spring) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p.sub{text-align:center;color:#cfe0df;font-size:15.5px;line-height:1.5;margin:12px auto 0;max-width:330px}
+.ctas{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.btn{border:0;cursor:pointer;font:600 15px Outfit;padding:14px 20px;border-radius:16px;transition:transform .4s var(--spring),box-shadow .2s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:active{transform:scale(.93)}
+.btn.sf{background:var(--saffron);color:var(--lapis);box-shadow:0 10px 24px rgba(242,165,26,.35)}
+.btn.ol{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn.dk{background:var(--lapis);color:#fff}
+.btn.full{width:100%;justify-content:center}
+/* ticker */
+.tick{background:var(--pom);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font:500 14px Outfit}
+.tick div{display:inline-block;animation:tk 24s linear infinite}
+.tick span{margin:0 16px}.tick b{color:var(--saffron);font-weight:400}
+@keyframes tk{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:44px 20px}
+.lab{font:600 11px Outfit;letter-spacing:2.4px;text-transform:uppercase;color:var(--teal)}
+section h2{font-size:30px;line-height:1.15;margin:6px 0 12px;color:var(--lapis)}
+section p{color:var(--muted);line-height:1.6;font-size:15.5px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--spring)}
+.rv.seen{opacity:1;transform:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.tc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .2s ease;transform-style:preserve-3d}
+.tc .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:10px}
+.tc h3{font-size:17px;color:var(--lapis)}.tc p{font-size:13.5px;margin-top:4px;line-height:1.45}
+/* menu */
+.menu-s{background:var(--paper)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin:14px 0 8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--line);background:#fff;color:var(--ink);font:500 14px Outfit;padding:9px 14px;border-radius:30px;cursor:pointer;transition:all .3s var(--spring)}
+.tabs button.on{background:var(--lapis);color:#fff;border-color:var(--lapis);transform:scale(1.04)}
+.dish{display:flex;gap:12px;align-items:center;background:#fff;border-radius:18px;padding:12px;margin-top:10px;border:1px solid var(--line);animation:pop .5s var(--spring) both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+.plate{flex:none;width:58px;height:58px;border-radius:50%;position:relative;box-shadow:inset 0 0 0 5px #fff,0 3px 10px rgba(0,0,0,.12)}
+.dish .tx{flex:1;min-width:0}
+.dish h3{font-size:16.5px;color:var(--lapis);line-height:1.2}
+.dish p{font-size:13px;line-height:1.4;margin-top:3px}
+.add{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--saffron);color:var(--lapis);font:600 22px Outfit;cursor:pointer;transition:transform .4s var(--spring)}
+.add:active{transform:scale(.8)}
+.add.done{background:var(--ok);color:#fff}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px;font-style:italic}
+/* basket bar */
+.bbar{position:fixed;left:50%;bottom:60px;transform:translate(-50%,140px);z-index:60;width:min(520px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;background:var(--lapis);color:#fff;padding:12px 12px 12px 18px;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .6s var(--spring)}
+.bbar.show{transform:translate(-50%,0)}
+.bbar .cnt{font:600 15px Outfit}.bbar .cnt small{display:block;font-weight:400;opacity:.7;font-size:12px}
+/* hours */
+.hrs{background:#fff;border-radius:20px;border:1px solid var(--line);margin-top:16px;overflow:hidden}
+.hrs div{display:flex;justify-content:space-between;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.hrs div:last-child{border:0}
+.hrs .now{background:#eaf6f3;font-weight:600}
+.open{display:inline-flex;align-items:center;gap:7px;background:#eaf6f3;color:var(--ok);font:600 13px Outfit;padding:6px 12px;border-radius:20px}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.3}}
+/* location */
+.map{height:190px;border-radius:22px;margin-top:16px;position:relative;overflow:hidden;background:linear-gradient(135deg,#dfe9e2,#cfdcd3)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:52%;top:42%;width:36px;height:36px;margin:-36px 0 0 -18px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pom);animation:drop 1.4s var(--spring) infinite alternate}
+.pin:after{content:"";position:absolute;left:11px;top:11px;width:14px;height:14px;border-radius:50%;background:#fff}
+@keyframes drop{to{margin-top:-44px}}
+.addr{margin-top:14px;font-size:15.5px;color:var(--ink);line-height:1.5}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.g{aspect-ratio:1;border-radius:20px;position:relative;overflow:hidden;transition:transform .2s ease}
+.g span{position:absolute;left:10px;bottom:10px;color:#fff;font:500 13px Outfit;background:rgba(13,42,51,.75);padding:4px 10px;border-radius:12px}
+.g1{background:radial-gradient(circle at 50% 55%,#f6d77a 0 30%,#f2a51a 31% 44%,#fff 45% 56%,#12606b 57%)}
+.g2{background:conic-gradient(from 0deg,#b3203a,#e9566c,#b3203a,#7a1426,#b3203a)}
+.g3{background:repeating-linear-gradient(45deg,#d9b35b 0 10px,#c79c3f 10px 20px)}
+.g3:before{content:"";position:absolute;inset:22%;border-radius:12px;background:#a97a2a;box-shadow:inset 0 0 0 6px #e7c675}
+.g4{background:radial-gradient(circle at 50% 50%,#2fa7a0 0 18%,transparent 19%),repeating-conic-gradient(#0d2a33 0 22.5deg,#12606b 22.5deg 45deg)}
+/* contact */
+.cont{background:var(--lapis);color:#fff}
+.cont h2{color:#fff}.cont p{color:#bcd1d0}
+.cbtns{display:grid;gap:10px;margin-top:18px}
+.cbtns a{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.08);color:#fff;text-decoration:none;font:500 15px Outfit;border:1px solid rgba(255,255,255,.12);transition:transform .4s var(--spring)}
+.cbtns a:active{transform:scale(.96)}
+footer{background:#081a20;color:#8fa9a8;text-align:center;font-size:13px;padding:24px 20px 30px;line-height:1.6}
+footer a{color:var(--saffron)}
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(5,15,18,.55);z-index:70;opacity:0;pointer-events:none;transition:opacity .35s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;z-index:80;width:min(560px,100%);max-height:88vh;overflow-y:auto;background:var(--cream);border-radius:26px 26px 0 0;padding:10px 20px 90px;transform:translate(-50%,105%);transition:transform .6s var(--spring)}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:44px;height:5px;border-radius:5px;background:var(--line);margin:4px auto 12px}
+.sh{display:flex;justify-content:space-between;align-items:center}
+.sh h2{font-size:24px;color:var(--lapis)}
+.x{border:0;background:#fff;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer;border:1px solid var(--line)}
+.steps{display:flex;gap:6px;margin:12px 0 4px}.steps i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .4s}.steps i.on{background:var(--saffron)}
+.demo{font-size:12.5px;color:var(--pom);background:#fbe7ea;padding:8px 12px;border-radius:10px;margin:10px 0}
+.li{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:16px;cursor:pointer}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.slots button{padding:12px 4px;border-radius:14px;border:1px solid var(--line);background:#fff;font:500 14px Outfit;cursor:pointer;transition:all .3s var(--spring)}
+.slots button.on{background:var(--lapis);color:#fff;transform:scale(1.05)}
+.slots button:disabled{opacity:.35;text-decoration:line-through}
+label{display:block;font:500 13px Outfit;color:var(--muted);margin:12px 0 5px}
+.in{width:100%;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font-size:16px;outline:none;transition:border .2s}
+.in:focus{border-color:var(--turq)}
+.err{color:var(--pom);font-size:13px;margin-top:8px;min-height:16px}
+.okw{text-align:center;padding:16px 0}
+.okw svg{width:110px;height:110px}
+.okw circle{stroke-dasharray:320;stroke-dashoffset:320;animation:dr .8s ease forwards}
+.okw path{stroke-dasharray:80;stroke-dashoffset:80;animation:dr .5s .6s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.okw h2{font-size:28px;margin-top:8px;color:var(--lapis)}
+.ref{display:inline-block;margin-top:10px;background:#fff;border:1px dashed var(--gold);padding:8px 14px;border-radius:12px;font:600 15px Outfit;letter-spacing:1px}
+.ord{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:10px}
+.ord .top{display:flex;justify-content:space-between;font-weight:600;color:var(--lapis)}
+.ord .it{font-size:13.5px;color:var(--muted);margin:5px 0 10px;line-height:1.45}
+.ord .acts{display:flex;gap:8px}
+.ord .acts a{flex:1;text-align:center;padding:10px;border-radius:12px;background:var(--paper);color:var(--lapis);text-decoration:none;font:600 13.5px Outfit}
+.ord.new{border-color:var(--saffron);box-shadow:0 0 0 3px rgba(242,165,26,.2);animation:pop .6s var(--spring)}
+.st{font-size:11.5px;padding:3px 9px;border-radius:10px;background:#eaf6f3;color:var(--ok);font-weight:600}
+.st.n{background:#fff3d9;color:#a86b00}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv,.hero h1 .w{opacity:1;transform:none}}
+</style>
+</head>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false">
+<div class="wm"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b><i>[</i> BRACKET <i>]</i></b><span>· bracketkw.com</span></a>
+
+<div class="site">
+<nav class="nav">
+  <div class="brand">The Persian <b>Stop</b></div>
+  <div class="nav-r">
+    <button class="chip" onclick="openOwner()">Owner view</button>
+    <button class="chip gold" onclick="go('menu')">Order</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="arch" id="arch"><canvas id="c3d"></canvas><div class="fallback"></div></div>
+  <div class="kicker">Chorlton · across from the tram stop</div>
+  <h1 id="h1">Persian home cooking, right in Chorlton</h1>
+  <p class="sub">Slow-cooked stews with saffron rice, and proper breakfasts from first thing. Order ahead and collect it hot.</p>
+  <div class="ctas">
+    <button class="btn sf" data-step="1" onclick="go('menu')">Order for collection</button>
+    <button class="btn ol" onclick="go('visit')">Find us</button>
+  </div>
+</header>
+
+<div class="tick"><div>
+  <span>Ghormeh sabzi</span><b>✦</b><span>Fesenjan</span><b>✦</b><span>Mirza ghasemi</span><b>✦</b><span>Khoresh bademjan</span><b>✦</b><span>Kebab loghmeh</span><b>✦</b><span>Halal breakfasts</span><b>✦</b><span>Baklava</span><b>✦</b>
+  <span>Ghormeh sabzi</span><b>✦</b><span>Fesenjan</span><b>✦</b><span>Mirza ghasemi</span><b>✦</b><span>Khoresh bademjan</span><b>✦</b><span>Kebab loghmeh</span><b>✦</b><span>Halal breakfasts</span><b>✦</b><span>Baklava</span><b>✦</b>
+</div></div>
+
+<section id="about">
+  <div class="rv"><div class="lab">Who we are</div>
+  <h2>A Persian kitchen inside a proper local café</h2>
+  <p>Come in for a full breakfast, stay for a bowl of fesenjan. We cook Persian stews and rice dishes alongside the café classics, just across the road from Chorlton tram stop.</p></div>
+  <div class="two">
+    <div class="tc rv tilt"><div class="ic" style="background:#fdebd0">🍚</div><h3>Saffron rice</h3><p>Persian dishes come with basmati rice and saffron.</p></div>
+    <div class="tc rv tilt"><div class="ic" style="background:#fbe0e4">🍳</div><h3>Halal breakfasts</h3><p>Fry-ups, sandwiches and omelettes from the morning.</p></div>
+    <div class="tc rv tilt"><div class="ic" style="background:#dff1ee">🥬</div><h3>Vegetarian too</h3><p>Mirza ghasemi and a veggie breakfast on the menu.</p></div>
+    <div class="tc rv tilt"><div class="ic" style="background:#f3ead2">🛍️</div><h3>Order ahead</h3><p>Pick a time, skip the wait, collect at the counter.</p></div>
+  </div>
+</section>
+
+<section id="menu" class="menu-s">
+  <div class="rv"><div class="lab">Menu</div>
+  <h2>Pick your dishes</h2>
+  <p>Tap + to add to your collection order.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="dishes"></div>
+  <p class="note">Dishes as listed on their public menus; no prices shown in this preview.</p>
+</section>
+
+<section id="hours">
+  <div class="rv"><div class="lab">Opening hours</div>
+  <h2>Pop in or order ahead</h2>
+  <span class="open" id="openNow"><i></i>Usually 8am – 4pm</span></div>
+  <div class="hrs rv" id="hrs"></div>
+  <p class="note">Hours as listed publicly (8am to 4pm); please check before you travel.</p>
+</section>
+
+<section id="visit">
+  <div class="rv"><div class="lab">Find us</div>
+  <h2>Opposite Chorlton tram stop</h2></div>
+  <div class="map rv">
+    <svg viewBox="0 0 400 190" preserveAspectRatio="none"><path d="M-10 120 L410 80" stroke="#fff" stroke-width="16"/><path d="M150 -10 L190 200" stroke="#fff" stroke-width="12"/><path d="M-10 150 L410 115" stroke="#9fb3a6" stroke-width="3" stroke-dasharray="10 8"/><rect x="250" y="20" width="90" height="45" rx="8" fill="#b9cbbf"/><rect x="40" y="20" width="80" height="60" rx="8" fill="#b9cbbf"/><rect x="230" y="135" width="120" height="45" rx="8" fill="#b9cbbf"/></svg>
+    <div class="pin"></div>
+  </div>
+  <p class="addr rv">Cavendish Terrace, Wilbraham Road<br>Chorlton, Manchester M21 0UA</p>
+  <div class="ctas rv" style="justify-content:flex-start"><a class="btn dk" href="https://www.google.com/maps/search/?api=1&query=The+Persian+Stop+Chorlton+Manchester" target="_blank" rel="noopener">Get directions</a></div>
+</section>
+
+<section id="gallery" style="background:var(--paper)">
+  <div class="rv"><div class="lab">From the kitchen</div><h2>A taste of the table</h2></div>
+  <div class="gal">
+    <div class="g g1 rv tilt"><span>Saffron rice</span></div>
+    <div class="g g2 rv tilt"><span>Pomegranate</span></div>
+    <div class="g g3 rv tilt"><span>Baklava</span></div>
+    <div class="g g4 rv tilt"><span>Persian tiles</span></div>
+  </div>
+</section>
+
+<section id="contact" class="cont">
+  <div class="rv"><div class="lab" style="color:var(--saffron)">Say hello</div>
+  <h2>Questions or a big order?</h2>
+  <p>Call, message or just pop in. Example details shown in this preview.</p></div>
+  <div class="cbtns rv">
+    <a href="tel:07700900123">Call 07700 900123 <span>→</span></a>
+    <a href="mailto:name@example.com">name@example.com <span>→</span></a>
+    <a href="#menu" onclick="go('menu');return false">Order for collection <span>→</span></a>
+  </div>
+</section>
+
+<footer>Free preview made for The Persian Stop by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener">bracketkw.com</a><br>Demo only: nothing is sent or charged.</footer>
+</div>
+
+<div class="bbar" id="bbar"><div class="cnt" id="bcnt">1 item<small>Collection order</small></div><button class="btn sf" data-step="3" onclick="openOrder()">View basket</button></div>
+
+<div class="scrim" id="scrim" onclick="closeAll()"></div>
+
+<div class="sheet" id="order">
+  <div class="grab"></div>
+  <div class="sh"><h2 id="oTitle">Your order</h2><button class="x" onclick="closeAll()" aria-label="Close">✕</button></div>
+  <div class="steps" id="steps"><i class="on"></i><i></i><i></i></div>
+  <div class="demo">Demo only: nothing is sent or charged.</div>
+  <div id="p1">
+    <div id="lines"></div>
+    <button class="btn dk full" style="margin-top:16px" data-step="4" onclick="toStep(2)">Choose collection time</button>
+  </div>
+  <div id="p2" hidden>
+    <p style="font-size:14px;color:var(--muted)">Today, ready to collect at:</p>
+    <div class="slots" id="slots"></div>
+    <div class="err" id="e2"></div>
+    <button class="btn dk full" style="margin-top:8px" onclick="toStep(3)">Next: your details</button>
+  </div>
+  <div id="p3" hidden>
+    <label>Name</label><input class="in" id="fn" data-step="6" data-fill="Sam" placeholder="Your name">
+    <label>Mobile</label><input class="in" id="fm" data-step="7" data-fill="07700 900456" placeholder="07700 900xxx" inputmode="tel">
+    <label>Email for your receipt (optional)</label><input class="in" id="fe" placeholder="name@example.com" inputmode="email">
+    <label>Notes for the kitchen (optional)</label><input class="in" id="fx" placeholder="e.g. no onions">
+    <div class="err" id="e3"></div>
+    <button class="btn sf full" style="margin-top:10px" data-step="8" onclick="place()">Place order · pay at collection</button>
+  </div>
+  <div id="p4" hidden class="okw">
+    <svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="50" fill="none" stroke="#2a9d6b" stroke-width="6"/><path d="M33 57 L49 72 L79 40" fill="none" stroke="#2a9d6b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h2>Order placed ✓</h2>
+    <p id="okTxt" style="margin-top:6px;color:var(--muted)"></p>
+    <div class="ref" id="ref">PS-0000</div>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px">The kitchen sees it straight away in Owner view.</p>
+    <button class="btn dk full" style="margin-top:18px" data-step="9" onclick="closeAll();openOwner()">See it in Owner view</button>
+  </div>
+</div>
+
+<div class="sheet" id="owner">
+  <div class="grab"></div>
+  <div class="sh"><h2>Owner view · today</h2><button class="x" onclick="closeAll()" aria-label="Close">✕</button></div>
+  <div class="demo">Demo only: example orders, nothing is sent or charged.</div>
+  <div id="olist"></div>
+</div>
+
+<script>
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = id => document.getElementById(id);
+/* headline words */
+(() => { const h = $('h1'); h.innerHTML = h.textContent.split(' ').map((w, i) => `<span class="w" style="animation-delay:${.15 + i * .09}s">${w}</span>`).join(' '); })();
+
+/* menu (items from their public menus) */
+const MENU = {
+  'Persian dishes': [
+    ['Khoresh ghormeh sabzi', 'Herb stew, served with basmati rice and saffron', 'radial-gradient(circle at 40% 40%,#55702f,#2f4a18)'],
+    ['Khoresh fesenjan', 'Chicken with walnut and pomegranate, with saffron rice', 'radial-gradient(circle at 40% 40%,#7a3b26,#4a1e12)'],
+    ['Khoresh bademjan', 'Aubergine stew with split peas, with saffron rice', 'radial-gradient(circle at 40% 40%,#c2552c,#7c2b12)'],
+    ['Mirza ghasemi (V)', 'Smoky aubergine, garlic and tomato, with saffron rice', 'radial-gradient(circle at 40% 40%,#d48a3a,#8a4c18)'],
+    ['Kebab loghmeh', 'Served with basmati rice and saffron', 'radial-gradient(circle at 40% 40%,#a8642f,#5e3212)']
+  ],
+  'Breakfast': [
+    ['Special breakfast', 'A full plate to start the day', 'radial-gradient(circle at 40% 40%,#f6d77a,#d98b2a)'],
+    ['Builders breakfast', 'The big one', 'radial-gradient(circle at 40% 40%,#e9b960,#a8642f)'],
+    ['Vegetarian breakfast', 'No meat, all the trimmings', 'radial-gradient(circle at 40% 40%,#c9d77a,#7f9a2f)'],
+    ['Halal breakfast with turkey rashers', 'Halal fry-up', 'radial-gradient(circle at 40% 40%,#f0c27a,#b8572f)'],
+    ['XXL omelette', 'From the specials', 'radial-gradient(circle at 40% 40%,#fbe38a,#e2b23a)']
+  ],
+  'Sandwiches & plates': [
+    ['Sausage sandwich', 'Two sausages', 'radial-gradient(circle at 40% 40%,#e7c38a,#a5713a)'],
+    ['Halal bacon sandwich', 'Four rashers', 'radial-gradient(circle at 40% 40%,#e9a07a,#a6452f)'],
+    ['Egg, chips and beans', 'A café classic', 'radial-gradient(circle at 40% 40%,#fbe38a,#d9762a)']
+  ],
+  'Sweet & drinks': [
+    ['Baklava', 'A slice to finish', 'radial-gradient(circle at 40% 40%,#e7c675,#a97a2a)'],
+    ['Caffè latte', 'Hot drink', 'radial-gradient(circle at 40% 40%,#e8cfae,#8a5a34)']
+  ]
+};
+const basket = {};
+let cat = 'Persian dishes', slot = null;
+function renderTabs() {
+  $('tabs').innerHTML = Object.keys(MENU).map(k => `<button class="${k === cat ? 'on' : ''}" onclick="setCat('${k}')">${k}</button>`).join('');
+}
+function setCat(k) { cat = k; renderTabs(); renderDishes(); }
+function renderDishes() {
+  let n = 0;
+  $('dishes').innerHTML = MENU[cat].map(([t, d, bg], i) => {
+    const step = cat === 'Persian dishes' && i === 1 ? ' data-step="2"' : '';
+    return `<div class="dish" style="animation-delay:${i * .06}s"><div class="plate" style="background:${bg}"></div><div class="tx"><h3>${t}</h3><p>${d}</p></div><button class="add${basket[t] ? ' done' : ''}"${step} aria-label="Add ${t}" onclick="add('${t.replace(/'/g, "\\'")}',this)">${basket[t] ? '✓' : '+'}</button></div>`;
+  }).join('');
+}
+function add(t, b) {
+  basket[t] = (basket[t] || 0) + 1;
+  b.classList.add('done'); b.textContent = '✓';
+  b.animate([{ transform: 'scale(.6)' }, { transform: 'scale(1.25)' }, { transform: 'scale(1)' }], { duration: 450, easing: 'cubic-bezier(.2,.9,.25,1.2)' });
+  updBar();
+}
+function count() { return Object.values(basket).reduce((a, b) => a + b, 0); }
+function updBar() {
+  const c = count();
+  $('bcnt').innerHTML = `${c} item${c === 1 ? '' : 's'}<small>Collection order</small>`;
+  $('bbar').classList.toggle('show', c > 0);
+}
+renderTabs(); renderDishes();
+
+/* hours */
+const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const today = (new Date().getDay() + 6) % 7;
+$('hrs').innerHTML = DAYS.map((d, i) => `<div class="${i === today ? 'now' : ''}"><span>${d}${i === today ? ' · today' : ''}</span><span>8am – 4pm</span></div>`).join('');
+
+/* nav */
+function go(id) { closeAll(); document.getElementById(id).scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); }
+
+/* sheets */
+function openSheet(id) { closeAll(true); $('scrim').classList.add('on'); $(id).classList.add('on'); $('bbar').classList.remove('show'); }
+function closeAll(keep) { ['order', 'owner'].forEach(s => $(s).classList.remove('on')); $('scrim').classList.remove('on'); if (!keep) updBar(); }
+function openOrder() { toStep(1); openSheet('order'); }
+function renderLines() {
+  const ks = Object.keys(basket);
+  $('lines').innerHTML = ks.length ? ks.map(k => `<div class="li"><span>${k}</span><div class="qty"><button onclick="qty('${k.replace(/'/g, "\\'")}',-1)" aria-label="Less">−</button><b>${basket[k]}</b><button onclick="qty('${k.replace(/'/g, "\\'")}',1)" aria-label="More">+</button></div></div>`).join('') : '<p style="padding:14px 0">Your basket is empty. Add a dish from the menu.</p>';
+}
+function qty(k, d) { basket[k] += d; if (basket[k] <= 0) delete basket[k]; renderLines(); renderDishes(); }
+function toStep(n) {
+  if (n === 2 && !count()) { closeAll(); go('menu'); return; }
+  if (n === 3 && !slot) { $('e2').textContent = 'Pick a collection time first.'; return; }
+  [1, 2, 3, 4].forEach(i => $('p' + i).hidden = i !== n);
+  [...$('steps').children].forEach((s, i) => s.classList.toggle('on', i < n));
+  $('steps').style.display = n === 4 ? 'none' : 'flex';
+  $('oTitle').textContent = ['Your order', 'Collection time', 'Your details', 'All done'][n - 1];
+  if (n === 1) renderLines();
+  if (n === 2) renderSlots();
+  $('order').scrollTop = 0;
+}
+function renderSlots() {
+  const times = ['09:00', '09:30', '10:00', '10:30', '11:00', '11:30', '12:00', '12:30', '13:00', '13:30', '14:00', '14:30', '15:00', '15:30'];
+  const full = ['10:00', '12:30'];
+  $('slots').innerHTML = times.map((t, i) => `<button ${full.includes(t) ? 'disabled' : ''} class="${t === slot ? 'on' : ''}"${t === '12:00' ? ' data-step="5"' : ''} onclick="pickSlot('${t}')">${t}</button>`).join('');
+  $('e2').textContent = '';
+}
+function pickSlot(t) { slot = t; renderSlots(); setTimeout(() => { if (slot === t && !$('p2').hidden) toStep(3); }, 450); }
+const orders = [
+  { n: 'Customer 1', t: '09:30', it: '1 × Special breakfast, 1 × Caffè latte', m: '07700 900101', e: 'customer1@example.com', s: 'Collected' },
+  { n: 'Customer 2', t: '11:30', it: '2 × Khoresh fesenjan', m: '07700 900202', e: 'customer2@example.com', s: 'Ready' },
+  { n: 'Customer 3', t: '13:00', it: '1 × Mirza ghasemi (V), 1 × Baklava', m: '07700 900303', e: 'customer3@example.com', s: 'New' }
+];
+let fresh = false;
+function place() {
+  const n = $('fn').value.trim(), m = $('fm').value.trim(), e = $('fe').value.trim();
+  if (!n) return $('e3').textContent = 'Please add your name.';
+  if (m.replace(/\D/g, '').length < 10) return $('e3').textContent = 'Please add a UK mobile number.';
+  if (e && !/^\S+@\S+\.\S+$/.test(e)) return $('e3').textContent = 'Please add a valid email.';
+  $('e3').textContent = '';
+  const ref = 'PS-' + (1040 + orders.length);
+  orders.unshift({ n, t: slot, it: Object.entries(basket).map(([k, v]) => `${v} × ${k}`).join(', '), m, e: e || 'name@example.com', s: 'New', ref });
+  fresh = true;
+  $('okTxt').textContent = `Thanks ${n}. Collect at ${slot} today from Cavendish Terrace. Pay when you collect.`;
+  $('ref').textContent = ref;
+  toStep(4);
+  Object.keys(basket).forEach(k => delete basket[k]); renderDishes();
+}
+function openOwner() {
+  $('olist').innerHTML = `<p style="font-size:14px;color:var(--muted);margin-bottom:4px">${orders.length} collection orders today</p>` + orders.map((o, i) => `<div class="ord${fresh && i === 0 ? ' new' : ''}"><div class="top"><span>${o.n} · ${o.t}</span><span class="st${o.s === 'New' ? ' n' : ''}">${o.s}</span></div><div class="it">${o.it}<br>${o.m} · ${o.e}</div><div class="acts"><a href="tel:${o.m.replace(/\s/g, '')}">Call</a><a href="sms:${o.m.replace(/\s/g, '')}">Text</a><a href="mailto:${o.e}">Email</a></div></div>`).join('');
+  fresh = false;
+  openSheet('owner');
+}
+
+/* reveal + tilt */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+if (!RM) document.querySelectorAll('.tilt').forEach(el => {
+  el.addEventListener('pointermove', ev => { const r = el.getBoundingClientRect(); const x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5; el.style.transform = `perspective(600px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`; });
+  el.addEventListener('pointerleave', () => el.style.transform = '');
+});
+
+/* 3D pomegranate + saffron grains (three.js loaded after the page so it never blocks) */
+function load3D() { const sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'; sc.onload = start3D; sc.onerror = () => $('arch').classList.add('nogl'); document.head.appendChild(sc); }
+if (document.readyState === 'complete') load3D(); else addEventListener('load', load3D);
+function start3D() {
+  const arch = $('arch');
+  try {
+    if (!window.THREE) throw 0;
+    const cv = $('c3d');
+    const r = new THREE.WebGLRenderer({ canvas: cv, antialias: false, alpha: true, powerPreference: 'low-power' });
+    if (!r.getContext()) throw 0;
+    const W = () => arch.clientWidth, H = () => arch.clientHeight;
+    r.setPixelRatio(Math.min(devicePixelRatio, 1.5)); r.setSize(W(), H(), false);
+    const sc = new THREE.Scene();
+    const cam = new THREE.PerspectiveCamera(38, W() / H(), .1, 50); cam.position.set(0, .2, 6.2);
+    sc.add(new THREE.AmbientLight(0xffffff, .45));
+    const d = new THREE.DirectionalLight(0xfff0d0, 1.1); d.position.set(3, 4, 5); sc.add(d);
+    const rim = new THREE.PointLight(0xf2a51a, 1.2, 20); rim.position.set(-3, -1, 2); sc.add(rim);
+    const g = new THREE.Group(); sc.add(g);
+    const bodyGeo = new THREE.SphereGeometry(1.2, 40, 28);
+    const p = bodyGeo.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i); const a = Math.atan2(z, x); const k = 1 + .045 * Math.cos(a * 6) * (1 - Math.abs(y) / 1.2); p.setXYZ(i, x * k, y * .94, z * k); }
+    bodyGeo.computeVertexNormals();
+    const body = new THREE.Mesh(bodyGeo, new THREE.MeshStandardMaterial({ color: 0xb3203a, roughness: .35, metalness: .1 }));
+    g.add(body);
+    const crownMat = new THREE.MeshStandardMaterial({ color: 0x7a1426, roughness: .6 });
+    const neck = new THREE.Mesh(new THREE.CylinderGeometry(.22, .32, .3, 16), crownMat); neck.position.y = 1.2; g.add(neck);
+    for (let i = 0; i < 6; i++) { const t = new THREE.Mesh(new THREE.ConeGeometry(.09, .32, 8), crownMat); const a = i / 6 * Math.PI * 2; t.position.set(Math.cos(a) * .2, 1.45, Math.sin(a) * .2); t.rotation.z = -Math.cos(a) * .5; t.rotation.x = Math.sin(a) * .5; g.add(t); }
+    const grainGeo = new THREE.CylinderGeometry(.03, .03, .2, 8);
+    const gold = new THREE.MeshStandardMaterial({ color: 0xf2a51a, emissive: 0x6a3a00, roughness: .4 });
+    const ring = new THREE.Group(); sc.add(ring);
+    for (let i = 0; i < 46; i++) { const m = new THREE.Mesh(grainGeo, gold); const a = Math.random() * Math.PI * 2, rr = 1.75 + Math.random() * .5; m.position.set(Math.cos(a) * rr, (Math.random() - .5) * .5, Math.sin(a) * rr); m.rotation.set(Math.random() * 3, Math.random() * 3, Math.random() * 3); ring.add(m); }
+    ring.rotation.x = .35;
+    let tx = 0, ty = 0;
+    addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5) * .8; ty = (e.clientY / innerHeight - .5) * .5; });
+    addEventListener('deviceorientation', e => { if (e.gamma != null) { tx = e.gamma / 60; ty = (e.beta - 45) / 90; } });
+    addEventListener('resize', () => { r.setSize(W(), H(), false); cam.aspect = W() / H(); cam.updateProjectionMatrix(); });
+    const t0 = performance.now();
+    let last = 0;
+    (function loop(now) {
+      requestAnimationFrame(loop);
+      if (now - last < 33) return; last = now || 0;
+      const t = (performance.now() - t0) / 1000;
+      g.rotation.y += ((RM ? 0 : t * .35) + tx - g.rotation.y) * .06;
+      g.rotation.x += (ty * .6 - g.rotation.x) * .06;
+      g.position.y = RM ? 0 : Math.sin(t * 1.2) * .08;
+      ring.rotation.y = RM ? 0 : -t * .25;
+      r.render(sc, cam);
+    })(0);
+  } catch (e) { console.warn('3D fallback', e); arch.classList.add('nogl'); }
+}
+</script>
+</body>
+</html>

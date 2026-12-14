@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Korner Kitchen, Middleton · free preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --duck:#9fc7c4; --duck2:#d9ecea; --teal:#2f6763; --rose:#e7a4a7; --rose2:#f8dcdc;
+  --cream:#fdf8f0; --paper:#fffdf9; --ink:#2b2a2e; --muted:#6c6a70; --gold:#c9a45c; --red:#ec3013;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Nunito Sans',system-ui,sans-serif;line-height:1.55;-webkit-user-select:none;user-select:none;overflow-x:hidden}
+input,textarea{-webkit-user-select:text;user-select:text}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.08}
+a{color:inherit}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220'%3E%3Ctext x='10' y='150' transform='rotate(-28 150 110)' font-family='Arial' font-weight='800' font-size='22' letter-spacing='5' fill='%232f6763'%3EBRACKET PREVIEW%3C/text%3E%3C/svg%3E");background-size:300px 220px}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:100;background:#1d1c20;color:#fff;font:700 12px 'Nunito Sans';padding:8px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);white-space:nowrap}
+.badge b{color:var(--red)}
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(253,248,240,.97);border-bottom:1px solid #eadfd0}
+.logo{font:700 22px 'Cormorant Garamond';color:var(--teal);text-decoration:none}
+.logo span{color:var(--rose)}
+.navbtn{border:0;background:var(--teal);color:#fff;font:800 13px 'Nunito Sans';padding:9px 14px;border-radius:999px;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:640px;padding:26px 16px 40px;overflow:hidden;background:radial-gradient(circle at 80% 15%,var(--rose2),transparent 55%),linear-gradient(170deg,var(--duck2),var(--cream) 70%)}
+.hero .kick{display:inline-block;font:800 11px 'Nunito Sans';letter-spacing:.18em;text-transform:uppercase;color:var(--teal);background:#fff;border-radius:999px;padding:6px 12px}
+.hero h1{font-size:46px;margin:14px 0 10px;color:var(--ink)}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:rise .9s cubic-bezier(.2,1.4,.4,1) forwards}
+.hero h1 em{color:var(--teal)}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p.lead{max-width:440px;color:var(--muted);font-size:16px}
+#stage{position:relative;height:300px;margin:6px -16px 0;cursor:grab}
+#stage canvas{display:block;width:100%!important;height:100%!important}
+.fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center}
+.fallback .stand{width:150px;height:210px;position:relative;animation:bob 4s ease-in-out infinite}
+.fallback .tier{position:absolute;left:50%;transform:translateX(-50%);height:16px;border-radius:50%;background:#fff;box-shadow:0 4px 0 var(--gold)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{border:0;cursor:pointer;font:800 15px 'Nunito Sans';padding:14px 20px;border-radius:16px;transition:transform .35s cubic-bezier(.2,1.6,.4,1),box-shadow .3s;text-decoration:none;display:inline-block;text-align:center}
+.btn:active{transform:scale(.94)}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--teal);color:#fff;box-shadow:0 10px 24px rgba(47,103,99,.3)}
+.btn.soft{background:#fff;color:var(--teal);border:2px solid var(--duck)}
+/* corner frame motif */
+.korner{position:relative}
+.korner:before,.korner:after{content:"";position:absolute;width:26px;height:26px;border:3px solid var(--rose)}
+.korner:before{top:-6px;left:-6px;border-right:0;border-bottom:0;border-radius:10px 0 0 0}
+.korner:after{bottom:-6px;right:-6px;border-left:0;border-top:0;border-radius:0 0 10px 0}
+.ticker{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font:700 14px 'Nunito Sans'}
+.ticker div{display:inline-block;animation:tick 26s linear infinite}
+body.sh .ticker div,body.sh .mapart:after{animation-play-state:paused}
+.ticker span{margin:0 18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:56px 16px}
+.wrap{max-width:980px;margin:0 auto}
+.eyebrow{font:800 11px 'Nunito Sans';letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
+h2{font-size:36px;margin-bottom:12px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,1.2,.4,1)}
+.reveal.in{opacity:1;transform:none}
+.about p{color:var(--muted);max-width:620px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{background:#fff;border:1px solid #eadfd0;border-radius:999px;padding:7px 13px;font-weight:700;font-size:14px}
+/* menu */
+.menu{background:var(--paper)}
+.mtabs{display:flex;gap:6px;background:var(--duck2);padding:5px;border-radius:14px;margin:14px 0 18px}
+.mtabs button{flex:1;border:0;background:transparent;padding:10px 4px;border-radius:10px;font:800 13px 'Nunito Sans';color:var(--teal);cursor:pointer;transition:background .3s}
+.mtabs button.on{background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.mlist{display:none;gap:12px}
+.mlist.on{display:grid}
+.item{background:#fff;border-radius:18px;padding:16px;box-shadow:0 6px 18px rgba(80,60,40,.07);transform-style:preserve-3d;transition:transform .2s}
+.item h3{font-size:22px}
+.item p{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font:800 10px 'Nunito Sans';letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-top:6px}
+.tag.seen{background:var(--duck2);color:var(--teal)}
+.tag.ex{background:var(--rose2);color:#9a4a4e}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+/* tea feature */
+.tea{background:linear-gradient(160deg,var(--rose2),var(--cream))}
+.teacard{background:#fff;border-radius:26px;padding:24px 20px;margin-top:10px}
+.steps{display:grid;gap:10px;margin:14px 0 18px}
+.steps div{display:flex;gap:12px;align-items:center;font-weight:700}
+.steps i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--duck2);color:var(--teal);font-style:normal;display:grid;place-items:center;font-weight:800}
+/* hours */
+.hours table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden}
+.hours td{padding:11px 16px;border-bottom:1px solid #f1e8dc}
+.hours td:last-child{text-align:right;font-weight:800;color:var(--teal)}
+.hours tr.today{background:var(--duck2)}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g{aspect-ratio:1;border-radius:20px;position:relative;overflow:hidden;transition:transform .4s cubic-bezier(.2,1.5,.4,1)}
+.g:hover{transform:scale(1.03) rotate(-1deg)}
+.g svg{position:absolute;inset:0;width:100%;height:100%}
+.g small{position:absolute;left:10px;bottom:8px;font:800 12px 'Nunito Sans';color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.g1{background:linear-gradient(135deg,#f6c9a9,#e7a4a7)}
+.g2{background:linear-gradient(135deg,#9fc7c4,#2f6763)}
+.g3{background:linear-gradient(135deg,#fbe7b5,#c9a45c)}
+.g4{background:linear-gradient(135deg,#f8dcdc,#b9d9d6)}
+/* location / contact */
+.loc .card,.contact .card{background:#fff;border-radius:22px;padding:22px 18px}
+.mapart{height:150px;border-radius:16px;margin:14px 0;background:repeating-linear-gradient(90deg,transparent 0 38px,#e5ddd0 38px 40px),repeating-linear-gradient(0deg,transparent 0 38px,#e5ddd0 38px 40px),var(--duck2);position:relative}
+.mapart:after{content:"";position:absolute;left:52%;top:40%;width:22px;height:22px;background:var(--rose);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 0 0 6px rgba(231,164,167,.35);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(231,164,167,0)}}
+.field{display:block;margin-bottom:10px}
+.field span{display:block;font-weight:800;font-size:13px;margin-bottom:4px}
+.field input,.field textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid #e2d6c6;font:600 15px 'Nunito Sans';background:#fffdfa}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--teal)}
+footer{padding:30px 16px 80px;text-align:center;font-size:13px;color:var(--muted)}
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(30,30,35,.45);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--paper);border-radius:26px 26px 0 0;max-height:90vh;overflow:auto;transform:translateY(105%);transition:transform .55s cubic-bezier(.2,1.25,.35,1);padding:10px 18px 90px;max-width:560px;margin:0 auto}
+.sheet.on{transform:none}
+.grab{width:44px;height:5px;border-radius:9px;background:#ddd;margin:0 auto 10px}
+.stabs{display:flex;gap:6px;background:var(--duck2);padding:4px;border-radius:12px;margin:0 40px 14px 0}
+.stabs button{flex:1;border:0;background:transparent;padding:9px;border-radius:9px;font:800 13px 'Nunito Sans';color:var(--teal);cursor:pointer}
+.stabs button.on{background:#fff}
+.x{position:absolute;right:14px;top:12px;border:0;background:#eee;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer}
+.lbl{font-weight:800;font-size:14px;margin:12px 0 6px}
+.chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px}
+.chip{flex:none;border:1.5px solid #e2d6c6;background:#fff;border-radius:14px;padding:9px 12px;font:700 13px 'Nunito Sans';cursor:pointer;text-align:center;transition:transform .3s cubic-bezier(.2,1.6,.4,1)}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff;transform:scale(1.05)}
+.chip.full{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.guests{display:flex;align-items:center;gap:14px}
+.guests button{width:42px;height:42px;border-radius:50%;border:0;background:var(--duck2);color:var(--teal);font:800 22px 'Nunito Sans';cursor:pointer}
+.guests b{font-size:22px;min-width:30px;text-align:center}
+.demo{font-size:12px;color:#9a4a4e;background:var(--rose2);padding:8px 10px;border-radius:10px;margin:12px 0}
+.err{color:#b3261e;font-weight:700;font-size:13px;min-height:18px}
+.done{text-align:center;padding:16px 0}
+.tick{width:96px;height:96px;margin:0 auto 10px}
+.tick circle{stroke:var(--teal);stroke-width:5;fill:none;stroke-dasharray:290;stroke-dashoffset:290;animation:draw .7s ease forwards}
+.tick path{stroke:var(--teal);stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80;animation:draw .45s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.summary{background:#fff;border-radius:16px;padding:14px;text-align:left;margin:12px 0;font-size:14px}
+.row{background:#fff;border-radius:16px;padding:13px;margin-bottom:9px;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.row .t{display:flex;justify-content:space-between;font-weight:800}
+.row .acts{display:flex;gap:6px;margin-top:8px}
+.row .acts a{flex:1;text-align:center;background:var(--duck2);color:var(--teal);font-weight:800;font-size:13px;padding:8px;border-radius:10px;text-decoration:none}
+.row.new{animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.toast{position:fixed;top:70px;left:50%;transform:translate(-50%,-30px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-weight:700;font-size:14px;z-index:95;opacity:0;transition:.4s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:760px){.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:20px;padding:50px 40px}.hero h1{font-size:64px}#stage{height:440px;margin:0}.mlist.on{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.hero h1 .w{opacity:1;transform:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false">
+<div class="wm" id="wm"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+<div class="toast" id="toast"></div>
+
+<nav>
+  <a class="logo" href="#top">Korner<span>·</span>Kitchen</a>
+  <button class="navbtn" onclick="openSheet('b')">Book tea</button>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <span class="kick">Kirkway · Alkrington · Middleton</span>
+    <h1><span class="w" style="animation-delay:.05s">Breakfast,</span> <span class="w" style="animation-delay:.2s">lunch</span> <span class="w" style="animation-delay:.35s">&amp;</span> <span class="w" style="animation-delay:.5s"><em>afternoon</em></span> <span class="w" style="animation-delay:.65s"><em>tea</em></span> <span class="w" style="animation-delay:.8s">on the corner.</span></h1>
+    <p class="lead">Your friendly local café on Kirkway. See the menu here, then book your afternoon tea table in under a minute.</p>
+    <div class="ctas">
+      <button class="btn main" data-step="1" onclick="openSheet('b')">Book afternoon tea</button>
+      <a class="btn soft" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div id="stage" aria-label="A rotating three-tier cake stand">
+    <div class="fallback" id="fb"><div class="stand">
+      <div class="tier" style="width:150px;bottom:10px"></div><div class="tier" style="width:115px;bottom:80px"></div><div class="tier" style="width:80px;bottom:150px"></div>
+    </div></div>
+  </div>
+</header>
+
+<div class="ticker"><div>
+  <span>☕ Coffee</span><span>Full breakfasts</span><span>Eggs Benedict</span><span>Cup of chips</span><span>Lunch</span><span>Afternoon tea · book online</span>
+  <span>☕ Coffee</span><span>Full breakfasts</span><span>Eggs Benedict</span><span>Cup of chips</span><span>Lunch</span><span>Afternoon tea · book online</span>
+</div></div>
+
+<section class="about" id="about"><div class="wrap reveal">
+  <div class="eyebrow">About us</div>
+  <h2>Your corner café in Alkrington</h2>
+  <p>Korner Kitchen serves breakfast, lunch and afternoon tea from the corner of Kirkway in Middleton. Pop in for a coffee and a cooked breakfast, grab lunch, or bring friends and family for afternoon tea.</p>
+  <div class="pills"><span class="pill">Breakfast</span><span class="pill">Lunch</span><span class="pill">Afternoon tea</span><span class="pill">Coffee</span><span class="pill">Eat in</span></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow">Menu</div>
+    <h2>What's on the menu</h2>
+  </div>
+  <div class="mtabs reveal">
+    <button class="on" onclick="mtab(0,this)">Breakfast</button>
+    <button onclick="mtab(1,this)">Lunch</button>
+    <button onclick="mtab(2,this)">Afternoon tea</button>
+  </div>
+  <div class="mlist on">
+    <div class="item tilt"><h3>Full breakfast</h3><p>Cooked breakfast with sausage, eggs and the trimmings.</p><span class="tag seen">On our menu</span></div>
+    <div class="item tilt"><h3>Eggs Benedict</h3><p>Poached eggs on a toasted muffin with hollandaise.</p><span class="tag seen">On our menu</span></div>
+    <div class="item tilt"><h3>Coffee</h3><p>Fresh coffee, made how you like it.</p><span class="tag seen">On our menu</span></div>
+  </div>
+  <div class="mlist">
+    <div class="item tilt"><h3>Cup of chips</h3><p>A local favourite to go with anything.</p><span class="tag seen">On our menu</span></div>
+    <div class="item tilt"><h3>Toasties &amp; sandwiches</h3><p>Lunch dishes go here, with the real menu photos you post on Instagram.</p><span class="tag ex">Example</span></div>
+    <div class="item tilt"><h3>Daily special</h3><p>Change it from your phone in seconds, so customers always see today's dish.</p><span class="tag ex">Example</span></div>
+  </div>
+  <div class="mlist">
+    <div class="item tilt"><h3>Afternoon tea</h3><p>Sandwiches, cakes and a pot of tea on a tiered stand.</p><span class="tag seen">On our menu</span></div>
+    <div class="item tilt"><h3>What's on the stand</h3><p>Your real afternoon tea menu goes here, one tidy page instead of scrolling posts.</p><span class="tag ex">Example</span></div>
+  </div>
+  <p class="note">Items marked "Example" show where your own menu goes. No prices shown in this preview.</p>
+</div></section>
+
+<section class="tea" id="tea"><div class="wrap reveal">
+  <div class="eyebrow">Afternoon tea</div>
+  <h2>Book your table online</h2>
+  <div class="teacard korner">
+    <p>No waiting for a reply to a message. Customers pick a day, a time and how many guests, and you get the booking straight away.</p>
+    <div class="steps">
+      <div><i>1</i>Pick a day</div><div><i>2</i>Pick a time</div><div><i>3</i>How many guests</div><div><i>4</i>Your details, then Booked ✓</div>
+    </div>
+    <div class="ctas"><button class="btn main" onclick="openSheet('b')">Book afternoon tea</button><button class="btn soft" onclick="openSheet('o')">Owner view</button></div>
+  </div>
+</div></section>
+
+<section class="hours" id="hours"><div class="wrap reveal">
+  <div class="eyebrow">Opening hours</div>
+  <h2>When we're open</h2>
+  <table id="htable"></table>
+  <p class="note">Hours as listed on Google. Please check before visiting.</p>
+</div></section>
+
+<section class="gallery"><div class="wrap reveal">
+  <div class="eyebrow">Gallery</div>
+  <h2>A little taste</h2>
+  <div class="gal">
+    <div class="g g1"><svg viewBox="0 0 100 100"><ellipse cx="50" cy="70" rx="34" ry="8" fill="#fff" opacity=".9"/><circle cx="38" cy="58" r="10" fill="#fff6e0"/><circle cx="38" cy="58" r="5" fill="#f5b942"/><rect x="52" y="52" width="20" height="10" rx="4" fill="#b8643c"/></svg><small>Breakfast</small></div>
+    <div class="g g2"><svg viewBox="0 0 100 100"><path d="M32 40h36l-4 30H36z" fill="#fff"/><path d="M68 46c10 0 10 14 0 14" stroke="#fff" stroke-width="4" fill="none"/><path d="M44 30c0-6 6-6 6-12M54 30c0-6 6-6 6-12" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/></svg><small>Coffee</small></div>
+    <div class="g g3"><svg viewBox="0 0 100 100"><path d="M34 44h32l-6 34H40z" fill="#fff"/><g fill="#f5d16b"><rect x="40" y="24" width="5" height="24" rx="2"/><rect x="47" y="20" width="5" height="28" rx="2"/><rect x="54" y="26" width="5" height="22" rx="2"/></g></svg><small>Cup of chips</small></div>
+    <div class="g g4"><svg viewBox="0 0 100 100"><line x1="50" y1="18" x2="50" y2="84" stroke="#c9a45c" stroke-width="3"/><ellipse cx="50" cy="36" rx="16" ry="4" fill="#fff"/><ellipse cx="50" cy="56" rx="24" ry="5" fill="#fff"/><ellipse cx="50" cy="78" rx="32" ry="6" fill="#fff"/><circle cx="44" cy="32" r="4" fill="#e7a4a7"/><circle cx="56" cy="51" r="4" fill="#2f6763"/><circle cx="40" cy="73" r="4" fill="#f5d16b"/></svg><small>Afternoon tea</small></div>
+  </div>
+</div></section>
+
+<section class="loc" id="find"><div class="wrap reveal">
+  <div class="eyebrow">Find us</div>
+  <h2>On the corner of Kirkway</h2>
+  <div class="card korner">
+    <p><b>Korner Kitchen</b><br>Kirkway, Alkrington, Middleton, M24</p>
+    <div class="mapart"></div>
+    <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Korner+Kitchen+Kirkway+Middleton" target="_blank" rel="noopener">Get directions</a>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap reveal">
+  <div class="eyebrow">Contact</div>
+  <h2>Send us a message</h2>
+  <div class="card">
+    <label class="field"><span>Your name</span><input id="cn" placeholder="Your name"></label>
+    <label class="field"><span>Mobile or email</span><input id="cc" placeholder="07700 900000 or name@example.com"></label>
+    <label class="field"><span>Message</span><textarea id="cm" rows="3" placeholder="Question about a booking, a party or the menu"></textarea></label>
+    <div class="err" id="cerr"></div>
+    <button class="btn main" onclick="sendMsg()">Send message</button>
+    <p class="note">Demo only: nothing is sent.</p>
+  </div>
+</div></section>
+
+<footer>Free preview made for Korner Kitchen by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener">bracketkw.com</a></footer>
+
+<div class="scrim" id="scrim" onclick="closeSheet()"></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Afternoon tea booking">
+  <div class="grab"></div>
+  <button class="x" onclick="closeSheet()" aria-label="Close">×</button>
+  <div class="stabs"><button id="tb" class="on" onclick="stab('b')">Book afternoon tea</button><button id="to" onclick="stab('o')">Owner view</button></div>
+
+  <div id="paneB">
+    <div id="form">
+      <div class="lbl">1. Pick a day</div>
+      <div class="chips" id="days"></div>
+      <div class="lbl">2. Pick a time</div>
+      <div class="chips" id="times"></div>
+      <div class="lbl">3. How many guests?</div>
+      <div class="guests"><button onclick="g(-1)" aria-label="Fewer guests">−</button><b id="gn">2</b><button onclick="g(1)" aria-label="More guests">+</button></div>
+      <div class="lbl">4. Your details</div>
+      <label class="field"><span>Name</span><input id="bn" data-step="4" data-fill="Sam" placeholder="Your name"></label>
+      <label class="field"><span>Mobile</span><input id="bm" data-step="5" data-fill="07700 900814" placeholder="07700 900000" inputmode="tel"></label>
+      <label class="field"><span>Email</span><input id="be" data-step="6" data-fill="sam@example.com" placeholder="name@example.com" inputmode="email"></label>
+      <label class="field"><span>Anything we should know? (optional)</span><input id="bx" placeholder="e.g. a birthday, dietary needs"></label>
+      <div class="demo">Demo only: nothing is sent or charged.</div>
+      <div class="err" id="berr"></div>
+      <button class="btn main" style="width:100%" data-step="7" onclick="book()">Confirm booking</button>
+    </div>
+    <div id="done" class="done" style="display:none">
+      <svg class="tick" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><path d="M30 52l14 14 27-30"/></svg>
+      <h2>Booked ✓</h2>
+      <p>Your afternoon tea table is booked. A confirmation would go to your mobile and email.</p>
+      <div class="summary" id="sum"></div>
+      <div class="demo">Demo only: nothing is sent or charged.</div>
+      <div class="ctas" style="justify-content:center"><button class="btn soft" data-step="8" onclick="stab('o')">See it in Owner view</button><button class="btn soft" onclick="resetB()">Book another</button></div>
+    </div>
+  </div>
+
+  <div id="paneO" style="display:none">
+    <h3 style="font-size:26px">Today's afternoon tea bookings</h3>
+    <p class="note" style="margin:4px 0 12px">Only you see this. Every booking lands here with one-tap Call, Text and Email.</p>
+    <div id="olist"></div>
+    <div class="demo">Demo entries with example details. Nothing is sent.</div>
+  </div>
+</div>
+
+<script>
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('on')},2200);}
+// hours
+(function(){var d=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],t=(new Date().getDay()+6)%7,h='';d.forEach(function(x,i){h+='<tr'+(i==t?' class="today"':'')+'><td>'+x+(i==t?' (today)':'')+'</td><td>8:30am – 2pm</td></tr>'});document.getElementById('htable').innerHTML=h;})();
+// menu tabs
+function mtab(i,b){document.querySelectorAll('.mtabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.querySelectorAll('.mlist').forEach(function(l,j){l.classList.toggle('on',j==i)});}
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+// tilt cards
+if(!reduce)document.querySelectorAll('.tilt').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(600px) rotateY('+x*10+'deg) rotateX('+(-y*10)+'deg)'});c.addEventListener('pointerleave',function(){c.style.transform=''})});
+// booking data
+var sel={day:null,time:null,guests:2};
+var bookings=[
+ {n:'Customer 1',t:'11:30',g:4,m:'07700 900121',e:'name@example.com'},
+ {n:'Customer 2',t:'12:30',g:2,m:'07700 900342',e:'name@example.com'},
+ {n:'Customer 3',t:'13:00',g:6,m:'07700 900563',e:'name@example.com'}
+];
+(function(){var h='',now=new Date(),D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+for(var i=1;i<=7;i++){var d=new Date(now);d.setDate(now.getDate()+i);var lab=D[d.getDay()]+' '+d.getDate()+' '+M[d.getMonth()];h+='<button class="chip"'+(i==1?' data-step="2"':'')+' onclick="pickDay(this)" data-v="'+lab+'">'+D[d.getDay()]+'<br><b>'+d.getDate()+' '+M[d.getMonth()]+'</b></button>';}
+document.getElementById('days').innerHTML=h;
+var t=['11:00','11:30','12:00','12:30','13:00'],th='';t.forEach(function(x,i){th+='<button class="chip'+(i==2?' full':'')+'"'+(i==1?' data-step="3"':'')+' onclick="pickTime(this)" data-v="'+x+'">'+x+(i==2?' · full':'')+'</button>'});
+document.getElementById('times').innerHTML=th;})();
+function pickDay(b){document.querySelectorAll('#days .chip').forEach(function(c){c.classList.remove('on')});b.classList.add('on');sel.day=b.dataset.v;}
+function pickTime(b){if(b.classList.contains('full')){toast('That time is fully booked');return;}document.querySelectorAll('#times .chip').forEach(function(c){c.classList.remove('on')});b.classList.add('on');sel.time=b.dataset.v;}
+function g(n){sel.guests=Math.max(1,Math.min(12,sel.guests+n));document.getElementById('gn').textContent=sel.guests;}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function book(){var n=document.getElementById('bn').value.trim(),m=document.getElementById('bm').value.trim(),e=document.getElementById('be').value.trim(),er=document.getElementById('berr');
+ if(!sel.day){er.textContent='Please pick a day.';return}if(!sel.time){er.textContent='Please pick a time.';return}
+ if(!n){er.textContent='Please add your name.';return}if(m.replace(/\D/g,'').length<10){er.textContent='Please add a mobile number.';return}
+ if(e.indexOf('@')<1){er.textContent='Please add an email address.';return}er.textContent='';
+ bookings.push({n:n,t:sel.time,g:sel.guests,m:m,e:e,d:sel.day,isNew:true});
+ document.getElementById('sum').innerHTML='<b>Afternoon tea</b><br>'+esc(sel.day)+' at '+sel.time+'<br>'+sel.guests+' guest'+(sel.guests>1?'s':'')+'<br>'+esc(n)+' · '+esc(m);
+ document.getElementById('form').style.display='none';var d=document.getElementById('done');d.style.display='block';
+ d.querySelectorAll('.tick circle,.tick path').forEach(function(p){p.style.animation='none';p.offsetWidth;p.style.animation=''});
+ renderO();document.getElementById('sheet').scrollTop=0;}
+function resetB(){document.getElementById('form').style.display='block';document.getElementById('done').style.display='none';['bn','bm','be','bx'].forEach(function(i){document.getElementById(i).value=''});sel.day=sel.time=null;document.querySelectorAll('.chip.on').forEach(function(c){c.classList.remove('on')});}
+function renderO(){var h='';bookings.forEach(function(b){var tel=b.m.replace(/\s/g,'');h+='<div class="row'+(b.isNew?' new':'')+'"><div class="t"><span>'+esc(b.n)+(b.isNew?' · new':'')+'</span><span>'+b.t+'</span></div><div style="font-size:13px;color:var(--muted)">'+(b.d?esc(b.d)+' · ':'Today · ')+'Afternoon tea for '+b.g+' · '+esc(b.m)+'</div><div class="acts"><a href="tel:'+tel+'">Call</a><a href="sms:'+tel+'">Text</a><a href="mailto:'+esc(b.e)+'">Email</a></div></div>'});document.getElementById('olist').innerHTML=h;}
+renderO();
+function stab(w){document.getElementById('paneB').style.display=w=='b'?'block':'none';document.getElementById('paneO').style.display=w=='o'?'block':'none';document.getElementById('tb').classList.toggle('on',w=='b');document.getElementById('to').classList.toggle('on',w=='o');document.getElementById('sheet').scrollTop=0;}
+function openSheet(w){stab(w||'b');document.getElementById('sheet').classList.add('on');document.body.classList.add('sh');document.getElementById('scrim').classList.add('on');}
+function closeSheet(){document.body.classList.remove('sh');document.getElementById('sheet').classList.remove('on');document.getElementById('scrim').classList.remove('on');}
+function sendMsg(){var n=document.getElementById('cn').value.trim(),c=document.getElementById('cc').value.trim(),m=document.getElementById('cm').value.trim(),er=document.getElementById('cerr');if(!n||!c||!m){er.textContent='Please fill in all three boxes.';return}er.textContent='';toast('Thanks ✓ Message sent (demo)');['cn','cc','cm'].forEach(function(i){document.getElementById(i).value=''});}
+// 3D cake stand (three.js loaded after the page so the page never waits for it)
+function start3D(){var st=document.getElementById('stage'),fb=document.getElementById('fb');
+ try{if(!window.THREE)throw 0;var c=document.createElement('canvas');if(!(c.getContext('webgl')||c.getContext('experimental-webgl')))throw 0;}catch(e){fb.style.display='flex';return;}
+ var W=st.clientWidth,H=st.clientHeight,r=new THREE.WebGLRenderer({antialias:devicePixelRatio<2,alpha:true,powerPreference:'low-power'});r.setPixelRatio(1);r.setSize(W,H);st.appendChild(r.domElement);
+ var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,W/H,.1,100);cam.position.set(0,2.4,8.2);cam.lookAt(0,1.3,0);
+ sc.add(new THREE.HemisphereLight(0xffffff,0xd9ecea,.9));var dl=new THREE.DirectionalLight(0xffffff,.7);dl.position.set(3,6,4);sc.add(dl);
+ var grp=new THREE.Group();sc.add(grp);var mc={};function mat(c){return mc[c]||(mc[c]=new THREE.MeshLambertMaterial({color:c}));}
+ var gold=new THREE.MeshPhongMaterial({color:0xc9a45c,specular:0xfff0c0,shininess:90}),china=new THREE.MeshPhongMaterial({color:0xfffdf8,shininess:60});
+ var pole=new THREE.Mesh(new THREE.CylinderGeometry(.06,.06,3.4,16),gold);pole.position.y=1.6;grp.add(pole);
+ var top=new THREE.Mesh(new THREE.TorusGeometry(.22,.05,10,24),gold);top.position.y=3.45;grp.add(top);
+ var cols=[0xe7a4a7,0x2f6763,0xf5d16b,0xf6c9a9,0x9fc7c4,0xffffff];
+ [[1.7,0.1],[1.25,1.35],[.85,2.55]].forEach(function(t,ti){
+  var p=new THREE.Mesh(new THREE.CylinderGeometry(t[0],t[0]*.92,.1,40),china);p.position.y=t[1];grp.add(p);
+  var rim=new THREE.Mesh(new THREE.TorusGeometry(t[0],.035,8,48),gold);rim.rotation.x=Math.PI/2;rim.position.y=t[1]+.05;grp.add(rim);
+  var n=[7,6,4][ti];for(var i=0;i<n;i++){var a=i/n*Math.PI*2,rr=t[0]*.62,m;
+   if(ti==0){m=new THREE.Mesh(new THREE.BoxGeometry(.42,.2,.3),mat(i%2?0xf6e7c8:0xfff4de));m.position.set(Math.cos(a)*rr,t[1]+.16,Math.sin(a)*rr);m.rotation.y=-a;}
+   else if(ti==1){m=new THREE.Mesh(new THREE.CylinderGeometry(.2,.22,.24,20),mat(0xe9c38f));m.position.set(Math.cos(a)*rr,t[1]+.17,Math.sin(a)*rr);var j=new THREE.Mesh(new THREE.SphereGeometry(.08,10,10),mat(0xd2364a));j.position.y=.15;m.add(j);}
+   else{m=new THREE.Mesh(new THREE.SphereGeometry(.17,16,12),mat(cols[i%cols.length]));m.position.set(Math.cos(a)*rr,t[1]+.2,Math.sin(a)*rr);}
+   grp.add(m);}
+ });
+ var tx=0,ty=0,cx=0,cy=0;
+ st.addEventListener('pointermove',function(e){var b=st.getBoundingClientRect();tx=((e.clientX-b.left)/b.width-.5)*1.2;ty=((e.clientY-b.top)/b.height-.5)*.5;});
+ window.addEventListener('deviceorientation',function(e){if(e.gamma!=null){tx=e.gamma/45;ty=(e.beta-45)/120;}});
+ var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(st);
+ var last=0;function loop(t){requestAnimationFrame(loop);if(t-last<(navigator.webdriver?400:33))return;last=t;if(!vis||document.getElementById('sheet').classList.contains('on'))return;cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;grp.rotation.y=(reduce?0:t*.00035)+cx;grp.rotation.x=cy*.4;grp.position.y=reduce?0:Math.sin(t*.0015)*.08;r.render(sc,cam);}
+ requestAnimationFrame(loop);
+ window.addEventListener('resize',function(){W=st.clientWidth;H=st.clientHeight;r.setSize(W,H);cam.aspect=W/H;cam.updateProjectionMatrix();});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start3D);else start3D();
+</script>
+</body>
+</html>

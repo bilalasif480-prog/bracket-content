@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#173a2c">
+<title>The Cafe, Oldham · free preview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23173a2c'/%3E%3Cpath d='M8 12h13v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z' fill='%23f6eddc'/%3E%3Cpath d='M21 14h2a3 3 0 0 1 0 6h-2' fill='none' stroke='%23f6eddc' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#173a2c;--pine2:#22503d;--cran:#b8323f;--cran2:#8f2230;--cream:#f6eddc;--paper:#fffaf0;--gold:#d9a441;--ink:#1d2420;--mut:#5f6a62;--line:#e4d7bd;--sp:cubic-bezier(.2,1.35,.4,1);--es:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{font:16px/1.5 "Outfit",system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.F{font-family:"Fraunces",Georgia,serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+a{color:inherit}
+/* watermark + badge */
+.wm{position:fixed;inset:-50%;z-index:80;pointer-events:none;opacity:.07;transform:rotate(-24deg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Ctext x='10' y='70' font-family='Arial' font-weight='900' font-size='22' fill='%23173a2c'%3EBRACKET PREVIEW%3C/text%3E%3C/svg%3E")}
+.badge{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:90;background:rgba(20,22,21,.92);color:#fff;font:600 12.5px/1 "Outfit",sans-serif;padding:9px 14px;border-radius:30px;text-decoration:none;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.badge b{color:#ec3013}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(23,58,44,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--cream)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font:800 19px/1 "Fraunces",serif;text-decoration:none}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--cran);display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav .links{display:flex;gap:6px}
+.pill{border:0;border-radius:30px;padding:0 15px;height:40px;font-weight:600;font-size:14px;transition:transform .35s var(--sp),background .2s}
+.pill:active{transform:scale(.92)}
+.p-cr{background:var(--cran);color:#fff}.p-gh{background:rgba(246,237,220,.14);color:var(--cream)}
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 80% 10%,#2c6650 0%,var(--pine) 55%,#0f271d 100%);color:var(--cream);overflow:hidden;padding:26px 0 40px}
+#c3d{position:absolute;right:-30px;top:4px;width:330px;height:330px;z-index:1}
+.fallback{position:absolute;right:20px;top:70px;width:170px;height:170px;border-radius:30px 30px 70px 70px;background:linear-gradient(160deg,var(--cream),#d9c9a8);display:none;animation:bob 4s ease-in-out infinite}
+.nogl .fallback{display:block}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
+.hero .wrap{position:relative;z-index:2}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(246,237,220,.12);border:1px solid rgba(246,237,220,.25);padding:6px 12px;border-radius:30px;font-size:13px;font-weight:500}
+.tag s{width:8px;height:8px;border-radius:50%;background:var(--gold);text-decoration:none}
+h1{font:800 44px/1.02 "Fraunces",serif;margin:200px 0 14px;letter-spacing:-.5px;max-width:560px}
+h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:rise .9s var(--sp) forwards}
+h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p.lead{max-width:470px;color:#e7dcc6;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:0;border-radius:16px;height:52px;padding:0 22px;font-weight:700;font-size:16px;transition:transform .4s var(--sp),box-shadow .3s}
+.btn:active{transform:scale(.93)}
+.b-gold{background:var(--gold);color:#1b1408;box-shadow:0 8px 0 #9b7124}
+.b-line{background:transparent;color:var(--cream);border:2px solid rgba(246,237,220,.5)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13px;background:rgba(0,0,0,.2);padding:6px 11px;border-radius:10px}
+/* ticker */
+.tick{background:var(--cran);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font:500 italic 18px "Fraunces",serif}
+.tick div{display:inline-block;animation:tk 26s linear infinite}
+.tick span{margin:0 18px}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:54px 0}
+.kick{font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--cran)}
+h2{font:800 34px/1.08 "Fraunces",serif;margin:6px 0 14px;color:var(--pine)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--es),transform .8s var(--es)}
+.rv.in{opacity:1;transform:none}
+/* about cards */
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;transition:transform .25s;transform-style:preserve-3d}
+.card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px}
+.card h3{font:800 20px "Fraunces",serif;color:var(--pine);margin-bottom:4px}
+.card p{color:var(--mut);font-size:15px}
+/* xmas */
+.xmas{background:linear-gradient(180deg,var(--pine) 0%,#0f271d 100%);color:var(--cream);position:relative;overflow:hidden}
+.xmas h2{color:var(--cream)}.xmas .kick{color:var(--gold)}
+.flake{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.6;animation:fall linear infinite}
+#xmas:not(.live) .flake{animation-play-state:paused}
+@keyframes fall{to{transform:translateY(700px)}}
+.xgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:16px;position:relative}
+.xi{background:rgba(246,237,220,.08);border:1px solid rgba(246,237,220,.18);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:140px}
+.xi h4{font:800 18px/1.15 "Fraunces",serif}
+.xi .add{margin-top:auto}
+/* menu */
+.tabs{display:flex;gap:6px;background:#efe4cd;padding:5px;border-radius:16px;margin:14px 0 16px;width:max-content;max-width:100%}
+.tabs button{border:0;background:none;border-radius:12px;padding:0 16px;height:42px;font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.tabs button.on{background:var(--pine);color:var(--cream)}
+.mlist{display:grid;gap:10px}
+.mi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 12px 12px 16px}
+.mi .nm{flex:1;font-weight:600;font-size:16.5px}
+.mi .nm small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.add{border:0;border-radius:12px;height:42px;padding:0 14px;background:var(--cran);color:#fff;font-weight:700;font-size:14px;transition:transform .4s var(--sp),background .2s;white-space:nowrap}
+.add:active{transform:scale(.88)}
+.add.ok{background:var(--pine2)}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.xmas .note{color:#cfc3ac}
+/* also on */
+.also{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;font-size:14.5px;color:var(--mut)}
+.also a{font-weight:600;color:var(--pine);text-underline-offset:3px}
+/* hours */
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.hrs div:last-child{border:0}
+.hrs .today{color:var(--cran);font-weight:700}
+.map{height:150px;border-radius:16px;margin:12px 0;position:relative;overflow:hidden;background:#e9e2cf}
+.map svg{width:100%;height:100%}
+.pin{position:absolute;left:52%;top:38%;width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--cran);transform:rotate(-45deg);animation:pn 1.6s var(--sp) infinite alternate}
+@keyframes pn{to{transform:rotate(-45deg) translate(4px,-4px)}}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.g{aspect-ratio:1;border-radius:20px;position:relative;overflow:hidden;transition:transform .3s}
+.g:nth-child(1){grid-column:span 2;aspect-ratio:auto}
+.g span{position:absolute;left:10px;bottom:9px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.28);padding:3px 8px;border-radius:8px}
+/* contact */
+.cbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cbtn a,.cbtn button{text-decoration:none;display:inline-flex;align-items:center;height:48px;padding:0 18px;border-radius:14px;font-weight:600;border:2px solid var(--pine);color:var(--pine);background:none;transition:transform .4s var(--sp)}
+.cbtn a:active,.cbtn button:active{transform:scale(.92)}
+footer{background:var(--pine);color:#d9ceb7;padding:28px 0 150px;font-size:14px;text-align:center}
+footer a{color:var(--gold)}
+/* basket bar */
+.bbar{position:fixed;left:12px;right:12px;bottom:calc(52px + env(safe-area-inset-bottom));z-index:60;max-width:520px;margin:0 auto;background:var(--ink);color:#fff;border-radius:20px;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 16px;transform:translateY(160%);transition:transform .55s var(--sp)}
+.bbar.show{transform:none}
+body.hasb .add,body.hasb .cbtn a,body.hasb .cbtn button{scroll-margin-bottom:150px}
+body.hasb .mlist,body.hasb .xgrid{padding-bottom:4px}
+.bbar .ct{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1b1408;display:grid;place-items:center;font-weight:800}
+.bbar .ct.pop{animation:pop .5s var(--sp)}
+@keyframes pop{40%{transform:scale(1.45)}}
+.bbar p{flex:1;font-size:14px;line-height:1.2}
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(10,20,15,.5);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:75;max-width:560px;margin:0 auto;background:var(--paper);border-radius:26px 26px 0 0;max-height:88vh;overflow:auto;transform:translateY(105%);transition:transform .6s var(--sp);padding:10px 18px 70px}
+.sheet.on{transform:none}
+.grab{width:44px;height:5px;border-radius:4px;background:#cfc2a6;margin:4px auto 12px}
+.shd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.shd h3{font:800 24px "Fraunces",serif;color:var(--pine)}
+.x{border:0;background:#efe4cd;width:42px;height:42px;border-radius:50%;font-size:20px}
+.steps{display:flex;gap:6px;margin:6px 0 14px}
+.steps i{flex:1;height:5px;border-radius:4px;background:#e6d9bf;transition:background .4s}
+.steps i.on{background:var(--cran)}
+.pane{display:none;animation:pin .5s var(--es)}
+.pane.on{display:block}
+@keyframes pin{from{opacity:0;transform:translateX(24px)}}
+.bl{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);gap:10px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--pine);background:none;font-weight:700}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.slots button{height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:600;transition:transform .35s var(--sp)}
+.slots button.on{background:var(--pine);color:#fff;border-color:var(--pine);transform:scale(1.04)}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 5px}
+input,textarea{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);background:#fff;padding:0 14px;font-size:16px}
+textarea{height:80px;padding:12px 14px;resize:none}
+input:focus,textarea:focus{outline:none;border-color:var(--pine)}
+.err{color:var(--cran);font-size:13.5px;min-height:20px;margin-top:6px}
+.wide{width:100%;margin-top:14px}
+.b-pine{background:var(--pine);color:#fff}
+.demo{font-size:13px;color:var(--mut);background:#f1e7d2;border-radius:12px;padding:9px 12px;margin-top:10px}
+.done{text-align:center;padding:10px 0}
+.done svg{width:110px;height:110px}
+.done circle{stroke-dasharray:320;stroke-dashoffset:320}
+.done path{stroke-dasharray:80;stroke-dashoffset:80}
+.pane.on.done circle{animation:dr .8s .1s var(--es) forwards}
+.pane.on.done path{animation:dr .5s .75s var(--es) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.done h4{font:800 28px "Fraunces",serif;color:var(--pine);margin:6px 0}
+.ref{display:inline-block;background:#efe4cd;border-radius:10px;padding:6px 12px;font-weight:700;letter-spacing:1px;margin:6px 0}
+/* owner */
+.ow{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:10px}
+.ow .top{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.ow .top em{font-style:normal;font-size:12.5px;background:#e3efe8;color:var(--pine);padding:3px 9px;border-radius:8px;white-space:nowrap}
+.ow p{font-size:14px;color:var(--mut);margin:4px 0 10px}
+.ow .acts{display:flex;gap:8px}
+.ow .acts a{flex:1;text-align:center;text-decoration:none;height:42px;line-height:42px;border-radius:12px;background:var(--cream);font-weight:600;font-size:14px;color:var(--pine)}
+.toast{position:fixed;top:70px;left:50%;transform:translate(-50%,-30px);opacity:0;z-index:95;background:var(--pine);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;transition:all .45s var(--sp);pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:800px){h1{font-size:64px;margin-top:70px}#c3d{right:4%;top:40px;width:440px;height:440px}.gal{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}h1 .w,.rv{opacity:1;transform:none}.done circle,.done path{stroke-dashoffset:0}}
+</style>
+</head>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false">
+<div class="wm" aria-hidden="true"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top"><i>☕</i>The Cafe</a>
+  <div class="links">
+    <button class="pill p-gh" id="ownerBtn">Owner view</button>
+    <button class="pill p-cr" data-go="menu">Order</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <canvas id="c3d" aria-hidden="true"></canvas><div class="fallback" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="tag"><s></s>Family café · Huddersfield Road, Oldham</span>
+    <h1 id="h1">Your local family café since 2005, now with <em>order&nbsp;ahead</em>.</h1>
+    <p class="lead">Breakfasts, lunches and the new Christmas specials. Pick what you fancy, choose a time, and it's ready when you walk in. Dogs and little ones welcome.</p>
+    <div class="cta">
+      <button class="btn b-gold" data-go="menu">Order for collection</button>
+      <button class="btn b-line" data-go="xmas">Christmas menu</button>
+    </div>
+    <div class="chips"><span>🐾 Dog friendly</span><span>👶 Child friendly</span><span>🥡 Takeaway</span></div>
+  </div>
+</header>
+
+<div class="tick" aria-hidden="true"><div>
+<span>Full breakfasts</span>✦<span>The Christmas Classic</span>✦<span>Breakfast wraps</span>✦<span>Festive fries</span>✦<span>Order ahead, skip the wait</span>✦<span>Dogs welcome</span>✦
+<span>Full breakfasts</span>✦<span>The Christmas Classic</span>✦<span>Breakfast wraps</span>✦<span>Festive fries</span>✦<span>Order ahead, skip the wait</span>✦<span>Dogs welcome</span>✦
+</div></div>
+
+<section id="menu"><div class="wrap">
+  <div class="rv"><div class="kick">Menu</div><h2>Order for collection, straight from us.</h2>
+  <p style="color:var(--mut);max-width:600px">No app, no account. Add your food, pick a time, and pay when you collect.</p></div>
+  <div class="tabs" role="tablist">
+    <button class="on" data-tab="breakfast">Breakfast</button>
+    <button data-tab="lunch">Lunch</button>
+    <button data-tab="xmas">Christmas</button>
+  </div>
+  <div class="mlist" id="mlist"></div>
+  <p class="note">Dishes as listed publicly by the café. The full menu has more: drinks, smoothies, sweets and extras.</p>
+  <div class="also">Prefer delivery? We're also on <a href="https://www.ubereats.com/gb" target="_blank" rel="noopener">Uber Eats</a> and <a href="https://www.just-eat.co.uk" target="_blank" rel="noopener">Just Eat</a>.</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="rv"><div class="kick">About us</div><h2>A proper family café, run the same way since 2005.</h2>
+  <p style="color:var(--mut);max-width:620px">Cooked breakfasts, sandwiches, wraps and jackets, served by the family that runs the place. Bring the kids, bring the dog, and stay as long as you like.</p></div>
+  <div class="cards">
+    <div class="card tilt rv"><div class="ic" style="background:#f3dfe1">🏡</div><h3>Family run</h3><p>The same family behind the counter since 2005.</p></div>
+    <div class="card tilt rv"><div class="ic" style="background:#e1ece6">🐾</div><h3>Dogs welcome</h3><p>Your four-legged friend can come in with you.</p></div>
+    <div class="card tilt rv"><div class="ic" style="background:#f6ead0">👶</div><h3>Kids welcome</h3><p>A relaxed spot for families, any day of the week.</p></div>
+  </div>
+</div></section>
+
+<section class="xmas" id="xmas"><div class="wrap">
+  <div class="rv"><div class="kick">Christmas specials</div><h2>The festive menu is on.</h2>
+  <p style="color:#d9ceb7;max-width:560px">Tap to add any of them to your collection order.</p></div>
+  <div class="xgrid" id="xgrid"></div>
+  <p class="note">Christmas dishes as listed publicly by the café. Today's specials can change.</p>
+</div></section>
+
+<section id="visit" style="background:var(--cream)"><div class="wrap">
+  <div class="rv"><div class="kick">Visit</div><h2>Find us on Huddersfield Road.</h2></div>
+  <div class="two">
+    <div class="box hrs rv" id="hrs"></div>
+    <div class="box rv">
+      <strong>The Cafe</strong><br><span style="color:var(--mut)">106A Huddersfield Road, Oldham</span>
+      <div class="map" aria-hidden="true"><svg viewBox="0 0 300 150" preserveAspectRatio="none"><path d="M-10 110 Q120 60 310 80" stroke="#fff" stroke-width="16" fill="none"/><path d="M90 -10 L150 160" stroke="#fff" stroke-width="10" fill="none"/><path d="M220 -10 L200 160" stroke="#fff" stroke-width="7" fill="none"/><rect x="20" y="20" width="50" height="40" rx="6" fill="#d6e3cf"/><rect x="235" y="100" width="55" height="40" rx="6" fill="#d6e3cf"/></svg><div class="pin"></div></div>
+      <div class="cbtn"><a href="https://www.google.com/maps/search/?api=1&query=The+Cafe+106A+Huddersfield+Road+Oldham" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="rv"><div class="kick">Gallery</div><h2>Warm plates, cold mornings.</h2></div>
+  <div class="gal rv">
+    <div class="g tilt" style="background:radial-gradient(circle at 30% 40%,#f4c95d 0 18%,transparent 19%),radial-gradient(circle at 62% 55%,#fff7e3 0 16%,#f1c34c 17% 22%,transparent 23%),radial-gradient(circle at 45% 72%,#9c3b2a 0 10%,transparent 11%),linear-gradient(135deg,#2c6650,#173a2c)"><span>Full breakfast</span></div>
+    <div class="g tilt" style="background:repeating-linear-gradient(45deg,#b8323f 0 14px,#f6eddc 14px 28px)"><span>Christmas</span></div>
+    <div class="g tilt" style="background:radial-gradient(circle at 50% 45%,#6b3f22 0 22%,#f6eddc 23% 32%,transparent 33%),#d9a441"><span>Coffee</span></div>
+    <div class="g tilt" style="background:radial-gradient(circle at 35% 60%,#173a2c 0 12%,transparent 13%),radial-gradient(circle at 62% 38%,#173a2c 0 9%,transparent 10%),radial-gradient(circle at 70% 64%,#173a2c 0 9%,transparent 10%),#e4d7bd"><span>Dogs in</span></div>
+    <div class="g tilt" style="background:conic-gradient(from 30deg,#f4c95d,#e98a3a,#b8323f,#f4c95d)"><span>Festive fries</span></div>
+  </div>
+</div></section>
+
+<section id="contact" style="background:var(--cream)"><div class="wrap rv">
+  <div class="kick">Contact</div><h2>Questions? Give us a shout.</h2>
+  <p style="color:var(--mut)">Example contact details for this preview. Your own go here.</p>
+  <div class="cbtn">
+    <a href="tel:07700900123">Call 07700 900123</a>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+    <button data-go="menu">Order for collection</button>
+  </div>
+</div></section>
+
+<footer>Free preview made for The Cafe, Oldham by <a href="https://bracketkw.com" target="_blank" rel="noopener">Bracket · bracketkw.com</a><br><small>Demo only: nothing is sent or charged.</small></footer>
+
+<div class="bbar" id="bbar"><div class="ct" id="bct">0</div><p><strong>Your collection order</strong><br><span id="bsum">Nothing yet</span></p><button class="btn b-gold" style="height:46px" id="openOrder" data-step="3">View order</button></div>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <div class="shd"><h3 id="shTitle">Your order</h3><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="steps" id="steps"><i></i><i></i><i></i></div>
+  <div class="pane" data-p="0"><div id="blist"></div><strong style="display:block;margin-top:14px">Collect today at <span style="font-weight:400;color:var(--mut);font-size:14px">(tap to change)</span></strong><div class="slots" id="slots"></div><div class="err" id="e1"></div><button class="btn b-pine wide" id="toDetails" data-step="4">Continue to your details</button></div>
+  <div class="pane" data-p="1">
+    <label for="fn">Your name</label><input id="fn" autocomplete="off" data-step="5" data-fill="Sam">
+    <label for="fm">Mobile</label><input id="fm" inputmode="tel" autocomplete="off" data-step="6" data-fill="07700900456">
+    <label for="fe">Email (for your receipt)</label><input id="fe" inputmode="email" autocomplete="off" data-step="7" data-fill="sam@example.com">
+    <label for="fx">Anything we should know?</label><textarea id="fx" placeholder="e.g. no beans, it's for two"></textarea>
+    <div class="err" id="e2"></div>
+    <button class="btn b-gold wide" id="place" data-step="8">Place order · pay at collection</button>
+    <div class="demo">Demo only: nothing is sent or charged.</div>
+  </div>
+  <div class="pane done" data-p="2">
+    <svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="50" fill="none" stroke="#173a2c" stroke-width="6"/><path d="M33 57 L49 72 L78 40" fill="none" stroke="#b8323f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h4>Order placed ✓</h4>
+    <div class="ref" id="ref">TC-0000</div>
+    <p id="doneTxt" style="color:var(--mut)"></p>
+    <button class="btn b-pine wide" id="seeOwner" data-step="9">See it in Owner view</button>
+    <button class="btn wide" style="background:#efe4cd" data-close>Back to the menu</button>
+    <div class="demo">Demo only: nothing is sent or charged.</div>
+  </div>
+  <div class="pane" data-p="3">
+    <p style="color:var(--mut);font-size:14px">What the café sees: today's collection orders, with one-tap Call, Text and Email.</p>
+    <div id="owList"></div>
+    <div class="demo">Demo entries only. Example numbers and emails.</div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MENU={
+ breakfast:[['Full breakfast','Cooked breakfast'],['Full monty','Cooked breakfast'],['Breakfast sandwich','Hot sandwich'],['Breakfast wrap','Wrap'],['Eggs Benedict','Brunch'],['Breakfast poutine','Brunch']],
+ lunch:[['Club','Sandwich'],['Salt & pepper chicken wrap','Wrap'],['Braised steak baguette','Baguette'],['Jacket potatoes','Jacket'],['Chilli con carne','Hot plate']],
+ xmas:[['The Christmas Classic','Christmas special'],['The Nut Roast Royale','Christmas special'],['The Pig & Pickle','Christmas special'],['The Festive Fries','Christmas special'],['Salt & pepper sprouts','Christmas side'],['Honey roast parsnip soup','Christmas soup']]
+};
+const basket={};let step=0;
+// headline words
+const h=$('#h1');let i=0;h.querySelectorAll('em').forEach(e=>e.classList.add('keep'));
+const parts=[];h.childNodes.forEach(n=>{if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(t=>parts.push(t.trim()?`<span class="w">${t}</span>`:t))}else parts.push(`<span class="w">${n.outerHTML}</span>`)});
+h.innerHTML=parts.join('');h.querySelectorAll('.w').forEach((w,k)=>w.style.animationDelay=(0.08*k+.1)+'s');
+// render menu
+function itemRow(n,d){return `<div class="mi"><div class="nm">${n}<small>${d}</small></div><button class="add" data-add="${n}">Add +</button></div>`}
+function renderTab(t){$('#mlist').innerHTML=MENU[t].map(x=>itemRow(x[0],x[1])).join('');$$('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));mark()}
+$$('.tabs button').forEach(b=>b.onclick=()=>renderTab(b.dataset.tab));
+renderTab('breakfast');
+$('#xgrid').innerHTML=MENU.xmas.map(x=>`<div class="xi tilt rv"><h4>${x[0]}</h4><small style="color:#cfc3ac">${x[1]}</small><button class="add" data-add="${x[0]}">Add +</button></div>`).join('');
+function mark(){ // demo path markers
+ $$('[data-add]').forEach(b=>b.removeAttribute('data-step'));
+ const a=$('#mlist [data-add="Full breakfast"]');if(a)a.dataset.step=1;
+ const c=$('#mlist [data-add="Full monty"]');if(c)c.dataset.step=2;
+ $$('[data-add]').forEach(b=>b.classList.toggle('ok',!!basket[b.dataset.add]));
+}
+mark();
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-add]');
+ if(a){const n=a.dataset.add;basket[n]=(basket[n]||0)+1;a.classList.add('ok');a.textContent='Added ✓';setTimeout(()=>a.textContent='Add +',1100);updBar();toast(n+' added');return}
+ const g=e.target.closest('[data-go]');if(g){document.getElementById(g.dataset.go).scrollIntoView({behavior:RM?'auto':'smooth'});return}
+ if(e.target.closest('[data-close]')){closeSheet();return}
+ const nx=e.target.closest('[data-next]');if(nx){go(+nx.dataset.next)}
+});
+function count(){return Object.values(basket).reduce((a,b)=>a+b,0)}
+function updBar(){const c=count();$('#bct').textContent=c;$('#bct').classList.remove('pop');void $('#bct').offsetWidth;$('#bct').classList.add('pop');
+ $('#bsum').textContent=c?Object.keys(basket).slice(0,2).join(', ')+(Object.keys(basket).length>2?' +more':''):'Nothing yet';$('#bbar').classList.toggle('show',c>0);document.body.classList.toggle('hasb',c>0)}
+function renderBasket(){const ks=Object.keys(basket);
+ $('#blist').innerHTML=ks.length?ks.map(k=>`<div class="bl"><span>${k}</span><div class="qty"><button data-q="-1" data-k="${k}" aria-label="One less">−</button><b>${basket[k]}</b><button data-q="1" data-k="${k}" aria-label="One more">+</button></div></div>`).join('')+'<p class="note">You pay at the counter when you collect.</p>':'<p class="note">Your basket is empty. Add something from the menu.</p>';
+ $$('#blist [data-q]').forEach(b=>b.onclick=()=>{const k=b.dataset.k;basket[k]+=+b.dataset.q;if(basket[k]<=0)delete basket[k];updBar();renderBasket();if(!count())closeSheet()})}
+// slots
+let slot='10:00';
+$('#slots').innerHTML=['9:00','9:30','10:00','10:30','11:00','11:30','12:00','12:30','13:00'].map((t,k)=>`<button data-slot="${t}"${k===2?' class="on"':''}>${t}</button>`).join('');
+$$('#slots button').forEach(b=>b.onclick=()=>{slot=b.dataset.slot;$$('#slots button').forEach(x=>x.classList.toggle('on',x===b));$('#e1').textContent=''});
+$('#toDetails').onclick=()=>{if(!slot){$('#e1').textContent='Pick a collection time first.';return}go(1)};
+const titles=['Your order','Your details','All done','Owner view'];
+function go(p){step=p;$$('.pane').forEach(x=>x.classList.toggle('on',+x.dataset.p===p));$('#shTitle').textContent=titles[p];
+ $('#steps').style.display=p>2?'none':'flex';$$('#steps i').forEach((x,k)=>x.classList.toggle('on',k<=p));if(p===0)renderBasket();if(p===3)renderOwner();$('#sheet').scrollTop=0}
+function openSheet(p){go(p);$('#sheet').classList.add('on');$('#scrim').classList.add('on')}
+function closeSheet(){$('#sheet').classList.remove('on');$('#scrim').classList.remove('on')}
+$('#scrim').onclick=closeSheet;
+$('#openOrder').onclick=()=>openSheet(0);
+$('#ownerBtn').onclick=()=>openSheet(3);
+$('#seeOwner').onclick=()=>go(3);
+const orders=[{n:'Customer 1',t:'9:30',m:'07700 900101',e:'customer1@example.com',i:'Full breakfast ×2'},{n:'Customer 2',t:'11:00',m:'07700 900102',e:'customer2@example.com',i:'The Christmas Classic, Festive Fries'}];
+$('#place').onclick=()=>{const n=$('#fn').value.trim(),m=$('#fm').value.replace(/\s/g,''),em=$('#fe').value.trim();
+ if(!n){$('#e2').textContent='Please add your name.';return}
+ if(!/^(\+44|0)7\d{9}$/.test(m)){$('#e2').textContent='Please add a UK mobile number, e.g. 07700 900123.';return}
+ if(!/^\S+@\S+\.\S+$/.test(em)){$('#e2').textContent='Please add a valid email.';return}
+ $('#e2').textContent='';const ref='TC-'+(1000+Math.floor(Math.random()*9000));$('#ref').textContent=ref;
+ $('#doneTxt').textContent=`Thanks ${n}. ${count()} item${count()>1?'s':''} will be ready at ${slot} today. Pay when you collect.`;
+ orders.unshift({n:n+' (you)',t:slot,m:$('#fm').value,e:em,i:Object.entries(basket).map(([k,v])=>k+(v>1?' ×'+v:'')).join(', '),fresh:1});
+ go(2)};
+function renderOwner(){$('#owList').innerHTML=orders.map(o=>{const tel=o.m.replace(/\s/g,'');return `<div class="ow"><div class="top"><span>${o.n}</span><em>Collect ${o.t}${o.fresh?' · new':''}</em></div><p>${o.i}</p><div class="acts"><a href="tel:${tel}">Call</a><a href="sms:${tel}">Text</a><a href="mailto:${o.e}">Email</a></div></div>`}).join('')}
+// hours
+const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],td=(new Date().getDay()+6)%7;
+$('#hrs').innerHTML='<strong style="display:block;margin-bottom:4px">Opening hours</strong>'+days.map((d,k)=>`<div class="${k===td?'today':''}"><span>${d}${k===td?' · today':''}</span><span>8am – 2pm</span></div>`).join('')+'<p class="note">Hours as listed publicly. Holiday hours may differ.</p>';
+// toast
+let tt;function toast(s){const t=$('#toast');t.textContent=s;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1400)}
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+$$('.rv').forEach(x=>io.observe(x));
+// tilt cards
+if(!RM)$$('.tilt').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(600px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+// snow
+if(!RM){const xs=$('#xmas');for(let k=0;k<22;k++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(6+Math.random()*8)+'s';f.style.animationDelay=(-Math.random()*10)+'s';const s=3+Math.random()*5;f.style.width=f.style.height=s+'px';xs.appendChild(f)}}
+new IntersectionObserver(es=>$('#xmas').classList.toggle('live',es[0].isIntersecting)).observe($('#xmas'));
+// 3D mug
+function three(){
+ if(!window.THREE)throw 0;const cv=$('#c3d');const r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+ r.setPixelRatio(Math.min(devicePixelRatio,2));
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.set(0,1.6,7.2);cam.lookAt(0,.2,0);
+ sc.add(new THREE.HemisphereLight(0xfff3dc,0x173a2c,1));const dl=new THREE.DirectionalLight(0xffffff,.9);dl.position.set(3,5,4);sc.add(dl);
+ const g=new THREE.Group();sc.add(g);
+ const mugM=new THREE.MeshStandardMaterial({color:0xb8323f,roughness:.45});
+ const body=new THREE.Mesh(new THREE.CylinderGeometry(1,0.86,1.9,48,1,true),mugM);g.add(body);
+ const bot=new THREE.Mesh(new THREE.CircleGeometry(.86,48),mugM);bot.rotation.x=Math.PI/2;bot.position.y=-.95;g.add(bot);
+ const inner=new THREE.Mesh(new THREE.CylinderGeometry(.92,.8,1.8,48,1,true),new THREE.MeshStandardMaterial({color:0xf6eddc,side:THREE.BackSide}));inner.position.y=.04;g.add(inner);
+ const cof=new THREE.Mesh(new THREE.CircleGeometry(.92,48),new THREE.MeshStandardMaterial({color:0x5a321c,roughness:.3}));cof.rotation.x=-Math.PI/2;cof.position.y=.72;g.add(cof);
+ const rim=new THREE.Mesh(new THREE.TorusGeometry(.96,.05,12,64),new THREE.MeshStandardMaterial({color:0xf6eddc}));rim.rotation.x=Math.PI/2;rim.position.y=.95;g.add(rim);
+ const band=new THREE.Mesh(new THREE.CylinderGeometry(.955,.93,.25,48,1,true),new THREE.MeshStandardMaterial({color:0xf6eddc}));band.position.y=-.15;g.add(band);
+ const hdl=new THREE.Mesh(new THREE.TorusGeometry(.5,.12,16,40,Math.PI*1.25),mugM);hdl.position.set(1.02,0,0);hdl.rotation.z=-Math.PI*.62;g.add(hdl);
+ // holly
+ const lm=new THREE.MeshStandardMaterial({color:0x22503d});
+ for(const s of[-1,1]){const l=new THREE.Mesh(new THREE.SphereGeometry(.28,16,12),lm);l.scale.set(1,.35,.55);l.position.set(s*.32,-.15,.98);l.rotation.z=s*.5;g.add(l)}
+ for(const p of[[0,-.05],[.12,-.2],[-.12,-.2]]){const b=new THREE.Mesh(new THREE.SphereGeometry(.09,12,10),new THREE.MeshStandardMaterial({color:0xd9a441}));b.position.set(p[0],p[1],1.05);g.add(b)}
+ // steam
+ const steam=[];const sm=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.35});
+ for(let k=0;k<7;k++){const s=new THREE.Mesh(new THREE.SphereGeometry(.16,12,10),sm.clone());s.userData.o=k/7;g.add(s);steam.push(s)}
+ // snow
+ const pg=new THREE.BufferGeometry(),N=120,pos=new Float32Array(N*3);for(let k=0;k<N;k++){pos[k*3]=(Math.random()-.5)*7;pos[k*3+1]=Math.random()*6-2;pos[k*3+2]=(Math.random()-.5)*4}
+ pg.setAttribute('position',new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffffff,size:.06,transparent:true,opacity:.8}));sc.add(pts);
+ g.rotation.x=.12;let tx=0,ty=0;
+ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+ function size(){const w=cv.clientWidth,hh=cv.clientHeight;r.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix()}size();addEventListener('resize',size);
+ let t0=performance.now(),vis=true,paused=null;
+ new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&paused){const f=paused;paused=null;requestAnimationFrame(f)}}).observe(cv);
+ (function loop(){const t=(performance.now()-t0)/1000;
+  g.rotation.y=(RM?0:t*.35)+tx*.8-0.5;g.rotation.x=.12+ty*.3;g.position.y=RM?0:Math.sin(t*1.2)*.08;
+  steam.forEach(s=>{const p=((RM?0:t*.25)+s.userData.o)%1;s.position.set(Math.sin(p*9+s.userData.o*6)*.25,1+p*2.1,0);s.scale.setScalar(.6+p*1.4);s.material.opacity=.4*(1-p)});
+  if(!RM){const a=pg.attributes.position.array;for(let k=0;k<N;k++){a[k*3+1]-=.008;if(a[k*3+1]<-2)a[k*3+1]=4}pg.attributes.position.needsUpdate=true}
+  r.render(sc,cam);if(vis)requestAnimationFrame(loop);else paused=loop})();
+}
+try{three()}catch(e){document.body.classList.add('nogl')}
+})();
+</script>
+</body>
+</html>
