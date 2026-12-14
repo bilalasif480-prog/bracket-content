@@ -102,9 +102,16 @@ input,textarea{display:block;width:100%;min-height:50px;margin-top:5px;border-ra
 .tag{display:inline-block;background:var(--te2);color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:1px 8px;margin-bottom:3px}
 @media(min-width:900px){.hg{display:grid;grid-template-columns:1fr 1.1fr;column-gap:40px;align-content:center}.hg .stage{grid-column:2;grid-row:1/5;height:560px;margin:0}.stage .fb{width:400px}h1{font-size:88px;margin-top:70px}.hg .now{margin-top:24px}.hg .go{max-width:340px}h2{font-size:58px}.ways{grid-template-columns:repeat(3,1fr)}.lst{grid-template-columns:1fr 1fr;align-items:start}.rd,.st{max-width:560px}.vis .go,.bb{max-width:340px}.wk .r i{height:24px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}h1 i{transform:none}.js .rv:not(.in){opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* Bracket preview branding (11 Dec 2026 rule) */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+.bk-badge{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:2147483000;display:flex;gap:7px;align-items:center;background:rgba(32,30,29,.92);color:#fff;font:700 12px/1 system-ui,sans-serif;padding:9px 14px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.35);text-decoration:none;white-space:nowrap}
+.bk-badge i{color:#ec3013;font-style:normal}.bk-badge span{opacity:.75;font-weight:500}
+.bk-wm{position:fixed;inset:0;z-index:2147482999;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='160'%3E%3Ctext x='10' y='100' transform='rotate(-30 130 80)' font-family='Arial' font-weight='700' font-size='20' fill='%23201e1d'%3EBRACKET PREVIEW%3C/text%3E%3C/svg%3E")}
 </style>
 </head>
-<body>
+<body oncontextmenu="return false" oncopy="return false" oncut="return false" ondragstart="return false"><a class="bk-badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b><i>[</i> BRACKET <i>]</i></b><span>bracketkw.com</span></a><div class="bk-wm" aria-hidden="true"></div>
 <main id="cus">
 <div class="night"><div class="awn"></div><div class="li" aria-hidden="true" id="li"></div>
  <div class="w"><div class="nav"><button class="nm" onclick="scrollTo({top:0,behavior:'smooth'})">Cucina Cafe</button><button class="ob" id="ownTab" onclick="view(1)">Owner view</button></div></div>
