@@ -123,6 +123,9 @@ Every time a website change goes live (prices, services, offers, pages, contact 
 3. for a new service or a price change, asks instamake to plan a reel about it for the next pack (Bilal approves as normal).
 No agent may use a price, service or offer that is no longer on the live site.
 
+## Bilal's new rules go everywhere, at once (Bilal, 14 Dec 2026: "whenever I say something, update everything related automatically")
+Whenever Bilal gives a new rule, changes one or cancels one, the PM updates EVERY place it touches in the same job, without being asked: this CLAUDE.md, the related brief (pm/briefs/…), business/bracket.md if it's about the business, the saved instructions of every scheduled task it affects (update_trigger), and skills per "Skill changes go everywhere". Then it tells Bilal in one line which places were updated. Every scheduled task starts with a "RULES CHECK FIRST" line: read CLAUDE.md in full, and CLAUDE.md wins over its own older wording.
+
 ## Skill changes go everywhere (Bilal, 1 Dec 2026)
 Whenever any agent's skill changes, the PM updates it in all three places in the same job:
 1. the repo copy (e.g. `qa/bracket-qa-all-skill/`), committed and pushed;
