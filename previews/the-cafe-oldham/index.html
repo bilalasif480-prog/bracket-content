@@ -424,5 +424,47 @@ function three(){
 try{three()}catch(e){document.body.classList.add('nogl')}
 })();
 </script>
+
+<!-- Bracket demo AI assistant (pre-written chat, no AI service is called) -->
+<style>
+.bxai-fab{position:fixed;right:16px;bottom:64px;z-index:9990;width:62px;height:62px;border-radius:50%;border:0;background:#173a2c;color:#fff;font:800 13px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:bxaiP 2.4s ease-in-out infinite}
+@keyframes bxaiP{50%{box-shadow:0 10px 26px rgba(0,0,0,.3),0 0 0 10px #b8323f44}}
+.bxai-fab i{position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:#b8323f;border:3px solid #fff}
+.bxai{display:block!important;flex-direction:column!important;position:fixed;right:12px;bottom:64px;z-index:9991;width:min(360px,calc(100vw - 24px));background:#fffaf0;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.32);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2);font-family:inherit}
+.bxai.bxai-open{transform:none;opacity:1;pointer-events:auto}
+.bxai-h{background:#173a2c;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.bxai-h b{font-size:17px}.bxai-h small{display:block;font-size:11px;opacity:.8;margin-top:2px}
+.bxai-h button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.bxai-b{width:auto!important;padding:14px;display:flex;flex-direction:column;gap:8px;min-height:230px;max-height:52vh;overflow:auto;background:#fffaf0}
+.bxai-m{max-width:82%;padding:10px 13px;border-radius:18px;font-size:14px;line-height:1.4;animation:bxaiIn .3s ease}
+@keyframes bxaiIn{from{transform:scale(.8);opacity:0}}
+.bxai-m.c{align-self:flex-end;background:#b8323f;color:#fff;border-bottom-right-radius:6px}
+.bxai-m.a{align-self:flex-start;background:#fff;color:#222;border:1px solid #e4d7bd;border-bottom-left-radius:6px}
+.bxai-m.a small{display:block;font-size:10px;font-weight:700;letter-spacing:.5px;margin-top:4px;opacity:.7}
+.bxai-t{align-self:flex-start;background:#fff;border:1px solid #e4d7bd;border-radius:18px;padding:10px 14px}
+.bxai-t span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#aaa;animation:bxaiD 1s infinite}
+.bxai-t span:nth-child(2){animation-delay:.15s}.bxai-t span:nth-child(3){animation-delay:.3s}
+@keyframes bxaiD{50%{transform:translateY(-4px);opacity:.4}}
+.bxai-q{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.bxai-q button{border:2px solid #173a2c;background:#fff;color:#222;border-radius:16px;padding:7px 12px;font:700 13px system-ui,sans-serif;cursor:pointer}
+.bxai-f{padding:10px 14px;font-size:12px;color:#222;opacity:.7;border-top:1px solid #e4d7bd;text-align:center;background:#fffaf0}
+</style>
+<button class="bxai-fab" id="bxaiFab" data-step="10" aria-label="Chat with the assistant">Chat<i></i></button>
+<div class="bxai" id="bxai"><div class="bxai-h"><div><b>The Cafe</b><small>AI assistant · replies in seconds, day or night</small></div><button id="bxaiX" aria-label="Close">×</button></div><div class="bxai-b" id="bxaiB"></div><div class="bxai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<script>
+(function(){
+ var C={"msgs": ["Hi, can I book a table for 4 on Sunday morning?", "Of course! For four on Sunday morning I can hold 9:30 or 10:30. Which works for you?"], "opts": ["Sun 9:30", "Sun 10:30"], "done": "Lovely, you're booked for {o}. See you Sunday!", "no": null, "step2": "11"};
+ var fab=document.getElementById('bxaiFab'),box=document.getElementById('bxai'),body=document.getElementById('bxaiB'),started=false;
+ function add(cls,h){var d=document.createElement('div');d.className='bxai-m '+cls;d.innerHTML=h;body.appendChild(d);body.scrollTop=body.scrollHeight;return d}
+ function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+ async function bot(h,ms){var t=document.createElement('div');t.className='bxai-t';t.innerHTML='<span></span><span></span><span></span>';body.appendChild(t);body.scrollTop=body.scrollHeight;await wait(ms||950);t.remove();add('a',h+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;await wait(300);add('c',C.msgs[0]);await bot(C.msgs[1]);
+  var q=document.createElement('div');q.className='bxai-q';
+  C.opts.forEach(function(o,i){var b=document.createElement('button');b.textContent=o;if(i===0)b.setAttribute('data-step',C.step2);b.onclick=async function(){q.remove();add('c',o);await bot((i===1&&C.no)?C.no:C.done.replace('{o}',o),1100)};q.appendChild(b)});
+  body.appendChild(q);body.scrollTop=body.scrollHeight}
+ fab.onclick=function(){box.classList.add('bxai-open');fab.style.display='none';if(!started)run()};
+ document.getElementById('bxaiX').onclick=function(){box.classList.remove('bxai-open');fab.style.display=''};
+})();
+</script>
 </body>
 </html>
