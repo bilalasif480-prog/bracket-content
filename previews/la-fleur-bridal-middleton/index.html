@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>La Fleur Bridal · Middleton · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blush:#fbf3f1;--blush2:#f4e4e0;--plum:#4a2f4f;--plum2:#6d4a73;--rose:#c98a8f;--gold:#b8955a;--ink:#2a1f2c;--soft:#7a6b78;--line:rgba(74,47,79,.13);--white:#fffcfb;--spring:cubic-bezier(.34,1.56,.64,1);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;background:var(--blush);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select{-webkit-user-select:text;user-select:text;font-family:Jost,sans-serif}
+.pf{font-family:"Playfair Display",Georgia,serif}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:90;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='200'><text x='10' y='120' transform='rotate(-28 130 100)' font-family='Arial' font-weight='900' font-size='22' fill='rgba(74,47,79,0.06)'>[ BRACKET ] PREVIEW</text></svg>")}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:95;display:flex;gap:8px;align-items:center;background:rgba(42,31,44,.94);color:#fff;font:500 12px Jost;padding:9px 15px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3);white-space:nowrap;text-decoration:none}
+.badge b{font-weight:700}.badge b i{color:#ec3013;font-style:normal}.badge span{opacity:.7}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:rgba(251,243,241,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{text-align:left;line-height:1}.logo b{font:500 22px "Playfair Display";letter-spacing:.06em}.logo small{display:block;font-size:9px;letter-spacing:.42em;color:var(--gold);margin-top:5px;font-weight:600}
+.tabs{position:relative;display:flex;background:var(--blush2);border-radius:30px;padding:3px}
+.tabs button{position:relative;z-index:1;border:0;background:none;font:600 12.5px Jost;padding:8px 13px;border-radius:30px;color:var(--soft);cursor:pointer;transition:color .3s}
+.tabs button.on{color:#fff}
+.tabs i{position:absolute;top:3px;bottom:3px;border-radius:30px;background:var(--plum);transition:all .45s var(--spring)}
+main{padding-bottom:74px}
+.hero{position:relative;padding:20px 22px 26px;overflow:hidden;background:radial-gradient(120% 80% at 80% 0%,#f6dcd8 0%,transparent 60%),radial-gradient(90% 60% at 0% 40%,#efe0ec 0%,transparent 60%)}
+.kick{font-size:10.5px;letter-spacing:.34em;color:var(--gold);font-weight:600;text-transform:uppercase}
+#stage{height:310px;margin:4px -22px -6px;position:relative}
+#stage canvas{width:100%!important;height:100%!important;display:block}
+#fb{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:230px;border-radius:70px 70px 10px 10px;background:linear-gradient(170deg,#fff,#f1e3e6);box-shadow:0 30px 60px rgba(74,47,79,.25)}
+h1{font:500 44px/1.04 "Playfair Display"}
+h1 em{color:var(--plum2);font-style:italic}
+h1 .w{display:inline-block;opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.lead{color:var(--soft);font-size:15.5px;line-height:1.6;margin:14px 0 20px;font-weight:400}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:40px;padding:16px;font:600 15px Jost;letter-spacing:.03em;cursor:pointer;transition:transform .35s var(--spring),box-shadow .3s;text-decoration:none}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--plum);color:#fff;box-shadow:0 14px 30px rgba(74,47,79,.3)}
+.btn.ghost{background:transparent;color:var(--plum);border:1.5px solid var(--plum);margin-top:10px}
+.btn.gold{background:linear-gradient(135deg,#d8bb84,var(--gold));color:#fff;box-shadow:0 14px 30px rgba(184,149,90,.35)}
+.open{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;color:var(--soft)}
+.dot{width:9px;height:9px;border-radius:50%;background:#3d9a5c;animation:pulse 2s infinite}
+.dot.off{background:#b9483a;animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,154,92,.6)}70%{box-shadow:0 0 0 9px rgba(61,154,92,0)}100%{box-shadow:0 0 0 0 rgba(61,154,92,0)}}
+.tick{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white);padding:13px 0}
+.tick div{display:flex;gap:30px;white-space:nowrap;width:max-content;animation:tk 28s linear infinite;font:500 18px "Playfair Display";font-style:italic;color:var(--plum2)}
+.tick span:nth-child(even){color:var(--gold);font-style:normal}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:40px 22px}
+.sh{font-size:10.5px;letter-spacing:.32em;color:var(--gold);font-weight:600;margin-bottom:8px;text-transform:uppercase}
+h2{font:500 32px/1.1 "Playfair Display";margin-bottom:10px}
+h2 em{font-style:italic;color:var(--plum2)}
+.sub{color:var(--soft);font-size:14.5px;line-height:1.6;margin-bottom:20px}
+.rv{opacity:0;transform:translateY(26px);transition:all .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.coll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:4px 22px 16px;scrollbar-width:none}
+.coll::-webkit-scrollbar{display:none}
+.gown{flex:0 0 72%;scroll-snap-align:center;border-radius:26px;overflow:hidden;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 30px rgba(74,47,79,.08);cursor:pointer;transition:transform .3s var(--spring)}
+.gown:active{transform:scale(.97)}
+.gown .art{height:220px;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.gown .art .dress{width:96px;height:180px;clip-path:polygon(38% 0,62% 0,64% 22%,58% 30%,100% 100%,0 100%,42% 30%,36% 22%);transition:transform .6s var(--spring)}
+.gown:hover .dress,.gown.pick .dress{transform:translateY(-6px) scale(1.04)}
+.gown .art .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.8;animation:tw 3s infinite}
+@keyframes tw{50%{opacity:.1;transform:scale(.4)}}
+.gown .tx{padding:16px 18px 18px}
+.gown .tx b{font:500 21px "Playfair Display";display:block}
+.gown .tx span{font-size:13px;color:var(--soft)}
+.gown .tx .more{display:none;font-size:13.5px;line-height:1.5;color:var(--ink);margin-top:8px}
+.gown.pick .tx .more{display:block}
+.types{display:grid;gap:12px}
+.type{position:relative;display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1.5px solid var(--line);border-radius:22px;padding:18px;cursor:pointer;transition:border-color .3s,transform .3s var(--spring),box-shadow .3s;transform-style:preserve-3d}
+.type .ic{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:20px;background:var(--blush2);color:var(--plum)}
+.type b{font:500 19px "Playfair Display";display:block;margin-bottom:3px}
+.type p{font-size:13.5px;color:var(--soft);line-height:1.5}
+.type.sel{border-color:var(--plum);box-shadow:0 12px 26px rgba(74,47,79,.14)}
+.type.sel .ic{background:var(--plum);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.steps div{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:14px 10px;text-align:center}
+.steps b{font:500 26px "Playfair Display";color:var(--gold);display:block}
+.steps span{font-size:12px;color:var(--soft);line-height:1.35;display:block;margin-top:4px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal div{border-radius:20px;height:130px;position:relative;overflow:hidden;cursor:pointer;transition:transform .4s var(--spring)}
+.gal div:first-child{grid-row:span 2;height:270px}
+.gal div:active{transform:scale(.96)}
+.gal div span{position:absolute;left:12px;bottom:10px;font:500 14px "Playfair Display";color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:8px 18px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.hours div:last-child{border:0}
+.hours .today{color:var(--plum);font-weight:600}
+.hours .c{color:var(--soft)}
+.find{margin-top:16px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--white)}
+.map{height:150px;position:relative;background:linear-gradient(135deg,#efe6ea,#f8efe9);overflow:hidden}
+.map:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(35deg,transparent 0 34px,rgba(74,47,79,.07) 34px 37px),repeating-linear-gradient(-55deg,transparent 0 50px,rgba(74,47,79,.06) 50px 53px)}
+.pin{position:absolute;left:50%;top:44%;width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--plum);transform:translate(-50%,-50%) rotate(-45deg);animation:bob 2s var(--ease) infinite}
+@keyframes bob{50%{transform:translate(-50%,-70%) rotate(-45deg)}}
+.find .in{padding:16px 18px}
+.find b{font:500 18px "Playfair Display"}
+.find p{font-size:14px;color:var(--soft);margin:4px 0 12px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2 .btn{padding:13px;font-size:14px}
+footer{padding:30px 22px 40px;text-align:center;font-size:12.5px;color:var(--soft);line-height:1.7}
+footer b{color:var(--ink)}
+/* booking sheet */
+.scrim{position:fixed;inset:0;background:rgba(42,31,44,.45);opacity:0;pointer-events:none;transition:opacity .35s;z-index:100}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:101;max-height:92vh;overflow-y:auto;background:var(--white);border-radius:28px 28px 0 0;padding:10px 20px 28px;transform:translateY(105%);transition:transform .55s var(--spring)}
+.sheet.on{transform:none}
+.grab{width:44px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 12px}
+.prog{display:flex;gap:6px;margin-bottom:16px}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--blush2);transition:background .4s}
+.prog i.on{background:var(--plum)}
+.pane{display:none;animation:pin .45s var(--ease)}
+.pane.on{display:block}
+@keyframes pin{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.pane h3{font:500 24px "Playfair Display";margin-bottom:4px}
+.pane .note{font-size:13px;color:var(--soft);margin-bottom:14px;line-height:1.5}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:6px 0 14px}
+.cal .h{font-size:11px;text-align:center;color:var(--soft);font-weight:600}
+.cal button{aspect-ratio:1;border:0;border-radius:12px;background:var(--blush);font:500 14px Jost;color:var(--ink);cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.cal button:disabled{background:transparent;color:#cdbfca;cursor:default;text-decoration:line-through}
+.cal button.req{background:#f5ecd9;color:#8a6a30}
+.cal button.sel{background:var(--plum);color:#fff;transform:scale(1.08)}
+.mhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.mhead b{font:500 18px "Playfair Display"}
+.mhead button{border:0;background:var(--blush2);width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer;color:var(--plum)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.slots button{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:11px 0;font:500 14px Jost;cursor:pointer;color:var(--ink);transition:all .3s var(--spring)}
+.slots button.sel{background:var(--plum);border-color:var(--plum);color:#fff;transform:scale(1.04)}
+.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:default}
+label{display:block;font-size:12.5px;font-weight:600;color:var(--soft);margin:10px 0 5px;letter-spacing:.02em}
+.f{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;font-size:15px;background:#fff;color:var(--ink);outline:none;transition:border-color .3s}
+.f:focus{border-color:var(--plum)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:8px 14px;font:500 13.5px Jost;cursor:pointer;color:var(--ink);transition:all .3s var(--spring)}
+.chips button.sel{background:var(--plum);border-color:var(--plum);color:#fff}
+.err{color:#b9483a;font-size:13px;margin-top:8px;min-height:18px}
+.demo{font-size:12px;color:var(--soft);text-align:center;margin-top:12px}
+.done{text-align:center;padding:12px 0}
+.tickc{width:92px;height:92px;margin:6px auto 14px}
+.tickc circle{fill:none;stroke:var(--plum);stroke-width:4;stroke-dasharray:283;stroke-dashoffset:283;animation:dr .8s var(--ease) forwards}
+.tickc path{fill:none;stroke:var(--plum);stroke-width:5;stroke-linecap:round;stroke-dasharray:70;stroke-dashoffset:70;animation:dr .5s .6s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.sum{background:var(--blush);border-radius:18px;padding:14px 16px;text-align:left;font-size:14px;line-height:1.7;margin:14px 0}
+/* owner */
+#owner{display:none;padding:22px 20px 90px}
+#owner.on{display:block}
+.ostat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.ostat div{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:14px 10px;text-align:center}
+.ostat b{font:500 26px "Playfair Display";color:var(--plum);display:block}
+.ostat span{font-size:11.5px;color:var(--soft)}
+.appt{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px;animation:pin .5s var(--ease)}
+.appt.new{border-color:var(--gold);box-shadow:0 10px 26px rgba(184,149,90,.2)}
+.appt .top{display:flex;justify-content:space-between;align-items:center}
+.appt .t{font:500 19px "Playfair Display"}
+.tag{font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;background:var(--blush2);color:var(--plum)}
+.tag.n{background:#f5ecd9;color:#8a6a30}
+.appt p{font-size:13.5px;color:var(--soft);margin:6px 0 12px;line-height:1.5}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.acts a{display:block;text-align:center;border-radius:12px;padding:10px 0;font:600 13px Jost;text-decoration:none;color:var(--plum);background:var(--blush);transition:transform .3s var(--spring)}
+.acts a:active{transform:scale(.94)}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-30px);opacity:0;background:var(--ink);color:#fff;padding:11px 18px;border-radius:30px;font-size:13.5px;z-index:120;transition:all .45s var(--spring);pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .w{opacity:1;transform:none}.tickc circle,.tickc path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener"><b>Preview by <i>[</i> BRACKET <i>]</i></b><span>· bracketkw.com</span></a>
+<header>
+  <div class="logo"><b>LA FLEUR</b><small>BRIDAL · MIDDLETON</small></div>
+  <div class="tabs" id="tabs"><i></i><button class="on" data-t="site">Website</button><button data-t="owner">Owner view</button></div>
+</header>
+
+<main id="site">
+  <div class="hero">
+    <div class="kick">Bridal · Prom · Communion</div>
+    <div id="stage"><div id="fb"></div></div>
+    <h1><span class="w">Find</span> <span class="w" style="animation-delay:.08s">the</span> <span class="w" style="animation-delay:.16s"><em>one,</em></span><br><span class="w" style="animation-delay:.26s">book</span> <span class="w" style="animation-delay:.34s">in</span> <span class="w" style="animation-delay:.42s">seconds.</span></h1>
+    <p class="lead">A family run bridal shop on Long Street, Middleton, dressing brides, prom girls and communion girls for over 35 years. Pick your appointment, choose a free day and time, and it's in our diary.</p>
+    <button class="btn main" data-step="1" onclick="openBook()">Book your appointment</button>
+    <a class="btn ghost" href="#collections">See the collections</a>
+    <div class="open"><span class="dot" id="odot"></span><span id="otxt">Appointments Wednesday to Saturday, 10am to 5pm</span></div>
+  </div>
+
+  <div class="tick"><div id="tk"></div></div>
+
+  <section id="collections">
+    <div class="rv"><div class="sh">Collections</div><h2>Gowns over <em>two floors</em></h2><p class="sub">Swipe through. Tap one to read more, then book a time to try it on.</p></div>
+    <div class="coll" id="coll"></div>
+  </section>
+
+  <section style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="rv"><div class="sh">Appointments</div><h2>Choose your <em>visit</em></h2><p class="sub">Every visit is by appointment, in a private, air conditioned studio.</p></div>
+    <div class="types" id="types"></div>
+    <button class="btn gold rv" style="margin-top:16px" onclick="openBook()">Book a time</button>
+  </section>
+
+  <section>
+    <div class="rv"><div class="sh">How it works</div><h2>Three taps, <em>no phone tag</em></h2></div>
+    <div class="steps rv"><div><b>1</b><span>Pick your appointment</span></div><div><b>2</b><span>Choose a free day and time</span></div><div><b>3</b><span>Add your wedding date, you're in</span></div></div>
+    <p class="sub rv" style="margin-top:16px">Working weekends? Ask for a Monday morning in the same flow and the team will confirm it.</p>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="rv"><div class="sh">Inside the shop</div><h2>A look <em>around</em></h2></div>
+    <div class="gal rv" id="gal"></div>
+  </section>
+
+  <section style="padding-top:0" id="visit">
+    <div class="rv"><div class="sh">Visit us</div><h2>Opening <em>times</em></h2></div>
+    <div class="hours rv" id="hours"></div>
+    <div class="find rv">
+      <div class="map"><div class="pin"></div></div>
+      <div class="in"><b>54 Long Street, Middleton</b><p>Manchester M24 6UQ. Easy to reach off the M60.</p>
+        <div class="row2"><a class="btn main" href="tel:01616537003">Call</a><a class="btn ghost" style="margin:0" href="https://maps.google.com/?q=54+Long+Street+Middleton+M24+6UQ" target="_blank" rel="noopener">Directions</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>La Fleur Bridal</b> · 54 Long Street, Middleton M24 6UQ · 0161 653 7003<br>
+    Gown pictures are drawn examples, not real stock.<br>
+    Free preview made for La Fleur Bridal by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.
+  </footer>
+</main>
+
+<div id="owner">
+  <div class="sh">Owner view · demo</div>
+  <h2>Your <em>diary</em></h2>
+  <p class="sub" style="margin-bottom:0">New bookings land here with the bride's wedding date and number, ready to confirm. Made up example entries.</p>
+  <div class="ostat"><div><b id="sN">3</b><span>This week</span></div><div><b id="sM">1</b><span>Monday requests</span></div><div><b id="sS">1</b><span>Style &amp; Fit</span></div></div>
+  <div id="appts"></div>
+</div>
+
+<div class="scrim" id="scrim" onclick="closeBook()"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="pane on" id="p1">
+    <h3>Which appointment?</h3><p class="note">Pick the one that fits. You can change it later.</p>
+    <div class="types" id="types2"></div>
+    <div class="err" id="e1"></div>
+    <button class="btn main" data-step="3" onclick="go(2)">Next: day and time</button>
+  </div>
+  <div class="pane" id="p2">
+    <h3>Pick a day</h3><p class="note">Wednesday to Saturday. Gold days are Monday mornings, on request.</p>
+    <div class="mhead"><button onclick="mon(-1)" aria-label="Previous month">‹</button><b id="mname"></b><button onclick="mon(1)" aria-label="Next month">›</button></div>
+    <div class="cal" id="cal"></div>
+    <div class="slots" id="slots"></div>
+    <div class="err" id="e2"></div>
+    <button class="btn main" data-step="6" onclick="go(3)">Next: your details</button>
+    <button class="btn ghost" onclick="go(1,1)">Back</button>
+  </div>
+  <div class="pane" id="p3">
+    <h3>Your details</h3><p class="note">So the team can confirm and get ready for you.</p>
+    <label for="fn">Your name</label><input class="f" id="fn" data-step="7" data-fill="Bride Example" autocomplete="name">
+    <label for="fm">Mobile</label><input class="f" id="fm" data-step="8" data-fill="07700 900123" inputmode="tel" autocomplete="tel">
+    <label for="fe">Email</label><input class="f" id="fe" data-step="9" data-fill="bride@example.com" inputmode="email" autocomplete="email">
+    <label for="fw">Wedding or event date</label><input class="f" id="fw" type="date">
+    <label>Guests coming with you</label>
+    <div class="chips" id="guests"><button>Just me</button><button class="sel">1 to 2</button><button>3 to 4</button></div>
+    <label for="fx">Anything we should know? (style, size, budget)</label><textarea class="f" id="fx" rows="2" placeholder="e.g. love lace, thinking A line"></textarea>
+    <div class="err" id="e3"></div>
+    <button class="btn main" data-step="10" onclick="go(4)">Book my appointment</button>
+    <button class="btn ghost" onclick="go(2,1)">Back</button>
+    <p class="demo">Demo only: nothing is sent or charged.</p>
+  </div>
+  <div class="pane" id="p4">
+    <div class="done">
+      <svg class="tickc" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><path d="M30 52 L45 66 L71 37"/></svg>
+      <h3>You're booked in</h3><p class="note" style="margin:6px 0 0">A confirmation would go to your mobile and email now.</p>
+      <div class="sum" id="sum"></div>
+      <button class="btn main" data-step="11" onclick="toOwner()">See it in the owner view</button>
+      <button class="btn ghost" onclick="closeBook()">Back to the website</button>
+      <p class="demo">Demo only: nothing is sent or charged.</p>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+['copy','cut','dragstart'].forEach(t=>document.addEventListener(t,e=>{if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()}));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200)}
+
+// ticker (designers named on their own site)
+const tk=['Morilee','Bridal','Blu','Prom','Brighton Belle','Curvy Bride','True Bride','Communion','Mascara','Accessories'];
+$('#tk').innerHTML=[...tk,...tk].map(x=>'<span>'+x+'</span>').join('');
+
+// collections
+const C=[
+ ['Bridal','A line, fitted, boho and tea length','Gowns from the bridal collections, with veils and headpieces chosen to match, so the whole look is sorted under one roof.','linear-gradient(170deg,#fff 0%,#f3e6e8 100%)','#f9eef0'],
+ ['Curvy Bride','Gowns cut to flatter every shape','A collection picked for curvy brides, fitted by people who do it every day.','linear-gradient(170deg,#fffaf6,#ecd9cf)','#f6e9e1'],
+ ['Prom','Colour, sparkle and statement','Prom and evening dresses in every colour, ready to try on with friends.','linear-gradient(170deg,#7a4f86,#3e2647)','#e9dff0'],
+ ['Communion','Little dresses for a big day','First Holy Communion dresses, veils and accessories.','linear-gradient(170deg,#fff,#eef0f6)','#eef1f8'],
+ ['Accessories','Veils, headpieces, finishing touches','Matched to your gown on the day of your fitting.','linear-gradient(170deg,#e9d5a8,#b8955a)','#f7f0e1']];
+$('#coll').innerHTML=C.map((c,i)=>`<div class="gown" onclick="this.classList.toggle('pick')"><div class="art" style="background:${c[4]}">${Array.from({length:7},(_,k)=>`<i class="sp" style="left:${10+k*13}%;top:${12+(k*37)%60}%;animation-delay:${k*.4}s"></i>`).join('')}<div class="dress" style="background:${c[3]}"></div></div><div class="tx"><b>${c[0]}</b><span>${c[1]}</span><div class="more">${c[2]}</div></div></div>`).join('');
+
+// appointment types (from their own site)
+const T=[['♡','Bridal appointment','Try on gowns with an experienced consultant, with your guests.','bridal'],
+ ['✦','Style & Fit appointment','Learn which shapes suit you before you go dress shopping. You plus one guest.','style'],
+ ['✧','Prom or occasion','Prom, evening and occasion dresses.','prom'],
+ ['❀','Communion','First Holy Communion dresses and veils.','comm']];
+const typeHTML=(sel)=>T.map((t,i)=>`<div class="type${i==sel?' sel':''}" data-i="${i}"><div class="ic">${t[0]}</div><div><b>${t[1]}</b><p>${t[2]}</p></div></div>`).join('');
+$('#types').innerHTML=typeHTML(-1);$('#types2').innerHTML=typeHTML(0);
+let pick={type:0,date:null,slot:null,guests:'1 to 2'};
+$$('#types .type').forEach(el=>el.onclick=()=>{pick.type=+el.dataset.i;$('#types2').innerHTML=typeHTML(pick.type);bindT2();openBook()});
+function bindT2(){$$('#types2 .type').forEach((el,i)=>{if(i==1)el.dataset.step='2';el.onclick=()=>{pick.type=+el.dataset.i;$$('#types2 .type').forEach(x=>x.classList.toggle('sel',x==el))}})}
+bindT2();
+
+// tilt
+$$('.type').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(700px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});el.addEventListener('pointerleave',()=>el.style.transform='')});
+
+// gallery (CSS art)
+const G=[['The bridal floor','linear-gradient(160deg,#f7e8ea,#d9b8c1 60%,#8f6a86)'],['Fitting studio','linear-gradient(160deg,#fbf3ea,#e6cfae)'],['Veils','linear-gradient(160deg,#fff,#e3dfee)'],['Prom rail','linear-gradient(160deg,#9b6aa8,#3e2647)'],['The window','linear-gradient(160deg,#f2e6dc,#c98a8f)']];
+$('#gal').innerHTML=G.map(g=>`<div style="background:${g[1]}" onclick="toast('${g[0]}: your own photos go here')"><span>${g[0]}</span></div>`).join('');
+
+// hours (from their site)
+const H=[['Monday','By arrangement, mornings'],['Tuesday','Closed'],['Wednesday','10am to 5pm'],['Thursday','10am to 5pm'],['Friday','10am to 5pm'],['Saturday','10am to 5pm'],['Sunday','Closed']];
+const dnow=new Date(),di=(dnow.getDay()+6)%7;
+$('#hours').innerHTML=H.map((h,i)=>`<div class="${i==di?'today':''}"><span>${h[0]}</span><span class="${/Closed/.test(h[1])?'c':''}">${h[1]}</span></div>`).join('');
+const openNow=di>=2&&di<=5&&dnow.getHours()>=10&&dnow.getHours()<17;
+$('#odot').classList.toggle('off',!openNow);$('#otxt').textContent=openNow?'Open now until 5pm. Book a time below.':'Closed right now. You can still book a time online.';
+
+// booking sheet
+function openBook(){$('#scrim').classList.add('on');$('#sheet').classList.add('on')}
+function closeBook(){$('#scrim').classList.remove('on');$('#sheet').classList.remove('on')}
+let cur=1;
+function go(n,back){
+  if(!back){
+    if(n==3&&(!pick.date||!pick.slot)){$('#e2').textContent='Please pick a day and a time.';return}
+    if(n==4){const nm=$('#fn').value.trim(),mb=$('#fm').value.replace(/\s/g,''),em=$('#fe').value.trim();
+      if(nm.length<2){$('#e3').textContent='Please add your name.';return}
+      if(!/^(\+44|0)7\d{9}$/.test(mb)){$('#e3').textContent='Please add a UK mobile, e.g. 07700 900123.';return}
+      if(!/^\S+@\S+\.\S+$/.test(em)){$('#e3').textContent='Please add an email address.';return}
+      $('#e3').textContent='';finish()}
+  }
+  $$('.err').forEach(e=>{if(n!=4)e.textContent=''});
+  $$('.pane').forEach(p=>p.classList.remove('on'));$('#p'+n).classList.add('on');cur=n;
+  $$('.prog i').forEach((i,k)=>i.classList.toggle('on',k<n));$('#sheet').scrollTop=0;
+}
+// calendar
+let view=new Date(dnow.getFullYear(),dnow.getMonth(),1);
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function mon(d){view=new Date(view.getFullYear(),view.getMonth()+d,1);if(view<new Date(dnow.getFullYear(),dnow.getMonth(),1))view=new Date(dnow.getFullYear(),dnow.getMonth(),1);drawCal()}
+function drawCal(){
+  $('#mname').textContent=MN[view.getMonth()]+' '+view.getFullYear();
+  let h=['M','T','W','T','F','S','S'].map(x=>`<div class="h">${x}</div>`).join('');
+  const first=(view.getDay()+6)%7,days=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  for(let i=0;i<first;i++)h+='<div></div>';
+  let firstOpen=true;
+  for(let d=1;d<=days;d++){const dt=new Date(view.getFullYear(),view.getMonth(),d),wd=(dt.getDay()+6)%7,past=dt<new Date(dnow.getFullYear(),dnow.getMonth(),dnow.getDate()+1);
+    const ok=!past&&(wd>=2&&wd<=5),req=!past&&wd==0;let st='';
+    if(ok&&firstOpen){st='data-step="4"';firstOpen=false}
+    h+=`<button ${ok||req?'':'disabled'} class="${req?'req':''}${pick.date&&+pick.date==+dt?' sel':''}" data-d="${dt.toISOString()}" ${st}>${d}</button>`}
+  $('#cal').innerHTML=h;
+  $$('#cal button:not(:disabled)').forEach(b=>b.onclick=()=>{pick.date=new Date(b.dataset.d);pick.slot=null;drawCal();drawSlots()});
+}
+function drawSlots(){
+  if(!pick.date){$('#slots').innerHTML='';return}
+  const wd=(pick.date.getDay()+6)%7;
+  const S=wd==0?['9:30am','10:30am','11:30am']:['10:00am','11:30am','1:00pm','2:30pm','4:00pm'];
+  const seed=pick.date.getDate();
+  $('#slots').innerHTML=S.map((s,i)=>`<button ${(seed+i)%4==0?'disabled':''} ${i==1&&(seed+i)%4?'data-step="5"':''}>${s}${wd==0?' *':''}</button>`).join('');
+  if(!$('#slots [data-step="5"]')){const f=$('#slots button:not(:disabled)');if(f)f.dataset.step=5}
+  $$('#slots button:not(:disabled)').forEach(b=>b.onclick=()=>{pick.slot=b.textContent;$$('#slots button').forEach(x=>x.classList.toggle('sel',x==b));$('#e2').textContent=wd==0?'Monday mornings are a request: the team will confirm it.':''});
+}
+drawCal();
+$$('#guests button').forEach(b=>b.onclick=()=>{pick.guests=b.textContent;$$('#guests button').forEach(x=>x.classList.toggle('sel',x==b))});
+const fmt=d=>d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+let booked=null;
+function finish(){
+  const t=T[pick.type][1],wd=$('#fw').value?new Date($('#fw').value).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):'not given yet';
+  booked={t,when:fmt(pick.date)+', '+pick.slot.replace(' *',''),name:$('#fn').value.trim(),mob:$('#fm').value.trim(),em:$('#fe').value.trim(),wed:wd,g:pick.guests,notes:$('#fx').value.trim()};
+  $('#sum').innerHTML=`<b>${t}</b><br>${booked.when}<br>Guests: ${booked.g}<br>Wedding or event: ${wd}<br>54 Long Street, Middleton`;
+  drawOwner();
+}
+// owner
+const demoAppts=[
+ {t:'Bridal appointment',when:'Wednesday, 10:00am',name:'Customer 1',mob:'07700 900111',em:'customer1@example.com',wed:'June next year',g:'3 to 4',notes:'Loves lace'},
+ {t:'Style & Fit appointment',when:'Thursday, 1:00pm',name:'Customer 2',mob:'07700 900222',em:'customer2@example.com',wed:'September next year',g:'1 to 2',notes:''},
+ {t:'Prom or occasion',when:'Monday morning (request)',name:'Customer 3',mob:'07700 900333',em:'customer3@example.com',wed:'Prom in June',g:'1 to 2',notes:'Works Saturdays',req:1}];
+function drawOwner(){
+  const list=booked?[{...booked,nw:1},...demoAppts]:demoAppts;
+  $('#appts').innerHTML=list.map(a=>`<div class="appt${a.nw?' new':''}"><div class="top"><span class="t">${a.when}</span><span class="tag${a.req||a.nw?' n':''}">${a.nw?'New':a.req?'Request':'Booked'}</span></div><p><b style="color:var(--ink)">${a.name}</b> · ${a.t}<br>Wedding or event: ${a.wed} · Guests: ${a.g}${a.notes?'<br>Note: '+a.notes:''}</p><div class="acts"><a href="tel:${a.mob.replace(/\s/g,'')}">Call</a><a href="sms:${a.mob.replace(/\s/g,'')}">Text</a><a href="mailto:${a.em}">Email</a></div></div>`).join('');
+  $('#sN').textContent=list.length;$('#sS').textContent=list.filter(a=>/Style/.test(a.t)).length;$('#sM').textContent=list.filter(a=>a.req||/Monday/.test(a.when)).length;
+}
+drawOwner();
+// tabs
+function setTab(t){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));const on=$('#tabs button.on'),i=$('#tabs i');i.style.left=on.offsetLeft+'px';i.style.width=on.offsetWidth+'px';
+  $('#site').style.display=t=='site'?'':'none';$('#owner').classList.toggle('on',t=='owner');scrollTo({top:0})}
+$$('#tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
+function toOwner(){closeBook();setTimeout(()=>setTab('owner'),300)}
+addEventListener('load',()=>setTab('site'));setTab('site');
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+// 3D hero: a satin gown (lathe) with drifting petals
+(function(){
+  try{
+    if(!window.THREE)throw 0;
+    const el=$('#stage'),r=new THREE.WebGLRenderer({antialias:true,alpha:true});
+    r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(el.clientWidth,el.clientHeight);el.appendChild(r.domElement);
+    const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,el.clientWidth/el.clientHeight,.1,100);cam.position.set(0,.05,8.2);
+    sc.add(new THREE.HemisphereLight(0xfff4f2,0x6d4a73,.55));
+    const d=new THREE.DirectionalLight(0xffffff,.75);d.position.set(4,3,2);sc.add(d);
+    const d2=new THREE.DirectionalLight(0xf1c9cf,.5);d2.position.set(-4,1,2);sc.add(d2);
+    const g=new THREE.Group();sc.add(g);
+    const pts=[[0,1.9],[.28,1.88],[.34,1.6],[.3,1.25],[.26,1.0],[.36,.75],[.62,.3],[.92,-.3],[1.22,-.95],[1.48,-1.55],[1.62,-1.9],[0,-1.9]].map(p=>new THREE.Vector2(p[0],p[1]));
+    const skirt=new THREE.LatheGeometry(pts,96);
+    const pos=skirt.attributes.position;for(let i=0;i<pos.count;i++){const x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i),a=Math.atan2(z,x),k=Math.max(0,(-y+.3))*.06;pos.setX(i,x*(1+Math.sin(a*9)*k));pos.setZ(i,z*(1+Math.sin(a*9)*k))}
+    skirt.computeVertexNormals();
+    const satin=new THREE.MeshStandardMaterial({color:0xf1dfe0,roughness:.42,metalness:.12,side:THREE.DoubleSide});
+    g.add(new THREE.Mesh(skirt,satin));
+    const belt=new THREE.Mesh(new THREE.TorusGeometry(.28,.045,16,64),new THREE.MeshStandardMaterial({color:0xb8955a,roughness:.3,metalness:.7}));belt.rotation.x=Math.PI/2;belt.position.y=1.0;g.add(belt);
+    // petals
+    const pm=new THREE.MeshStandardMaterial({color:0xe8a9b2,roughness:.6,side:THREE.DoubleSide});const petals=[];
+    for(let i=0;i<26;i++){const p=new THREE.Mesh(new THREE.CircleGeometry(.09,10),pm);p.scale.y=1.6;p.position.set((Math.random()-.5)*5,(Math.random()-.5)*4.5,(Math.random()-.5)*2);p.userData={s:.004+Math.random()*.006,r:Math.random()*.03};sc.add(p);petals.push(p)}
+    g.position.y=.12;
+    let tx=0,ty=0;addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+    addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-45)/90}});
+    const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    (function loop(tm){g.rotation.y=(reduce?.4:tm*.00035)+tx*.8;g.rotation.x=ty*.15;
+      if(!reduce)petals.forEach(p=>{p.position.y-=p.userData.s;p.rotation.x+=p.userData.r;p.rotation.z+=p.userData.r;if(p.position.y<-2.4)p.position.y=2.4});
+      r.render(sc,cam);requestAnimationFrame(loop)})(0);
+    addEventListener('resize',()=>{r.setSize(el.clientWidth,el.clientHeight);cam.aspect=el.clientWidth/el.clientHeight;cam.updateProjectionMatrix()});
+  }catch(e){$('#fb').style.display='block'}
+})();
+</script>
+</body>
+</html>
