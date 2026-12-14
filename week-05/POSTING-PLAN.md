@@ -27,3 +27,6 @@ Caption first lines are UK keywords (rule 8); each caption has the free check + 
 Engine: `_engine/` (week-04 illustrated engine + `w5.js`: end card with the reel's own CTA word, dog, clock, car; `mix.py` now fades music over the last 1.8 s; `covers5.js` makes the covers). Render: see `_engine/README.md`.
 
 After Bilal's yes: schedule each in Meta Business Suite (Instagram + Facebook page ticked, cover, caption, location Manchester, United Kingdom, 21:00 Kuwait), check the Planner, log `SCHEDULED.md`.
+
+
+**Reel 7 rebuilt 14 Dec 2026 17:50 Kuwait (Bilal: it looked the same as the 13 Dec café reel):** new source week-05/_engine/r59.js + cues/r59.json, same file name 07-electrician-page-3.mp4 and caption. New format: split screen (customer on top, him below, same moment), subtitles on the seam, navy + electric-yellow, split end card. Problem: customers search for a trade and can't find him, so they call someone else (research sheet row 55, "Why is my business not showing up on Google search?", Getting found / SEO). Hook: "Four people needed an electrician today. None called him." CTA PAGE. Checked every 0.5 s against Past mistakes 1–20.
