@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TH3 GUY'S Bakers &amp; Baristas · Portuguese café, Bolton · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f0e1;--paper:#fffaf0;--olive:#5d6b3a;--deep:#2f3a22;--sage:#a9b78f;--sage2:#dfe5cf;--custard:#f2c14e;--caramel:#8a4b1c;--azul:#2c5a8c;--ink:#24291b;--muted:#6c6a58;--line:#e3dac3;
+--tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23f6f0e1'/%3E%3Cg fill='none' stroke='%232c5a8c' stroke-width='2'%3E%3Ccircle cx='24' cy='24' r='6'/%3E%3Cpath d='M24 5c6 6 6 12 0 18c-6-6-6-12 0-18zM24 43c6-6 6-12 0-18c-6 6-6 12 0 18zM5 24c6-6 12-6 18 0c-6 6-12 6-18 0zM43 24c-6-6-12-6-18 0c6 6 12 6 18 0z'/%3E%3C/g%3E%3Cg fill='%235d6b3a'%3E%3Cpath d='M0 0h9a9 9 0 0 1-9 9zM48 0v9a9 9 0 0 1-9-9zM0 48v-9a9 9 0 0 1 9 9zM48 48h-9a9 9 0 0 1 9-9z'/%3E%3C/g%3E%3Crect width='48' height='48' fill='none' stroke='%23d9cfb6'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text;font-family:'Figtree',sans-serif}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;letter-spacing:-.3px}
+a{color:inherit}
+button{font-family:'Figtree',sans-serif}
+.script{font-family:'Caveat',cursive;font-weight:700;color:var(--azul)}
+/* branding */
+.wmt{position:fixed;inset:-30%;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-28deg);opacity:.06;font:800 22px 'Figtree';color:var(--deep)}
+.wmt span{padding:34px 26px;white-space:nowrap}
+.badge{position:fixed;left:12px;bottom:12px;z-index:70;background:var(--deep);color:#fff;font:700 12px 'Figtree';padding:8px 13px;border-radius:30px;box-shadow:0 8px 22px rgba(0,0,0,.25);white-space:nowrap;text-decoration:none}
+.badge b{color:#ec3013}
+/* top bar */
+.frieze{height:22px;background:var(--tile);background-size:22px 22px}
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:rgba(246,240,225,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 21px 'Young Serif';letter-spacing:.5px;color:var(--deep)}
+.logo small{font:600 10px 'Figtree';letter-spacing:2px;text-transform:uppercase;color:var(--olive);margin-top:3px}
+.tabs{position:relative;display:flex;background:var(--sage2);border-radius:30px;padding:4px}
+.tabs button{position:relative;z-index:1;border:0;background:none;font:700 12px 'Figtree';padding:8px 12px;border-radius:20px;cursor:pointer;color:var(--deep);transition:color .3s}
+.tabs button.on{color:#fff}
+.tabs .ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:20px;background:var(--olive);transition:all .4s cubic-bezier(.3,1.4,.5,1)}
+/* hero */
+.hero{padding:18px 18px 34px;position:relative}
+.arch{position:relative;height:min(46vh,380px);border-radius:190px 190px 26px 26px;overflow:hidden;background:radial-gradient(circle at 50% 38%,#eef2e2 0,#c9d3b0 55%,#8f9f6d 100%);box-shadow:inset 0 0 0 8px var(--paper),inset 0 0 0 10px var(--sage),0 18px 40px rgba(47,58,34,.18)}
+.arch::before{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:var(--tile);background-size:32px 32px;opacity:.9;border-top:3px solid var(--olive)}
+#nata3d{position:absolute;inset:0;width:100%;height:100%}
+.fallback{position:absolute;left:50%;top:44%;width:170px;height:170px;margin:-85px 0 0 -85px;border-radius:50%;display:none;background:radial-gradient(circle at 40% 40%,#3d2010 0 6%,transparent 7%),radial-gradient(circle at 62% 55%,#5a2c10 0 8%,transparent 9%),radial-gradient(circle at 50% 50%,#f5c955 0 52%,#e7a43c 60%,#c98236 64%,#e0b06a 66%,#b9752f 100%);box-shadow:0 20px 30px rgba(0,0,0,.25)}
+.nogl .fallback{display:block;animation:spinx 9s linear infinite}
+@keyframes spinx{to{transform:rotate(360deg)}}
+.steam{position:absolute;bottom:80px;left:16px;background:var(--paper);border:2px solid var(--azul);color:var(--azul);font:700 12px 'Figtree';padding:6px 11px;border-radius:20px;transform:rotate(6deg)}
+.hero .script{font-size:26px;margin:18px 0 2px}
+.hero h1{font-size:clamp(38px,11vw,72px);line-height:1;color:var(--deep)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.hero h1 .w span{display:inline-block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.9,.2,1) forwards}
+@keyframes rise{to{transform:none}}
+.hero h1 em{font-style:normal;color:var(--caramel)}
+.hero p{margin:14px 0 20px;font-size:16.5px;line-height:1.55;color:#4a4a3b;max-width:560px}
+.ctas{display:flex;flex-direction:column;gap:10px;max-width:420px;padding-right:0}
+.btn{border:0;cursor:pointer;font:800 16px 'Figtree';padding:15px 20px;border-radius:16px;background:var(--deep);color:#fff;text-align:center;text-decoration:none;transition:transform .35s cubic-bezier(.3,1.8,.5,1),box-shadow .3s;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(3px) scale(.97);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.btn.gold{background:var(--custard);color:var(--deep)}
+.btn.line{background:var(--paper);color:var(--deep);border:2px solid var(--deep);box-shadow:none}
+.btn.small{padding:11px 15px;font-size:14px;border-radius:12px}
+.chips-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.pill{font:700 12px 'Figtree';padding:6px 10px;border-radius:20px;background:var(--sage2);color:var(--deep)}
+/* ticker */
+.ticker{overflow:hidden;background:var(--olive);color:var(--cream);padding:12px 0;border-top:3px solid var(--deep);border-bottom:3px solid var(--deep)}
+.ticker div{display:flex;gap:26px;white-space:nowrap;width:max-content;animation:run 26s linear infinite;font:700 22px 'Caveat'}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:50px 18px}
+.eye{font:800 11px 'Figtree';letter-spacing:3px;text-transform:uppercase;color:var(--azul);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.eye::before{content:"";width:18px;height:18px;background:var(--tile);background-size:18px 18px;border-radius:4px}
+h2{font-size:clamp(30px,8vw,50px);line-height:1.05;margin-bottom:18px;color:var(--deep)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* bolo rei block */
+.xmas{margin:0 12px;border-radius:28px;background:var(--deep);color:var(--cream);padding:30px 20px;position:relative;overflow:hidden}
+.xmas::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;background:var(--tile);background-size:30px 30px;border-radius:50%;opacity:.25}
+.xmas h2{color:var(--cream)}
+.xmas p{color:#d7dcc4;line-height:1.6;margin-bottom:16px}
+.ring{width:150px;height:150px;border-radius:50%;margin:6px auto 18px;position:relative;background:radial-gradient(circle,transparent 0 34%,#c88a3e 35%,#e2a956 48%,#c57f35 62%,transparent 63%);animation:wob 6s ease-in-out infinite}
+.ring i{position:absolute;width:16px;height:12px;border-radius:5px}
+@keyframes wob{50%{transform:rotate(14deg) scale(1.04)}}
+.dates{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.dates span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 11px;border-radius:12px;font:700 13px 'Figtree'}
+/* menu */
+.mtabs{position:relative;display:flex;gap:4px;overflow-x:auto;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-bottom:16px;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs button{position:relative;z-index:1;flex:0 0 auto;border:0;background:none;padding:9px 13px;border-radius:12px;font:700 13px 'Figtree';color:var(--muted);cursor:pointer;transition:color .3s}
+.mtabs button.on{color:#fff}
+.mtabs .ind{position:absolute;top:4px;bottom:4px;border-radius:12px;background:var(--azul);transition:all .4s cubic-bezier(.3,1.4,.5,1)}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.item{position:relative;display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px;transform-style:preserve-3d;transition:transform .3s ease;overflow:hidden;cursor:pointer}
+.item .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.7),transparent 45%);opacity:0;transition:opacity .3s}
+.item:hover .gl{opacity:1}
+.ico{flex:0 0 56px;height:56px;border-radius:16px;position:relative;overflow:hidden}
+.i-nata{background:radial-gradient(circle at 40% 42%,#4a250e 0 7%,transparent 8%),radial-gradient(circle at 50% 50%,#f4c652 0 46%,#d08a3a 52%,#e8b76f 58%,#b87436 100%)}
+.i-coffee{background:radial-gradient(circle at 50% 50%,#f4e2c6 0 18%,#9c6a3c 22%,#5b3216 45%,#fff 47% 58%,var(--sage2) 60%)}
+.i-bread{background:radial-gradient(ellipse 70% 45% at 50% 55%,#d79a54 0 60%,#a8642c 62%,transparent 64%),var(--sage2)}
+.i-soup{background:radial-gradient(circle at 50% 50%,#e7803a 0 38%,#fff 40% 52%,var(--azul) 54% 58%,var(--sage2) 60%)}
+.i-toast{background:linear-gradient(135deg,transparent 30%,#e5b264 30% 70%,transparent 70%),linear-gradient(45deg,transparent 30%,#f2cf6b 30% 70%,transparent 70%),var(--sage2)}
+.i-cake{background:radial-gradient(circle,transparent 0 22%,#c88a3e 24% 56%,transparent 58%),var(--sage2)}
+.item h3{font-size:18px;color:var(--deep);margin-bottom:3px}
+.item p{font-size:13.5px;color:var(--muted);line-height:1.4}
+.item .tag{display:inline-block;margin-top:6px;font:700 10.5px 'Figtree';letter-spacing:.5px;text-transform:uppercase;color:var(--olive)}
+.add{margin-left:auto;flex:0 0 40px;height:40px;border-radius:50%;border:0;background:var(--olive);color:#fff;font:800 22px 'Figtree';cursor:pointer;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.add:active{transform:scale(.85)}
+.add.bump{animation:bump .45s cubic-bezier(.3,1.8,.5,1)}
+@keyframes bump{40%{transform:scale(1.3);background:var(--custard)}}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+.delivery{display:flex;gap:10px;align-items:center;margin-top:16px;background:var(--sage2);border-radius:18px;padding:14px}
+.delivery p{flex:1;font-size:14px;line-height:1.45;color:var(--deep)}
+/* about */
+.about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about p{line-height:1.65;color:#4a4a3b;margin-bottom:12px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.val{border:2px solid var(--azul);border-radius:16px;padding:12px;background:var(--cream)}
+.val b{display:block;font:400 17px 'Young Serif';color:var(--azul)}
+.val span{font-size:13px;color:var(--muted)}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:150px 150px;gap:10px}
+.g{border-radius:20px;position:relative;overflow:hidden}
+.g span{position:absolute;left:10px;bottom:10px;font:700 12px 'Figtree';background:rgba(255,250,240,.92);padding:5px 9px;border-radius:10px;color:var(--deep)}
+.g1{grid-row:span 2;background:radial-gradient(circle at 30% 30%,#5a2c10 0 5%,transparent 6%),radial-gradient(circle at 62% 46%,#3d2010 0 7%,transparent 8%),radial-gradient(circle at 45% 64%,#6b3412 0 4%,transparent 5%),radial-gradient(circle at 50% 50%,#f6cb57 0 40%,#e0a03f 46%,#c9843a 50%,#ecc287 53%,#b06d2d 60%,var(--olive) 61%)}
+.g2{background:var(--tile);background-size:40px 40px}
+.g3{background:radial-gradient(circle at 50% 55%,#f2e3c8 0 14%,#8d5c32 17%,#4e2a12 34%,#fffaf0 36% 44%,#a9b78f 46%)}
+/* events */
+.evs{display:grid;gap:12px}
+.ev{display:flex;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px;align-items:center}
+.ev .dt{flex:0 0 62px;height:62px;border-radius:16px;background:var(--azul);color:#fff;display:grid;place-items:center;font:700 26px 'Caveat';text-align:center;line-height:.9}
+.ev h3{font-size:19px;color:var(--deep)}
+.ev p{font-size:13.5px;color:var(--muted);line-height:1.45;margin:3px 0 8px}
+.ev a{font:800 13px 'Figtree';color:var(--azul)}
+/* visit */
+.visit{display:grid;gap:12px}
+.map{height:170px;border-radius:20px;background:#e6e9d8;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(12deg,transparent 0 44px,#fffaf0 44px 52px),repeating-linear-gradient(100deg,transparent 0 64px,#fffaf0 64px 70px)}
+.pin{position:absolute;left:50%;top:44%;width:30px;height:30px;border-radius:50% 50% 50% 0;background:var(--azul);transform:translate(-50%,-50%) rotate(-45deg);animation:bob 1.6s ease-in-out infinite;box-shadow:0 0 0 6px rgba(44,90,140,.2)}
+@keyframes bob{50%{transform:translate(-50%,-64%) rotate(-45deg)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px}
+.card h3{font-size:19px;color:var(--deep);margin-bottom:8px}
+.card p{color:var(--muted);line-height:1.55;font-size:14.5px}
+.hrs{width:100%;border-collapse:collapse;font-size:14.5px}
+.hrs td{padding:7px 0;border-bottom:1px dashed var(--line)}
+.hrs td:last-child{text-align:right;font-weight:700;color:var(--deep)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{padding:34px 18px 140px;text-align:center;font-size:13px;color:var(--muted);line-height:1.7;border-top:22px solid transparent;border-image:var(--tile) 0 0 100% 0 / 22px 0 0 0 round}
+/* basket bar */
+.bbar{position:fixed;left:12px;right:96px;bottom:56px;z-index:44;background:var(--azul);color:#fff;border:0;border-radius:18px;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;font:800 15px 'Figtree';cursor:pointer;box-shadow:0 12px 26px rgba(44,90,140,.35);transform:translateY(calc(100% + 90px));visibility:hidden;transition:transform .45s cubic-bezier(.3,1.5,.5,1),visibility 0s .45s}
+.bbar.show{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.bbar span{background:#fff;color:var(--azul);border-radius:12px;padding:3px 9px;font-size:13px}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(36,41,27,.5);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.sheet.open{opacity:1;pointer-events:auto}
+.panel{background:var(--cream);width:100%;max-width:560px;border-radius:28px 28px 0 0;padding:16px 18px 96px;max-height:90vh;overflow:auto;transform:translateY(100%);transition:transform .5s cubic-bezier(.2,1.2,.3,1)}
+.sheet.open .panel{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#cfc5ab;margin:0 auto 12px}
+.shead{display:flex;justify-content:space-between;align-items:center}
+.x{border:0;background:var(--sage2);width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer;color:var(--deep)}
+.stepl{font:800 11px 'Figtree';letter-spacing:2px;text-transform:uppercase;color:var(--azul)}
+.panel h3{font-size:25px;margin:4px 0 12px;color:var(--deep)}
+.lbl{color:var(--muted);font-size:14px;margin:14px 0 8px}
+.qty{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.qty .nm{flex:1}
+.qty .nm b{display:block;font:400 18px 'Young Serif';color:var(--deep)}
+.qty .nm small{color:var(--muted);font-size:12.5px}
+.qb{width:36px;height:36px;border-radius:50%;border:2px solid var(--deep);background:#fff;font:800 18px 'Figtree';cursor:pointer;color:var(--deep)}
+.qn{font:800 18px 'Figtree';min-width:18px;text-align:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:2px solid var(--line);background:var(--paper);border-radius:14px;padding:10px 13px;font:700 14px 'Figtree';cursor:pointer;color:var(--deep);transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
+.chip.sel{background:var(--olive);color:#fff;border-color:var(--olive);transform:scale(1.05)}
+.chip.off{opacity:.35;text-decoration:line-through;pointer-events:none}
+.field{display:block;margin-bottom:10px}
+.field input{width:100%;padding:14px;border-radius:14px;border:2px solid var(--line);font-size:16px;background:#fff;color:var(--ink)}
+.field input:focus{outline:none;border-color:var(--olive)}
+.row{display:flex;gap:10px;margin-top:18px}
+.row .btn{flex:1}
+.bl{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.done{text-align:center;padding:16px 0}
+.tick{width:88px;height:88px;border-radius:50%;background:var(--olive);margin:0 auto 14px;display:grid;place-items:center;color:#fff;font-size:46px;animation:pop .6s cubic-bezier(.3,1.8,.5,1);box-shadow:0 0 0 10px var(--sage2)}
+@keyframes pop{from{transform:scale(0)}}
+.done p{color:var(--muted);line-height:1.6}
+.demo{font-size:12px;color:var(--muted);margin-top:12px;text-align:center;line-height:1.5}
+.err{color:#b23a1d;font-size:13px;margin-top:6px;min-height:16px}
+/* owner */
+#owner{display:none;padding:22px 16px 110px}
+#owner.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 18px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
+.kpi b{display:block;font:400 26px 'Young Serif';color:var(--deep)}
+.kpi span{font-size:11.5px;color:var(--muted)}
+.oh{font:400 21px 'Young Serif';color:var(--deep);margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.day{font:800 11px 'Figtree';letter-spacing:2px;text-transform:uppercase;color:var(--azul);margin:12px 0 6px}
+.bk{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px;animation:pop .4s ease}
+.bk .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.bk b{color:var(--deep)}
+.bk small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.bk .new{flex:0 0 auto;background:var(--custard);color:var(--deep);font:800 10.5px 'Figtree';padding:4px 8px;border-radius:10px}
+.bk .src{display:inline-block;margin-top:4px;font:700 11px 'Figtree';color:var(--olive)}
+.acts{display:flex;gap:6px;margin-top:8px}
+.acts button{flex:1;border:1.5px solid var(--olive);background:#fff;color:var(--olive);border-radius:10px;padding:7px 0;font:800 12.5px 'Figtree';cursor:pointer}
+.toast{position:fixed;left:50%;top:70px;z-index:80;transform:translate(-50%,-30px);opacity:0;background:var(--deep);color:#fff;padding:10px 16px;border-radius:14px;font:600 13.5px 'Figtree';transition:all .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none;width:max-content;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* chat */
+.ai-fab{position:fixed;right:16px;bottom:56px;z-index:45;width:62px;height:62px;border-radius:50%;border:3px solid var(--cream);background:var(--azul);color:#fff;font:800 13px 'Figtree';cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:fab 2.4s ease-in-out infinite}
+@keyframes fab{50%{box-shadow:0 10px 26px rgba(0,0,0,.3),0 0 0 11px rgba(44,90,140,.22)}}
+.ai-fab i{position:absolute;top:0;right:0;width:15px;height:15px;border-radius:50%;background:var(--custard);border:3px solid var(--cream)}
+.ai{position:fixed;right:12px;bottom:56px;z-index:46;width:min(360px,calc(100vw - 24px));background:var(--paper);border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .4s cubic-bezier(.2,1.2,.3,1)}
+.ai.open{transform:none;opacity:1;pointer-events:auto}
+.ai-h{background:var(--olive);color:#fff;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:6px solid transparent;border-image:var(--tile) 0 0 100% 0 / 0 0 6px 0 round}
+.ai-h b{font:400 17px 'Young Serif'}.ai-h small{display:block;font-size:11px;color:#e4e9d4}
+.ai-h button{background:none;border:0;color:#fff;font-size:24px;cursor:pointer;width:34px;height:34px}
+.ai-b{padding:14px;display:flex;flex-direction:column;gap:8px;min-height:230px;max-height:50vh;overflow:auto;background:var(--cream)}
+.m{max-width:84%;padding:10px 13px;border-radius:18px;font-size:14px;line-height:1.4;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--azul);color:#fff;border-bottom-right-radius:6px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:6px}
+.m.a small{display:block;font-size:10px;color:var(--olive);font-weight:800;letter-spacing:.5px;margin-top:4px}
+.m.t{align-self:center;background:none;font-size:11px;color:var(--muted);padding:0}
+.typing{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 14px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#b9b49c;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.qr button{border:2px solid var(--azul);background:#fff;color:var(--azul);border-radius:14px;padding:7px 11px;font:800 13px 'Figtree';cursor:pointer}
+.ai-f{padding:10px 14px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);text-align:center;line-height:1.4}
+@media (min-width:760px){.ctas{flex-direction:row}.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:30px 40px 50px}.hero .arch{height:480px}section{padding:60px 40px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .w span{transform:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+
+<div class="frieze"></div>
+<nav>
+  <div class="logo"><b>TH3 GUY'S</b><small>Bakers &amp; Baristas</small></div>
+  <div class="tabs" id="tabs"><span class="ind" id="tind"></span><button class="on" id="tSite">Café</button><button id="tOwner" data-step="9">Owner view</button></div>
+</nav>
+
+<main id="site">
+  <header class="hero">
+    <div class="arch" id="arch">
+      <canvas id="nata3d" aria-label="A pastel de nata turning slowly"></canvas>
+      <div class="fallback"></div>
+      <div class="steam">Warm from the oven</div>
+    </div>
+    <div>
+      <div class="script">Bolton's Portuguese café</div>
+      <h1 id="h1">Natas warm. Coffee <em>proper.</em> Order ahead.</h1>
+      <p>A family-run Portuguese bakery and coffee house on Great Moor Street. Pre-order your bolo rei for Christmas, or order pastries and coffee to collect, straight from here, any time of day.</p>
+      <div class="ctas">
+        <button class="btn gold" id="heroXmas" data-step="1">Pre-order a bolo rei</button>
+        <button class="btn" id="heroOrder">Order to collect</button>
+        <a class="btn line" href="#menu">See the menu</a>
+      </div>
+      <div class="chips-row"><span class="pill">Vegetarian &amp; vegan friendly</span><span class="pill">Dog friendly</span><span class="pill">Organic coffee</span></div>
+    </div>
+  </header>
+
+  <div class="ticker"><div id="tick"></div></div>
+
+  <section id="xmas" style="padding-left:0;padding-right:0">
+    <div class="xmas rv">
+      <div class="eye" style="color:var(--custard)">Christmas pre-orders</div>
+      <h2>Bolo rei, the king of Christmas cakes.</h2>
+      <div class="ring" id="ring"></div>
+      <p>The Portuguese Christmas ring cake, bright with candied fruit and nuts. No need to call or pop in to order: choose your collection day, pick a time and it's on the list.</p>
+      <div class="dates"><span>Mon 21</span><span>Tue 22</span><span>Wed 23</span><span>Thu 24 Dec</span></div>
+      <button class="btn gold" id="xmasBtn" style="width:100%">Pre-order for collection</button>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="eye">The counter</div>
+    <h2>Order ahead, collect warm.</h2>
+    <div class="mtabs" id="mtabs"><span class="ind" id="mind"></span></div>
+    <div class="items" id="items"></div>
+    <p class="note">Menu taken from what the café shares publicly. Prices left off this preview: the real site would show the café's own prices. Pay when you collect.</p>
+    <div class="delivery"><p><b>Want it delivered?</b> Delivery stays on Just Eat, one tap away.</p><a class="btn small" href="https://www.just-eat.co.uk/" target="_blank" rel="noopener">Just Eat</a></div>
+  </section>
+
+  <section class="about">
+    <div class="eye">Who we are</div>
+    <h2 class="rv">Portuguese baking, Bolton family.</h2>
+    <p class="rv">TH3 GUY'S is a local, family-run café on Great Moor Street, baking authentic Portuguese pastries and breads and pouring organic, bespoke coffee.</p>
+    <p class="rv">Pastéis de nata with a cup of coffee, homemade soup and cheesy toasties for winter, and Portuguese favourites you won't find on every high street.</p>
+    <div class="vals rv"><div class="val"><b>Baked here</b><span>Pastries, natas and breads</span></div><div class="val"><b>Bespoke coffee</b><span>Organic beans, made properly</span></div><div class="val"><b>V &amp; VE</b><span>Vegetarian and vegan friendly</span></div><div class="val"><b>Dogs welcome</b><span>Bring them in</span></div></div>
+  </section>
+
+  <section>
+    <div class="eye">From the counter</div>
+    <h2 class="rv">Little things we love.</h2>
+    <div class="gal rv"><div class="g g1"><span>Pastel de nata</span></div><div class="g g2"><span>Azulejo blue</span></div><div class="g g3"><span>Flat white</span></div></div>
+  </section>
+
+  <section id="events" style="padding-top:10px">
+    <div class="eye">Evenings at the café</div>
+    <h2 class="rv">Open mic and a good natter.</h2>
+    <div class="evs">
+      <div class="ev rv"><div class="dt">Mic</div><div><h3>Open Mic</h3><p>Music and a friendly crowd at the café. Dates go up on Instagram.</p><a href="https://www.instagram.com/th3guyscafe/" target="_blank" rel="noopener">See dates on Instagram →</a></div></div>
+      <div class="ev rv"><div class="dt">Chat</div><div><h3>Natter evening</h3><p>A relaxed evening to meet people over coffee and cake. Places on Eventbrite.</p><a href="https://www.eventbrite.co.uk/" target="_blank" rel="noopener">Get a place on Eventbrite →</a></div></div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:10px">
+    <div class="eye">Visit</div>
+    <h2 class="rv">Find us on Great Moor Street.</h2>
+    <div class="visit">
+      <div class="map rv"><div class="pin"></div></div>
+      <div class="card rv"><h3>92 Great Moor Street</h3><p>Bolton BL3 6DS</p><div class="links"><a class="btn small" href="https://www.google.com/maps/search/?api=1&amp;query=92+Great+Moor+Street+Bolton+BL3+6DS" target="_blank" rel="noopener">Directions</a><a class="btn small line" href="https://www.instagram.com/th3guyscafe/" target="_blank" rel="noopener">Instagram</a></div></div>
+      <div class="card rv"><h3>Opening hours</h3><table class="hrs"><tr><td>Monday to Friday</td><td>8:00 – 16:00</td></tr><tr><td>Saturday</td><td>9:00 – 16:00</td></tr><tr><td>Sunday</td><td>10:00 – 15:00</td></tr></table><p style="margin-top:10px;font-size:13px">As listed online. Christmas hours would be shown here.</p></div>
+    </div>
+  </section>
+
+  <footer>Free preview made for TH3 GUY'S Bakers &amp; Baristas by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged. Collection times are examples; the real site would use your own hours.</footer>
+</main>
+
+<div id="owner">
+  <div class="eye">Owner view · demo</div>
+  <h2 style="font-size:32px">Today at TH3 GUY'S</h2>
+  <div class="kpis"><div class="kpi"><b id="kPre">0</b><span>bolo rei pre-orders</span></div><div class="kpi"><b id="kCol">0</b><span>collections today</span></div><div class="kpi"><b>24/7</b><span>ordering open</span></div></div>
+  <div class="oh">Bolo rei pre-orders</div>
+  <div id="preList"></div>
+  <div class="oh">Today's collection orders</div>
+  <div id="colList"></div>
+  <p class="demo">Orders arrive from the website and from the AI assistant with the item, collection time and contact details. Example customers and numbers only (07700 900xxx is a made-up range). Demo only.</p>
+</div>
+
+<button class="bbar" id="bbar">View order <span id="bcount">0 items</span></button>
+<div class="toast" id="toast"></div>
+
+<button class="ai-fab" id="aiFab" data-step="10" aria-label="Chat with the café assistant">Chat<i></i></button>
+<div class="ai" id="ai" role="dialog" aria-label="Demo chat"><div class="ai-h"><div><b>TH3 GUY'S</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close chat">×</button></div><div class="ai-b" id="aiB"></div><div class="ai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+
+<script>
+// no-copy
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('cut',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>{if(!/INPUT/.test(e.target.tagName))e.preventDefault()});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p','a'].includes(e.key.toLowerCase())&&!/INPUT/.test(e.target.tagName))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>BRACKET PREVIEW</span>').join('');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+const toastEl=$('#toast');let tt;
+function toast(t){toastEl.textContent=t;toastEl.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('show'),2200)}
+
+// headline words rise
+(function(){const h=$('#h1');let i=0;h.querySelectorAll('em').forEach(e=>e.dataset.em=1);
+ const parts=[];h.childNodes.forEach(n=>{if(n.nodeType===3)n.textContent.split(/\s+/).filter(Boolean).forEach(w=>parts.push([w,0]));else parts.push([n.textContent,1])});
+ h.innerHTML=parts.map(([w,em])=>`<span class="w"><span style="animation-delay:${(i++)*90}ms">${em?'<em>'+w+'</em>':w}</span></span>`).join(' ')})();
+// ticker
+const TK=['Pastéis de nata','Bolo rei','Bespoke coffee','Homemade soup','Cheesy toasties','Portuguese bread','Vegan friendly','Dogs welcome'];
+$('#tick').innerHTML=[...TK,...TK].map(t=>`<span>${t} ✦</span>`).join('');
+// bolo rei ring fruit
+(function(){const r=$('#ring');const c=['#c8302a','#3f8a3a','#f2c14e','#e46b2c','#c8302a','#3f8a3a','#f2c14e','#7a3b1d','#c8302a','#3f8a3a'];
+ c.forEach((col,i)=>{const a=i/c.length*Math.PI*2,rad=55;const s=document.createElement('i');s.style.background=col;s.style.left=(75+Math.cos(a)*rad-8)+'px';s.style.top=(75+Math.sin(a)*rad-6)+'px';s.style.transform=`rotate(${a}rad)`;r.appendChild(s)})})();
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function watch(root){(root||document).querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el))}
+
+// menu
+const MENU={
+ 'Natas & pastries':[['i-nata','Pastel de nata','Crisp, flaky pastry and baked custard. Single or a box.','Our favourite'],['i-nata','Box of natas','For the office, family or a Sunday treat.','Box of 3 or 6'],['i-bread','Coxinha','Golden Brazilian-style savoury bite.','Savoury'],['i-bread','Pastel de bacalhau','Traditional Portuguese salt cod cake.','Savoury']],
+ 'Coffee':[['i-coffee','Flat white','Organic, bespoke coffee, made properly.','Barista'],['i-coffee','Cappuccino','Silky foam, a dusting of cocoa.','Barista'],['i-coffee','Cortado','Equal parts espresso and warm milk.','Barista'],['i-coffee','Iced latte','For the brave in a Bolton winter.','Cold']],
+ 'Toasties':[['i-toast','Cheesy toastie','Melted cheese, toasted bread, the winter classic.','Winter menu'],['i-toast','Chicken peri peri melt','A Portuguese kick in a toastie.','Hot'],['i-toast','Tosta mista','Ham and cheese, the Portuguese way.','Hot'],['i-toast','Tuna melt','Simple and very good.','Hot']],
+ 'Soup & winter':[['i-soup','Homemade soup','Made in the kitchen, served with bread.','Winter menu'],['i-soup','Soup and toastie','The cold-day combination.','Winter menu']],
+ 'Bread':[['i-bread','Portuguese roll','Soft, light papo seco style roll.','Baked here'],['i-bread','Broa','Rustic Portuguese corn bread.','Baked here'],['i-bread','Chorizo bread','Bread baked with chorizo.','Baked here']]
+};
+const CATS=Object.keys(MENU);let cat=CATS[0];const basket={};
+const mt=$('#mtabs');mt.insertAdjacentHTML('beforeend',CATS.map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join(''));
+function moveInd(wrap,ind){const on=wrap.querySelector('button.on');if(!on)return;ind.style.left=on.offsetLeft+'px';ind.style.width=on.offsetWidth+'px'}
+mt.querySelectorAll('button').forEach(b=>b.onclick=()=>{mt.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cat=b.dataset.c;moveInd(mt,$('#mind'));drawItems()});
+function drawItems(){$('#items').innerHTML=MENU[cat].map((it,i)=>`<div class="item rv" data-i="${i}"><span class="gl"></span><div class="ico ${it[0]}"></div><div><h3>${it[1]}</h3><p>${it[2]}</p><span class="tag">${it[3]}</span></div><button class="add" aria-label="Add ${it[1]}">+</button></div>`).join('');
+ $('#items').querySelectorAll('.item').forEach(el=>{const it=MENU[cat][el.dataset.i];
+  const add=el.querySelector('.add');add.onclick=e=>{e.stopPropagation();addItem(it[1]);add.classList.remove('bump');void add.offsetWidth;add.classList.add('bump')};
+  el.onclick=()=>{addItem(it[1])};
+  if(!RM){el.onpointermove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.transform=`perspective(600px) rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*8}deg)`;el.style.setProperty('--gx',x*100+'%');el.style.setProperty('--gy',y*100+'%')};el.onpointerleave=()=>el.style.transform=''}});
+ watch($('#items'))}
+function count(){return Object.values(basket).reduce((a,b)=>a+b,0)}
+function addItem(n){basket[n]=(basket[n]||0)+1;updBar();toast(n+' added to your order')}
+function updBar(){const c=count();$('#bcount').textContent=c+(c===1?' item':' items');$('#bbar').classList.toggle('show',c>0&&!ownerOn)}
+drawItems();addEventListener('load',()=>moveInd(mt,$('#mind')));setTimeout(()=>moveInd(mt,$('#mind')),300);
+
+// sheet helpers
+const sheet=$('#sheet'),panel=$('#panel');
+function openSheet(fn){sheet.classList.add('open');fn()}
+function closeSheet(){sheet.classList.remove('open')}
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet()});
+const head=(step,title)=>`<div class="grab"></div><div class="shead"><div class="stepl">${step}</div><button class="x" id="sx" aria-label="Close">×</button></div><h3>${title}</h3>`;
+function bindX(){const x=panel.querySelector('#sx');if(x)x.onclick=closeSheet}
+function pickChips(wrap,cb){wrap.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{wrap.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');cb(c.textContent)})}
+function details(btnLabel,stepN,onOk){return{html:`<label class="field"><input id="fn" placeholder="Your name" autocomplete="name" ${stepN?`data-step="${stepN}" data-fill="Ana"`:''}></label><label class="field"><input id="fm" placeholder="Mobile number" inputmode="tel"></label><label class="field"><input id="fe" placeholder="Email (for your receipt)" inputmode="email"></label><div class="err" id="ferr"></div><div class="row"><button class="btn gold" id="cf" ${stepN?`data-step="${stepN+1}"`:''}>${btnLabel}</button></div><p class="demo">Demo only: nothing is sent or charged. Pay when you collect.</p>`,bind(){panel.querySelector('#cf').onclick=()=>{const n=panel.querySelector('#fn').value.trim();if(!n){panel.querySelector('#ferr').textContent='Please add your name so the café knows whose order it is.';panel.querySelector('#fn').focus();return}onOk(n)}}}}
+
+// bolo rei pre-order
+const pre={q:1,day:'Thu 24 Dec',time:'10:00'};
+function xmas1(){pre.q=1;panel.innerHTML=head('Bolo rei · step 1 of 2','Your Christmas order')+`<div class="qty"><div class="ring" style="width:54px;height:54px;margin:0;animation:none"></div><div class="nm"><b>Bolo rei</b><small>Portuguese Christmas ring cake</small></div><button class="qb" id="qm" aria-label="One less">−</button><span class="qn" id="qn">1</span><button class="qb" id="qp" aria-label="One more" data-step="2">+</button></div>
+ <p class="lbl">Collection day</p><div class="chips" id="cd">${['Mon 21 Dec','Tue 22 Dec','Wed 23 Dec','Thu 24 Dec'].map((d,i)=>`<button class="chip" ${i===3?'data-step="3"':''}>${d}</button>`).join('')}</div>
+ <p class="lbl">Collection time</p><div class="chips" id="ct">${['8:30','9:00','10:00','11:00','12:30','14:00'].map((t,i)=>`<button class="chip ${i===1?'off':''}" ${i===2?'data-step="4"':''}>${t}</button>`).join('')}</div>
+ <div class="row"><button class="btn" id="n1" data-step="5">Continue</button></div><p class="demo">Example days and times. Demo only: nothing is sent or charged.</p>`;
+ bindX();const qn=panel.querySelector('#qn');
+ panel.querySelector('#qp').onclick=()=>{pre.q=Math.min(6,pre.q+1);qn.textContent=pre.q};
+ panel.querySelector('#qm').onclick=()=>{pre.q=Math.max(1,pre.q-1);qn.textContent=pre.q};
+ pickChips(panel.querySelector('#cd'),v=>pre.day=v);pickChips(panel.querySelector('#ct'),v=>pre.time=v);
+ panel.querySelector('#n1').onclick=xmas2}
+function xmas2(){const d=details('Place pre-order',6,n=>{addPre(n,pre.q,pre.day,pre.time,'Website');panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick">✓</div><h3>Pre-order placed ✓</h3><p>${pre.q} × bolo rei<br>Collect ${pre.day} at ${pre.time}<br>92 Great Moor Street, Bolton</p><div class="row"><button class="btn" id="ok" data-step="8">Done</button></div><p class="demo">On the real site a confirmation and a reminder text go out by themselves. Demo only.</p></div>`;panel.querySelector('#ok').onclick=closeSheet});
+ panel.innerHTML=head('Bolo rei · step 2 of 2','Who is collecting?')+`<p style="color:var(--muted);margin:-4px 0 12px;font-size:14px">${pre.q} × bolo rei · ${pre.day} at ${pre.time}</p>`+d.html;bindX();d.bind()}
+['#heroXmas','#xmasBtn'].forEach(s=>$(s).onclick=()=>openSheet(xmas1));
+
+// click and collect
+let col='In 20 min';
+function order1(){const c=count();if(!c){panel.innerHTML=head('Order to collect','Your order is empty')+`<p style="color:var(--muted);line-height:1.6">Tap + on anything from the counter and it lands here. Natas, coffee, toasties, soup.</p><div class="row"><button class="btn gold" id="tomenu">Go to the menu</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;bindX();panel.querySelector('#tomenu').onclick=()=>{closeSheet();document.getElementById('menu').scrollIntoView({behavior:RM?'auto':'smooth'})};return}
+ panel.innerHTML=head('Order to collect · step 1 of 2','Your order')+Object.entries(basket).map(([n,q])=>`<div class="bl"><span>${q} × ${n}</span><button class="chip" data-rm="${n}" style="padding:4px 10px">Remove</button></div>`).join('')+
+ `<p class="lbl">Collect today</p><div class="chips" id="cc">${['In 20 min','12:00','12:30','13:00','14:00','15:00'].map((t,i)=>`<button class="chip ${i===0?'sel':''} ${i===3?'off':''}">${t}</button>`).join('')}</div>
+ <div class="row"><button class="btn" id="n1">Continue</button></div><div class="delivery" style="margin-top:14px"><p>Rather have it delivered?</p><a class="btn small" href="https://www.just-eat.co.uk/" target="_blank" rel="noopener">Just Eat</a></div><p class="demo">Demo only: nothing is sent or charged.</p>`;
+ bindX();col='In 20 min';pickChips(panel.querySelector('#cc'),v=>col=v);
+ panel.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{delete basket[b.dataset.rm];updBar();order1()});
+ panel.querySelector('#n1').onclick=order2}
+function order2(){const items=Object.entries(basket).map(([n,q])=>q+' × '+n).join(', ');
+ const d=details('Place order',0,n=>{addCol(n,items,col,'Website');for(const k in basket)delete basket[k];updBar();panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick">✓</div><h3>Order placed ✓</h3><p>${items}<br>Collect ${col==='In 20 min'?'in about 20 minutes':'today at '+col}<br>92 Great Moor Street, Bolton</p><div class="row"><button class="btn" id="ok">Done</button></div><p class="demo">The café sees it straight away in the Owner view. Demo only.</p></div>`;panel.querySelector('#ok').onclick=closeSheet});
+ panel.innerHTML=head('Order to collect · step 2 of 2','Your details')+`<p style="color:var(--muted);margin:-4px 0 12px;font-size:14px">${items} · ${col}</p>`+d.html;bindX();d.bind()}
+$('#heroOrder').onclick=()=>openSheet(order1);$('#bbar').onclick=()=>openSheet(order1);
+
+// owner view
+const PRE=[['Customer 1',1,'Mon 21 Dec','9:00','Website'],['Customer 2',2,'Wed 23 Dec','11:00','Website'],['Customer 3',1,'Thu 24 Dec','8:30','Website']];
+const COL=[['Customer 4','Box of 6 natas, 2 × flat white','11:30','Website'],['Customer 5','Homemade soup, cheesy toastie','12:30','Website']];
+const NEW=new Set();let seq=6;
+function acts(i){const ph='07700 900'+String(100+i*7).padStart(3,'0');return `<div class="acts"><button data-a="Calling ${ph}">Call</button><button data-a="Texting ${ph}">Text</button><button data-a="Emailing customer${i}@example.com">Email</button></div>`}
+function draw(){const days=['Mon 21 Dec','Tue 22 Dec','Wed 23 Dec','Thu 24 Dec'];let h='',k=0;
+ days.forEach(d=>{const tm=x=>{const[h,m]=x.split(':');return +h*60+ +m};const rows=PRE.filter(p=>p[2]===d).sort((x,y)=>tm(x[3])-tm(y[3]));if(!rows.length)return;h+=`<div class="day">Collect ${d}</div>`+rows.map(p=>`<div class="bk"><div class="top"><div><b>${p[1]} × bolo rei</b><small>${p[0]} · ${p[3]}</small><span class="src">via ${p[4]}</span></div>${NEW.has(p)?'<span class="new">New</span>':''}</div>${acts(PRE.indexOf(p)+1)}</div>`).join('')});
+ $('#preList').innerHTML=h;
+ $('#colList').innerHTML=COL.slice().sort((a,b)=>NEW.has(b)-NEW.has(a)).map(c=>`<div class="bk"><div class="top"><div><b>${c[1]}</b><small>${c[0]} · collect ${c[2]}</small><span class="src">via ${c[3]}</span></div>${NEW.has(c)?'<span class="new">New</span>':''}</div>${acts(20+COL.indexOf(c))}</div>`).join('');
+ $('#kPre').textContent=PRE.reduce((a,p)=>a+p[1],0);$('#kCol').textContent=COL.length;
+ document.querySelectorAll('#owner .acts button').forEach(b=>b.onclick=()=>toast(b.dataset.a+' (demo: would open your phone)'))}
+function addPre(n,q,d,t,src){const r=[n==='Ana'||!n?'Customer '+(seq++):'Customer '+(seq++),q,d,t,src];PRE.unshift(r);NEW.add(r);draw()}
+function addCol(n,items,t,src){const r=['Customer '+(seq++),items,t,src];COL.unshift(r);NEW.add(r);draw()}
+draw();
+let ownerOn=false;const tS=$('#tSite'),tO=$('#tOwner'),tind=$('#tind');
+function setTab(o){ownerOn=o;closeSheet();tO.classList.toggle('on',o);tS.classList.toggle('on',!o);$('#site').style.display=o?'none':'';$('#owner').classList.toggle('on',o);moveInd($('#tabs'),tind);updBar();scrollTo(0,0)}
+tO.onclick=()=>setTab(true);tS.onclick=()=>setTab(false);
+setTimeout(()=>moveInd($('#tabs'),tind),200);addEventListener('load',()=>moveInd($('#tabs'),tind));
+addEventListener('resize',()=>{moveInd($('#tabs'),tind);moveInd(mt,$('#mind'))});
+watch();
+
+// demo AI chat (pre-written; no AI service is called)
+(function(){
+ const fab=$('#aiFab'),box=$('#ai'),body=$('#aiB');let started=false;
+ const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const typing=()=>{const d=document.createElement('div');d.className='typing';d.innerHTML='<span></span><span></span><span></span>';body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(html,ms=850){const t=typing();await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;
+  add('t','Tonight, 23:14');
+  await wait(250);add('c','Hi! Bit late I know. Can I still order a bolo rei for Christmas Eve?');
+  await bot('Hi! Yes, you can. A bolo rei for collection on Thursday 24 December. I have these times free:');
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button data-step="11">10:00</button><button>11:00</button><button>12:30</button>';body.appendChild(q);body.scrollTop=body.scrollHeight;
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('c',b.textContent+' please');
+   await bot('Ordered ✓ One bolo rei, collect Thursday 24 December at '+b.textContent+', 92 Great Moor Street. You pay when you collect, and I\'ll text you a reminder the day before. Feliz Natal!',1000);
+   const r=['Customer '+(seq++),1,'Thu 24 Dec',b.textContent,'AI assistant'];PRE.unshift(r);NEW.add(r);draw()});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
+ $('#aiX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: a pastel de nata, fluted golden pastry with a caramel-spotted custard top
+(function(){
+ const arch=document.getElementById('arch'),cv=document.getElementById('nata3d');
+ let r;try{if(!window.THREE)throw 0;r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){arch.classList.add('nogl');cv.style.display='none';return}
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,3.4,7.4);cam.lookAt(0,0,0);
+ sc.add(new THREE.AmbientLight(0xfff4e0,.65));const dl=new THREE.DirectionalLight(0xffffff,.85);dl.position.set(3,6,5);sc.add(dl);const fl=new THREE.PointLight(0xf2c14e,.5,20);fl.position.set(-4,2,3);sc.add(fl);
+ const nata=new THREE.Group();sc.add(nata);
+ // pastry texture: flaky spiral layers
+ function tex(draw,w=512,h=512){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);return t}
+ const flaky=tex((g,w,h)=>{g.fillStyle='#d9964a';g.fillRect(0,0,w,h);for(let y=0;y<h;y+=6){g.fillStyle=`rgba(${120+Math.random()*60},${60+Math.random()*30},20,${.15+Math.random()*.25})`;g.fillRect(0,y,w,2+Math.random()*2)}for(let i=0;i<260;i++){g.fillStyle=`rgba(255,220,150,${Math.random()*.35})`;g.fillRect(Math.random()*w,Math.random()*h,8+Math.random()*30,2)}});
+ flaky.wrapS=flaky.wrapT=THREE.RepeatWrapping;flaky.repeat.set(3,1);
+ const custard=tex((g,w,h)=>{const gr=g.createRadialGradient(w/2,h/2,10,w/2,h/2,w/2);gr.addColorStop(0,'#f8d468');gr.addColorStop(.75,'#f1bd45');gr.addColorStop(1,'#d48a2c');g.fillStyle=gr;g.fillRect(0,0,w,h);
+  for(let i=0;i<16;i++){const x=w*.2+Math.random()*w*.6,y=h*.2+Math.random()*h*.6,rr=10+Math.random()*38;const s=g.createRadialGradient(x,y,0,x,y,rr);s.addColorStop(0,'rgba(55,25,8,.95)');s.addColorStop(.5,'rgba(110,52,14,.7)');s.addColorStop(1,'rgba(180,100,30,0)');g.fillStyle=s;g.beginPath();g.arc(x,y,rr,0,7);g.fill()}});
+ const R=1.7,H=1.05,SEG=120;
+ // fluted outer wall
+ const wall=new THREE.CylinderGeometry(R,R*.78,H,SEG,6,true);const p=wall.attributes.position;
+ for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),a=Math.atan2(z,x),f=1+.06*Math.pow(Math.abs(Math.sin(a*11)),.6);p.setX(i,x*f);p.setZ(i,z*f)}
+ wall.computeVertexNormals();
+ const pastryMat=new THREE.MeshPhongMaterial({map:flaky,color:0xffffff,shininess:18,side:THREE.DoubleSide});
+ nata.add(new THREE.Mesh(wall,pastryMat));
+ // rim
+ const rim=new THREE.Mesh(new THREE.TorusGeometry(R*1.02,.13,16,SEG),new THREE.MeshPhongMaterial({color:0xc97b35,shininess:30}));rim.rotation.x=Math.PI/2;rim.position.y=H/2;nata.add(rim);
+ // base
+ const base=new THREE.Mesh(new THREE.CircleGeometry(R*.8,64),pastryMat);base.rotation.x=Math.PI/2;base.position.y=-H/2;nata.add(base);
+ // custard dome
+ const cd=new THREE.Mesh(new THREE.SphereGeometry(R*.98,64,24,0,Math.PI*2,0,Math.PI/2),new THREE.MeshPhongMaterial({map:custard,shininess:60,specular:0x553311}));
+ cd.scale.set(1,.16,1);cd.position.y=H/2-.12;
+ // map texture from top: remap UVs to planar
+ const cp=cd.geometry.attributes.position,uv=cd.geometry.attributes.uv;for(let i=0;i<cp.count;i++){uv.setXY(i,cp.getX(i)/(R*2)+.5,cp.getZ(i)/(R*2)+.5)}uv.needsUpdate=true;
+ nata.add(cd);
+ // sugar sparkles
+ const sg=new THREE.BufferGeometry(),N=70,arr=new Float32Array(N*3);for(let i=0;i<N;i++){arr[i*3]=(Math.random()-.5)*8;arr[i*3+1]=(Math.random()-.2)*5;arr[i*3+2]=(Math.random()-.5)*4}
+ sg.setAttribute('position',new THREE.BufferAttribute(arr,3));const sp=new THREE.Points(sg,new THREE.PointsMaterial({color:0xfffaf0,size:.07,transparent:true,opacity:.85}));sc.add(sp);
+ nata.rotation.x=.18;
+ let tx=0,ty=0;
+ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/90))}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);r.setPixelRatio(Math.min(2,devicePixelRatio));cam.aspect=w/h;cam.position.z=w/h<.9?9.2:7.4;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();
+ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let t=0;
+ (function loop(){t+=.016;if(!RM){nata.rotation.y+=.006;nata.position.y=.15+Math.sin(t*1.3)*.12;sp.rotation.y+=.0015;}
+  nata.rotation.z+=((tx*.5)-nata.rotation.z)*.06;nata.rotation.x+=((.18+ty*.5)-nata.rotation.x)*.06;
+  r.render(sc,cam);if(!RM||t<.1)requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
