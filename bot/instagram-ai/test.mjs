@@ -35,7 +35,7 @@ await p; ok(r.status === 200 && sent.length === 1 && sent[0].recipient.id === 'U
 // duplicate mid ignored
 await handle(ev('U1', 'hi', 'm0'), env); ok(sent.length === 1, 'duplicate event ignored');
 // handoff
-claudeReply = 'Bilal will reply personally soon. [HANDOFF]';
+claudeReply = 'Our team will reply personally soon. [HANDOFF]';
 await handle(ev('U2', 'how much for a website, can I pay now', 'm1'), env);
 ok(sent.length === 2 && !sent[1].message.text.includes('HANDOFF'), 'handoff line sent without the tag');
 await handle(ev('U2', 'hello?', 'm2'), env); ok(sent.length === 2, 'bot quiet after handoff');
