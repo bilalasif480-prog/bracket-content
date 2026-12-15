@@ -34,3 +34,8 @@ Running cost (estimate, 11 Dec 2026): Meta API free, Cloudflare Workers free tie
 - All 4 secrets set by Bilal; Instagram webhook verified and subscribed (field `messages`) for @bracketkw via the app's Unified login (config 1120878564284495, never-expiring system-user token). Bilal's test DM got a reply.
 - Still to do: check a DM from an account with no role on the app gets a reply; if not, publish the app / App Review. Facebook page DMs not connected yet (needs the Messenger use case).
 - Claude API credit expires 25 Dec 2026; after that the bot needs paid credit or it hands every message to Bilal.
+
+## App published (15 Dec 2026, PM, Bilal's yes)
+- Bilal: a new outside client's DM got no reply, because the app was Unpublished (dev mode only reaches people with a role on the app). The app "Bracket poster" is now PUBLISHED (Live).
+- Meta kept rejecting https://bracketkw.com/privacy as "invalid privacy policy URL" (it loads fine), so the app's privacy URL and data-deletion link now point to a copy at https://preview.bracketkw.com/privacy/ (previews/privacy/index.html; keep it in step with the real page). App domain bracketkw.com, category Business and pages.
+- Messages sent before publishing are not replayed: reply to those by hand. If outsiders still get no reply, the next step is Advanced Access / App Review for instagram_manage_messages.
