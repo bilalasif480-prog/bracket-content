@@ -456,3 +456,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-15 support: site check 2026-12-15: 30 pages, 0 problems (2 notes: no AI agents menu item; /ai-agent/ + new articles not indexed yet), clicks 0 (7 d), users 5, enquiries 0. support/bracketkw-health.md
 - 2026-12-15 PM: names rule (§40): no 'Bilal' in DMs/comments/bot; emails signed Bilal, CEO & Founder (new 4-line signature).
 - 2026-12-15 07:49 UK · salesman · spam check 2026-12-15: OK (Postmaster, bracketkw.com: user-reported spam 0.00% on Dec 8, 9 and 10; compliance: no data yet).
+- 2026-12-15 PM: DM bot 'our team' version deployed (Cloudflare version eeabda87, 07:52 UTC). Cleared the 24 h quiet mark on Bilal's own test chat (set by a hand-written reply from @bracketkw on 14 Dec 21:05 UTC). Gmail 'Bracket' signature on bracketkw@gmail.com (used for hello@) updated to the CEO & Founder lines.
