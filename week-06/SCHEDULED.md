@@ -29,3 +29,9 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/qq1Fg9Fsif8 | scheduled 2026-12-19T18:00:00Z |
 | 6 | 2026-12-20 | 06-bike-shop-not-on-map | https://youtube.com/shorts/1tVtsbGvp4s | scheduled 2026-12-20T18:00:00Z |
 | 7 | 2026-12-15 | 07-decorator-old-website | https://youtube.com/shorts/3eE8H0dKc6o (rebuilt version, uploaded 15 Dec 12:10 Kuwait by the daily review, scheduled 2026-12-15T18:00:00Z; old y2-GqOYBddA set to Private, not published) | scheduled 2026-12-15T18:00:00Z (moved in Studio 13 Dec) (uploaded 12 Dec 21:30 Kuwait, after YouTube's upload limit cleared) |
+
+## Posted via API (daily task log)
+| # | Date | Kuwait time | Type | Platform | Link |
+|---|---|---|---|---|---|
+| C1 | Tue 15 Dec | 12:58 | carousel christmas-hours (7 slides) | Instagram | https://www.instagram.com/p/Dg9wtCtDTpk/ |
+| C1 | Tue 15 Dec | 12:58 | carousel christmas-hours (7 slides) | Facebook page | https://www.facebook.com/1481588185026996_122119243251540614 |
