@@ -47,4 +47,5 @@ Neither carousel's problem is used by this week's reels. Slides are 1080x1350 PN
 
 Engine: `_engine/` (week-05 engine + `w6.js` counters/stamps/chat rows, `r61.js`–`r67.js`, `covers6.js`, `carousels6.js`, `cues/r6N.json`). Render steps: `_engine/README.md`.
 
+- **15 Dec daily review:** reel 7 rebuilt in brand colours with a new hook layout (20 visitor faces leave with ✕, headline on a bottom ink band) and a paper end card (Past mistakes 20, 21); voice and caption unchanged.
 - **Swap (13 Dec 2026, Bilal):** an extra AI-agent DM reel posted on Sun 13 Dec (week-05/08-extra-salon-ai-dm.mp4, replies topic), so the plumber missed-calls reel moved to Mon 21 Dec and the decorator reel to Tue 15 Dec (rule 9 spacing).

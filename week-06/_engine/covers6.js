@@ -7,7 +7,7 @@ const SET = {
   64: { r: 'r64', t: 2.0, l1: 'Nine customers.', l2: 'Gone opposite.', bg: '#8fd0c0', c1: C.ink, c2: C.red, s: 112 },
   65: { r: 'r65', t: 2.9, l1: 'Twelve wanted.', l2: 'None sold.', bg: '#1d1b3a', c1: '#fff', c2: '#f5c451', s: 120 },
   66: { r: 'r66', t: 2.6, l1: 'Forty searched.', l2: 'None found him.', bg: '#2a7f8f', c1: '#fff', c2: '#ffe28a', s: 112 },
-  67: { r: 'r67', t: 2.6, l1: 'Twenty looked.', l2: 'Nobody called.', bg: '#6b7a3a', c1: '#fff', c2: '#ffe28a', s: 116, band: 870 },
+  67: { r: 'r67', t: 3.05, l1: 'Twenty looked.', l2: 'Nobody called.', bg: '#201e1d', c1: '#fff', c2: '#ff8360', s: 116, band: 745 },
 };
 const cfg = SET[process.env.COVER];
 const reel = require('./' + cfg.r + '.js');
