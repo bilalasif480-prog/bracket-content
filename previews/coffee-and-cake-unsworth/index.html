@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coffee &amp; Cake · Unsworth, Bury · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f1e4;--paper:#fffaf1;--crust:#efe2cb;--cocoa:#3b2a22;--berry:#b8352d;--berry2:#d9574a;--sage:#8aa585;--sage2:#dfe8d9;--muted:#7a6a5f;--line:#e6d7bf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Alegreya Sans',system-ui,sans-serif;background:var(--cream);color:var(--cocoa);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;font-size:17px}
+input{-webkit-user-select:text;user-select:text;font-family:'Alegreya Sans',sans-serif}
+h1,h2,h3,.hand{font-family:'Kalam',cursive;font-weight:700}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+/* brand guard */
+.wmt{position:fixed;inset:0;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-28deg) scale(1.5);opacity:.06;font:800 22px 'Alegreya Sans';color:var(--cocoa);overflow:hidden}
+.wmt span{padding:38px 26px;white-space:nowrap}
+.badge{position:fixed;left:12px;bottom:14px;z-index:70;background:var(--cocoa);color:#fff;font:700 12.5px 'Alegreya Sans';padding:9px 14px;border-radius:30px;box-shadow:0 8px 22px rgba(59,42,34,.3);white-space:nowrap}
+.badge b{color:#ec3013}
+/* top bar */
+.top{position:sticky;top:0;z-index:55;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:rgba(248,241,228,.92);backdrop-filter:blur(8px);border-bottom:2px dashed var(--line)}
+.logo{font:700 23px 'Kalam';line-height:1;color:var(--cocoa);white-space:nowrap}
+.logo span{color:var(--berry)}
+.seg{display:flex;background:var(--crust);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;font:800 12.5px 'Alegreya Sans';padding:7px 10px;border-radius:9px;cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--berry);color:#fff}
+/* hero */
+.hero{position:relative;padding:0 0 30px;overflow:hidden;background:radial-gradient(120% 70% at 50% 0%,#fff6e6 0,var(--cream) 60%)}
+.stage{position:relative;height:330px}
+#cake{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cssCake{display:none;position:absolute;left:50%;top:50%;width:190px;height:150px;transform:translate(-50%,-50%)}
+.noGL .cssCake{display:block}
+.cssCake i{position:absolute;left:0;right:0;height:28px;clip-path:polygon(0 0,100% 30%,100% 100%,0 70%)}
+.cssCake i:nth-child(1){top:20px;background:#fbe9d0}.cssCake i:nth-child(2){top:46px;background:#c96b4a}.cssCake i:nth-child(3){top:72px;background:#fbe9d0}.cssCake i:nth-child(4){top:98px;background:#c96b4a}
+.cssCake b{position:absolute;left:44%;top:0;width:26px;height:26px;border-radius:50%;background:var(--berry)}
+.tag-hand{position:absolute;font:700 18px 'Kalam';color:var(--berry);transform:rotate(-8deg)}
+.t1{left:16px;top:22px}.t2{right:14px;bottom:26px;transform:rotate(6deg);color:var(--sage)}
+.t1::after{content:"";display:block;width:46px;height:20px;border-bottom:2px solid currentColor;border-right:2px solid currentColor;border-radius:0 0 30px 0;margin-left:60px;margin-top:-4px}
+.hero-copy{position:relative;padding:0 20px}
+.since{display:inline-block;font:800 12px 'Alegreya Sans';letter-spacing:2.5px;text-transform:uppercase;color:var(--sage);margin-bottom:6px}
+.hero h1{font-size:clamp(40px,11.5vw,84px);line-height:.98;letter-spacing:-.5px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(26px) rotate(3deg);animation:rise .8s cubic-bezier(.2,.9,.3,1.2) forwards}
+.hero h1 em{font-style:normal;color:var(--berry);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(138,165,133,.35);border-radius:6px;z-index:-1}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{margin:14px 0 20px;max-width:540px;line-height:1.5;color:#5b4a3f}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;padding-right:70px}
+.btn{border:0;cursor:pointer;font:800 16px 'Alegreya Sans';padding:14px 20px;border-radius:16px;background:var(--cocoa);color:#fff;transition:transform .3s cubic-bezier(.3,1.7,.5,1),box-shadow .2s;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn:active{transform:scale(.94) translateY(2px)}
+.btn.red{background:var(--berry)}
+.btn.line{background:var(--paper);color:var(--cocoa);border:2px solid var(--cocoa);box-shadow:none}
+.btn.full{width:100%}
+/* bunting */
+.bunting{display:flex;justify-content:space-between;padding:0 4px;height:26px;overflow:hidden;background:linear-gradient(var(--cocoa),var(--cocoa)) top/100% 2px no-repeat}
+.bunting i{width:22px;height:24px;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:sway 3s ease-in-out infinite}
+.bunting i:nth-child(3n+1){background:var(--berry)}.bunting i:nth-child(3n+2){background:var(--sage)}.bunting i:nth-child(3n){background:#e9c88c}
+.bunting i:nth-child(2n){animation-delay:-1.5s}
+@keyframes sway{50%{transform:rotate(6deg)}}
+.ribbon{background:var(--berry);color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font:700 19px 'Kalam'}
+.ribbon div{display:inline-flex;gap:26px;animation:run 26s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:50px 18px}
+.kicker{font:800 12px 'Alegreya Sans';letter-spacing:2.5px;text-transform:uppercase;color:var(--berry);margin-bottom:4px}
+h2{font-size:clamp(32px,9vw,56px);line-height:1;margin-bottom:18px}
+.note{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.45}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* chalkboard menu */
+.board{background:#2f3a33;border-radius:22px;padding:20px 16px 22px;color:#f4efe4;box-shadow:inset 0 0 0 8px #6b4b36,inset 0 0 0 10px #4f3626,0 14px 30px rgba(59,42,34,.25);position:relative;overflow:hidden}
+.board::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.07),transparent 40%),radial-gradient(circle at 80% 90%,rgba(255,255,255,.05),transparent 40%);pointer-events:none}
+.mtabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 6px 14px}
+.mtabs button{border:2px dashed rgba(244,239,228,.45);background:none;color:#f4efe4;font:700 17px 'Kalam';padding:4px 12px;border-radius:12px;cursor:pointer}
+.mtabs button.on{background:#f4efe4;color:#2f3a33;border-style:solid}
+.mlist{list-style:none;padding:0 8px}
+.mlist li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(244,239,228,.25);animation:chalk .5s ease both}
+.mlist li b{font:700 21px 'Kalam';display:block;line-height:1.1}
+.mlist li small{color:#c9d3c4;font-size:14px}
+.mlist li .pill{align-self:center;font:800 10.5px 'Alegreya Sans';letter-spacing:1px;text-transform:uppercase;border:1px solid rgba(244,239,228,.5);padding:3px 7px;border-radius:8px;white-space:nowrap}
+.mlist li .pill.real{background:var(--berry);border-color:var(--berry)}
+@keyframes chalk{from{opacity:0;transform:translateX(-10px)}}
+/* events */
+.evs{display:grid;gap:14px}
+.ev{display:grid;grid-template-columns:78px 1fr;background:var(--paper);border-radius:18px;border:2px solid var(--line);overflow:hidden;position:relative;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.ev:active{transform:scale(.98) rotate(-.4deg)}
+.ev .date{background:var(--sage2);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;border-right:2px dashed var(--line);text-align:center}
+.ev .date b{font:700 34px 'Kalam';line-height:1}
+.ev .date small{font:800 11px 'Alegreya Sans';letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.ev.hot .date{background:#f6d9d2}
+.ev .body{padding:14px 14px 14px}
+.ev h3{font-size:22px;line-height:1.1;margin-bottom:4px}
+.ev p{font-size:14.5px;color:var(--muted);line-height:1.4}
+.ev .meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 10px}
+.chipx{font:800 11.5px 'Alegreya Sans';padding:4px 9px;border-radius:9px;background:var(--crust)}
+.chipx.left{background:var(--berry);color:#fff}
+.chipx.ex{background:#fff;border:1px dashed var(--muted);color:var(--muted)}
+.chipx.past{background:#e4dccf;color:#8b7c70}
+.places{height:7px;border-radius:5px;background:var(--crust);overflow:hidden;margin-bottom:10px}
+.places i{display:block;height:100%;background:linear-gradient(90deg,var(--berry),var(--berry2));border-radius:5px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.sbtn{border:0;background:var(--cocoa);color:#fff;font:800 14px 'Alegreya Sans';padding:9px 14px;border-radius:12px;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.7,.5,1)}
+.sbtn:active{transform:scale(.93)}
+.sbtn.red{background:var(--berry)}
+.sbtn[disabled]{background:#cdbfae;cursor:default}
+/* christmas */
+.xmas{background:linear-gradient(160deg,#7e221d,#b8352d);color:#fff;border-radius:28px;margin:0 10px;padding:40px 18px;position:relative;overflow:hidden}
+.xmas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1.2px,transparent 1.6px);background-size:26px 26px;opacity:.18;animation:snow 12s linear infinite}
+@keyframes snow{to{background-position:0 260px}}
+.xmas h2,.xmas .kicker{color:#fff;position:relative}
+.xmas .kicker{color:#f6d9a8}
+.xcards{display:grid;gap:14px;position:relative}
+.xc{background:var(--paper);color:var(--cocoa);border-radius:20px;padding:18px;transform-style:preserve-3d;transition:transform .2s}
+.xc h3{font-size:25px;line-height:1.05;margin-bottom:6px}
+.xc p{color:var(--muted);font-size:15px;line-height:1.45;margin-bottom:12px}
+.box{height:90px;border-radius:14px;margin-bottom:14px;position:relative;background:repeating-linear-gradient(45deg,#f3e6cf 0 10px,#efdcbd 10px 20px);overflow:hidden}
+.box::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:16px;margin-left:-8px;background:var(--berry)}
+.box::after{content:"";position:absolute;top:50%;left:0;right:0;height:16px;margin-top:-8px;background:var(--berry)}
+.box i{position:absolute;left:50%;top:50%;width:44px;height:30px;margin:-15px 0 0 -22px;z-index:2;background:radial-gradient(circle at 25% 50%,var(--berry2) 0 11px,transparent 12px),radial-gradient(circle at 75% 50%,var(--berry2) 0 11px,transparent 12px)}
+.feast{height:90px;border-radius:14px;margin-bottom:14px;background:radial-gradient(circle at 30% 55%,#fff 0 24px,#e9dfcf 25px 30px,transparent 31px),radial-gradient(circle at 70% 55%,#fff 0 24px,#e9dfcf 25px 30px,transparent 31px),linear-gradient(#5b7a56,#4a6646)}
+/* about */
+.about{display:grid;gap:14px}
+.paperc{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:18px}
+.paperc h3{font-size:24px;margin-bottom:6px}
+.paperc p{color:var(--muted);line-height:1.5}
+.fhrs{display:flex;align-items:center;gap:14px}
+.fhrs .stars{flex:none;width:84px;height:84px;border-radius:50%;background:var(--sage);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:700 34px 'Kalam';line-height:.9}
+.fhrs .stars small{display:block;font:800 8.5px 'Alegreya Sans';letter-spacing:.5px;line-height:1.15;margin-top:2px}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g{aspect-ratio:1;border-radius:18px;position:relative;overflow:hidden;background:var(--crust)}
+.g span{position:absolute;left:8px;bottom:8px;font:700 15px 'Kalam';background:rgba(255,250,241,.9);padding:2px 9px;border-radius:9px}
+.g1{background:radial-gradient(circle at 50% 46%,#f3e1c6 0 22%,#a9683f 23% 30%,#6e3f26 31% 42%,#fff 43% 48%,var(--sage2) 49%)}
+.g1::after{content:"";position:absolute;left:50%;top:46%;width:30px;height:34px;margin:-17px 0 0 -15px;background:radial-gradient(ellipse at 50% 80%,#fff8ec 0 40%,transparent 42%),radial-gradient(ellipse at 50% 40%,#fff8ec 0 30%,transparent 32%);opacity:.9}
+.g2{background:linear-gradient(#f6d9d2,#f6d9d2)}
+.g2::before{content:"";position:absolute;left:18%;right:18%;top:28%;height:46%;background:linear-gradient(#fff 0 12%,#7a3b22 12% 34%,#fbe9d0 34% 46%,#7a3b22 46% 68%,#fbe9d0 68% 80%,#7a3b22 80%);border-radius:6px 6px 10px 10px}
+.g2::after{content:"";position:absolute;left:46%;top:18%;width:22px;height:22px;border-radius:50%;background:var(--berry)}
+.g3{background:#2f3a33}
+.g3::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 40%,#d9a35a 0 16px,#b87a3a 17px 20px,transparent 21px),radial-gradient(circle at 62% 56%,#d9a35a 0 16px,#b87a3a 17px 20px,transparent 21px),radial-gradient(circle at 44% 72%,#d9a35a 0 16px,#b87a3a 17px 20px,transparent 21px)}
+.g4{background:linear-gradient(#e8d2a8,#e8d2a8)}
+.g4::before{content:"";position:absolute;left:14%;right:14%;top:16%;bottom:24%;border:6px solid #6e4a33;background:linear-gradient(90deg,transparent 48%,#6e4a33 48% 52%,transparent 52%),linear-gradient(transparent 48%,#6e4a33 48% 52%,transparent 52%),linear-gradient(#bcd3e6,#e9f1f7)}
+.g4::after{content:"";position:absolute;left:10%;right:10%;bottom:18%;height:8px;background:#6e4a33;border-radius:4px}
+/* visit */
+.visit{display:grid;gap:12px}
+.map{height:170px;border-radius:20px;position:relative;overflow:hidden;background:#e5ecdf}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(12deg,transparent 0 44px,#fff 44px 52px),repeating-linear-gradient(100deg,transparent 0 70px,#fff 70px 78px);opacity:.9}
+.pin{position:absolute;left:50%;top:46%;width:46px;height:46px;transform:translate(-50%,-50%);animation:bob 1.8s ease-in-out infinite}
+.pin::before{content:"";position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--berry)}
+.pin::after{content:"☕";position:absolute;inset:0;display:grid;place-items:center;font-size:18px}
+@keyframes bob{50%{transform:translate(-50%,-64%)}}
+.hrs{list-style:none}
+.hrs li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.contact{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+footer{padding:36px 18px 100px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.7;border-top:2px dashed var(--line)}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(59,42,34,.45);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{background:var(--paper);width:100%;max-width:560px;border-radius:26px 26px 0 0;padding:18px 18px 96px;max-height:92vh;overflow:auto;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.25,1)}
+.sheet.open .panel{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#d9c9b0;margin:0 auto 12px}
+.phead{display:flex;justify-content:space-between;align-items:center}
+.stepl{font:800 11.5px 'Alegreya Sans';letter-spacing:2px;text-transform:uppercase;color:var(--berry)}
+.xbtn{border:0;background:var(--crust);width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer;color:var(--cocoa)}
+.panel h3{font-size:28px;line-height:1.05;margin:4px 0 12px}
+.lbl{color:var(--muted);font-size:14.5px;margin:14px 0 7px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px 13px;font:800 14.5px 'Alegreya Sans';cursor:pointer;color:var(--cocoa);transition:transform .25s cubic-bezier(.3,1.7,.5,1)}
+.chip:active{transform:scale(.92)}
+.chip.sel{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
+.chip.off{opacity:.4;text-decoration:line-through;pointer-events:none}
+.chip small{display:block;font-weight:500;font-size:12px;opacity:.8}
+.field{display:block;margin-bottom:10px}
+.field input{width:100%;padding:13px 14px;border-radius:14px;border:2px solid var(--line);font-size:16px;background:#fff;color:var(--cocoa)}
+.sum{background:var(--sage2);border-radius:16px;padding:12px 14px;line-height:1.5;font-size:15px;margin-top:6px}
+.sum b{font-family:'Kalam';font-size:20px}
+.card{background:linear-gradient(135deg,#3b2a22,#6e4a33);color:#fff;border-radius:16px;padding:16px;margin:12px 0;font:700 15px 'Alegreya Sans';letter-spacing:1.5px}
+.card small{display:block;opacity:.7;letter-spacing:0;font-weight:500;margin-top:10px}
+.row{display:flex;gap:10px;margin-top:16px}
+.demo{font-size:12.5px;color:var(--muted);margin-top:12px;text-align:center;line-height:1.4}
+.done{text-align:center;padding:14px 0}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--sage);margin:0 auto 14px;display:grid;place-items:center;color:#fff;font-size:46px;animation:pop .5s cubic-bezier(.3,1.7,.5,1)}
+@keyframes pop{from{transform:scale(0)}}
+.done p{color:var(--muted);line-height:1.6}
+/* owner */
+#owner{display:none;padding:22px 16px 110px}
+#owner.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 16px}
+.kpi{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:12px 10px}
+.kpi b{display:block;font:700 28px 'Kalam';line-height:1}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.otabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.otabs button{border:2px solid var(--cocoa);background:none;border-radius:12px;padding:7px 12px;font:800 13.5px 'Alegreya Sans';cursor:pointer;color:var(--cocoa)}
+.otabs button.on{background:var(--cocoa);color:#fff}
+.ogroup h4{font:700 20px 'Kalam';margin:14px 0 8px}
+.gl{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:9px}
+.gl .top2{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.gl small{color:var(--muted);font-size:13.5px}
+.st{font:800 11px 'Alegreya Sans';padding:4px 8px;border-radius:8px;white-space:nowrap}
+.st.paid{background:var(--sage);color:#fff}.st.unpaid{background:#f6d9d2;color:var(--berry)}.st.new{background:var(--berry);color:#fff;margin-left:4px}
+.acts{display:flex;gap:6px;margin-top:9px}
+.acts a{flex:1;text-align:center;font:800 13px 'Alegreya Sans';padding:7px 0;border-radius:10px;background:var(--crust)}
+.acts a:active{background:var(--line)}
+/* chat */
+.fab{position:fixed;right:14px;bottom:62px;z-index:45;width:62px;height:62px;border-radius:50%;border:0;background:var(--berry);color:#fff;font:700 17px 'Kalam';cursor:pointer;box-shadow:0 10px 24px rgba(184,53,45,.4);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 10px 24px rgba(184,53,45,.4),0 0 0 11px rgba(138,165,133,.35)}}
+.fab i{position:absolute;top:2px;right:2px;width:15px;height:15px;border-radius:50%;background:var(--sage);border:3px solid var(--cream)}
+.chat{position:fixed;right:10px;bottom:62px;z-index:46;width:min(360px,calc(100vw - 20px));background:var(--paper);border-radius:22px;box-shadow:0 18px 50px rgba(59,42,34,.35);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2);border:2px solid var(--line)}
+.chat.open{transform:none;opacity:1;pointer-events:auto}
+.ch{background:var(--cocoa);color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+.ch b{font:700 19px 'Kalam'}.ch small{display:block;font-size:11.5px;color:#e5d6c3}
+.ch button{background:none;border:0;color:#fff;font-size:24px;cursor:pointer;width:34px;height:34px}
+.cb{padding:12px;display:flex;flex-direction:column;gap:8px;min-height:240px;max-height:50vh;overflow:auto;background:var(--cream)}
+.clock{align-self:center;font:800 11px 'Alegreya Sans';color:var(--muted);letter-spacing:1px}
+.m{max-width:84%;padding:9px 12px;border-radius:16px;font-size:14.5px;line-height:1.4;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--sage);color:#fff;border-bottom-right-radius:5px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:5px}
+.m.a small{display:block;font-size:10px;color:var(--berry);font-weight:800;letter-spacing:.6px;margin-top:4px}
+.typing{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:9px 13px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#c4b39e;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end;justify-content:flex-end}
+.qr button{border:2px solid var(--cocoa);background:#fff;border-radius:14px;padding:7px 11px;font:800 13.5px 'Alegreya Sans';cursor:pointer;color:var(--cocoa)}
+.qr button.pay{background:var(--berry);border-color:var(--berry);color:#fff}
+.cf{padding:9px 12px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);text-align:center;line-height:1.35}
+@media (min-width:760px){
+ .stage{height:420px}.hero-copy{max-width:760px;margin:0 auto}
+ section{max-width:980px;margin:0 auto}
+ .evs,.xcards,.about{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:repeat(4,1fr)}
+ .xmas{max-width:980px;margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .hero h1 .w{opacity:1;transform:none}
+ .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+
+<div class="top">
+  <div class="logo">coffee <span>&amp;</span> cake</div>
+  <div class="seg"><button class="on" id="tSite">Website</button><button id="tOwner" data-step="5">Owner view</button></div>
+</div>
+
+<main id="site">
+  <header class="hero">
+    <div class="stage" id="stage">
+      <canvas id="cake" aria-hidden="true"></canvas>
+      <div class="cssCake" aria-hidden="true"><b></b><i></i><i></i><i></i><i></i></div>
+      <div class="tag-hand t1">baked here</div>
+      <div class="tag-hand t2">pull up a chair</div>
+    </div>
+    <div class="hero-copy">
+      <div class="since">Unsworth · Bury · since 2025</div>
+      <h1 id="h1"><span class="w">Breakfast,</span> <span class="w">lunch</span> <span class="w">&amp;</span> <span class="w"><em>cake</em></span> <span class="w">on</span> <span class="w">Parr</span> <span class="w">Lane.</span></h1>
+      <p>Your local café for coffee, homemade cakes and proper breakfasts. Book art club, pre-order your Christmas treat box and reserve a festive feast right here, any time, and pay online.</p>
+      <div class="ctas"><button class="btn red" id="heroBook" data-step="1">Book art club</button><button class="btn line" id="heroXmas">Christmas pre-orders</button></div>
+    </div>
+  </header>
+
+  <div class="bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="ribbon"><div><span>Christmas Art Club · Thu 17 Dec</span><span>✦</span><span>Treat boxes · collect Wed 23 Dec</span><span>✦</span><span>Festive feast for two</span><span>✦</span><span>Hangover breakfast</span><span>✦</span><span>Christmas Art Club · Thu 17 Dec</span><span>✦</span><span>Treat boxes · collect Wed 23 Dec</span><span>✦</span><span>Festive feast for two</span><span>✦</span><span>Hangover breakfast</span><span>✦</span></div></div>
+
+  <section id="menu">
+    <div class="kicker rv">On the board today</div>
+    <h2 class="rv">The menu</h2>
+    <div class="board rv">
+      <div class="mtabs" id="mtabs"><button class="on" data-k="breakfast">Breakfast</button><button data-k="lunch">Lunch</button><button data-k="cakes">Cakes</button><button data-k="coffee">Coffee</button></div>
+      <ul class="mlist" id="mlist"></ul>
+    </div>
+    <p class="note rv">Dishes marked "example" show how your own menu would sit here. No prices are shown; the real site would use your own menu and prices.</p>
+  </section>
+
+  <section id="events" style="padding-top:10px">
+    <div class="kicker rv">What's on</div>
+    <h2 class="rv">Events at the café</h2>
+    <div class="evs" id="evs"></div>
+    <p class="note rv">Book a place, pay online and get a confirmation straight away. Places left update by themselves. Events marked "example" show what future evenings could look like.</p>
+  </section>
+
+  <div class="xmas" id="xmas">
+    <div class="kicker">Christmas at Coffee &amp; Cake</div>
+    <h2>Treats, feasts &amp; a cosy table</h2>
+    <div class="xcards">
+      <div class="xc tilt">
+        <div class="box"><i></i></div>
+        <h3>Christmas treat box</h3>
+        <p>Pre-order now and collect on Wednesday 23 December, 9am to 12pm. Pick your box and a collection time.</p>
+        <button class="sbtn red" id="preBtn">Pre-order a box</button>
+      </div>
+      <div class="xc tilt">
+        <div class="feast"></div>
+        <h3>Festive feast for two</h3>
+        <p>A festive feast for two at the café. Choose your date and time and it's reserved, no back and forth.</p>
+        <button class="sbtn" id="feastBtn">Book your feast</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="kicker rv">About us</div>
+    <h2 class="rv">A little café with a big kettle</h2>
+    <div class="about">
+      <div class="paperc rv"><h3>Made for Unsworth</h3><p>Coffee &amp; Cake opened in 2025 on Parr Lane, serving breakfast, lunch, coffee and cakes. A place to catch up, paint at art club, or recover with a hangover breakfast.</p></div>
+      <div class="paperc rv fhrs"><div class="stars">5<small>FOOD<br>HYGIENE</small></div><p>Rated 5, the top food hygiene rating, so you can tuck in with confidence.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:10px">
+    <div class="kicker rv">A peek inside</div>
+    <h2 class="rv">Cups, crumbs &amp; cosy corners</h2>
+    <div class="gal">
+      <div class="g g1 rv"><span>latte art</span></div>
+      <div class="g g2 rv"><span>layer cake</span></div>
+      <div class="g g3 rv"><span>mince pies</span></div>
+      <div class="g g4 rv"><span>window seat</span></div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:10px">
+    <div class="kicker rv">Visit</div>
+    <h2 class="rv">Find us</h2>
+    <div class="visit">
+      <div class="map rv"><div class="pin"></div></div>
+      <div class="paperc rv"><h3>Parr Lane, Unsworth</h3><p>Bury BL9 8JR</p></div>
+      <div class="paperc rv"><h3>Christmas hours</h3>
+        <ul class="hrs"><li><span>Wed 23 Dec</span><b>9am to 12pm</b></li><li><span>Coffee, cake &amp; treat box collection</span><span></span></li></ul>
+        <p class="note">Usual opening hours would go here.</p></div>
+      <div class="paperc rv"><h3>Say hello</h3><p>Questions about events or orders? Message the café, or book and pay above any time of day.</p>
+        <div class="contact"><a class="sbtn" href="https://www.instagram.com/coffeeandcakebury/" target="_blank" rel="noopener">Instagram</a><button class="sbtn red" id="visitBook">Book art club</button></div></div>
+    </div>
+  </section>
+
+  <footer>Free preview made for Coffee &amp; Cake by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener"><u>bracketkw.com</u></a><br>Demo only: nothing is sent or charged. Places left, times and contact details are examples.</footer>
+</main>
+
+<div id="owner">
+  <div class="kicker">Owner view · demo</div>
+  <h2 style="font-size:36px">Bookings &amp; orders</h2>
+  <div class="kpis"><div class="kpi"><b id="kPlaces">6</b><span>art club places left</span></div><div class="kpi"><b id="kPaid">0</b><span>paid online</span></div><div class="kpi"><b id="kPre">0</b><span>treat box pre-orders</span></div></div>
+  <div class="otabs" id="otabs"><button class="on" data-o="ev">Event guests</button><button data-o="pre">Pre-orders</button><button data-o="feast">Feasts</button></div>
+  <div id="olist"></div>
+  <p class="demo">Everything booked on the website or through the AI assistant lands here, with who paid and how to reach them. Demo only: names and contact details are made up.</p>
+</div>
+
+<button class="fab" id="fab" aria-label="Chat with the café assistant">Chat<i></i></button>
+<div class="chat" id="chat"><div class="ch"><div><b>Coffee &amp; Cake</b><small>AI assistant · replies in seconds, day or night</small></div><button id="chatX" aria-label="Close chat">×</button></div><div class="cb" id="cb"></div><div class="cf">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+
+<script>
+// ---- brand guard ----
+document.addEventListener('contextmenu',e=>e.preventDefault());
+['copy','cut','dragstart','selectstart'].forEach(ev=>document.addEventListener(ev,e=>{if(!(e.target&&e.target.tagName==='INPUT'))e.preventDefault()}));
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p','a'].includes(e.key.toLowerCase())&&!(e.target&&e.target.tagName==='INPUT'))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>BRACKET PREVIEW</span>').join('');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('#h1 .w').forEach((w,i)=>w.style.animationDelay=(.15+i*.09)+'s');
+
+// ---- menu (no prices; only the hangover breakfast is from the café's own posts) ----
+const MENU={
+ breakfast:[['Hangover breakfast','The cure, served hot','real'],['Full breakfast','The works, with toast','ex'],['Eggs on toast','Poached, fried or scrambled','ex'],['Bacon or sausage barm','A Bury classic','ex']],
+ lunch:[['Toasties','Hot, melty and filled','ex'],['Jacket potatoes','With your choice of filling','ex'],['Soup of the day','With crusty bread','ex'],['Sandwiches','Freshly made','ex']],
+ cakes:[['Layer cakes','By the slice','ex'],['Brownies & traybakes','Baked in-house','ex'],['Scones','With jam and cream','ex'],['Christmas treats','In season now','ex']],
+ coffee:[['Latte & cappuccino','Single or double','ex'],['Flat white','Smooth and strong','ex'],['Hot chocolate','Cream and marshmallows','ex'],['Pot of tea','For one or for two','ex']]};
+const mlist=document.getElementById('mlist');
+function showMenu(k){mlist.innerHTML=MENU[k].map((m,i)=>`<li style="animation-delay:${i*70}ms"><div><b>${m[0]}</b><small>${m[1]}</small></div><span class="pill ${m[2]==='real'?'real':''}">${m[2]==='real'?'from our posts':'example'}</span></li>`).join('')}
+document.querySelectorAll('#mtabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#mtabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');showMenu(b.dataset.k)});
+showMenu('breakfast');
+
+// ---- events ----
+const TOTAL=16;let left=6; // example count
+const EVS=[
+ {id:'art17',d:'17',mo:'Thu · Dec',t:'Christmas Art Club',p:'Double class with a local artist. All materials included, just bring yourself.',time:'7:30 to 9pm',price:20,hot:1,real:1},
+ {id:'art10',d:'10',mo:'Thu · Dec',t:'Christmas Art Club',p:'The first double class of December.',time:'7:30 to 9pm',price:20,past:1,real:1},
+ {id:'book',d:'14',mo:'Thu · Jan',t:'Book club & cake',p:'Chat about this month\'s read over a slice and a pot of tea.',time:'7 to 8:30pm',ex:1},
+ {id:'kids',d:'17',mo:'Sat · Jan',t:'Little bakers: cupcake decorating',p:'Kids decorate and take home their own cupcakes.',time:'10 to 11am',ex:1}];
+function renderEvents(){document.getElementById('evs').innerHTML=EVS.map(e=>`<div class="ev rv in ${e.hot?'hot':''}"><div class="date"><b>${e.d}</b><small>${e.mo}</small></div><div class="body"><h3>${e.t}</h3><p>${e.p}</p><div class="meta"><span class="chipx">${e.time}</span>${e.price?`<span class="chipx">£${e.price} per person</span>`:''}${e.hot?`<span class="chipx left" id="leftChip">${left} places left</span>`:''}${e.past?'<span class="chipx past">Finished</span>':''}${e.ex?'<span class="chipx ex">example</span>':''}</div>${e.hot?`<div class="places"><i id="bar" style="width:${(TOTAL-left)/TOTAL*100}%"></i></div>`:''}${e.past?'<button class="sbtn" disabled>Class finished</button>':`<button class="sbtn ${e.hot?'red':''}" data-ev="${e.id}">${e.hot?'Book a place':'Book (example)'}</button>`}</div></div>`).join('');
+ document.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>openEvent(b.dataset.ev))}
+renderEvents();
+function updLeft(){const c=document.getElementById('leftChip'),bar=document.getElementById('bar');if(c)c.textContent=left+' places left';if(bar)bar.style.width=((TOTAL-left)/TOTAL*100)+'%';document.getElementById('kPlaces').textContent=left}
+
+// ---- sheet engine ----
+const sheet=document.getElementById('sheet'),panel=document.getElementById('panel');
+function openSheet(){sheet.classList.add('open')}
+function closeSheet(){sheet.classList.remove('open')}
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet()});
+function head(step,title){return `<div class="grab"></div><div class="phead"><div class="stepl">${step}</div><button class="xbtn" data-x aria-label="Close">×</button></div><h3>${title}</h3>`}
+function wire(){panel.querySelectorAll('[data-x]').forEach(b=>b.onclick=closeSheet)}
+function chips(sel,cb){panel.querySelectorAll(sel+' .chip').forEach(c=>c.onclick=()=>{panel.querySelectorAll(sel+' .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');cb(c)})}
+function details(stepTxt,btnTxt,next){panel.innerHTML=head(stepTxt,'Your details')+`<label class="field"><input id="fn" placeholder="Your name" autocomplete="off"></label><label class="field"><input id="fm" placeholder="Mobile" inputmode="tel" autocomplete="off"></label><label class="field"><input id="fe" placeholder="Email" inputmode="email" autocomplete="off"></label><div class="row"><button class="btn red full" id="dn">${btnTxt}</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;wire();
+ panel.querySelector('#dn').onclick=()=>next((panel.querySelector('#fn').value||'New customer').trim())}
+function payStep(stepTxt,amount,summary,next){panel.innerHTML=head(stepTxt,'Pay now')+`<div class="sum">${summary}<br><b>Total £${amount}</b></div><div class="card">•••• •••• •••• 4242<small>Example card · demo</small></div><div class="row"><button class="btn red full" id="pay" data-step="4">Pay now · demo, nothing is charged</button></div><p class="demo">In the real site this is a secure card payment. No payment links sent by hand.</p>`;wire();
+ const b=panel.querySelector('#pay');b.onclick=()=>{b.textContent='Paying…';b.disabled=true;setTimeout(next,RM?50:650)}}
+function doneStep(title,lines){panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick">✓</div><h3>${title}</h3><p>${lines}</p><div class="row" style="justify-content:center"><button class="btn" id="ok">Done</button></div><p class="demo">A confirmation and a reminder would go out by themselves. Demo only: nothing is sent or charged.</p></div>`;panel.querySelector('#ok').onclick=closeSheet}
+
+// event booking: places + details on one screen, then pay
+function openEvent(id){const e=EVS.find(x=>x.id===id)||EVS[0];const st={n:2};openSheet();
+ const ex=!!e.ex,dl=e.mo.split(' · ')[0]+' '+e.d+' '+e.mo.split(' · ')[1];
+ panel.innerHTML=head(e.price?'Step 1 of 2':'Reserve',e.t)+`<div class="sum">${dl} · ${e.time}${e.hot?`<br>${left} places left`:''}${ex?'<br><i>Example event</i>':''}${e.price?`<br>£${e.price} per person, paid online`:''}</div><div class="lbl">How many places?</div><div class="chips" id="qn">${[1,2,3,4].map(n=>`<button class="chip ${n===2?'sel':''} ${e.hot&&n>left?'off':''}">${n}</button>`).join('')}</div><div class="lbl">Your details</div><label class="field"><input id="fn" placeholder="Your name" autocomplete="off" data-step="2" data-fill="Jess"></label><label class="field"><input id="fm" placeholder="Mobile" inputmode="tel" autocomplete="off"></label><label class="field"><input id="fe" placeholder="Email" inputmode="email" autocomplete="off"></label><div class="row"><button class="btn red full" id="n1" data-step="3">${e.price?'Continue to payment':'Reserve my place'}</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;wire();
+ chips('#qn',c=>st.n=+c.textContent);
+ panel.querySelector('#n1').onclick=()=>{const name=(panel.querySelector('#fn').value||'New customer').trim();
+  const amt=e.price?e.price*st.n:0;
+  const fin=()=>{if(e.hot){left=Math.max(0,left-st.n);updLeft()}guests.unshift({ev:e.t+(ex?' (example)':''),date:dl,name,n:st.n,paid:!!e.price,src:'Website',new:1});renderOwner();
+   doneStep(e.price?'Booked & paid':'Place reserved',`${e.t}<br>${dl}, ${e.time}<br>${st.n} ${st.n>1?'places':'place'}${e.price?' · £'+amt+' paid (demo)':''}`)};
+  if(e.price)payStep('Step 2 of 2',amt,`${e.t}<br>${st.n} × £${e.price}`,fin);else fin();
+ }}
+
+// pre-order
+const BOXES=[['Classic treat box','A mix of festive bakes'],['Chocolate lover\'s box','Brownies and chocolate treats'],['Mince pie box','Mince pies to share']];
+const SLOTS=['9:00','9:30','10:00','10:30','11:00','11:30'];
+function openPre(){const st={box:BOXES[0][0],q:1,slot:'10:00'};openSheet();
+ panel.innerHTML=head('Step 1 of 3','Christmas treat box')+`<div class="lbl">Pick your box <i>(examples)</i></div><div class="chips" id="bx">${BOXES.map((b,i)=>`<button class="chip ${i===0?'sel':''}">${b[0]}<small>${b[1]}</small></button>`).join('')}</div><div class="lbl">How many?</div><div class="chips" id="bq">${[1,2,3].map(n=>`<button class="chip ${n===1?'sel':''}">${n}</button>`).join('')}</div><div class="lbl">Collect on Wed 23 Dec</div><div class="chips" id="bs">${SLOTS.map((s,i)=>`<button class="chip ${s==='10:00'?'sel':''} ${i===1?'off':''}">${s}</button>`).join('')}</div><div class="row"><button class="btn red full" id="pn">Continue</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;wire();
+ chips('#bx',c=>st.box=c.firstChild.textContent);chips('#bq',c=>st.q=+c.textContent);chips('#bs',c=>st.slot=c.textContent);
+ panel.querySelector('#pn').onclick=()=>details('Step 2 of 3','Continue',name=>{
+  panel.innerHTML=head('Step 3 of 3','How would you like to pay?')+`<div class="sum">${st.q} × ${st.box}<br>Collect Wed 23 Dec at ${st.slot}</div><div class="row"><button class="btn red full" id="pp">Pay now · demo, nothing is charged</button></div><div class="row" style="margin-top:8px"><button class="btn line full" id="pl">Pay when I collect</button></div><p class="demo">Prices would come from the café's own list.</p>`;wire();
+  const fin=paid=>{pre.unshift({slot:st.slot,box:st.box,q:st.q,name,paid,src:'Website',new:1});renderOwner();doneStep('Pre-order placed',`${st.q} × ${st.box}<br>Collect Wednesday 23 December at ${st.slot}<br>${paid?'Paid online (demo)':'Pay on collection'}`)};
+  panel.querySelector('#pp').onclick=()=>fin(true);panel.querySelector('#pl').onclick=()=>fin(false)})}
+
+// feast
+function openFeast(){const st={day:'Fri 18 Dec',time:'6:00pm'};openSheet();
+ const days=['Fri 18 Dec','Sat 19 Dec','Mon 21 Dec','Tue 22 Dec'];
+ panel.innerHTML=head('Step 1 of 2','Festive feast for two')+`<div class="lbl">Pick a day <i>(example dates)</i></div><div class="chips" id="fd">${days.map((d,i)=>`<button class="chip ${i===0?'sel':''} ${i===2?'off':''}">${d}</button>`).join('')}</div><div class="lbl">Time</div><div class="chips" id="ft">${['12:00pm','1:00pm','5:00pm','6:00pm'].map(t=>`<button class="chip ${t==='6:00pm'?'sel':''}">${t}</button>`).join('')}</div><div class="row"><button class="btn red full" id="fnx">Continue</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;wire();
+ chips('#fd',c=>st.day=c.textContent);chips('#ft',c=>st.time=c.textContent);
+ panel.querySelector('#fnx').onclick=()=>details('Step 2 of 2','Book the feast',name=>{feasts.unshift({day:st.day,time:st.time,name,src:'Website',new:1});renderOwner();doneStep('Feast booked',`Festive feast for two<br>${st.day} at ${st.time}`)})}
+
+document.getElementById('heroBook').onclick=()=>openEvent('art17');
+document.getElementById('visitBook').onclick=()=>openEvent('art17');
+document.getElementById('heroXmas').onclick=()=>document.getElementById('xmas').scrollIntoView({behavior:RM?'auto':'smooth'});
+document.getElementById('preBtn').onclick=openPre;
+document.getElementById('feastBtn').onclick=openFeast;
+
+// ---- owner view ----
+const guests=[{ev:'Christmas Art Club',date:'Thu 17 Dec',name:'Customer 1',n:2,paid:true,src:'Website'},{ev:'Christmas Art Club',date:'Thu 17 Dec',name:'Customer 2',n:4,paid:true,src:'Website'},{ev:'Christmas Art Club',date:'Thu 17 Dec',name:'Customer 3',n:2,paid:false,src:'Phone'},{ev:'Christmas Art Club',date:'Thu 17 Dec',name:'Customer 4',n:2,paid:true,src:'Website'}];
+const pre=[{slot:'9:00',box:'Classic treat box',q:2,name:'Customer 5',paid:true,src:'Website'},{slot:'9:30',box:'Mince pie box',q:1,name:'Customer 6',paid:false,src:'Website'},{slot:'11:00',box:'Chocolate lover\'s box',q:1,name:'Customer 7',paid:true,src:'Website'}];
+const feasts=[{day:'Sat 19 Dec',time:'1:00pm',name:'Customer 8',src:'Website'}];
+let otab='ev';let cn=0;
+function acts(i){const n=String(100+(i%900)).padStart(3,'0');return `<div class="acts"><a href="tel:07700900${n}">Call</a><a href="sms:07700900${n}">Text</a><a href="mailto:customer${i}@example.com">Email</a></div>`}
+function stp(p){return `<span class="st ${p?'paid':'unpaid'}">${p?'Paid':'Unpaid'}</span>`}
+function renderOwner(){const o=document.getElementById('olist');cn=0;let h='';
+ if(otab==='ev'){const by={};guests.forEach(g=>{(by[g.ev+' · '+g.date]=by[g.ev+' · '+g.date]||[]).push(g)});
+  Object.keys(by).forEach(k=>{const list=by[k];h+=`<div class="ogroup"><h4>${k} · ${list.reduce((a,g)=>a+g.n,0)} guests</h4>`+list.map(g=>`<div class="gl"><div class="top2"><div><b>${g.name}</b> · ${g.n} ${g.n>1?'places':'place'}<br><small>via ${g.src}</small></div><div>${stp(g.paid)}${g.new?'<span class="st new">New</span>':''}</div></div>${acts(++cn+12)}</div>`).join('')+'</div>'})}
+ else if(otab==='pre'){const by={};pre.forEach(p=>{(by[p.slot]=by[p.slot]||[]).push(p)});
+  h+='<div class="ogroup"><h4>Collection · Wed 23 Dec</h4></div>'+Object.keys(by).sort((a,b)=>parseFloat(a.replace(':','.'))-parseFloat(b.replace(':','.'))).map(s=>`<div class="ogroup"><h4 style="font-size:17px;margin-top:6px">${s}</h4>`+by[s].map(p=>`<div class="gl"><div class="top2"><div><b>${p.name}</b><br><small>${p.q} × ${p.box} · via ${p.src}</small></div><div>${stp(p.paid)}${p.new?'<span class="st new">New</span>':''}</div></div>${acts(++cn+40)}</div>`).join('')+'</div>').join('')}
+ else{h+='<div class="ogroup"><h4>Festive feasts for two</h4>'+feasts.map(f=>`<div class="gl"><div class="top2"><div><b>${f.name}</b><br><small>${f.day} at ${f.time} · via ${f.src}</small></div><div>${f.new?'<span class="st new">New</span>':''}</div></div>${acts(++cn+70)}</div>`).join('')+'</div>'}
+ o.innerHTML=h;
+ document.getElementById('kPaid').textContent=guests.filter(g=>g.paid).length+pre.filter(p=>p.paid).length;
+ document.getElementById('kPre').textContent=pre.reduce((a,p)=>a+p.q,0);document.getElementById('kPlaces').textContent=left}
+document.querySelectorAll('#otabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#otabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');otab=b.dataset.o;renderOwner()});
+renderOwner();
+const tS=document.getElementById('tSite'),tO=document.getElementById('tOwner');
+tO.onclick=()=>{closeSheet();tO.classList.add('on');tS.classList.remove('on');document.getElementById('site').style.display='none';document.getElementById('owner').classList.add('on');scrollTo(0,0)};
+tS.onclick=()=>{tS.classList.add('on');tO.classList.remove('on');document.getElementById('site').style.display='';document.getElementById('owner').classList.remove('on')};
+
+// ---- scroll reveal + tilt ----
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
+if(!RM)document.querySelectorAll('.tilt').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+
+// ---- demo AI chat: pre-written, no AI service is called ----
+(function(){
+ const fab=document.getElementById('fab'),box=document.getElementById('chat'),cb=document.getElementById('cb');let started=false;
+ const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;cb.appendChild(d);cb.scrollTop=cb.scrollHeight;return d};
+ const typing=()=>{const d=document.createElement('div');d.className='typing';d.innerHTML='<span></span><span></span><span></span>';cb.appendChild(d);cb.scrollTop=cb.scrollHeight;return d};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(html,ms=450){const t=typing();await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+ function qr(btns){const q=document.createElement('div');q.className='qr';q.innerHTML=btns;cb.appendChild(q);cb.scrollTop=cb.scrollHeight;return q}
+ async function run(){started=true;
+  const c=document.createElement('div');c.className='clock';c.textContent='TONIGHT · 11:48 PM';cb.appendChild(c);
+  await wait(120);add('c','Hi! Are there spaces left for art club? 2 of us 🎨');
+  await bot(`Hi! Yes, the Christmas Art Club double class is on Thursday 17 Dec, 7:30 to 9pm, and there are ${left} places left. It's £20 each. Shall I book 2 for you?`);
+  const q=qr('<button>Yes, book 2</button><button>Just 1</button>');
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();const n=b.textContent.includes('2')?2:1;add('c',b.textContent);
+   await bot(`Lovely. That's ${n} ${n>1?'places':'place'}, £${20*n} in total. Tap below to pay and your places are saved.`,400);
+   const q2=qr(`<button class="pay">Pay £${20*n} · demo</button>`);
+   q2.querySelector('button').onclick=async()=>{q2.remove();add('c','Paid ✓');
+    left=Math.max(0,left-n);updLeft();
+    guests.unshift({ev:'Christmas Art Club',date:'Thu 17 Dec',name:'Customer '+(9+guests.length),n,paid:true,src:'AI assistant',new:1});otab='ev';document.querySelectorAll('#otabs button').forEach(x=>x.classList.toggle('on',x.dataset.o==='ev'));renderOwner();
+    await bot(`You're booked and paid: ${n} ${n>1?'places':'place'} at Christmas Art Club, Thursday 17 Dec at 7:30pm. See you there!`,500)}});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
+ document.getElementById('chatX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// ---- 3D hero: a slice of layered Christmas cake, slowly turning, follows pointer/tilt ----
+(function(){
+ const stage=document.getElementById('stage'),cv=document.getElementById('cake');
+ function fail(){stage.classList.add('noGL');cv.style.display='none'}
+ if(!window.THREE){fail();return}
+ let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});}catch(e){fail();return}
+ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const LITE=!!navigator.webdriver;let fr=0;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,2.6,9);cam.lookAt(0,.4,0);
+ sc.add(new THREE.HemisphereLight(0xfff4e0,0x8aa585,.75));const dl=new THREE.DirectionalLight(0xffffff,.75);dl.position.set(4,7,6);sc.add(dl);
+ const g=new THREE.Group();sc.add(g);
+ // wedge shape (top view), extruded upward per layer
+ const R=2.6,A=0.42;
+ function wedge(){const s=new THREE.Shape();s.moveTo(0,0);const n=24;for(let i=0;i<=n;i++){const a=-A+2*A*i/n;s.lineTo(Math.cos(a)*R,Math.sin(a)*R)}s.lineTo(0,0);return s}
+ const layers=[[0.42,0xc9824f],[0.14,0xfff3e0],[0.06,0xb8352d],[0.42,0xc9824f],[0.14,0xfff3e0],[0.06,0xb8352d],[0.42,0xc9824f],[0.22,0xfffaf2]];
+ let y=0;const mats=[];
+ layers.forEach(([h,c])=>{const geo=new THREE.ExtrudeGeometry(wedge(),{depth:h,bevelEnabled:false,curveSegments:24});geo.rotateX(-Math.PI/2);const m=new THREE.Mesh(geo,new THREE.MeshPhongMaterial({color:c,shininess:c===0xfffaf2?60:12}));m.position.y=y;g.add(m);y+=h});
+ // icing drips on the outer rim
+ for(let i=0;i<7;i++){const a=-A+2*A*(i+.5)/7,len=.25+Math.random()*.35;const d=new THREE.Mesh(new THREE.CylinderGeometry(.09,.09,len,10),new THREE.MeshPhongMaterial({color:0xfffaf2,shininess:60}));d.position.set(Math.cos(a)*R*1.0,y-len/2,-Math.sin(a)*R*1.0);g.add(d);const tip=new THREE.Mesh(new THREE.SphereGeometry(.09,10,10),d.material);tip.position.set(d.position.x,y-len,d.position.z);g.add(tip)}
+ // cream swirl + berry on top
+ const swirl=new THREE.Mesh(new THREE.TorusKnotGeometry(.22,.1,60,10,2,3),new THREE.MeshPhongMaterial({color:0xfffaf2,shininess:70}));swirl.position.set(R*.72,y+.25,0);swirl.rotation.x=Math.PI/2;g.add(swirl);
+ const berry=new THREE.Mesh(new THREE.SphereGeometry(.26,24,24),new THREE.MeshPhongMaterial({color:0xb8352d,shininess:120,specular:0xffffff}));berry.position.set(R*.72,y+.62,0);g.add(berry);
+ const leaf=new THREE.Mesh(new THREE.ConeGeometry(.1,.4,8),new THREE.MeshPhongMaterial({color:0x6f8f69}));leaf.position.set(R*.72+.18,y+.62,.1);leaf.rotation.z=-1;g.add(leaf);
+ // plate
+ const plate=new THREE.Mesh(new THREE.CylinderGeometry(3.3,3.0,.14,48),new THREE.MeshPhongMaterial({color:0xffffff,shininess:90}));plate.position.set(R*.45,-.08,0);g.add(plate);
+ const rim=new THREE.Mesh(new THREE.TorusGeometry(3.15,.06,8,64),new THREE.MeshPhongMaterial({color:0x8aa585}));rim.rotation.x=Math.PI/2;rim.position.set(R*.45,.0,0);g.add(rim);
+ g.children.forEach(m=>m.position.x-=R*.45);
+ // snow
+ const N=120,pos=new Float32Array(N*3);for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*14;pos[i*3+1]=Math.random()*10-3;pos[i*3+2]=(Math.random()-.5)*6}
+ const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ const snow=new THREE.Points(sg,new THREE.PointsMaterial({color:0xffffff,size:.09,transparent:true,opacity:.9}));sc.add(snow);
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);r.setPixelRatio(LITE?1:Math.min(2,devicePixelRatio));cam.aspect=w/h;cam.position.z=w<500?10.5:9;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/90))}});
+ g.rotation.x=.12;let t=0,spin=0;
+ (function loop(){t+=.016;if(!RM)spin+=.006;g.rotation.y+=((spin+tx*.9)-g.rotation.y)*.08;g.rotation.x+=((.12+ty*.25)-g.rotation.x)*.08;g.position.y=RM?0:Math.sin(t*1.4)*.08;
+  if(!RM){const p=sg.attributes.position.array;for(let i=0;i<N;i++){p[i*3+1]-=.012+(i%5)*.002;p[i*3]+=Math.sin(t+i)*.003;if(p[i*3+1]<-3)p[i*3+1]=7}sg.attributes.position.needsUpdate=true}
+  if(!LITE||(fr++%3===0))r.render(sc,cam);requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
