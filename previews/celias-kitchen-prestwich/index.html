@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Celia's Kitchen · Prestwich · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito+Sans:wght@400;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#5a2a7f;--plum2:#3d1a59;--cherry:#d0263b;--lav:#efe6f7;--milk:#fcf9f4;--ink:#22172b;--mut:#6f6578;--gold:#e9b949}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--milk);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select{-webkit-user-select:text;user-select:text;font-family:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:900}
+a{color:inherit;text-decoration:none}
+.k{font:900 11px 'Nunito Sans';letter-spacing:2.6px;text-transform:uppercase;color:var(--cherry)}
+.scr{font-family:'Caveat',cursive;font-weight:600}
+.wmt{position:fixed;inset:0;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-28deg) scale(1.5);opacity:.06;font:900 24px 'Nunito Sans';color:var(--plum)}
+.wmt span{padding:42px 28px;white-space:nowrap}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:70;background:#201e1d;color:#fff;font:800 12.5px 'Nunito Sans';padding:9px 16px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);white-space:nowrap}
+.badge b{color:#ec3013}
+nav{position:sticky;top:0;z-index:40;background:rgba(252,249,244,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid #eadff2}
+.lg{display:flex;align-items:center;gap:9px}
+.lg .seal{width:40px;height:40px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:700 23px 'Caveat';position:relative}
+.lg .seal i{position:absolute;top:5px;right:8px;width:7px;height:7px;background:var(--cherry);transform:rotate(45deg);border-radius:2px}
+.lg b{font:900 19px 'Playfair Display';color:var(--plum);line-height:1}.lg small{display:block;font:800 9.5px 'Nunito Sans';letter-spacing:2px;color:var(--mut);text-transform:uppercase;margin-top:2px}
+.tg{display:flex;background:var(--lav);border-radius:13px;padding:3px;position:relative}
+.tg button{position:relative;z-index:1;border:0;background:none;font:900 12px 'Nunito Sans';padding:7px 11px;cursor:pointer;color:var(--plum);transition:color .3s}
+.tg button.on{color:#fff}
+.tg .sl{position:absolute;top:3px;bottom:3px;left:3px;border-radius:10px;background:var(--plum);transition:all .35s cubic-bezier(.3,1.4,.5,1)}
+.menu-strip{display:flex;gap:8px;overflow-x:auto;padding:10px 14px;background:var(--milk);border-bottom:1px solid #eadff2;scrollbar-width:none;position:sticky;top:61px;z-index:39}
+.menu-strip::-webkit-scrollbar{display:none}
+.menu-strip a{flex:0 0 auto;font:800 13px 'Nunito Sans';padding:7px 13px;border-radius:20px;background:#fff;border:1.5px solid #e2d4ee;color:var(--plum)}
+.menu-strip a.act{background:var(--plum);color:#fff;border-color:var(--plum)}
+.hero{position:relative;padding:24px 18px 34px;background:radial-gradient(120% 70% at 50% 0%,#f3e5ff 0,transparent 60%),linear-gradient(180deg,#fff 0,var(--milk) 100%);overflow:hidden}
+#bowl{display:block;width:100%;height:270px}
+.hero h1{font-size:clamp(40px,11.5vw,80px);line-height:1;color:var(--plum2)}
+.hero h1 span{display:inline-block;animation:up .8s cubic-bezier(.25,1.4,.5,1) both}
+.hero h1 em{color:var(--cherry);font-style:italic}
+@keyframes up{from{opacity:0;transform:translateY(26px) rotate(3deg)}}
+.hero p{font-size:16.5px;line-height:1.6;margin:12px 0 18px;color:#4a3f55}
+.hero .scr{font-size:24px;color:var(--cherry);display:block;margin-bottom:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.b{border:0;cursor:pointer;font:900 15px 'Nunito Sans';padding:14px 19px;border-radius:16px;background:var(--plum);color:#fff;box-shadow:0 10px 22px rgba(90,42,127,.3);transition:transform .2s cubic-bezier(.3,1.7,.5,1)}
+.b:active{transform:scale(.94)}
+.b.ch{background:var(--cherry);box-shadow:0 10px 22px rgba(208,38,59,.3)}
+.b.wt{background:#fff;color:var(--plum);box-shadow:0 6px 16px rgba(0,0,0,.07);border:1.5px solid #e2d4ee}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:-8px 14px 0;position:relative;z-index:2}
+.tl{background:#fff;border-radius:18px;padding:13px 8px;text-align:center;box-shadow:0 10px 26px rgba(61,26,89,.1);cursor:pointer;border:0;font-family:inherit;transition:transform .2s}
+.tl:active{transform:scale(.95)}
+.tl span{display:block;font-size:24px;margin-bottom:4px}.tl b{font:900 12.5px 'Nunito Sans';color:var(--plum)}
+.tick-strip{margin-top:26px;background:var(--plum);color:#fff;overflow:hidden;white-space:nowrap;font:800 13px 'Nunito Sans';padding:10px 0}
+.tick-strip div{display:inline-block;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:46px 16px}
+h2{font-size:clamp(32px,9vw,54px);line-height:1.02;color:var(--plum2);margin:6px 0 14px}
+.lead{line-height:1.6;color:#4a3f55;margin-bottom:16px}
+.cats{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none;position:relative}
+.cats button{flex:0 0 auto;border:0;background:var(--lav);color:var(--plum);font:900 13px 'Nunito Sans';padding:8px 13px;border-radius:12px;cursor:pointer}
+.cats button.on{background:var(--cherry);color:#fff}
+.dish{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:13px 14px;margin-bottom:8px;box-shadow:0 4px 14px rgba(61,26,89,.06);opacity:0;transform:translateY(12px);animation:rise .45s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.dish b{font-size:15px;display:block}.dish small{color:var(--mut);font-size:13px}
+.dish .pr{font:900 15px 'Nunito Sans';color:var(--plum);white-space:nowrap}
+.add{width:38px;height:38px;border-radius:12px;border:0;background:var(--plum);color:#fff;font:900 20px 'Nunito Sans';cursor:pointer;flex:0 0 auto;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+.add.pop{transform:scale(1.25) rotate(90deg);background:var(--cherry)}
+.basket{position:fixed;left:12px;right:84px;bottom:56px;z-index:44;background:var(--plum2);color:#fff;border-radius:18px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:900;transform:translateY(300%);opacity:0;transition:transform .45s cubic-bezier(.3,1.4,.5,1),opacity .3s;cursor:pointer;box-shadow:0 14px 30px rgba(61,26,89,.4)}
+.basket.on{transform:none;opacity:1}
+.basket i{font-style:normal;background:var(--cherry);border-radius:10px;padding:3px 9px;margin-right:8px}
+.cards{display:grid;gap:12px}
+.cd{position:relative;border-radius:22px;padding:22px 20px;color:#fff;overflow:hidden;transform-style:preserve-3d;transition:transform .2s;min-height:150px}
+.cd h3{font-size:26px;margin-bottom:6px}.cd p{font-size:14.5px;line-height:1.5;opacity:.92;max-width:300px}
+.cd .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,0%),rgba(255,255,255,.28),transparent 55%);pointer-events:none}
+.cd .em{position:absolute;right:14px;bottom:8px;font-size:54px;opacity:.9}
+.loft{background:linear-gradient(140deg,var(--plum2),#7a3aa8);border-radius:28px;margin:0 10px;padding:34px 20px;color:#f6efff;position:relative;overflow:hidden}
+.loft h2{color:#fff}.loft .k{color:var(--gold)}
+.loft::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(233,185,73,.35),transparent 70%)}
+.occ{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 20px}
+.occ span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:6px 12px;font:800 13px 'Nunito Sans'}
+.cap{display:flex;align-items:baseline;gap:8px;margin-bottom:18px}.cap b{font:900 56px 'Playfair Display';color:var(--gold);line-height:1}
+.fixnote{background:#fff7e0;border:1.5px dashed var(--gold);border-radius:16px;padding:12px 14px;color:#5b4710;font-size:13.5px;line-height:1.5;margin-top:16px}
+.hrs{background:#fff;border-radius:20px;padding:14px 18px;box-shadow:0 6px 18px rgba(61,26,89,.06)}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1e9f6;font-weight:800}
+.hrs div:last-child{border:0}
+.map{height:150px;border-radius:20px;margin-top:12px;background:#ece4f2;position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(20deg,transparent 0 44px,#fff 44px 50px),repeating-linear-gradient(110deg,transparent 0 64px,#fff 64px 68px)}
+.map i{position:absolute;left:47%;top:34%;font-size:30px;font-style:normal;animation:hp 1.4s ease-in-out infinite}
+@keyframes hp{50%{transform:translateY(-9px)}}
+footer{padding:30px 18px 110px;text-align:center;color:var(--mut);font-size:13px;line-height:1.7}
+.rv{opacity:0;transform:translateY(24px);transition:all .7s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(34,23,43,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.pn{width:100%;max-width:560px;background:var(--milk);border-radius:26px 26px 0 0;padding:18px 18px 90px;max-height:93vh;overflow:auto;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.25,1.1)}
+.sheet.on .pn{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#dccdea;margin:0 auto 12px}
+.pn h3{font-size:27px;color:var(--plum2);margin-bottom:4px}
+.pn .sub{color:var(--mut);margin-bottom:12px;font-size:14.5px}
+.lb{font-weight:900;font-size:13px;color:var(--mut);margin:14px 0 7px}
+.cs{display:flex;gap:8px;flex-wrap:wrap}
+.c{border:1.5px solid #dccdea;background:#fff;border-radius:12px;padding:10px 13px;font:800 14.5px 'Nunito Sans';cursor:pointer;color:var(--ink)}
+.c.sel{background:var(--plum);color:#fff;border-color:var(--plum)}
+.cnt{display:flex;align-items:center;gap:14px}
+.cnt button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--plum);background:#fff;font:900 22px 'Nunito Sans';cursor:pointer;color:var(--plum)}
+.cnt b{font:900 30px 'Playfair Display';min-width:44px;text-align:center;color:var(--plum)}
+.f{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid #dccdea;font-size:16px;margin-bottom:9px;background:#fff}
+.ok{text-align:center;padding:12px 0}
+.okt{width:86px;height:86px;border-radius:50%;background:#1fa86b;color:#fff;font-size:44px;display:grid;place-items:center;margin:0 auto 14px;animation:pp .55s cubic-bezier(.3,1.7,.5,1)}
+@keyframes pp{from{transform:scale(0)}}
+.demo{font-size:12px;color:var(--mut);text-align:center;margin-top:12px}
+.li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #e2d4ee;font-size:14.5px}
+#owner{display:none;padding:20px 14px 120px}#owner.on{display:block}
+.ot{display:flex;gap:6px;margin:10px 0 14px}
+.ot button{flex:1;border:0;background:var(--lav);color:var(--plum);font:900 13px 'Nunito Sans';padding:10px 6px;border-radius:12px;cursor:pointer}
+.ot button.on{background:var(--plum);color:#fff}
+.oe{background:#fff;border-radius:18px;padding:14px;margin-bottom:10px;box-shadow:0 4px 14px rgba(61,26,89,.07);animation:rise .4s forwards;opacity:0}
+.oe .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.oe b{font-size:15.5px;color:var(--plum2)}
+.pill{background:var(--lav);color:var(--plum);font-weight:900;font-size:11px;padding:4px 9px;border-radius:9px;white-space:nowrap}
+.pill.nw{background:var(--cherry);color:#fff}
+.oe p{font-size:13.5px;color:var(--mut);margin:6px 0 10px;line-height:1.45}
+.acts{display:flex;gap:6px}.acts button{flex:1;border:1.5px solid #dccdea;background:#fff;border-radius:10px;padding:8px;font:900 12.5px 'Nunito Sans';color:var(--plum);cursor:pointer}
+.acts button:active{background:var(--lav)}
+.fab{position:fixed;right:14px;bottom:56px;z-index:45;width:60px;height:60px;border-radius:50%;border:3px solid #fff;background:var(--cherry);color:#fff;font:900 12.5px 'Nunito Sans';cursor:pointer;box-shadow:0 10px 24px rgba(208,38,59,.4);animation:pl 2.2s ease-in-out infinite}
+@keyframes pl{50%{box-shadow:0 10px 24px rgba(208,38,59,.4),0 0 0 11px rgba(90,42,127,.18)}}
+.ai{position:fixed;right:10px;bottom:56px;z-index:46;width:min(360px,calc(100vw - 20px));background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.35);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2)}
+.ai.on{transform:none;opacity:1;pointer-events:auto}
+.ah{background:var(--plum);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.ah b{font:900 18px 'Playfair Display'}.ah small{display:block;font-size:11px;color:#f3d98d}
+.ah button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.ab{padding:14px;display:flex;flex-direction:column;gap:8px;min-height:230px;max-height:52vh;overflow:auto;background:var(--lav)}
+.m{max-width:82%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.4;animation:pp .3s ease}
+.m.c{align-self:flex-end;background:var(--plum);color:#fff;border-bottom-right-radius:5px}
+.m.a{align-self:flex-start;background:#fff;border-bottom-left-radius:5px}
+.m.a small{display:block;font-weight:900;font-size:9.5px;color:var(--cherry);letter-spacing:.6px;margin-top:4px}
+.ty{align-self:flex-start;background:#fff;border-radius:16px;padding:10px 14px}
+.ty span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#bfb0cc;animation:dt 1s infinite}
+.ty span:nth-child(2){animation-delay:.15s}.ty span:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:1.5px solid var(--plum);background:#fff;color:var(--plum);border-radius:14px;padding:7px 12px;font:900 13px 'Nunito Sans';cursor:pointer}
+.af{padding:10px 14px;font-size:12px;color:var(--mut);border-top:1px solid #eadff2;text-align:center}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-30px);opacity:0;z-index:80;background:var(--ink);color:#fff;padding:10px 16px;border-radius:14px;font-weight:800;font-size:14px;transition:all .35s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt"></div>
+<div class="badge">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</div>
+<div class="toast" id="toast"></div>
+<nav>
+  <div class="lg"><div class="seal">C<i></i></div><div><b>Celia's Kitchen</b><small>Kings Road · Prestwich</small></div></div>
+  <div class="tg" id="tg"><div class="sl" id="sl"></div><button class="on" id="tS">Website</button><button id="tO" data-step="7">Owner</button></div>
+</nav>
+<div class="menu-strip" id="ms"><a href="#takeaway" class="act">Takeaway</a><a href="#restaurant">Restaurant</a><a href="#deli">Deli</a><a href="#loft">The Loft</a><a href="#catering">Catering</a><a href="#find">Find us</a></div>
+
+<main id="site">
+  <div class="hero">
+    <canvas id="bowl"></canvas>
+    <span class="scr">made with passion, to nourish your soul</span>
+    <h1><span>Grandma's</span> <span style="animation-delay:.12s">recipes,</span> <span style="animation-delay:.24s"><em>Kings Road</em></span> <span style="animation-delay:.36s">kitchen.</span></h1>
+    <p>Restaurant, takeaway, deli, The Loft and event catering under one roof. Order for collection, book a table or ask about your next simcha, all from your phone.</p>
+    <div class="row"><button class="b ch" id="heroLoft" data-step="1">Enquire about The Loft</button><a class="b wt" href="#takeaway">Order for collection</a></div>
+  </div>
+  <div class="tiles">
+    <button class="tl" id="tOrder"><span>🥡</span><b>Order</b></button>
+    <button class="tl" id="tBook"><span>🍽️</span><b>Book a table</b></button>
+    <button class="tl" id="tCall"><span>📞</span><b>Call us</b></button>
+  </div>
+  <div class="tick-strip"><div>Grandma's chicken soup ✦ Schnitzel burgers ✦ Fish N Chips ✦ Loaded fries ✦ Deli counter ✦ The Loft for up to 70 guests ✦ Event catering ✦ Grandma's chicken soup ✦ Schnitzel burgers ✦ Fish N Chips ✦ Loaded fries ✦ Deli counter ✦ The Loft for up to 70 guests ✦ Event catering ✦&nbsp;</div></div>
+
+  <section id="takeaway">
+    <div class="k">Takeaway</div>
+    <h2>Order ahead, skip the phone queue.</h2>
+    <p class="lead">Pick your dishes, choose a collection time and it's ready when you arrive. Prices from your October takeaway menu.</p>
+    <div class="cats" id="cats"></div>
+    <div id="dishes"></div>
+  </section>
+
+  <section id="restaurant" style="padding-top:6px">
+    <div class="k">Restaurant &amp; deli</div>
+    <h2>Traditional dishes, modern twist.</h2>
+    <div class="cards">
+      <div class="cd rv" style="background:linear-gradient(135deg,#d0263b,#8e1630)"><div class="gl"></div><h3>The Restaurant</h3><p>Good portions, good value, from grandma's chicken soup to fish tacos. Book a table in two taps.</p><button class="b wt" id="cBook" style="margin-top:14px;padding:10px 15px">Book a table</button><span class="em">🍲</span></div>
+      <div class="cd rv" id="deli" style="background:linear-gradient(135deg,#5a2a7f,#3d1a59)"><div class="gl"></div><h3>The Deli</h3><p>Freshly made favourites to take home, from the same kitchen.</p><span class="em">🥯</span></div>
+    </div>
+  </section>
+
+  <div class="loft rv" id="loft">
+    <div class="k">The Loft</div>
+    <h2>Your simcha, upstairs at Kings Road.</h2>
+    <div class="cap"><b id="capN">0</b><span>guests, menus made to suit your budget</span></div>
+    <div class="occ"><span>Private parties</span><span>Friday night dinner</span><span>Shabbat lunch</span><span>Bar &amp; Bat Mitzvah</span><span>Sheva Brachot</span></div>
+    <button class="b ch" id="loftBtn">Send an enquiry</button>
+    <div class="fixnote">Your Loft and catering pages ask people to "fill out the contact form below", but there's no form there. This one works and sends every detail straight to you.</div>
+  </div>
+
+  <section id="catering">
+    <div class="k">Event catering</div>
+    <h2>Nearly 40 years of kosher catering.</h2>
+    <p class="lead">Innovative menus, made to bring your ideas to life. Tell us the date, the guests and the occasion and we'll come back with a menu.</p>
+    <button class="b" id="catBtn">Ask about catering</button>
+  </section>
+
+  <section id="find" style="padding-top:6px">
+    <div class="k">Find us</div>
+    <h2>7–9 Kings Road, M25 0LE.</h2>
+    <div class="hrs"><div><span>Monday – Thursday</span><span>11.30am – late</span></div><div><span>Sunday</span><span>11.30am – late</span></div></div>
+    <div class="map"><i>📍</i></div>
+    <p class="lead" style="margin-top:12px;font-size:14.5px">Celia's Kitchen, 7–9 Kings Road, Prestwich, Manchester M25 0LE · 0161 820 4441 · info@celiaskitchen.co.uk</p>
+  </section>
+  <footer>Free preview made for Celia's Kitchen by Bracket · bracketkw.com<br>Demo only: nothing is sent, ordered or charged. Dishes and prices from your public October menu; bookings and enquiries shown are examples.</footer>
+</main>
+
+<div id="owner">
+  <div class="k">Owner view · demo</div>
+  <h2 style="font-size:36px">Today at Celia's</h2>
+  <div class="ot"><button class="on" data-t="enq">Loft enquiries</button><button data-t="ord">Orders</button><button data-t="bk">Tables</button></div>
+  <div id="olist"></div>
+  <p class="demo">Every enquiry arrives with the date, guests, occasion, name, mobile and email, so you can reply in one tap. Demo only.</p>
+</div>
+
+<div class="basket" id="basket"><span><i id="bq">0</i>Your order</span><span id="bt">£0.00</span></div>
+<button class="fab" id="fab" data-step="9" aria-label="Chat">Chat</button>
+<div class="ai" id="ai"><div class="ah"><div><b>Celia's Kitchen</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close">×</button></div><div class="ab" id="ab"></div><div class="af">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="pn" id="pn"></div></div>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(60).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=s=>document.querySelector(s);
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1700)}
+
+// menu (from the public October takeaway menu)
+const MENU={'Appetisers':[['Falafel & hummus','With pitta',7],['Popcorn chicken','With barbecue dip',7.5],['Duck spring rolls','With mango salsa',9.5],['Chicken soup','Grandma\'s recipe',6.5]],
+ 'Burger bar':[['Celia\'s original burger','Lettuce, tomato, fried onions, pickles',15],['Double smash burger','With shredded iceberg',13.5],['Schnitzel burger','The Carinthia chicken schnitzel',15.5],['Teriyaki portobello','Vegetarian',14]],
+ 'Wings & more':[['Chicken wings (10)','Sesame, Korean or salt & pepper',10],['Moroccan cigars','With tahini',8],['Mushroom arancini','With saffron mayo',7]]};
+let cat='Appetisers',bag=[];
+function rCats(){$('#cats').innerHTML=Object.keys(MENU).map(c=>`<button class="${c===cat?'on':''}">${c}</button>`).join('');$('#cats').querySelectorAll('button').forEach(b=>b.onclick=()=>{cat=b.textContent;rCats();rDish()})}
+function rDish(){$('#dishes').innerHTML=MENU[cat].map((d,i)=>`<div class="dish" style="animation-delay:${i*70}ms"><div><b>${d[0]}</b><small>${d[1]}</small></div><div style="display:flex;align-items:center;gap:10px"><span class="pr">£${d[2].toFixed(2)}</span><button class="add" data-i="${i}">+</button></div></div>`).join('');
+ $('#dishes').querySelectorAll('.add').forEach(b=>b.onclick=()=>{const d=MENU[cat][+b.dataset.i];bag.push(d);b.classList.add('pop');setTimeout(()=>b.classList.remove('pop'),300);rBag();toast(d[0]+' added')})}
+function rBag(){$('#bq').textContent=bag.length;$('#bt').textContent='£'+bag.reduce((s,d)=>s+d[2],0).toFixed(2);$('#basket').classList.toggle('on',bag.length>0)}
+rCats();rDish();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='loft')countUp();io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+function countUp(){let n=0;const t=setInterval(()=>{n+=2;$('#capN').textContent=Math.min(n,70);if(n>=70)clearInterval(t)},22)}
+document.querySelectorAll('.cd').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`perspective(700px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg)`;c.style.setProperty('--x',x*100+'%');c.style.setProperty('--y',y*100+'%')};c.onpointerleave=()=>c.style.transform=''});
+// strip highlight
+const secs=['takeaway','restaurant','deli','loft','catering','find'];addEventListener('scroll',()=>{let cur=secs[0];secs.forEach(s=>{const el=document.getElementById(s);if(el&&el.getBoundingClientRect().top<160)cur=s});document.querySelectorAll('#ms a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur))},{passive:true});
+
+// data for owner view
+const ENQ=[{n:'Rachel',d:'Sun 7 Feb',g:45,o:'Bat Mitzvah',new:0},{n:'David',d:'Fri 22 Jan',g:24,o:'Friday night dinner',new:0}];
+const ORD=[{n:'Customer 1',t:'17:30',items:'2 × Celia\'s original burger, 1 × Chicken soup',tot:36.5}];
+const BKS=[{n:'Customer 2',t:'Sun 19:00',p:4}];
+let otab='enq';
+
+// sheets
+const sheet=$('#sheet'),pn=$('#pn');
+function openS(){sheet.classList.add('on')}function closeS(){sheet.classList.remove('on')}
+sheet.onclick=e=>{if(e.target===sheet)closeS()};
+function chips(arr,step,sel){return `<div class="cs">${arr.map((x,i)=>`<button class="c ${i===sel?'sel':''}" ${i===step?'data-step="2"':''}>${x}</button>`).join('')}</div>`}
+function bindChips(scope){scope.querySelectorAll('.cs').forEach(g=>g.querySelectorAll('.c').forEach(c=>c.onclick=()=>{g.querySelectorAll('.c').forEach(x=>x.classList.remove('sel'));c.classList.add('sel')}))}
+function counter(id,v,min,max,step){return `<div class="cnt"><button id="${id}m">−</button><b id="${id}">${v}</b><button id="${id}p" ${step?'data-step="'+step+'"':''}>+</button></div>`}
+function bindCounter(id,min,max,by=1){const el=pn.querySelector('#'+id);pn.querySelector('#'+id+'m').onclick=()=>el.textContent=Math.max(min,+el.textContent-by);pn.querySelector('#'+id+'p').onclick=()=>el.textContent=Math.min(max,+el.textContent+by)}
+
+function loft(kind){pn.innerHTML=`<div class="grab"></div><h3>${kind==='cat'?'Event catering':'The Loft'} enquiry</h3><p class="sub">Tell us about your event and we'll come back with a menu.</p>
+ <div class="lb">Occasion</div>${chips(['Bar / Bat Mitzvah','Shabbat lunch','Friday night dinner','Sheva Brachot','Private party'],0,-1)}
+ <div class="lb">Date</div><input class="f" type="date" value="2026-02-07">
+ <div class="lb">Guests</div>${counter('gc',30,10,kind==='cat'?300:70,'3')}
+ <div class="lb">Your details</div><input class="f" id="ln" placeholder="Your name" data-step="4" data-fill="Hannah"><input class="f" placeholder="Mobile (e.g. 07700 900123)" inputmode="tel"><input class="f" placeholder="Email (e.g. name@example.com)" inputmode="email"><textarea class="f" rows="2" placeholder="Anything else? Dietary needs, budget, timings"></textarea>
+ <button class="b ch" id="ls" data-step="5" style="width:100%">Send my enquiry</button><p class="demo">Demo only: nothing is sent.</p>`;
+ bindChips(pn);bindCounter('gc',10,kind==='cat'?300:70,5);openS();
+ pn.querySelector('#ls').onclick=()=>{const nm=(pn.querySelector('#ln').value||'Guest').trim(),g=pn.querySelector('#gc').textContent,o=(pn.querySelector('.c.sel')||{}).textContent||'Event';
+  ENQ.unshift({n:nm,d:'Sun 7 Feb',g,o,new:1});rOwner();
+  pn.innerHTML=`<div class="grab"></div><div class="ok"><div class="okt">✓</div><h3>Thank you, ${nm}!</h3><p class="sub" style="line-height:1.6">${o} for ${g} guests.<br>Celia's team will be in touch with menu ideas.</p><button class="b" id="dn" data-step="6">Lovely</button><p class="demo">On the real site you get an email and a text with every detail.</p></div>`;pn.querySelector('#dn').onclick=closeS}}
+function book(){pn.innerHTML=`<div class="grab"></div><h3>Book a table</h3><p class="sub">Restaurant, Kings Road</p><div class="lb">Day</div>${chips(['Sun','Mon','Tue','Wed','Thu'],-1,0)}<div class="lb">Time</div>${chips(['12:30','13:30','18:00','19:00','20:00'],-1,3)}<div class="lb">People</div>${counter('pc',2,1,12)}<div class="lb">Your details</div><input class="f" id="bn" placeholder="Your name"><input class="f" placeholder="Mobile" inputmode="tel"><button class="b" id="bs" style="width:100%">Book my table</button><p class="demo">Demo only: nothing is sent.</p>`;
+ bindChips(pn);bindCounter('pc',1,12);openS();
+ pn.querySelector('#bs').onclick=()=>{const nm=(pn.querySelector('#bn').value||'Guest').trim(),s=pn.querySelectorAll('.c.sel');BKS.unshift({n:nm,t:s[0].textContent+' '+s[1].textContent,p:pn.querySelector('#pc').textContent,new:1});rOwner();
+  pn.innerHTML=`<div class="grab"></div><div class="ok"><div class="okt">✓</div><h3>Table booked</h3><p class="sub">${s[0].textContent} at ${s[1].textContent}, see you then ${nm}.</p><button class="b" id="dn">Done</button></div>`;pn.querySelector('#dn').onclick=closeS}}
+function checkout(){if(!bag.length){toast('Add a dish first');return}const tot=bag.reduce((s,d)=>s+d[2],0);
+ pn.innerHTML=`<div class="grab"></div><h3>Your order</h3><p class="sub">For collection from Kings Road</p>${bag.map(d=>`<div class="li"><span>${d[0]}</span><b>£${d[2].toFixed(2)}</b></div>`).join('')}<div class="li"><b>Total</b><b>£${tot.toFixed(2)}</b></div><div class="lb">Collect at</div>${chips(['17:00','17:30','18:00','18:30','19:00'],-1,1)}<div class="lb">Your details</div><input class="f" id="on" placeholder="Your name"><input class="f" placeholder="Mobile" inputmode="tel"><button class="b ch" id="os" style="width:100%">Place order</button><p class="demo">Demo only: nothing is ordered or charged.</p>`;
+ bindChips(pn);openS();
+ pn.querySelector('#os').onclick=()=>{const nm=(pn.querySelector('#on').value||'Guest').trim(),t=pn.querySelector('.c.sel').textContent;ORD.unshift({n:nm,t,items:bag.map(d=>d[0]).join(', '),tot,new:1});bag=[];rBag();rOwner();
+  pn.innerHTML=`<div class="grab"></div><div class="ok"><div class="okt">✓</div><h3>Order placed</h3><p class="sub">Ready for collection at ${t}. Thanks ${nm}!</p><button class="b" id="dn">Great</button></div>`;pn.querySelector('#dn').onclick=closeS}}
+$('#heroLoft').onclick=()=>loft('loft');$('#loftBtn').onclick=()=>loft('loft');$('#catBtn').onclick=()=>loft('cat');
+$('#tBook').onclick=book;$('#cBook').onclick=book;$('#basket').onclick=checkout;
+$('#tOrder').onclick=()=>document.getElementById('takeaway').scrollIntoView({behavior:'smooth'});
+$('#tCall').onclick=()=>toast('Opens your phone app: 0161 820 4441');
+
+// owner
+function acts(){return `<div class="acts"><button data-a="Calling">Call</button><button data-a="Texting">Text</button><button data-a="Emailing">Email</button></div>`}
+function rOwner(){let h='';
+ if(otab==='enq')h=ENQ.map(e=>`<div class="oe"><div class="top"><b>${e.n} · ${e.o}</b><span class="pill ${e.new?'nw':''}">${e.new?'New':e.g+' guests'}</span></div><p>${e.d} · ${e.g} guests · The Loft</p>${acts()}</div>`).join('');
+ if(otab==='ord')h=ORD.map(o=>`<div class="oe"><div class="top"><b>${o.n} · collect ${o.t}</b><span class="pill ${o.new?'nw':''}">£${(+o.tot).toFixed(2)}</span></div><p>${o.items}</p>${acts()}</div>`).join('');
+ if(otab==='bk')h=BKS.map(b=>`<div class="oe"><div class="top"><b>${b.n}</b><span class="pill ${b.new?'nw':''}">${b.new?'New':b.p+' people'}</span></div><p>${b.t} · ${b.p} people${b.ai?' · booked by AI assistant':''}</p>${acts()}</div>`).join('');
+ $('#olist').innerHTML=h;$('#olist').querySelectorAll('.acts button').forEach(b=>b.onclick=()=>toast(b.dataset.a+' the customer…'))}
+rOwner();
+document.querySelectorAll('.ot button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.ot button').forEach(x=>x.classList.remove('on'));b.classList.add('on');otab=b.dataset.t;rOwner()});
+const tS=$('#tS'),tO=$('#tO'),sl=$('#sl');
+function slide(b){sl.style.left=b.offsetLeft+'px';sl.style.width=b.offsetWidth+'px'}
+setTimeout(()=>slide(tS),50);
+tO.onclick=()=>{closeS();slide(tO);tO.classList.add('on');tS.classList.remove('on');$('#site').style.display='none';$('#ms').style.display='none';$('#basket').style.visibility='hidden';$('#owner').classList.add('on');scrollTo(0,0)};
+tS.onclick=()=>{slide(tS);tS.classList.add('on');tO.classList.remove('on');$('#site').style.display='';$('#ms').style.display='';$('#basket').style.visibility='';$('#owner').classList.remove('on')};
+
+// AI assistant demo chat (pre-written, no AI service is called)
+(function(){const fab=$('#fab'),box=$('#ai'),ab=$('#ab');let st=false;
+ const add=(c,h)=>{const d=document.createElement('div');d.className='m '+c;d.innerHTML=h;ab.appendChild(d);ab.scrollTop=ab.scrollHeight};
+ const w=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(h,ms=900){const t=document.createElement('div');t.className='ty';t.innerHTML='<span></span><span></span><span></span>';ab.appendChild(t);ab.scrollTop=ab.scrollHeight;await w(ms);t.remove();add('a',h+'<small>AI ASSISTANT</small>')}
+ async function run(){st=true;await w(300);add('c','Hi, sorry it\'s so late! Can I book a table for 6 this Sunday evening? It\'s my dad\'s birthday');
+  await bot('No need to be sorry, I\'m here day and night. Happy birthday to your dad! For 6 on Sunday I can hold 18:30 or 19:30. Which suits you?');
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button data-step="10">Sun 18:30</button><button>Sun 19:30</button>';ab.appendChild(q);ab.scrollTop=ab.scrollHeight;
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('c',b.textContent);
+   await bot('Booked! Table for 6, '+b.textContent+'. I\'ve added a note that it\'s a birthday 🎉',1100);
+   BKS.unshift({n:'Birthday table',t:b.textContent,p:6,new:1,ai:1});otab='bk';document.querySelectorAll('.ot button').forEach(x=>x.classList.toggle('on',x.dataset.t==='bk'));rOwner()})}
+ fab.onclick=()=>{box.classList.add('on');fab.style.display='none';if(!st)run()};
+ $('#aiX').onclick=()=>{box.classList.remove('on');fab.style.display=''}})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: a steaming bowl of grandma's chicken soup with floating kneidlach and noodles; follows tilt/mouse
+(function(){const cv=document.getElementById('bowl');function fb(){cv.outerHTML='<div style="height:200px;display:grid;place-items:center;font-size:110px;animation:hp 2s ease-in-out infinite">🍲</div>'}
+ if(!window.THREE){fb();return}let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){fb();return}
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,4.4,8.6);cam.lookAt(0,.4,0);
+ sc.add(new THREE.AmbientLight(0xffffff,.55));const d=new THREE.DirectionalLight(0xffffff,.85);d.position.set(4,8,5);sc.add(d);const p=new THREE.PointLight(0xffd6a0,.9);p.position.set(-4,3,4);sc.add(p);
+ const g=new THREE.Group();sc.add(g);
+ const pts=[];for(let i=0;i<=24;i++){const t=i/24;pts.push(new THREE.Vector2(.6+Math.sin(t*Math.PI/2)*2.0,t*1.5))}
+ const bowl=new THREE.Mesh(new THREE.LatheGeometry(pts,72),new THREE.MeshStandardMaterial({color:0x5a2a7f,roughness:.35,metalness:.05,side:THREE.DoubleSide}));g.add(bowl);
+ const inner=new THREE.Mesh(new THREE.LatheGeometry(pts.map(v=>new THREE.Vector2(v.x*.96,v.y+.02)),72),new THREE.MeshStandardMaterial({color:0xfcf9f4,roughness:.3,side:THREE.BackSide}));g.add(inner);
+ const rim=new THREE.Mesh(new THREE.TorusGeometry(2.6,.07,12,90),new THREE.MeshStandardMaterial({color:0xe9b949,metalness:.7,roughness:.3}));rim.rotation.x=Math.PI/2;rim.position.y=1.5;g.add(rim);
+ const soup=new THREE.Mesh(new THREE.CircleGeometry(2.42,64),new THREE.MeshStandardMaterial({color:0xf0b648,roughness:.15,metalness:.1}));soup.rotation.x=-Math.PI/2;soup.position.y=1.25;g.add(soup);
+ const balls=[];for(let i=0;i<3;i++){const b=new THREE.Mesh(new THREE.SphereGeometry(.42,32,32),new THREE.MeshStandardMaterial({color:0xe8d6a8,roughness:.8}));const a=i*2.1;b.position.set(Math.cos(a)*1.1,1.3,Math.sin(a)*1.1);g.add(b);balls.push(b)}
+ for(let i=0;i<7;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.16,.16,.08,20),new THREE.MeshStandardMaterial({color:0xff8a3d}));c.position.set((Math.random()-.5)*3,1.28,(Math.random()-.5)*3);if(c.position.length()<2.3)g.add(c)}
+ for(let i=0;i<5;i++){const n=new THREE.Mesh(new THREE.TorusGeometry(.35,.05,8,30,Math.PI*1.4),new THREE.MeshStandardMaterial({color:0xf7e7b0}));n.rotation.x=-Math.PI/2;n.rotation.z=Math.random()*6;n.position.set((Math.random()-.5)*2.6,1.28,(Math.random()-.5)*2.6);if(n.position.length()<2.2)g.add(n)}
+ const base=new THREE.Mesh(new THREE.CylinderGeometry(2.9,2.9,.1,72),new THREE.MeshStandardMaterial({color:0xd0263b,roughness:.5}));base.position.y=-.1;g.add(base);
+ const steam=[];for(let i=0;i<16;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(.2+Math.random()*.15,16,16),new THREE.MeshStandardMaterial({color:0xffffff,transparent:true,opacity:0}));s.userData={o:Math.random()*3,x:(Math.random()-.5)*2,z:(Math.random()-.5)*1.4};sc.add(s);steam.push(s)}
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);r.setPixelRatio(Math.min(2,devicePixelRatio));cam.aspect=w/h;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();let mx=0,my=0;
+ addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){mx=e.gamma/90;my=e.beta/180-.25}});
+ let t=0;(function loop(){t+=.012;g.rotation.y=t*.4+mx*.8;g.rotation.x=my*.2;
+  balls.forEach((b,i)=>b.position.y=1.3+Math.sin(t*2+i)*.05);
+  steam.forEach(s=>{const k=((t*.45+s.userData.o)%3)/3;s.position.set(s.userData.x+Math.sin(t*2+s.userData.o)*.3,1.8+k*2.6,s.userData.z);s.material.opacity=.42*Math.sin(k*Math.PI);s.scale.setScalar(.6+k)});
+  r.render(sc,cam);requestAnimationFrame(loop)})()})();
+</script>
+</body>
+</html>
