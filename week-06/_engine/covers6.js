@@ -2,7 +2,7 @@
 const { C } = require('./lib');
 const SET = {
   61: { r: 'r61', t: 2.5, l1: 'Four jobs lost.', l2: 'Hands full.', bg: C.ink, c1: '#fff', c2: C.peach, s: 120 },
-  62: { r: 'r62', t: 1.3, l1: 'Three quotes.', l2: 'Never arrived.', bg: '#3f8f5a', c1: '#fff', c2: '#ffe28a', s: 118 },
+  62: { r: 'r62', t: 3.0, l1: 'Three quotes.', l2: 'Never arrived.', bg: C.red, c1: '#fff', c2: C.ink, s: 118 }, // rebuilt 16 Dec: brand colours (item 21)
   63: { r: 'r63', t: 2.45, l1: 'Five tried.', l2: 'All gave up.', bg: C.red, c1: '#fff', c2: C.ink, s: 132 },
   64: { r: 'r64', t: 2.0, l1: 'Nine customers.', l2: 'Gone opposite.', bg: '#8fd0c0', c1: C.ink, c2: C.red, s: 112 },
   65: { r: 'r65', t: 2.9, l1: 'Twelve wanted.', l2: 'None sold.', bg: '#1d1b3a', c1: '#fff', c2: '#f5c451', s: 120 },
