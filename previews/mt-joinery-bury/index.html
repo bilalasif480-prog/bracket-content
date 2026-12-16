@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MT Joinery · Bolton &amp; Bury · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f0e5;--cream2:#ebe1cf;--walnut:#3d2716;--oak:#c58f4e;--oak2:#e2b87e;--forest:#2f4a3a;--ink:#24180f;--mut:#76685a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text;font-family:inherit}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400}
+.k{font:800 11px 'Manrope';letter-spacing:2.6px;text-transform:uppercase;color:var(--forest)}
+.wmt{position:fixed;inset:0;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-28deg) scale(1.5);opacity:.06;font:800 24px 'Manrope';color:var(--walnut)}
+.wmt span{padding:42px 28px;white-space:nowrap}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:70;background:#201e1d;color:#fff;font:700 12.5px 'Manrope';padding:9px 16px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);white-space:nowrap}
+.badge b{color:#ec3013}
+header{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(246,240,229,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--cream2)}
+.lg{display:flex;align-items:center;gap:9px}
+.lg svg{width:36px;height:36px}
+.lg b{font:400 19px 'Young Serif';line-height:1;color:var(--walnut)}.lg small{display:block;font:800 9.5px 'Manrope';letter-spacing:2px;color:var(--oak);text-transform:uppercase;margin-top:3px}
+.tg{display:flex;gap:4px;background:var(--cream2);padding:3px;border-radius:30px}
+.tg button{border:0;background:none;color:var(--mut);font:800 12px 'Manrope';padding:7px 12px;border-radius:30px;cursor:pointer;transition:all .3s}
+.tg button.on{background:var(--walnut);color:var(--cream)}
+.hero{padding:10px 18px 30px;position:relative;overflow:hidden;background:radial-gradient(90% 60% at 80% 20%,#f3dfbd 0,transparent 70%)}
+#joint{display:block;width:100%;height:250px}
+.hero h1{font-size:clamp(40px,11.5vw,80px);line-height:1.02;color:var(--walnut)}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span i{display:block;font-style:normal;animation:sl .9s cubic-bezier(.2,.9,.2,1) both}
+.hero h1 em{font-style:italic;color:var(--oak)}
+@keyframes sl{from{transform:translateY(105%)}}
+.hero p{color:#5b4c3e;font-size:16px;line-height:1.6;margin:14px 0 20px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.b{border:0;cursor:pointer;font:800 15px 'Manrope';padding:15px 22px;border-radius:999px;background:var(--forest);color:#fff;transition:transform .2s cubic-bezier(.3,1.7,.5,1);box-shadow:0 10px 22px rgba(47,74,58,.3);text-decoration:none;display:inline-block}
+.b:active{transform:scale(.93)}
+.b.ol{background:transparent;color:var(--walnut);border:2px solid var(--walnut);box-shadow:none}
+.b.oak{background:var(--oak);color:var(--walnut);box-shadow:0 10px 22px rgba(197,143,78,.35)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.trust div{background:#fff;border-radius:16px;padding:12px 8px;text-align:center;border:1px solid var(--cream2)}
+.trust b{display:block;font:400 24px 'Young Serif';color:var(--walnut)}.trust small{font-size:11.5px;color:var(--mut);font-weight:600}
+.grain{height:16px;background:repeating-linear-gradient(90deg,#c58f4e 0 22px,#b37d3f 22px 26px,#d19b5c 26px 60px,#a8723a 60px 63px);opacity:.9}
+section{padding:46px 16px}
+h2{font-size:clamp(32px,9vw,54px);line-height:1.05;color:var(--walnut);margin:6px 0 14px}
+.lead{line-height:1.6;color:#5b4c3e;margin-bottom:16px}
+.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 14px;padding:0 16px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:2px solid var(--cream2);background:#fff;border-radius:30px;padding:8px 14px;font:800 13px 'Manrope';cursor:pointer;color:var(--walnut);transition:all .25s}
+.chip.on{background:var(--walnut);color:var(--cream);border-color:var(--walnut)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pj{border-radius:18px;overflow:hidden;background:#fff;cursor:pointer;transition:transform .3s,opacity .3s;border:1px solid var(--cream2)}
+.pj.hide{display:none}
+.pj .art{height:120px;position:relative}
+.pj p{padding:10px 12px;font:800 13px 'Manrope';color:var(--walnut)}.pj p small{display:block;font-weight:600;color:var(--mut);font-size:11.5px}
+.pj:active{transform:scale(.96)}
+.a-kit{background:linear-gradient(#efe6d6 0 46%,#7a8f7e 46% 49%,#3f5a4a 49%);}
+.a-kit::before{content:"";position:absolute;left:10%;right:10%;top:56%;bottom:8%;background:repeating-linear-gradient(90deg,#3f5a4a 0 30%,#2f4a3a 30% 31%)}
+.a-kit::after{content:"";position:absolute;left:10%;width:35%;top:12%;height:26%;background:repeating-linear-gradient(90deg,#4f6b5a 0 48%,#2f4a3a 48% 52%);border-radius:3px}
+.a-door{background:#e9dcc6}
+.a-door::before{content:"";position:absolute;left:32%;right:32%;top:10%;bottom:0;background:linear-gradient(#9b6a3b,#7c522b);border-radius:4px 4px 0 0;box-shadow:inset 0 0 0 6px #8a5c31}
+.a-door::after{content:"";position:absolute;right:37%;top:55%;width:6px;height:6px;border-radius:50%;background:#e2b87e}
+.a-floor{background:linear-gradient(#e8ddcb 0 40%,transparent 40%),repeating-linear-gradient(100deg,#c58f4e 0 26px,#b98245 26px 28px,#cf9b5d 28px 54px,#a9743c 54px 56px)}
+.a-wardrobe{background:#efe6d6}
+.a-wardrobe::before{content:"";position:absolute;left:14%;right:14%;top:10%;bottom:6%;background:repeating-linear-gradient(90deg,#f8f4ec 0 32%,#d8cbb4 32% 33.5%);border:4px solid #d8cbb4;border-radius:4px}
+.a-steel{background:linear-gradient(#e9dfcf 0 30%,#5b6066 30% 40%,#e9dfcf 40%)}
+.a-steel::before{content:"";position:absolute;left:30%;right:30%;top:40%;bottom:0;background:#fff;border:3px dashed #c58f4e;border-bottom:0}
+.a-bath{background:#e5ece9}
+.a-bath::before{content:"";position:absolute;left:12%;right:12%;bottom:12%;height:34%;background:#fff;border-radius:6px 6px 26px 26px;box-shadow:0 4px 0 #c9d3cf}
+.a-bath::after{content:"";position:absolute;left:12%;right:12%;top:12%;height:40%;background:repeating-linear-gradient(90deg,transparent 0 22px,#cbd8d3 22px 24px),repeating-linear-gradient(0deg,transparent 0 22px,#cbd8d3 22px 24px)}
+.now{background:var(--walnut);border-radius:26px;margin:0 10px;padding:30px 20px;color:#f1e6d6;position:relative;overflow:hidden}
+.now::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(95deg,transparent 0 40px,rgba(255,255,255,.025) 40px 43px);pointer-events:none}
+.now h2{color:#fff}.now .k{color:var(--oak2)}
+.vs{display:grid;gap:10px;margin-top:8px;position:relative}
+.vs div{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:16px;padding:13px;font-size:14.5px;line-height:1.45;opacity:0;transform:translateY(14px);transition:all .6s}
+.now.in .vs div{opacity:1;transform:none}
+.vs i{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px}
+.vs .x i{background:#5a3a2e;color:#ffbfa8}.vs .y i{background:#2e5a45;color:#9ff0c6}
+.rv{opacity:0;transform:translateY(24px);transition:all .7s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.svl{display:grid;gap:0;border-top:1px solid var(--cream2)}
+.sv{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid var(--cream2);cursor:pointer}
+.sv h3{font-size:22px;color:var(--walnut)}.sv small{display:block;color:var(--mut);font-size:13px;margin-top:3px;max-height:0;overflow:hidden;transition:max-height .4s}
+.sv.open small{max-height:80px}
+.sv span{width:34px;height:34px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;font-weight:800;color:var(--walnut);transition:transform .3s,background .3s;flex:0 0 34px}
+.sv.open span{transform:rotate(45deg);background:var(--oak)}
+footer{padding:30px 18px 110px;text-align:center;color:var(--mut);font-size:13px;line-height:1.7}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(36,24,15,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.pn{width:100%;max-width:560px;background:var(--cream);border-radius:28px 28px 0 0;padding:16px 18px 90px;max-height:93vh;overflow:auto;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.25,1.1)}
+.sheet.on .pn{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#d3c6b0;margin:0 auto 12px}
+.prog{display:flex;gap:5px;margin-bottom:14px}.prog i{flex:1;height:5px;border-radius:3px;background:var(--cream2)}.prog i.on{background:var(--oak)}
+.pn h3{font-size:28px;color:var(--walnut);margin-bottom:4px}
+.pn .sub{color:var(--mut);margin-bottom:12px;font-size:14.5px}
+.lb{font-weight:800;font-size:13px;color:var(--mut);margin:14px 0 7px}
+.cs{display:flex;gap:8px;flex-wrap:wrap}
+.c{border:2px solid var(--cream2);background:#fff;border-radius:14px;padding:10px 13px;font:700 14.5px 'Manrope';cursor:pointer;color:var(--ink)}
+.c.sel{background:var(--forest);color:#fff;border-color:var(--forest)}
+.c.off{opacity:.35;text-decoration:line-through;pointer-events:none}
+.rng{background:#fff;border-radius:16px;padding:12px 14px;margin-bottom:8px}
+.rng label{display:flex;justify-content:space-between;font-weight:800;font-size:14px;color:var(--walnut)}
+.rng input{width:100%;accent-color:#c58f4e;margin-top:6px}
+.ph{display:flex;gap:8px;margin-bottom:10px}
+.ph button{flex:1;height:74px;border:2px dashed #d3c6b0;border-radius:14px;background:#fff;font:700 12.5px 'Manrope';color:var(--mut);cursor:pointer}
+.ph button.got{border-style:solid;border-color:var(--oak);background:linear-gradient(135deg,#e2b87e,#c58f4e);color:var(--walnut)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.dy{border:2px solid var(--cream2);background:#fff;border-radius:14px;padding:8px 0;text-align:center;cursor:pointer;font-family:inherit}
+.dy small{display:block;font-size:11px;color:var(--mut);font-weight:700}.dy b{font:400 19px 'Young Serif'}
+.dy.sel{background:var(--walnut);border-color:var(--walnut);color:var(--cream)}.dy.sel small{color:var(--oak2)}
+.f{width:100%;padding:13px 14px;border-radius:14px;border:2px solid var(--cream2);font-size:16px;margin-bottom:9px;background:#fff}
+.ok{text-align:center;padding:10px 0}
+.okt{width:86px;height:86px;border-radius:50%;background:#1fa86b;color:#fff;font-size:44px;display:grid;place-items:center;margin:0 auto 14px;animation:pp .55s cubic-bezier(.3,1.7,.5,1)}
+@keyframes pp{from{transform:scale(0)}}
+.demo{font-size:12px;color:var(--mut);text-align:center;margin-top:12px}
+#owner{display:none;padding:20px 14px 120px}#owner.on{display:block}
+.cols{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -14px;padding:0 14px 10px;scrollbar-width:none}
+.col{flex:0 0 84%;scroll-snap-align:start;background:var(--cream2);border-radius:20px;padding:12px}
+.col h4{font:800 13px 'Manrope';letter-spacing:1.5px;text-transform:uppercase;color:var(--walnut);margin:2px 4px 10px;display:flex;justify-content:space-between}
+.qc{background:#fff;border-radius:16px;padding:12px 13px;margin-bottom:8px;animation:rise .4s both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.qc .top{display:flex;justify-content:space-between;gap:8px}
+.qc b{color:var(--walnut)}.qc p{font-size:13px;color:var(--mut);margin:4px 0 10px;line-height:1.45}
+.pill{font:800 11px 'Manrope';padding:4px 9px;border-radius:9px;background:var(--cream);color:var(--walnut);white-space:nowrap;height:fit-content}.pill.nw{background:var(--oak);color:var(--walnut)}.pill.ai{background:var(--forest);color:#fff}
+.acts{display:flex;gap:6px}.acts button{flex:1;border:2px solid var(--cream2);background:#fff;border-radius:11px;padding:8px;font:800 12px 'Manrope';color:var(--walnut);cursor:pointer}
+.fab{position:fixed;right:14px;bottom:56px;z-index:45;width:60px;height:60px;border-radius:50%;border:3px solid #fff;background:var(--forest);color:#fff;font:800 12.5px 'Manrope';cursor:pointer;box-shadow:0 10px 24px rgba(47,74,58,.45);animation:pl 2.2s ease-in-out infinite}
+@keyframes pl{50%{box-shadow:0 10px 24px rgba(47,74,58,.45),0 0 0 11px rgba(197,143,78,.3)}}
+.ai{position:fixed;right:10px;bottom:56px;z-index:46;width:min(360px,calc(100vw - 20px));background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.35);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2)}
+.ai.on{transform:none;opacity:1;pointer-events:auto}
+.ah{background:var(--walnut);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.ah b{font:400 19px 'Young Serif'}.ah small{display:block;font-size:11px;color:var(--oak2)}
+.ah button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.ab{padding:14px;display:flex;flex-direction:column;gap:8px;min-height:230px;max-height:52vh;overflow:auto;background:var(--cream)}
+.m{max-width:82%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.4;animation:pp .3s ease}
+.m.c{align-self:flex-end;background:var(--forest);color:#fff;border-bottom-right-radius:5px}
+.m.a{align-self:flex-start;background:#fff;border-bottom-left-radius:5px}
+.m.a small{display:block;font-weight:800;font-size:9.5px;color:var(--oak);letter-spacing:.6px;margin-top:4px}
+.ty{align-self:flex-start;background:#fff;border-radius:16px;padding:10px 14px}
+.ty span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#bfae95;animation:dt 1s infinite}
+.ty span:nth-child(2){animation-delay:.15s}.ty span:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:2px solid var(--walnut);background:#fff;color:var(--walnut);border-radius:14px;padding:7px 12px;font:800 13px 'Manrope';cursor:pointer}
+.af{padding:10px 14px;font-size:12px;color:var(--mut);border-top:1px solid var(--cream2);text-align:center}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-30px);opacity:0;z-index:80;background:var(--walnut);color:#fff;padding:10px 16px;border-radius:14px;font-weight:700;font-size:14px;transition:all .35s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt"></div>
+<div class="badge">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</div>
+<div class="toast" id="toast"></div>
+<header>
+  <div class="lg"><svg viewBox="0 0 40 40"><rect x="2" y="2" width="36" height="36" rx="18" fill="#3d2716"/><path d="M11 27V13l5 7 4-7v14M22 13h8M26 13v14" stroke="#e2b87e" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>MT Joinery</b><small>Bolton &amp; Bury</small></div></div>
+  <div class="tg"><button class="on" id="tS">Website</button><button id="tO" data-step="9">Owner</button></div>
+</header>
+
+<main id="site">
+  <div class="hero">
+    <canvas id="joint"></canvas>
+    <div class="k">Carpenter &amp; joiner · Ainsworth, Bolton and Bury</div>
+    <h1><span><i>Show us the room.</i></span><span><i style="animation-delay:.12s">Get a <em>clear</em></i></span><span><i style="animation-delay:.24s">quotation.</i></span></h1>
+    <p>Fitted furniture, kitchens, bathrooms, doors, flooring, structural alterations and steel work. Send the job with a few photos and rough sizes, right here, and get a quotation showing materials and labour.</p>
+    <div class="row"><button class="b" id="qHero" data-step="1">Request a quote</button><a class="b ol" href="#work">See our work</a></div>
+    <div class="trust"><div><b>40+</b><small>years in joinery</small></div><div><b>4.7★</b><small>Google rating</small></div><div><b>Owner</b><small>run business</small></div></div>
+  </div>
+  <div class="grain"></div>
+
+  <section id="work">
+    <div class="k">Our work</div>
+    <h2>Projects, not an empty page.</h2>
+    <p class="lead">Your own jobs, sorted by type. Tap a project to ask for one like it. (Pictures here are drawn placeholders for your photos.)</p>
+    <div class="chips" id="chips"></div>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <div class="now rv" id="now">
+    <div class="k">Your website, fixed</div>
+    <h2>Every enquiry reaches you.</h2>
+    <div class="vs">
+      <div class="x"><i>✕</i><span>Today the email on your site reads info@mtjoineryco.com, but tapping it opens an email to the template address info@mysite.com, so those messages never get to you.</span></div>
+      <div class="x" style="transition-delay:.12s"><i>✕</i><span>Get a Quote sends people off to another website, the Portfolio page says "Welcome to my portfolio" with no projects on it, and the footer says © 2035.</span></div>
+      <div class="y" style="transition-delay:.24s"><i>✓</i><span>Here customers send the job with photos and sizes on your own site, it lands in your quotes board with their mobile and postcode, and your work is on show.</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="k">What we do</div>
+    <h2>Joinery for the whole house.</h2>
+    <div class="svl" id="svl"></div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="k">Get in touch</div>
+    <h2>Ainsworth, near Bury.</h2>
+    <p class="lead">Working across Bolton and Bury. Send the job any time, day or night, or give us a ring.</p>
+    <div class="row"><button class="b oak" id="q2">Send a job</button><button class="b ol" id="callBtn">Call 07346 810834</button></div>
+  </section>
+  <footer>Free preview made for MT Joinery by Bracket · bracketkw.com<br>Demo only: nothing is sent, booked or charged. Services are from your own website; projects and requests shown are examples.</footer>
+</main>
+
+<div id="owner">
+  <div class="k">Owner view · demo</div>
+  <h2 style="font-size:38px">Your quotes</h2>
+  <p class="lead" style="font-size:14px">Swipe across. Each request has the job, sizes, photos, postcode, mobile and email.</p>
+  <div class="cols" id="cols"></div>
+</div>
+
+<button class="fab" id="fab" data-step="10" aria-label="Chat">Chat</button>
+<div class="ai" id="ai"><div class="ah"><div><b>MT Joinery</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close">×</button></div><div class="ab" id="ab"></div><div class="af">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="pn" id="pn"></div></div>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(60).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=s=>document.querySelector(s);
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1700)}
+const JT=['Kitchen','Fitted furniture','Doors','Flooring','Bathroom','Structural / steel','Skirting &amp; finishing'];
+const PJ=[['a-kit','Shaker kitchen fit','Kitchen',0],['a-wardrobe','Alcove wardrobes','Fitted furniture',1],['a-door','Oak internal doors','Doors',2],['a-floor','Engineered oak floor','Flooring',3],['a-steel','Through lounge, steel in','Structural / steel',5],['a-bath','Bathroom refit','Bathroom',4]];
+const CH=['All','Kitchen','Fitted furniture','Doors','Flooring','Structural / steel','Bathroom'];
+$('#chips').innerHTML=CH.map((c,i)=>`<button class="chip ${i?'':'on'}" ${i===3?'data-step="11"':''}>${c}</button>`).join('');
+$('#gal').innerHTML=PJ.map(p=>`<div class="pj" data-t="${p[2]}" data-j="${p[3]}"><div class="art ${p[0]}"></div><p>${p[1]}<small>${p[2]} · example</small></p></div>`).join('');
+$('#chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{$('#chips').querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');const t=b.textContent;document.querySelectorAll('.pj').forEach(p=>p.classList.toggle('hide',t!=='All'&&p.dataset.t!==t))});
+document.querySelectorAll('.pj').forEach(p=>p.onclick=()=>openQ(+p.dataset.j));
+const SV=[['Kitchens','Fitted to suit your room, from carcasses to worktops and trims.'],['Fitted furniture','Wardrobes, alcove units, shelving and storage made to measure.'],['Doors','Internal and external doors hung, trimmed and finished.'],['Flooring','Wooden and laminate floors laid properly, with skirting to finish.'],['Bathrooms','Bathroom refits and the joinery around them.'],['Structural alterations','Openings cut and steels supplied and installed.'],['Skirting &amp; finishing','Skirting, architrave and the finishing joinery that makes a room.']];
+$('#svl').innerHTML=SV.map(s=>`<div class="sv"><div><h3>${s[0]}</h3><small>${s[1]}</small></div><span>+</span></div>`).join('');
+document.querySelectorAll('.sv').forEach(s=>s.onclick=()=>s.classList.toggle('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+$('#callBtn').onclick=()=>toast('Opens your phone app: 07346 810834');
+
+const DAYS=[];(function(){const d=new Date();d.setDate(d.getDate()+1);while(DAYS.length<5){if(d.getDay()>0&&d.getDay()<6)DAYS.push(new Date(d));d.setDate(d.getDate()+1)}})();
+const dn=d=>d.toLocaleDateString('en-GB',{weekday:'short'}),dd=d=>d.getDate(),dl=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const TIMES=['8:30','12:00','16:00','18:00'];const TAKEN={1:['12:00'],3:['8:30','16:00']};
+let Q={'New requests':[{job:'Kitchen',d:'Galley kitchen, about 3.2 m × 2.4 m, units supplied',pc:'BL2',ph:3,who:'Customer 1'},{job:'Doors',d:'Six internal doors, oak, hang and fit handles',pc:'BL9',ph:1,who:'Customer 2'}],
+ 'Visit booked':[{job:'Structural / steel',d:'Knock through lounge to dining room',pc:'BL8',ph:2,who:'Customer 3',when:dl(DAYS[1])+', 16:00'}],
+ 'Quote sent':[{job:'Flooring',d:'Engineered oak in hall and lounge, about 28 m²',pc:'BL3',ph:2,who:'Customer 4'}]};
+
+const sheet=$('#sheet'),pn=$('#pn');let S={};
+function openS(){sheet.classList.add('on')}function closeS(){sheet.classList.remove('on')}
+sheet.onclick=e=>{if(e.target===sheet)closeS()};
+const prog=n=>`<div class="prog">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div>`;
+function openQ(i){S={j:i===undefined?null:i,w:3.0,l:2.5,ph:0,day:null,time:null};openS();S.j===null?s1():s2()}
+function s1(){pn.innerHTML=`<div class="grab"></div>${prog(1)}<h3>What's the job?</h3><p class="sub">Step 1 of 3</p><div class="cs">${JT.map((t,i)=>`<button class="c" data-i="${i}" ${i===0?'data-step="2"':''}>${t}</button>`).join('')}</div><p class="demo">Demo only: nothing is sent.</p>`;
+ pn.querySelectorAll('.c').forEach(b=>b.onclick=()=>{b.classList.add('sel');S.j=+b.dataset.i;setTimeout(s2,250)})}
+function s2(){pn.innerHTML=`<div class="grab"></div>${prog(2)}<h3>${JT[S.j]}</h3><p class="sub">Step 2 of 3 · rough sizes and photos</p>
+ <div class="rng"><label>Room width <span id="wv">${S.w.toFixed(1)} m</span></label><input type="range" min="1" max="8" step=".1" value="${S.w}" id="w"></div>
+ <div class="rng"><label>Room length <span id="lv">${S.l.toFixed(1)} m</span></label><input type="range" min="1" max="8" step=".1" value="${S.l}" id="l"></div>
+ <p class="demo" style="text-align:left;margin:0 0 8px" id="area">About ${(S.w*S.l).toFixed(1)} m² · rough is fine</p>
+ <div class="lb">Photos of the room</div><div class="ph" id="ph"><button data-step="3">+ Photo</button><button data-step="3">+ Photo</button><button>+ Photo</button></div>
+ <textarea class="f" rows="2" id="dsc" placeholder="Anything else? e.g. units already bought, want it done before Easter" data-step="4" data-fill="Units already bought, just need fitting"></textarea>
+ <div class="lb">Want a visit to measure up? (optional)</div><div class="days" id="dys">${DAYS.map((d,i)=>`<button class="dy" data-i="${i}" ${i===2?'data-step="5"':''}><small>${dn(d)}</small><b>${dd(d)}</b></button>`).join('')}</div>
+ <div class="cs" id="tms" style="margin-top:8px"></div>
+ <button class="b" id="nx" data-step="6" style="width:100%;margin-top:14px">Next</button>`;
+ const up=()=>{S.w=+pn.querySelector('#w').value;S.l=+pn.querySelector('#l').value;pn.querySelector('#wv').textContent=S.w.toFixed(1)+' m';pn.querySelector('#lv').textContent=S.l.toFixed(1)+' m';pn.querySelector('#area').textContent='About '+(S.w*S.l).toFixed(1)+' m² · rough is fine'};
+ pn.querySelector('#w').oninput=up;pn.querySelector('#l').oninput=up;
+ pn.querySelectorAll('#ph button').forEach(b=>b.onclick=()=>{if(b.classList.contains('got'))return;b.classList.add('got');b.textContent='📷 Added';S.ph++});
+ const rT=()=>{pn.querySelector('#tms').innerHTML=TIMES.map(tm=>`<button class="c ${(TAKEN[S.day]||[]).includes(tm)?'off':''} ${S.time===tm?'sel':''}">${tm}</button>`).join('');pn.querySelectorAll('#tms .c').forEach(b=>b.onclick=()=>{pn.querySelectorAll('#tms .c').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');S.time=b.textContent})};
+ pn.querySelectorAll('.dy').forEach(b=>b.onclick=()=>{pn.querySelectorAll('.dy').forEach(z=>z.classList.remove('sel'));b.classList.add('sel');S.day=+b.dataset.i;S.time=null;rT()});
+ pn.querySelector('#nx').onclick=()=>{S.d=pn.querySelector('#dsc').value;if(S.day!==null&&!S.time)S.time=TIMES.find(t=>!(TAKEN[S.day]||[]).includes(t));s3()}}
+function s3(){pn.innerHTML=`<div class="grab"></div>${prog(3)}<h3>Your details</h3><p class="sub">${JT[S.j]} · about ${(S.w*S.l).toFixed(1)} m²${S.day!==null?' · visit '+dl(DAYS[S.day])+' '+S.time:''}</p>
+ <input class="f" placeholder="Postcode (e.g. BL2 5AA)" id="pc" data-step="7" data-fill="BL2 5AA"><input class="f" placeholder="Your name"><input class="f" placeholder="Mobile (e.g. 07700 900123)" inputmode="tel"><input class="f" placeholder="Email (e.g. name@example.com)" inputmode="email">
+ <button class="b" id="cf" data-step="7" style="width:100%">Send for a quote</button><p class="demo">Demo only: nothing is sent.</p>`;
+ pn.querySelector('#cf').onclick=()=>{const pc=(pn.querySelector('#pc').value||'BL2').toUpperCase().split(' ')[0];const item={job:JT[S.j],d:(S.d?S.d+', ':'')+'about '+(S.w*S.l).toFixed(1)+' m²',pc,ph:S.ph,who:'New customer',nw:1};
+  if(S.day!==null){item.when=dl(DAYS[S.day])+', '+S.time;Q['Visit booked'].unshift(item)}else Q['New requests'].unshift(item);rOwner();
+  pn.innerHTML=`<div class="grab"></div><div class="ok"><div class="okt">✓</div><h3>Sent to MT Joinery</h3><p class="sub" style="line-height:1.6">${JT[S.j]}${S.ph?' · '+S.ph+' photo'+(S.ph>1?'s':''):''}${S.day!==null?'<br>Measure up '+dl(DAYS[S.day])+' at '+S.time:''}</p><button class="b" id="dn" data-step="8">Done</button><p class="demo">On the real site you'd get a text to confirm, and the job lands in the quotes board straight away.</p></div>`;pn.querySelector('#dn').onclick=closeS}}
+$('#qHero').onclick=()=>openQ();$('#q2').onclick=()=>openQ();
+
+function rOwner(){$('#cols').innerHTML=Object.entries(Q).map(([k,L])=>`<div class="col"><h4>${k}<span>${L.length}</span></h4>${L.map((j,i)=>`<div class="qc" style="animation-delay:${i*70}ms"><div class="top"><b>${j.job} · ${j.pc}</b><span class="pill ${j.ai?'ai':j.nw?'nw':''}">${j.ai?'AI assistant':j.nw?'New':k==='Quote sent'?'Waiting':'Booked'}</span></div><p>${j.d}<br>${j.who}${j.when?' · '+j.when:''}${j.ph?' · 📷 '+j.ph:''}</p><div class="acts"><button>Call</button><button>Text</button><button>Email</button></div></div>`).join('')}</div>`).join('');
+ $('#cols').querySelectorAll('.acts button').forEach(b=>b.onclick=()=>toast(b.textContent==='Text'?'Texting the customer…':b.textContent+'ing the customer…'))}
+rOwner();
+const tS=$('#tS'),tO=$('#tO');
+tO.onclick=()=>{closeS();tO.classList.add('on');tS.classList.remove('on');$('#site').style.display='none';$('#owner').classList.add('on');rOwner();scrollTo(0,0)};
+tS.onclick=()=>{tS.classList.add('on');tO.classList.remove('on');$('#site').style.display='';$('#owner').classList.remove('on')};
+
+// AI assistant demo chat (pre-written, no AI service is called)
+(function(){const fab=$('#fab'),box=$('#ai'),ab=$('#ab');let st=false;
+ const add=(c,h)=>{const d=document.createElement('div');d.className='m '+c;d.innerHTML=h;ab.appendChild(d);ab.scrollTop=ab.scrollHeight};
+ const w=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(h,ms=900){const t=document.createElement('div');t.className='ty';t.innerHTML='<span></span><span></span><span></span>';ab.appendChild(t);ab.scrollTop=ab.scrollHeight;await w(ms);t.remove();add('a',h+'<small>AI ASSISTANT</small>')}
+ async function run(){st=true;await w(300);add('c','Evening! We want to knock the lounge and dining room into one. Do you do the steel as well, and can someone come and look?');
+  await bot('Yes, we cut the opening and supply and fit the steel. The best start is a visit to measure up and look at the wall. If you can, send a photo of both sides of it.');
+  const d1=dl(DAYS[0]),d3=dl(DAYS[3]);
+  await bot('We could come on '+d1+' at 18:00 or '+d3+' at 12:00. Which is better?',1000);
+  const q=document.createElement('div');q.className='qr';q.innerHTML=`<button data-step="12">${d1}, 18:00</button><button>${d3}, 12:00</button>`;ab.appendChild(q);ab.scrollTop=ab.scrollHeight;
+  q.querySelectorAll('button').forEach((b,k)=>b.onclick=async()=>{q.remove();add('c',b.textContent);
+   await bot('Booked for '+b.textContent+'. You\'ll get a text to confirm. After the visit you\'ll get a written quotation showing materials and labour.',1100);
+   Q['Visit booked'].unshift({job:'Structural / steel',d:'Knock through lounge and dining room, steel needed',pc:'BL9',ph:0,who:'Customer via chat',when:b.textContent,nw:1,ai:1});rOwner()})}
+ fab.onclick=()=>{box.classList.add('on');fab.style.display='none';if(!st)run()};
+ $('#aiX').onclick=()=>{box.classList.remove('on');fab.style.display=''}})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: an oak dovetail joint that slides together and apart, with wood shavings drifting; follows tilt/mouse
+(function(){const cv=document.getElementById('joint');function fb(){cv.outerHTML='<div style="height:190px;display:grid;place-items:center;font-size:100px">🪵</div>'}
+ if(!window.THREE){fb();return}let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){fb();return}
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.2,10);cam.lookAt(0,0,0);
+ sc.add(new THREE.AmbientLight(0xfff4e0,.55));const d=new THREE.DirectionalLight(0xffffff,.9);d.position.set(4,6,5);sc.add(d);const p=new THREE.PointLight(0xe2b87e,.8);p.position.set(-4,-2,4);sc.add(p);
+ // wood texture from canvas
+ const tc=document.createElement('canvas');tc.width=256;tc.height=256;const x=tc.getContext('2d');x.fillStyle='#c58f4e';x.fillRect(0,0,256,256);
+ for(let i=0;i<70;i++){x.strokeStyle=`rgba(${120+Math.random()*40|0},${75+Math.random()*30|0},${35},${.25+Math.random()*.3})`;x.lineWidth=1+Math.random()*2;x.beginPath();let y=Math.random()*256;x.moveTo(0,y);for(let k=0;k<=256;k+=16)x.lineTo(k,y+Math.sin(k/40+i)*4);x.stroke()}
+ const tex=new THREE.CanvasTexture(tc);const wood=new THREE.MeshStandardMaterial({map:tex,roughness:.6});const dark=new THREE.MeshStandardMaterial({map:tex,color:0x9b6a3b,roughness:.6});
+ const g=new THREE.Group();sc.add(g);
+ // board A with tails
+ const a=new THREE.Group();const ab=new THREE.Mesh(new THREE.BoxGeometry(3.2,.6,1.6),wood);ab.position.x=-1.6;a.add(ab);
+ const tail=new THREE.Shape();tail.moveTo(0,-.25);tail.lineTo(.7,-.38);tail.lineTo(.7,.38);tail.lineTo(0,.25);tail.lineTo(0,-.25);
+ [-.45,.45].forEach(z=>{const m=new THREE.Mesh(new THREE.ExtrudeGeometry(tail,{depth:.6,bevelEnabled:false}),wood);m.rotation.x=-Math.PI/2;m.position.set(0,-.3,z+.0);m.rotation.z=0;m.position.y=-.3;m.position.z=z;m.rotation.set(-Math.PI/2,0,0);m.position.y=.3;a.add(m)});
+ g.add(a);
+ // board B with pins (sockets)
+ const b=new THREE.Group();const bb=new THREE.Mesh(new THREE.BoxGeometry(.7,.6,1.6),dark);bb.position.x=.35;
+ const up=new THREE.Mesh(new THREE.BoxGeometry(.7,3.2,1.6),dark);up.position.set(.35,1.3,0);b.add(up);g.add(b);
+ const sh=[];for(let i=0;i<26;i++){const c=new THREE.Mesh(new THREE.TorusGeometry(.12+Math.random()*.08,.025,6,18,Math.PI*1.4),new THREE.MeshStandardMaterial({color:i%2?0xe2b87e:0xc58f4e,roughness:.7}));c.userData={x:(Math.random()-.5)*8,z:(Math.random()-.5)*3,o:Math.random()*5,s:.5+Math.random()};sc.add(c);sh.push(c)}
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);r.setPixelRatio(Math.min(2,devicePixelRatio));cam.aspect=w/h;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();let mx=0,my=0;
+ addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){mx=e.gamma/90;my=e.beta/180-.25}});
+ let t=0;(function loop(){t+=.012;const k=(Math.sin(t*1.1)+1)/2;a.position.x=-k*1.4+.2;b.position.x=.2+k*.3;
+  g.rotation.y=-.5+Math.sin(t*.5)*.35+mx*.9;g.rotation.x=.25+my*.3;g.position.set(.6,-.6+Math.sin(t*1.3)*.1,0);
+  sh.forEach(c=>{const u=c.userData,q=((t*.3*u.s+u.o)%5)/5;c.position.set(u.x+Math.sin(t+u.o)*.4,3-q*7,u.z);c.rotation.set(t*u.s,t*.7,u.o)});
+  r.render(sc,cam);requestAnimationFrame(loop)})()})();
+</script>
+</body>
+</html>
