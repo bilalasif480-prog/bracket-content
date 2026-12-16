@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coffii 22 · Café on Ashley Road, Altrincham · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,800;1,6..96,600;1,6..96,800&family=Rethink+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --cobalt:#1d3f8f;--cobalt2:#2f5fc4;--sky:#dce6f7;--cream:#f8f1e4;--paper:#fffaf1;
+ --terra:#c4562b;--custard:#f0b445;--espresso:#2a1a12;--muted:#6e5f55;--line:#e8dcc8;--ok:#1d8a5b
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Rethink Sans',system-ui,sans-serif;background:var(--cream);color:var(--espresso);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text;font-family:inherit}
+h1,h2,h3{font-family:'Bodoni Moda',serif;letter-spacing:-.4px}
+a{color:inherit}
+button{font-family:inherit}
+
+/* azulejo tile pattern (pure CSS/SVG) */
+.tiles{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%23fffaf1'/%3E%3Cg fill='none' stroke='%231d3f8f' stroke-width='2.2'%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M40 6 L48 26 L40 22 L32 26Z M40 74 L48 54 L40 58 L32 54Z M6 40 L26 32 L22 40 L26 48Z M74 40 L54 32 L58 40 L54 48Z'/%3E%3Cpath d='M0 0 Q20 10 0 20 M80 0 Q60 10 80 20 M0 80 Q20 70 0 60 M80 80 Q60 70 80 60' /%3E%3C/g%3E%3Ccircle cx='40' cy='40' r='5' fill='%23f0b445'/%3E%3Ccircle cx='0' cy='0' r='6' fill='%232f5fc4'/%3E%3Ccircle cx='80' cy='0' r='6' fill='%232f5fc4'/%3E%3Ccircle cx='0' cy='80' r='6' fill='%232f5fc4'/%3E%3Ccircle cx='80' cy='80' r='6' fill='%232f5fc4'/%3E%3C/svg%3E")}
+
+/* watermark + badge */
+.wmt{position:fixed;inset:-40%;z-index:60;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-26deg);opacity:.065;font:800 24px 'Rethink Sans';color:var(--espresso)}
+.wmt span{padding:42px 26px;white-space:nowrap}
+.badge{position:fixed;left:12px;bottom:14px;z-index:70;background:var(--espresso);color:#fff;font:700 12.5px 'Rethink Sans';padding:9px 14px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap;text-decoration:none}
+.badge b{color:#ec3013}
+
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:rgba(248,241,228,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(42,26,18,.08)}
+.logo{display:flex;align-items:center;gap:8px;font:800 21px 'Bodoni Moda';color:var(--cobalt);text-decoration:none}
+.logo .num{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--cobalt);color:var(--custard);font:800 15px 'Rethink Sans';box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 5px var(--cobalt)}
+.seg{position:relative;display:flex;background:#eadfcb;border-radius:30px;padding:4px}
+.seg button{position:relative;z-index:1;border:0;background:none;font:700 12px 'Rethink Sans';padding:8px 12px;border-radius:20px;cursor:pointer;color:var(--muted);transition:color .3s}
+.seg button.on{color:#fff}
+.seg .ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:20px;background:var(--cobalt);transition:all .45s cubic-bezier(.3,1.4,.5,1)}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 58px);min-height:calc(100svh - 58px);display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(120% 70% at 50% 15%,#fff6e2 0,#f6e6c8 45%,#efd7ae 100%)}
+.hero .band{position:absolute;left:0;right:0;bottom:0;height:120px;opacity:.9;border-top:6px solid var(--cobalt)}
+.stage{position:relative;height:31vh;min-height:230px}
+#cup3d{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fallback{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);display:none}
+.fallback.on{display:block}
+.fcup{width:150px;height:110px;background:linear-gradient(90deg,#e9e3d8,#fff 40%,#ddd5c8);border-radius:0 0 70px 70px;position:relative;box-shadow:0 20px 30px rgba(42,26,18,.25);animation:sway 4s ease-in-out infinite}
+.fcup::before{content:"";position:absolute;left:8px;right:8px;top:-8px;height:22px;border-radius:50%;background:radial-gradient(#c89a63,#5a3520)}
+.fcup::after{content:"";position:absolute;right:-38px;top:20px;width:44px;height:50px;border:11px solid #eee8dd;border-left:0;border-radius:0 30px 30px 0}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(-6px)}}
+.copy{position:relative;z-index:2;padding:0 20px 130px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 11px 'Rethink Sans';letter-spacing:2.4px;text-transform:uppercase;color:var(--cobalt);background:rgba(255,250,241,.8);padding:7px 12px;border-radius:20px;border:1px solid rgba(29,63,143,.2)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(29,138,91,.6);animation:ping 1.8s infinite}
+.kicker i.shut{background:var(--terra);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(29,138,91,0)}}
+.hero h1{font-size:clamp(40px,11vw,92px);line-height:.95;font-weight:800;margin:12px 0 10px;color:var(--espresso)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:4px}
+.hero h1 .w span{display:inline-block;transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.9,.2,1) forwards}
+.hero h1 em{font-style:italic;color:var(--cobalt)}
+@keyframes rise{to{transform:none}}
+.hero p{max-width:520px;font-size:16px;line-height:1.5;color:#4a3a30;margin-bottom:16px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;max-width:282px}
+.btn{border:0;cursor:pointer;font:800 15.5px 'Rethink Sans';padding:15px 20px;border-radius:16px;background:var(--cobalt);color:#fff;transition:transform .35s cubic-bezier(.3,1.8,.5,1),box-shadow .3s;box-shadow:0 8px 0 #12285c,0 14px 24px rgba(29,63,143,.25);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(5px);box-shadow:0 3px 0 #12285c}
+.btn.terra{background:var(--terra);box-shadow:0 8px 0 #8a3518,0 14px 24px rgba(196,86,43,.25)}
+.btn.terra:active{box-shadow:0 3px 0 #8a3518}
+.btn.light{background:var(--paper);color:var(--cobalt);box-shadow:0 6px 0 #d8c8ae}
+.btn.wide{width:100%;justify-content:center}
+
+/* ticker */
+.ticker{background:var(--cobalt);color:var(--paper);padding:13px 0;overflow:hidden;white-space:nowrap;border-top:4px solid var(--custard);border-bottom:4px solid var(--custard)}
+.ticker div{display:inline-flex;gap:26px;animation:run 26s linear infinite;font:italic 600 19px 'Bodoni Moda'}
+.ticker b{color:var(--custard);font-style:normal}
+@keyframes run{to{transform:translateX(-50%)}}
+
+section{padding:56px 18px}
+.eyebrow{font:800 11px 'Rethink Sans';letter-spacing:3px;text-transform:uppercase;color:var(--terra);margin-bottom:8px}
+h2{font-size:clamp(32px,8.6vw,56px);line-height:1.02;margin-bottom:18px}
+h2 em{color:var(--cobalt)}
+.lead{color:var(--muted);line-height:1.6;margin:-6px 0 20px;max-width:560px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* menu tabs */
+.mtabs{position:relative;display:flex;gap:4px;background:#eadfcb;border-radius:16px;padding:4px;margin-bottom:16px;overflow:hidden}
+.mtabs button{flex:1;position:relative;z-index:1;border:0;background:none;padding:11px 4px;font:800 13px 'Rethink Sans';color:var(--muted);cursor:pointer;border-radius:12px;transition:color .3s}
+.mtabs button.on{color:var(--paper)}
+.mtabs .ind{position:absolute;top:4px;bottom:4px;border-radius:12px;background:var(--espresso);transition:all .45s cubic-bezier(.3,1.4,.5,1)}
+.mlist{display:grid;gap:10px}
+.mi{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;gap:14px;align-items:flex-start;animation:pop .45s cubic-bezier(.3,1.5,.5,1) both}
+.mi .dot{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:var(--sky)}
+.mi h3{font-size:19px;margin-bottom:3px}
+.mi p{color:var(--muted);font-size:14px;line-height:1.5}
+.mi .tag{display:inline-block;margin-top:8px;font:800 10.5px 'Rethink Sans';letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
+@keyframes pop{from{opacity:0;transform:scale(.92) translateY(10px)}}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+/* pies */
+.pies{background:var(--espresso);color:var(--paper);border-radius:30px;margin:0 10px;padding:46px 18px 34px;position:relative;overflow:hidden}
+.pies::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(var(--terra),transparent 70%);opacity:.35}
+.pies h2{color:var(--paper)}
+.pies h2 em{color:var(--custard)}
+.pies .lead{color:#d9c9b4}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;perspective:800px}
+.tilt{position:relative;border-radius:20px;padding:14px;background:#3a271d;border:1px solid #4d3628;transform-style:preserve-3d;transition:transform .2s;cursor:pointer;overflow:hidden}
+.tilt::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.22),transparent 55%);pointer-events:none}
+.tilt h3{font-size:17px;margin-top:10px;color:var(--paper)}
+.tilt p{font-size:12.5px;color:#cdbba5;margin-top:2px}
+.tilt .new{position:absolute;top:10px;right:10px;font:800 10px 'Rethink Sans';letter-spacing:1px;background:var(--custard);color:var(--espresso);padding:4px 7px;border-radius:8px}
+.pie{width:74px;height:74px;border-radius:50%;position:relative;background:radial-gradient(circle at 50% 50%,var(--fill,#7a2e1c) 0 36%,transparent 37%),repeating-conic-gradient(#e2a35c 0 10deg,#c98443 10deg 20deg);box-shadow:0 10px 18px rgba(0,0,0,.35),inset 0 -6px 10px rgba(0,0,0,.2)}
+.pie::after{content:"★";position:absolute;inset:0;display:grid;place-items:center;font-size:30px;color:#f1c27d;text-shadow:0 2px 0 #a8682c}
+.pie.crumble::after{content:"";inset:16px;border-radius:50%;background:radial-gradient(circle,#e8c08a 2px,transparent 3px) 0 0/8px 8px,#d9a467}
+.pie.pecan::after{content:"";inset:20px;border-radius:50%;background:repeating-linear-gradient(35deg,#6b3a1c 0 5px,#9c5a2b 5px 9px)}
+.pie.almond::after{content:"";inset:18px;border-radius:50%;background:radial-gradient(ellipse 5px 3px,#f6e7cf 90%,transparent) 0 0/10px 10px,#d39b5a}
+
+/* festive + specials */
+.feature{display:grid;gap:14px}
+.fcard{border-radius:24px;padding:22px;position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.fcard h3{font-size:24px;margin-bottom:6px}
+.fcard p{color:var(--muted);line-height:1.55}
+.yorkie{height:150px;border-radius:18px;margin-bottom:14px;position:relative;background:linear-gradient(160deg,#fbe8c5,#f1cf93)}
+.yorkie::before{content:"";position:absolute;left:12%;right:12%;top:26%;bottom:16%;border-radius:50% 50% 46% 46%/60% 60% 40% 40%;background:radial-gradient(ellipse at 50% 30%,#fff1cf 0 22%,#d58b3c 23% 60%,#a95e22 61%);box-shadow:0 16px 20px rgba(120,60,20,.25)}
+.yorkie::after{content:"";position:absolute;left:30%;right:30%;top:38%;height:30%;border-radius:40%;background:radial-gradient(circle at 30% 40%,#f3d9a8 0 12%,transparent 13%),radial-gradient(circle at 65% 55%,#6d8f3a 0 10%,transparent 11%),radial-gradient(circle at 45% 70%,#c9a06c 0 14%,transparent 15%),#e7c58f}
+.soup{height:110px;border-radius:18px;margin-bottom:14px;background:radial-gradient(circle at 50% 60%,#e9a65a 0 28%,#fff 29% 36%,transparent 37%),var(--sky)}
+
+/* portuguese evening */
+.evening{background:linear-gradient(170deg,#132a63,#1d3f8f 60%,#2f5fc4);color:#fff;position:relative;overflow:hidden}
+.evening .tilestrip{position:absolute;left:0;right:0;top:0;height:28px;opacity:.9}
+.evening h2{color:#fff}.evening h2 em{color:var(--custard)}
+.evening .lead{color:#cbd7f2}
+.moon{position:absolute;right:18px;top:52px;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7dc,#f0b445);box-shadow:0 0 40px rgba(240,180,69,.6);animation:sway 6s ease-in-out infinite}
+.lamps{display:flex;gap:18px;margin:6px 0 22px}
+.lamps span{width:14px;height:14px;border-radius:50%;background:var(--custard);box-shadow:0 0 18px var(--custard);animation:glow 2.4s ease-in-out infinite}
+.lamps span:nth-child(2){animation-delay:.4s}.lamps span:nth-child(3){animation-delay:.8s}.lamps span:nth-child(4){animation-delay:1.2s}
+@keyframes glow{50%{opacity:.35}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.art{aspect-ratio:4/5;border-radius:20px;position:relative;overflow:hidden}
+.art span{position:absolute;left:10px;bottom:10px;font:800 11px 'Rethink Sans';background:rgba(255,250,241,.92);padding:5px 8px;border-radius:10px}
+.a1{background-size:60px 60px}
+.a2{background:radial-gradient(circle at 50% 42%,#5a3520 0 26%,#c89a63 27% 30%,#fff 31% 40%,transparent 41%),radial-gradient(circle at 50% 46%,#fff 0 52%,transparent 53%),linear-gradient(#f0b445,#c4562b)}
+.a3{background:radial-gradient(circle at 30% 35%,#e2a35c 0 14%,transparent 15%),radial-gradient(circle at 70% 35%,#e2a35c 0 14%,transparent 15%),radial-gradient(circle at 30% 70%,#c98443 0 14%,transparent 15%),radial-gradient(circle at 70% 70%,#e2a35c 0 14%,transparent 15%),#efe2cc}
+.a4{background:linear-gradient(180deg,#1d3f8f 0 55%,#132a63 55%);}
+.a4::before{content:"";position:absolute;left:18%;right:18%;bottom:20%;height:28%;border-radius:6px 6px 40px 40px;background:#fffaf1}
+.a4::after{content:"";position:absolute;left:30%;right:30%;bottom:46%;height:16%;border-radius:50%;background:radial-gradient(#f0b445,transparent 70%)}
+
+/* hours + visit */
+.hours{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:6px 18px}
+.hrow{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px dashed var(--line);font-weight:500}
+.hrow:last-child{border:0}
+.hrow.today{color:var(--cobalt);font-weight:800}
+.map{height:190px;border-radius:22px;position:relative;overflow:hidden;background:#e6ecdf;margin:14px 0 12px;cursor:pointer}
+.map::before{content:"";position:absolute;inset:0;background:linear-gradient(28deg,transparent 46%,#fff 46% 54%,transparent 54%),repeating-linear-gradient(0deg,transparent 0 40px,rgba(255,255,255,.8) 40px 45px),repeating-linear-gradient(90deg,transparent 0 62px,rgba(255,255,255,.8) 62px 67px)}
+.map .road{position:absolute;left:8px;top:58%;font:800 11px 'Rethink Sans';color:#7a8a6e;transform:rotate(-28deg)}
+.pin{position:absolute;left:52%;top:42%;width:36px;height:36px;border-radius:50% 50% 50% 0;background:var(--terra);transform:translate(-50%,-50%) rotate(-45deg);animation:bob 1.6s ease-in-out infinite;box-shadow:0 6px 10px rgba(0,0,0,.25)}
+.pin::after{content:"";position:absolute;inset:11px;border-radius:50%;background:#fff}
+@keyframes bob{50%{transform:translate(-50%,-62%) rotate(-45deg)}}
+.vcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:10px}
+.vcard h3{font-size:21px;margin-bottom:4px}
+.vcard p{color:var(--muted);line-height:1.55}
+.vbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chipbtn{border:2px solid var(--cobalt);background:#fff;color:var(--cobalt);border-radius:14px;padding:9px 13px;font:800 13px 'Rethink Sans';cursor:pointer;text-decoration:none;transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
+.chipbtn:active{transform:scale(.94)}
+footer{padding:36px 20px 100px;font-size:13px;color:var(--muted);text-align:center;line-height:1.7;border-top:6px solid var(--cobalt)}
+
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(20,14,10,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{background:var(--cream);width:100%;max-width:560px;border-radius:28px 28px 0 0;padding:16px 18px 96px;max-height:92vh;overflow:auto;transform:translateY(100%);transition:transform .5s cubic-bezier(.2,1.1,.3,1)}
+.sheet.show .panel{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#d3c3a8;margin:0 auto 12px}
+.phead{display:flex;justify-content:space-between;align-items:center}
+.stepl{font:800 11px 'Rethink Sans';letter-spacing:2px;text-transform:uppercase;color:var(--terra)}
+.xbtn{border:0;background:#eadfcb;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+.prog{height:5px;background:#eadfcb;border-radius:3px;margin:10px 0 4px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--cobalt);border-radius:3px;transition:width .5s cubic-bezier(.3,1.3,.5,1)}
+.panel h3{font-size:26px;margin:10px 0 12px}
+.opts{display:grid;gap:10px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:18px;padding:14px 16px;text-align:left;cursor:pointer;font:500 14.5px 'Rethink Sans';color:var(--muted);transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
+.opt b{display:block;font-size:16px;color:var(--espresso)}
+.opt.sel{border-color:var(--cobalt);background:var(--sky)}
+.opt:active{transform:scale(.97)}
+.flav{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 12px;margin-bottom:8px}
+.flav b{font-size:14.5px}
+.flav small{display:block;color:var(--muted);font-size:12px}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:34px;height:34px;border-radius:50%;border:2px solid var(--cobalt);background:#fff;color:var(--cobalt);font:800 18px 'Rethink Sans';cursor:pointer}
+.step button:disabled{opacity:.3}
+.step output{min-width:18px;text-align:center;font-weight:800}
+.boxbar{display:flex;justify-content:space-between;align-items:center;margin:4px 0 10px;font-weight:700}
+.boxdots{display:flex;gap:4px}
+.boxdots i{width:14px;height:14px;border-radius:50%;background:#e6d9c3;transition:background .3s,transform .3s cubic-bezier(.3,1.8,.5,1)}
+.boxdots i.f{background:var(--terra);transform:scale(1.15)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px;font:800 13.5px 'Rethink Sans';cursor:pointer;color:var(--espresso)}
+.chip small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
+.chip.sel{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+.chip.sel small{color:#cfdaf3}
+.chip.off{opacity:.35;text-decoration:line-through;pointer-events:none}
+.lbl{font-weight:700;color:var(--muted);font-size:13px;margin:4px 0 8px}
+.field{display:block;margin-bottom:10px}
+.field input{width:100%;padding:14px;border-radius:14px;border:2px solid var(--line);font-size:16px;background:#fff;color:var(--espresso)}
+.field input:focus{outline:none;border-color:var(--cobalt)}
+.err{color:var(--terra);font-size:13px;font-weight:700;min-height:18px}
+.row{display:flex;gap:10px;margin-top:14px}
+.row .btn{flex:1;justify-content:center}
+.summary{background:#fff;border:1px dashed var(--cobalt);border-radius:16px;padding:12px 14px;font-size:14px;line-height:1.6;margin-bottom:12px}
+.done{text-align:center;padding:14px 0}
+.tick{width:88px;height:88px;border-radius:50%;background:var(--ok);margin:4px auto 16px;display:grid;place-items:center;animation:pop .6s cubic-bezier(.3,1.8,.5,1)}
+.tick svg{width:46px;height:46px}
+.tick path{stroke-dasharray:60;stroke-dashoffset:60;animation:draw .6s .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.demo{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* owner */
+#owner{display:none;padding:24px 16px 110px}
+#owner.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpi{background:var(--paper);border-radius:18px;padding:12px;border:1px solid var(--line)}
+.kpi b{display:block;font:800 26px 'Bodoni Moda';color:var(--cobalt)}
+.kpi span{font-size:11.5px;color:var(--muted)}
+.ofilter{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.ofilter button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:7px 11px;font:800 12.5px 'Rethink Sans';cursor:pointer;color:var(--muted)}
+.ofilter button.on{background:var(--espresso);border-color:var(--espresso);color:#fff}
+.req{background:var(--paper);border-radius:18px;padding:14px;border:1px solid var(--line);margin-bottom:10px;animation:pop .4s ease both}
+.req .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.req b{font-size:15px}
+.req small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;margin-top:2px}
+.src{flex:none;font:800 10px 'Rethink Sans';letter-spacing:.6px;text-transform:uppercase;padding:4px 8px;border-radius:9px;background:var(--sky);color:var(--cobalt)}
+.src.ai{background:var(--custard);color:var(--espresso)}
+.src.newb{background:var(--terra);color:#fff}
+.acts{display:flex;gap:6px;margin-top:10px}
+.acts a{flex:1;text-align:center;text-decoration:none;font:800 13px 'Rethink Sans';padding:9px 0;border-radius:12px;background:var(--cobalt);color:#fff}
+.acts a.t{background:var(--ok)}.acts a.e{background:var(--terra)}
+
+/* AI chat */
+.ai-fab{position:fixed;right:14px;bottom:66px;z-index:45;width:62px;height:62px;border-radius:50%;border:3px solid var(--paper);background:var(--cobalt);color:#fff;font:800 13px 'Rethink Sans';cursor:pointer;box-shadow:0 10px 24px rgba(29,63,143,.4);animation:fab 2.2s ease-in-out infinite}
+@keyframes fab{50%{box-shadow:0 10px 24px rgba(29,63,143,.4),0 0 0 11px rgba(240,180,69,.35)}}
+.ai-fab i{position:absolute;top:0;right:0;width:15px;height:15px;border-radius:50%;background:var(--custard);border:3px solid var(--paper)}
+.ai{position:fixed;right:10px;bottom:66px;z-index:46;width:min(360px,calc(100vw - 20px));background:var(--paper);border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.32);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .45s cubic-bezier(.3,1.4,.5,1)}
+.ai.open{transform:none;opacity:1;pointer-events:auto}
+.ai-h{background:var(--cobalt);color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid var(--custard)}
+.ai-h b{font:800 17px 'Bodoni Moda'}.ai-h small{display:block;font-size:11px;color:#cfdaf3}
+.ai-h button{background:none;border:0;color:#fff;font-size:24px;cursor:pointer;width:34px;height:34px}
+.ai-b{padding:12px;display:flex;flex-direction:column;gap:8px;min-height:240px;max-height:50vh;overflow:auto;background:var(--cream)}
+.clock{align-self:center;font:700 11px 'Rethink Sans';color:var(--muted);background:#eadfcb;padding:3px 9px;border-radius:10px}
+.m{max-width:84%;padding:10px 12px;border-radius:18px;font-size:14px;line-height:1.42;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--terra);color:#fff;border-bottom-right-radius:6px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:6px}
+.m.a small{display:block;font-size:10px;color:var(--cobalt);font-weight:800;letter-spacing:.5px;margin-top:4px}
+.typing{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 14px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#b9a990;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:2px solid var(--cobalt);background:#fff;color:var(--cobalt);border-radius:14px;padding:8px 12px;font:800 13px 'Rethink Sans';cursor:pointer}
+.ai-f{padding:10px 14px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);text-align:center;background:var(--paper)}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-30px);opacity:0;z-index:80;background:var(--espresso);color:#fff;padding:10px 16px;border-radius:14px;font-weight:700;font-size:13.5px;transition:all .4s cubic-bezier(.3,1.5,.5,1);pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (min-width:820px){
+ .hero{flex-direction:row;align-items:center}
+ .stage{order:2;flex:1;height:80vh}
+ .copy{flex:1;padding:40px 40px 120px}
+ section{padding:80px 8vw}
+ .pies,.evening{margin:0 4vw}
+ .pgrid{grid-template-columns:repeat(5,1fr)}
+ .feature,.gal{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .hero h1 .w span{transform:none}
+ .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt" aria-hidden="true"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+<div class="toast" id="toast"></div>
+
+<nav>
+  <a class="logo" href="#top" id="logoLink">Coffii<span class="num">22</span></a>
+  <div class="seg" id="seg"><span class="ind"></span><button class="on" id="tSite">Website</button><button id="tOwner">Owner view</button></div>
+</nav>
+
+<main id="site">
+  <header class="hero" id="top">
+    <div class="band tiles"></div>
+    <div class="stage"><canvas id="cup3d" aria-hidden="true"></canvas><div class="fallback" id="fallback"><div class="fcup"></div></div></div>
+    <div class="copy">
+      <span class="kicker"><i id="openDot"></i><span id="openTxt">22 Ashley Road · Altrincham</span></span>
+      <h1 id="h1"><span class="w"><span>Coffee,</span></span> <span class="w"><span>cake</span></span> <span class="w"><span>&amp;</span></span> <span class="w"><span>a</span></span> <span class="w"><span><em>Portuguese</em></span></span> <span class="w"><span>touch.</span></span></h1>
+      <p>Breakfast, lunch, homemade cakes and hot drinks on Ashley Road. Pre-order mince pies by the box or book a Portuguese evening, any time.</p>
+      <div class="ctas">
+        <button class="btn terra" id="heroPies" data-step="1">Pre-order mince pies</button>
+        <button class="btn" id="heroEve">Book an evening table</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker"><div id="tick"></div></div>
+
+  <section id="menu">
+    <div class="eyebrow rv">The counter</div>
+    <h2 class="rv">What's on at <em>Coffii 22</em></h2>
+    <div class="mtabs" id="mtabs"><span class="ind"></span><button class="on" data-k="b">Breakfast</button><button data-k="l">Lunch</button><button data-k="c">Bakes</button><button data-k="d">Drinks</button></div>
+    <div class="mlist" id="mlist"></div>
+    <p class="note">Menu changes with the seasons. Ask at the counter for today's specials.</p>
+  </section>
+
+  <section id="pies" style="padding-top:10px">
+    <div class="pies rv">
+      <div class="eyebrow" style="color:var(--custard)">Homemade for Christmas</div>
+      <h2>Mince pies, <em>boxed up</em> for you.</h2>
+      <p class="lead">Five flavours made here at Coffii 22. Pick your mix, choose a day and a time, and your box is waiting at the counter.</p>
+      <div class="pgrid" id="pgrid"></div>
+      <button class="btn terra wide" id="piesBtn">Build my box</button>
+    </div>
+  </section>
+
+  <section id="specials">
+    <div class="eyebrow rv">Seasonal specials</div>
+    <h2 class="rv">Festive plates &amp; <em>warm bowls</em></h2>
+    <div class="feature">
+      <div class="fcard rv"><div class="yorkie" aria-hidden="true"></div><h3>The festive wrap</h3><p>Roast turkey, crisp potatoes, seasonal veg and all the trimmings, wrapped in a giant Yorkshire pudding.</p></div>
+      <div class="fcard rv"><div class="soup" aria-hidden="true"></div><h3>Seasonal soups &amp; salads</h3><p>Roast parsnip soup for cold Altrincham days, and specials like falafel salad with giant couscous tabouli.</p></div>
+    </div>
+  </section>
+
+  <section class="evening" id="evening">
+    <div class="tilestrip tiles"></div>
+    <div class="moon" aria-hidden="true"></div>
+    <div class="eyebrow rv" style="color:var(--custard);margin-top:18px">After hours</div>
+    <h2 class="rv">The <em>Portuguese</em><br>evening menu</h2>
+    <p class="lead rv">When the lights go low, Coffii 22 turns Portuguese. Pick an evening, tell us how many are coming and your table is held.</p>
+    <div class="lamps" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <button class="btn light rv" id="eveBtn">Book a table</button>
+  </section>
+
+  <section id="gallery">
+    <div class="eyebrow rv">Around the café</div>
+    <h2 class="rv">A little bit of <em>Lisbon</em> on Ashley Road</h2>
+    <div class="gal">
+      <div class="art a1 tiles rv"><span>The tiles</span></div>
+      <div class="art a2 rv"><span>Hot drinks</span></div>
+      <div class="art a3 rv"><span>Pie trays</span></div>
+      <div class="art a4 rv"><span>Evenings</span></div>
+    </div>
+    <p class="note">Illustrations for this preview. Your own photos would go here.</p>
+  </section>
+
+  <section id="visit">
+    <div class="eyebrow rv">Visit</div>
+    <h2 class="rv">Opening <em>hours</em></h2>
+    <div class="hours rv" id="hours"></div>
+    <div class="map rv" id="map" role="button" aria-label="Open directions"><span class="road">ASHLEY ROAD</span><div class="pin"></div></div>
+    <div class="vcard rv"><h3>22 Ashley Road</h3><p>Altrincham WA14 2DW</p><div class="vbtns"><a class="chipbtn" href="https://www.google.com/maps/search/?api=1&amp;query=22+Ashley+Road+Altrincham+WA14+2DW" target="_blank" rel="noopener">Directions</a><button class="chipbtn" id="vPies">Pre-order pies</button><button class="chipbtn" id="vEve">Book an evening</button></div></div>
+    <div class="vcard rv"><h3>Get in touch</h3><p>Example contact details for this preview: 07700 900522 · hello@example.com</p><div class="vbtns"><a class="chipbtn" href="tel:07700900522">Call</a><a class="chipbtn" href="mailto:hello@example.com">Email</a></div></div>
+  </section>
+
+  <footer>Free preview made for Coffii 22 by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged. Collection times and evening dates shown are examples; the real site would use your own diary.</footer>
+</main>
+
+<div id="owner">
+  <div class="eyebrow">Owner view · demo</div>
+  <h2 style="font-size:34px">Orders &amp; tables</h2>
+  <div class="kpis"><div class="kpi"><b id="kPies">2</b><span>pie boxes</span></div><div class="kpi"><b id="kEve">1</b><span>evening tables</span></div><div class="kpi"><b>24/7</b><span>orders open</span></div></div>
+  <div class="ofilter" id="ofilter"><button class="on" data-f="all">All</button><button data-f="pie">Mince pies</button><button data-f="eve">Evenings</button></div>
+  <div id="list"></div>
+  <p class="demo">Every request arrives with the order, the day and time, and the customer's details, ready to call, text or email in one tap. Demo only: nothing is sent or charged.</p>
+  <div style="text-align:center;margin-top:14px"><button class="btn" id="backSite">Back to the website</button></div>
+</div>
+
+<button class="ai-fab" id="aiFab" data-step="11" aria-label="Chat with the Coffii 22 assistant">Chat<i></i></button>
+<div class="ai" id="ai" role="dialog" aria-label="Demo chat"><div class="ai-h"><div><b>Coffii 22</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close chat">×</button></div><div class="ai-b" id="aiB"></div><div class="ai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('cut',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>{if(!e.target.closest||!e.target.closest('input'))e.preventDefault()});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p','a'].includes(e.key.toLowerCase())&&e.target.tagName!=='INPUT')e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)}
+
+// headline word delays
+$$('#h1 .w span').forEach((s,i)=>s.style.animationDelay=(120+i*110)+'ms');
+
+// ticker
+const T=['Breakfast','<b>✦</b>','Lunch','<b>✦</b>','Homemade cakes','<b>✦</b>','Hot drinks','<b>✦</b>','Mince pies by the box','<b>✦</b>','Portuguese evenings','<b>✦</b>','Festive wrap','<b>✦</b>'];
+$('#tick').innerHTML=T.concat(T).map(x=>`<span>${x}</span>`).join('');
+
+// opening hours (from their Instagram bio)
+const HRS={1:[8,15],2:[8,15],3:[8,15],4:[8,15],5:[9,16],6:[9,16]};
+const fmt=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+(function(){
+ const d=new Date(),dw=d.getDay(),h=d.getHours()+d.getMinutes()/60,dot=$('#openDot'),txt=$('#openTxt');
+ const rows=[['Monday to Thursday','8am to 3pm',[1,2,3,4]],['Friday & Saturday','9am to 4pm',[5,6]]];
+ $('#hours').innerHTML=rows.map(r=>`<div class="hrow ${r[2].includes(dw)?'today':''}"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
+ const o=HRS[dw];
+ if(o&&h>=o[0]&&h<o[1]){txt.textContent='Open now · until '+fmt(o[1])}
+ else{dot.classList.add('shut');let n=dw,s=0;do{n=(n+1)%7;s++}while(!HRS[n]&&s<8);
+  const today=o&&h<o[0];const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  txt.textContent='Opens '+(today?'today':names[n])+' at '+fmt(today?o[0]:HRS[n][0]);}
+})();
+
+// menu tabs
+const MENU={
+ b:[['☕','Breakfast from opening','Start the day at the counter with breakfast and a proper hot drink, from 8am Monday to Thursday and 9am on Fridays and Saturdays.','Eat in'],
+    ['🥐','Something sweet with your coffee','A slice of homemade cake or a warm mince pie to go with your morning cup.','Homemade']],
+ l:[['🎄','The festive wrap','Roast turkey, crisp potatoes, seasonal veg and trimmings in a giant Yorkshire pudding.','Seasonal'],
+    ['🥣','Roast parsnip soup','A warming seasonal soup for winter lunchtimes.','Seasonal'],
+    ['🥗','Falafel salad','With giant couscous tabouli. One of our specials.','Special']],
+ c:[['🥧','Homemade mince pies','Traditional, Almond, Ginja cherry liqueur, Apple Crumble and new Maple Pecan. Pre-order by the box.','Pre-order'],
+    ['🍰','Homemade cakes','Fresh cakes on the counter every day.','Homemade']],
+ d:[['☕','Coffee','Made fresh for eating in or taking away.','Hot drinks'],
+    ['🫖','Tea & other hot drinks','Something warm for every taste.','Hot drinks']]};
+const mt=$('#mtabs'),mind=mt.querySelector('.ind');
+function moveInd(wrap,ind){const b=wrap.querySelector('button.on');ind.style.left=b.offsetLeft+'px';ind.style.width=b.offsetWidth+'px'}
+function showMenu(k){$('#mlist').innerHTML=MENU[k].map((m,i)=>`<div class="mi" style="animation-delay:${i*70}ms"><div class="dot">${m[0]}</div><div><h3>${m[1]}</h3><p>${m[2]}</p><span class="tag">${m[3]}</span>${m[3]==='Pre-order'?' <button class="chipbtn" style="margin-left:6px;padding:5px 10px;font-size:12px" data-open="pies">Order a box</button>':''}</div></div>`).join('');
+ $$('#mlist [data-open]').forEach(b=>b.onclick=()=>openPies())}
+mt.querySelectorAll('button').forEach(b=>b.onclick=()=>{mt.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');moveInd(mt,mind);showMenu(b.dataset.k)});
+showMenu('b');
+
+// pies
+const PIES=[['Traditional','Classic fruit mince','',''],['Almond','A nutty, golden top','almond','#8a4a22'],['Ginja cherry','With Ginja cherry liqueur','','#7d1a26'],['Apple Crumble','Crumble topped','crumble','#a8662c'],['Maple Pecan','New this year','pecan','#6b3a1c']];
+$('#pgrid').innerHTML=PIES.map((p,i)=>`<div class="tilt" data-i="${i}" ${i===4?'style="grid-column:1/-1;display:flex;gap:14px;align-items:center"':''}>${i===4?'<span class="new">NEW</span>':''}<div class="pie ${p[2]}" style="${p[3]?'--fill:'+p[3]:''}"></div><div><h3>${p[0]}</h3><p>${p[1]}</p></div></div>`).join('');
+$$('.tilt').forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(RM)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*14}deg)`;c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')});
+ c.addEventListener('pointerleave',()=>c.style.transform='');
+ c.addEventListener('click',()=>openPies(+c.dataset.i));
+});
+
+// scroll reveals
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+// ===== the fix: ordering + table booking =====
+const sheet=$('#sheet'),panel=$('#panel');
+function openSheet(){sheet.classList.add('open');requestAnimationFrame(()=>requestAnimationFrame(()=>sheet.classList.add('show')))}
+function closeSheet(){sheet.classList.remove('show');setTimeout(()=>sheet.classList.remove('open'),RM?0:420)}
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet()});
+function head(lbl,pct){return `<div class="grab"></div><div class="phead"><span class="stepl">${lbl}</span><button class="xbtn" data-x aria-label="Close">×</button></div><div class="prog"><i style="width:${pct}%"></i></div>`}
+function wireX(){panel.querySelectorAll('[data-x]').forEach(b=>b.onclick=closeSheet)}
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function nextOpenDays(n){const out=[];const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+1);while(out.length<n){if(HRS[d.getDay()])out.push(new Date(d));d.setDate(d.getDate()+1)}return out}
+const lab=d=>DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];
+function slots(d){const o=HRS[d.getDay()],r=[];for(let h=o[0]+.5;h<=o[1]-.5;h+=1.5){const hh=Math.floor(h),mm=h%1?'30':'00';r.push(hh+':'+mm)}return r}
+
+let P;
+function openPies(pre){P={size:null,mix:[0,0,0,0,0],day:null,time:null};if(pre!=null)P.pre=pre;openSheet();pStep1()}
+function pStep1(){
+ panel.innerHTML=head('Mince pies · step 1 of 4',25)+`<h3>Choose your box</h3><div class="opts">
+ <button class="opt" data-n="6" data-step="2"><b>Box of 6</b>Mix any of the five flavours</button>
+ <button class="opt" data-n="12"><b>Box of 12</b>Ideal for the office or a family get-together</button></div><p class="demo">Box sizes are examples for this preview. Demo only: nothing is sent or charged.</p>`;wireX();
+ panel.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{b.classList.add('sel');P.size=+b.dataset.n;if(P.pre!=null)P.mix[P.pre]=Math.min(2,P.size);setTimeout(pStep2,260)})}
+function pStep2(){
+ const tot=()=>P.mix.reduce((a,b)=>a+b,0);
+ panel.innerHTML=head('Mince pies · step 2 of 4',50)+`<h3>Pick your flavours</h3>
+ <div class="boxbar"><span id="cnt"></span><span class="boxdots" id="bd"></span></div>
+ <button class="chipbtn" id="mixMe" data-step="3" style="margin-bottom:10px">Mix it for me</button>
+ ${PIES.map((p,i)=>`<div class="flav"><div><b>${p[0]}</b><small>${p[1]}</small></div><div class="step"><button data-m="${i}" aria-label="Less ${p[0]}">−</button><output id="o${i}">0</output><button data-p="${i}" aria-label="More ${p[0]}">+</button></div></div>`).join('')}
+ <div class="err" id="e2"></div><div class="row"><button class="btn light" id="b2">Back</button><button class="btn" id="n2" data-step="4">Next</button></div>`;wireX();
+ const upd=()=>{const t=tot();$('#cnt').textContent=t+' of '+P.size+' chosen';$('#bd').innerHTML=Array.from({length:P.size},(_,i)=>`<i class="${i<t?'f':''}"></i>`).join('');
+  P.mix.forEach((v,i)=>{$('#o'+i).textContent=v;panel.querySelector(`[data-m="${i}"]`).disabled=!v;panel.querySelector(`[data-p="${i}"]`).disabled=t>=P.size});$('#e2').textContent=''};
+ panel.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{if(tot()<P.size){P.mix[+b.dataset.p]++;upd()}});
+ panel.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const i=+b.dataset.m;if(P.mix[i]){P.mix[i]--;upd()}});
+ $('#mixMe').onclick=()=>{P.mix=[0,0,0,0,0];for(let k=0;k<P.size;k++)P.mix[k%5]++;upd()};
+ $('#b2').onclick=pStep1;
+ $('#n2').onclick=()=>{if(tot()<P.size){$('#e2').textContent='Add '+(P.size-tot())+' more to fill your box.';return}pStep3()};
+ upd()}
+function pStep3(){
+ const days=nextOpenDays(6);if(!P.day)P.day=days[0];
+ const draw=()=>{panel.innerHTML=head('Mince pies · step 3 of 4',75)+`<h3>When will you collect?</h3><p class="lbl">Day</p><div class="chips" id="dd">${days.map((d,i)=>`<button class="chip ${+d===+P.day?'sel':''}" data-d="${i}" ${i===1?'data-step="5"':''}>${DN[d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()]}</small></button>`).join('')}</div>
+ <p class="lbl">Collection time · 22 Ashley Road</p><div class="chips">${slots(P.day).map((t,i)=>`<button class="chip ${P.time===t?'sel':''} ${i>0&&(P.day.getDate()+i)%4===2?'off':''}" data-t="${t}" ${i===0?'data-step="6"':''}>${t}</button>`).join('')}</div>
+ <div class="err" id="e3"></div><div class="row"><button class="btn light" id="b3">Back</button><button class="btn" id="n3">Next</button></div>`;wireX();
+  panel.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{P.day=days[+b.dataset.d];P.time=null;draw()});
+  panel.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{P.time=b.dataset.t;panel.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('sel',x===b));$('#e3').textContent='';setTimeout(pStep4,380)});
+  $('#b3').onclick=pStep2;$('#n3').onclick=()=>{if(!P.time){$('#e3').textContent='Pick a collection time.';return}pStep4()}};
+ draw()}
+function mixText(){return P.mix.map((v,i)=>v?v+' '+PIES[i][0]:'').filter(Boolean).join(', ')}
+function details(lbl,pct,sum,onBack,onOk,okLabel){
+ panel.innerHTML=head(lbl,pct)+`<h3>Your details</h3><div class="summary">${sum}</div>
+ <label class="field"><input id="fn" placeholder="Your name" autocomplete="name" data-step="7" data-fill="Emma"></label>
+ <label class="field"><input id="fm" placeholder="Mobile" inputmode="tel" autocomplete="tel" data-step="8" data-fill="07700 900418"></label>
+ <label class="field"><input id="fe" placeholder="Email (optional)" inputmode="email" autocomplete="email"></label>
+ <div class="err" id="e4"></div><div class="row"><button class="btn light" id="b4">Back</button><button class="btn terra" id="cf" data-step="9">${okLabel}</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;wireX();
+ $('#b4').onclick=onBack;
+ $('#cf').onclick=()=>{const n=$('#fn').value.trim(),m=$('#fm').value.trim(),e=$('#fe').value.trim();
+  if(!n){$('#e4').textContent='Please add your name.';$('#fn').focus();return}
+  if(m.replace(/\D/g,'').length<10){$('#e4').textContent='Please add a mobile number so the café can reach you.';$('#fm').focus();return}
+  onOk(n,m,e)}}
+function pStep4(){
+ details('Mince pies · step 4 of 4',100,`<b>Box of ${P.size}</b>: ${mixText()}<br>Collect ${lab(P.day)} at ${P.time} · 22 Ashley Road`,pStep3,(n,m,e)=>{
+  addReq({type:'pie',title:'Box of '+P.size+' mince pies',detail:mixText(),when:lab(P.day)+' at '+P.time,name:n,mob:m,mail:e||'name@example.com',src:'Website'});
+  success('Your box is ordered!',`Box of ${P.size}: ${mixText()}.<br>Ready to collect <b>${lab(P.day)} at ${P.time}</b> from 22 Ashley Road.<br>Coffii 22 has your order and your number, ${n}.`)},'Confirm order')}
+function success(h,body){panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick"><svg viewBox="0 0 50 50"><path d="M13 26 L22 35 L38 16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>${h}</h3><p style="color:var(--muted);line-height:1.6">${body}</p><div class="row"><button class="btn light" id="sOwner" data-step="10">See Owner view</button><button class="btn" id="sDone">Done</button></div><p class="demo">Demo only: nothing is sent or charged.</p></div>`;
+ $('#sDone').onclick=closeSheet;$('#sOwner').onclick=()=>{closeSheet();showOwner()}}
+
+// Portuguese evening booking
+let E;
+function openEve(){E={party:null,day:null,time:null};openSheet();eStep1()}
+function eveDays(){const out=[];const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+1);while(out.length<4){if(d.getDay()===5||d.getDay()===6)out.push(new Date(d));d.setDate(d.getDate()+1)}return out}
+function eStep1(){
+ const days=eveDays();if(!E.day)E.day=days[0];
+ const draw=()=>{panel.innerHTML=head('Portuguese evening · step 1 of 2',50)+`<h3>Book a table</h3><p class="lbl">How many?</p><div class="chips">${[2,3,4,5,6,8].map(n=>`<button class="chip ${E.party===n?'sel':''}" data-p="${n}">${n}</button>`).join('')}</div>
+ <p class="lbl">Evening</p><div class="chips">${days.map((d,i)=>`<button class="chip ${+d===+E.day?'sel':''}" data-d="${i}">${DN[d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()]}</small></button>`).join('')}</div>
+ <p class="lbl">Time</p><div class="chips">${['18:30','19:00','19:30','20:00'].map((t,i)=>`<button class="chip ${E.time===t?'sel':''} ${(E.day.getDate()+i)%3===1?'off':''}" data-t="${t}">${t}</button>`).join('')}</div>
+ <p class="demo" style="text-align:left;margin-top:0">Evenings and times are examples; the real diary would show your own Portuguese evening dates.</p>
+ <div class="err" id="e5"></div><div class="row"><button class="btn" id="n5">Next</button></div>`;wireX();
+  panel.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{E.party=+b.dataset.p;panel.querySelectorAll('[data-p]').forEach(x=>x.classList.toggle('sel',x===b))});
+  panel.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{E.day=days[+b.dataset.d];E.time=null;draw()});
+  panel.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{E.time=b.dataset.t;panel.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('sel',x===b))});
+  $('#n5').onclick=()=>{if(!E.party){$('#e5').textContent='How many are coming?';return}if(!E.time){$('#e5').textContent='Pick a time.';return}eStep2()}};
+ draw()}
+function eStep2(){
+ details('Portuguese evening · step 2 of 2',100,`<b>Table for ${E.party}</b>, Portuguese evening<br>${lab(E.day)} at ${E.time} · 22 Ashley Road`,eStep1,(n,m,e)=>{
+  addReq({type:'eve',title:'Portuguese evening, table for '+E.party,detail:'Evening menu',when:lab(E.day)+' at '+E.time,name:n,mob:m,mail:e||'name@example.com',src:'Website'});
+  success('Your table is booked!',`Table for ${E.party} on <b>${lab(E.day)} at ${E.time}</b>.<br>Coffii 22 has your booking, ${n}. See you for the Portuguese evening.`)},'Book table')}
+
+$('#heroPies').onclick=()=>openPies();$('#piesBtn').onclick=()=>openPies();$('#vPies').onclick=()=>openPies();
+$('#heroEve').onclick=openEve;$('#eveBtn').onclick=openEve;$('#vEve').onclick=openEve;
+$('#map').onclick=()=>window.open('https://www.google.com/maps/search/?api=1&query=22+Ashley+Road+Altrincham+WA14+2DW','_blank','noopener');
+$('#logoLink').onclick=e=>{e.preventDefault();showSite();scrollTo({top:0,behavior:RM?'auto':'smooth'})};
+
+// owner view
+const od=nextOpenDays(4);
+const REQ=[
+ {type:'pie',title:'Box of 12 mince pies',detail:'4 Traditional, 4 Ginja cherry, 4 Maple Pecan',when:lab(od[1])+' at 10:30',name:'Example customer',mob:'07700 900131',mail:'name@example.com',src:'Website'},
+ {type:'eve',title:'Portuguese evening, table for 4',detail:'Evening menu',when:lab(eveDays()[0])+' at 19:00',name:'Example customer',mob:'07700 900276',mail:'name@example.com',src:'Website'},
+ {type:'pie',title:'Box of 6 mince pies',detail:'3 Almond, 3 Apple Crumble',when:lab(od[2])+' at 13:30',name:'Example customer',mob:'07700 900384',mail:'name@example.com',src:'Website'}];
+let filt='all';
+function render(){
+ const tel=m=>m.replace(/\s/g,'');
+ $('#list').innerHTML=REQ.filter(r=>filt==='all'||r.type===filt).map(r=>`<div class="req"><div class="top"><div><b>${r.title}</b><small>${r.detail}<br>${r.when} · ${r.name}<br>${r.mob} · ${r.mail}</small></div><span class="src ${r.src==='AI assistant'?'ai':''} ${r.isNew&&r.src!=='AI assistant'?'newb':''}">${r.isNew&&r.src!=='AI assistant'?'New · ':''}${r.src}</span></div>
+ <div class="acts"><a href="tel:${tel(r.mob)}">Call</a><a class="t" href="sms:${tel(r.mob)}">Text</a><a class="e" href="mailto:${r.mail}">Email</a></div></div>`).join('')||'<p class="demo">Nothing here yet.</p>';
+ $('#kPies').textContent=REQ.filter(r=>r.type==='pie').length;$('#kEve').textContent=REQ.filter(r=>r.type==='eve').length}
+function addReq(r){r.isNew=1;REQ.unshift(r);render()}
+render();
+$$('#ofilter button').forEach(b=>b.onclick=()=>{$$('#ofilter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;render()});
+const seg=$('#seg'),sind=seg.querySelector('.ind');
+function showOwner(){closeSheet();$('#tOwner').classList.add('on');$('#tSite').classList.remove('on');moveInd(seg,sind);$('#site').style.display='none';$('#owner').classList.add('on');scrollTo(0,0)}
+function showSite(){$('#tSite').classList.add('on');$('#tOwner').classList.remove('on');moveInd(seg,sind);$('#site').style.display='';$('#owner').classList.remove('on')}
+$('#tOwner').onclick=showOwner;$('#tSite').onclick=()=>{showSite();scrollTo(0,0)};$('#backSite').onclick=()=>{showSite();scrollTo(0,0)};
+function layoutInds(){moveInd(seg,sind);moveInd(mt,mind)}
+addEventListener('resize',layoutInds);document.fonts&&document.fonts.ready.then(layoutInds);layoutInds();
+
+// AI assistant demo chat (pre-written, no AI service is called)
+(function(){
+ const fab=$('#aiFab'),box=$('#ai'),body=$('#aiB');let started=false;
+ const sat=(()=>{const d=new Date();d.setDate(d.getDate()+((6-d.getDay()+7)%7||7));return d})();
+ const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const typing=()=>{const d=document.createElement('div');d.className='typing';d.innerHTML='<span></span><span></span><span></span>';body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(html,ms=850){const t=typing();await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;
+  const c=document.createElement('div');c.className='clock';c.textContent='Today 23:12';body.appendChild(c);
+  await wait(150);add('c','Hi, sorry it\'s late! Can I order a box of 6 mince pies for Saturday? Half Ginja cherry, half Maple Pecan please');
+  await bot('Not late at all, I\'m here any time. That\'s a box of 6: 3 Ginja cherry and 3 Maple Pecan, for Saturday '+sat.getDate()+' '+MN[sat.getMonth()]+'. I can have it ready at 10:00 or 13:30. Which suits you?',600);
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button data-step="12">10:00</button><button>13:30</button>';body.appendChild(q);body.scrollTop=body.scrollHeight;
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('c',b.textContent+' please');
+   await bot('Done! Your box of 6 is ordered for Saturday at '+b.textContent+'. Collect it from the counter at 22 Ashley Road. The team will see it first thing in the morning.',1000);
+   addReq({type:'pie',title:'Box of 6 mince pies',detail:'3 Ginja cherry, 3 Maple Pecan',when:lab(sat)+' at '+b.textContent,name:'Chat customer',mob:'07700 900611',mail:'name@example.com',src:'AI assistant'});
+   toast('New order from the AI assistant in Owner view')});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
+ $('#aiX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: an azulejo-glazed coffee cup on a saucer with a mince pie, steam rising
+(function(){
+ const cv=document.getElementById('cup3d'),fb=document.getElementById('fallback');
+ function fail(){cv.style.display='none';fb.classList.add('on')}
+ if(!window.THREE){fail();return}
+ let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){fail();return}
+ if(!r.getContext()){fail();return}
+ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,1,.1,100);cam.position.set(0,2.4,9.2);cam.lookAt(0,.4,0);
+ sc.add(new THREE.HemisphereLight(0xfff4e0,0x6b4a30,.75));
+ const dl=new THREE.DirectionalLight(0xffffff,.85);dl.position.set(4,7,6);sc.add(dl);
+ const rl=new THREE.DirectionalLight(0xf0b445,.35);rl.position.set(-5,2,-3);sc.add(rl);
+
+ // azulejo texture for the cup band
+ const tc=document.createElement('canvas');tc.width=512;tc.height=128;const g=tc.getContext('2d');
+ g.fillStyle='#fffaf1';g.fillRect(0,0,512,128);
+ for(let i=0;i<8;i++){const x=i*64+32,y=64;g.strokeStyle='#1d3f8f';g.lineWidth=5;g.beginPath();g.arc(x,y,20,0,Math.PI*2);g.stroke();
+  g.fillStyle='#2f5fc4';for(let k=0;k<4;k++){const a=k*Math.PI/2+Math.PI/4;g.beginPath();g.ellipse(x+Math.cos(a)*32,y+Math.sin(a)*32,9,5,a,0,Math.PI*2);g.fill()}
+  g.fillStyle='#f0b445';g.beginPath();g.arc(x,y,8,0,Math.PI*2);g.fill()}
+ g.fillStyle='#1d3f8f';g.fillRect(0,0,512,10);g.fillRect(0,118,512,10);
+ const tex=new THREE.CanvasTexture(tc);tex.wrapS=THREE.RepeatWrapping;
+
+ const group=new THREE.Group();sc.add(group);
+ const glaze=new THREE.MeshPhongMaterial({color:0xfffaf1,shininess:90,specular:0x888888,side:THREE.DoubleSide});
+ // cup body
+ const prof=[];for(let i=0;i<=20;i++){const t=i/20;prof.push(new THREE.Vector2(.85+.55*Math.pow(t,.8),t*1.6))}
+ const cup=new THREE.Mesh(new THREE.LatheGeometry(prof,64),glaze);cup.position.y=.18;group.add(cup);
+ const bandP=[];for(let i=0;i<=10;i++){const t=.35+i/10*.45;bandP.push(new THREE.Vector2((.85+.55*Math.pow(t,.8))*1.012,t*1.6))}
+ const band=new THREE.Mesh(new THREE.LatheGeometry(bandP,64),new THREE.MeshPhongMaterial({map:tex,shininess:90,specular:0x666666}));band.position.y=.18;group.add(band);
+ // coffee + crema
+ const cc=document.createElement('canvas');cc.width=cc.height=256;const c2=cc.getContext('2d');const gr=c2.createRadialGradient(128,128,10,128,128,128);gr.addColorStop(0,'#d8a66a');gr.addColorStop(.55,'#9a5f32');gr.addColorStop(1,'#4a2a16');c2.fillStyle=gr;c2.fillRect(0,0,256,256);
+ c2.strokeStyle='rgba(255,240,215,.75)';c2.lineWidth=7;c2.beginPath();c2.moveTo(128,70);c2.bezierCurveTo(70,100,90,160,128,190);c2.bezierCurveTo(166,160,186,100,128,70);c2.stroke();
+ const coffee=new THREE.Mesh(new THREE.CircleGeometry(1.33,64),new THREE.MeshPhongMaterial({map:new THREE.CanvasTexture(cc),shininess:60}));coffee.rotation.x=-Math.PI/2;coffee.position.y=1.62;group.add(coffee);
+ // handle
+ const h=new THREE.Mesh(new THREE.TorusGeometry(.42,.11,16,40,Math.PI*1.15),glaze);h.position.set(1.42,1.0,0);h.rotation.z=-Math.PI*.58;group.add(h);
+ // saucer
+ const sp=[new THREE.Vector2(0,0),new THREE.Vector2(1.2,0),new THREE.Vector2(1.5,.08),new THREE.Vector2(2.3,.2),new THREE.Vector2(2.4,.28),new THREE.Vector2(2.3,.3),new THREE.Vector2(1.5,.18),new THREE.Vector2(0,.12)];
+ const saucer=new THREE.Mesh(new THREE.LatheGeometry(sp,64),new THREE.MeshPhongMaterial({color:0x23489f,shininess:80,specular:0x555555,side:THREE.DoubleSide}));group.add(saucer);
+ const rim=new THREE.Mesh(new THREE.TorusGeometry(2.33,.05,8,80),new THREE.MeshPhongMaterial({color:0xf0b445,shininess:100}));rim.rotation.x=Math.PI/2;rim.position.y=.28;group.add(rim);
+ // mince pie on the saucer edge
+ const pie=new THREE.Group();
+ const pastry=new THREE.MeshPhongMaterial({color:0xdc9a52,shininess:20});
+ const base=new THREE.Mesh(new THREE.CylinderGeometry(.62,.5,.34,32),pastry);pie.add(base);
+ const crimp=new THREE.Mesh(new THREE.TorusGeometry(.6,.09,8,32),pastry);crimp.rotation.x=Math.PI/2;crimp.position.y=.17;pie.add(crimp);
+ const fill=new THREE.Mesh(new THREE.CylinderGeometry(.52,.52,.04,32),new THREE.MeshPhongMaterial({color:0x6a2418,shininess:70}));fill.position.y=.17;pie.add(fill);
+ const star=new THREE.Shape();for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,rr=i%2?.15:.36;i?star.lineTo(Math.cos(a)*rr,Math.sin(a)*rr):star.moveTo(Math.cos(a)*rr,Math.sin(a)*rr)}
+ const st=new THREE.Mesh(new THREE.ExtrudeGeometry(star,{depth:.06,bevelEnabled:true,bevelSize:.02,bevelThickness:.02,bevelSegments:1}),new THREE.MeshPhongMaterial({color:0xeab06a}));st.rotation.x=-Math.PI/2;st.position.y=.2;pie.add(st);
+ pie.position.set(-1.55,.48,1.05);pie.rotation.z=.08;group.add(pie);
+ // steam
+ const steam=[];const sm=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.35,depthWrite:false});
+ for(let i=0;i<14;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(.16+Math.random()*.14,12,12),sm.clone());s.userData={o:Math.random()*3,x:(Math.random()-.5)*.8};sc.add(s);steam.push(s)}
+ group.rotation.x=.12;group.position.y=-.4;
+
+ function size(){const w=cv.clientWidth,hh=cv.clientHeight;if(!w||!hh)return;r.setSize(w,hh,false);r.setPixelRatio(Math.min(1.5,devicePixelRatio));cam.aspect=w/hh;
+  cam.position.z=w<500?8.1:8.6;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();
+ let tx=0,ty=0,px=0,py=0;
+ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/80))}});
+ let t=0,visible=true;
+ new IntersectionObserver(es=>visible=es[0].isIntersecting).observe(cv);
+ let last=0;(function loop(now){requestAnimationFrame(loop);if(!visible||document.hidden||document.getElementById('sheet').classList.contains('open')||now-last<30)return;last=now;t+=RM?0:.032;
+  px+=(tx-px)*.06;py+=(ty-py)*.06;
+  group.rotation.y=t*.35+px*1.1;group.rotation.x=.12+py*.35;group.position.y=-.4+Math.sin(t*1.3)*.08;
+  steam.forEach(s=>{const k=((t*.45+s.userData.o)%3)/3;s.position.set(s.userData.x+Math.sin(t*2+s.userData.o*4)*.25*k,1.5+k*2.6+group.position.y,0);s.scale.setScalar(.6+k*1.6);s.material.opacity=.38*(1-k)*Math.min(1,k*5)});
+  r.render(sc,cam)})();
+})();
+</script>
+</body>
+</html>

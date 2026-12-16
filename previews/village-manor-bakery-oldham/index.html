@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Village Manor Bakery · Waterhead, Oldham · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Mulish:wght@400;600;800;900&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fdf6e9;--paper:#fffdf8;--crust:#f3e3c6;--blue:#2d5fa8;--navy:#1b345f;--sky:#dbe7f7;--butter:#f4c95d;--jam:#d9506e;--ink:#22252e;--muted:#6c6a66;--line:#eadfca}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Mulish',system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text;font-family:'Mulish',sans-serif}
+h1,h2,h3{font-family:'Lora',serif}
+a{color:inherit;text-decoration:none}
+button{font-family:'Mulish',sans-serif}
+.hand{font-family:'Kalam',cursive}
+/* brand protection */
+.wmwrap{position:fixed;inset:0;overflow:hidden;z-index:60;pointer-events:none}
+.wmt{position:absolute;left:-40%;top:-40%;width:180%;height:180%;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-26deg);opacity:.06;font:900 24px 'Mulish';color:var(--navy)}
+.wmt span{padding:38px 26px;white-space:nowrap}
+.badge{position:fixed;left:12px;bottom:14px;z-index:70;background:var(--navy);color:#fff;font:800 12px 'Mulish';padding:9px 14px;border-radius:30px;box-shadow:0 8px 22px rgba(27,52,95,.35);white-space:nowrap}
+.badge b{color:#ec3013}
+/* top bar */
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:rgba(253,246,233,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(45,95,168,.12)}
+.logo{display:flex;align-items:center;gap:8px;line-height:1}
+.logo svg{width:26px;height:26px;flex:none}
+.logo b{font:700 17px 'Lora';color:var(--navy);display:block}
+.logo small{font:800 9px 'Mulish';letter-spacing:2.4px;text-transform:uppercase;color:var(--blue)}
+.tabs{position:relative;display:flex;background:var(--sky);border-radius:30px;padding:4px}
+.tabs button{position:relative;z-index:1;border:0;background:none;font:800 12px 'Mulish';padding:7px 11px;border-radius:20px;cursor:pointer;color:var(--navy);transition:color .3s}
+.tabs button.on{color:#fff}
+.tabs .ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:20px;background:var(--blue);transition:all .4s cubic-bezier(.3,1.4,.5,1)}
+/* hero */
+.hero{position:relative;padding:8px 20px 34px;overflow:hidden;background:radial-gradient(120% 70% at 50% 0%,#fff 0,var(--cream) 60%)}
+.stage{position:relative;height:min(33vh,290px);margin:0 -20px}
+#cake{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cssCake{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:200px;height:170px;display:none}
+.cssCake.on{display:block}
+.cssCake .plate{position:absolute;left:-20px;right:-20px;bottom:0;height:26px;border-radius:50%;background:var(--sky);border:4px solid var(--blue)}
+.cssCake .l{position:absolute;left:0;right:0;border-radius:14px}
+.cssCake .l1{bottom:16px;height:50px;background:#e5bd83}
+.cssCake .l2{bottom:62px;height:12px;background:var(--jam)}
+.cssCake .l3{bottom:72px;height:44px;background:#e5bd83}
+.cssCake .l4{bottom:110px;height:20px;background:#fff;border-radius:14px 14px 8px 8px}
+.cssCake .st{position:absolute;bottom:126px;width:22px;height:24px;background:var(--jam);border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+.sticker{position:absolute;right:16px;top:8px;width:84px;height:84px;border-radius:50%;background:var(--butter);color:var(--navy);display:grid;place-items:center;text-align:center;font:700 15px/1.05 'Kalam';transform:rotate(12deg);box-shadow:0 8px 20px rgba(0,0,0,.12);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(372deg)}}
+.where{font:800 11px 'Mulish';letter-spacing:2.6px;text-transform:uppercase;color:var(--blue);margin:4px 0 10px;display:flex;align-items:center;gap:8px}
+.where::before{content:"";width:22px;height:2px;background:var(--blue)}
+.hero h1{font-size:clamp(40px,11.5vw,84px);line-height:1;color:var(--navy);font-weight:700}
+.hero h1 em{color:var(--jam);font-style:italic}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:4px}
+.w span{display:inline-block;transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.9,.25,1) forwards}
+@keyframes rise{to{transform:none}}
+.hero p.lead{margin:14px 0 20px;font-size:16.5px;line-height:1.55;color:#44464d;max-width:520px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;padding-right:70px}
+.btn{border:0;cursor:pointer;font:900 15px 'Mulish';padding:14px 20px;border-radius:16px;background:var(--navy);color:#fff;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 0 rgba(27,52,95,.25);transition:transform .3s cubic-bezier(.3,1.8,.5,1),box-shadow .2s}
+.btn:active{transform:translateY(4px) scale(.97);box-shadow:0 2px 0 rgba(27,52,95,.25)}
+.btn.blue{background:var(--blue)}
+.btn.jam{background:var(--jam);box-shadow:0 6px 0 rgba(170,50,80,.3)}
+.btn.line{background:var(--paper);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy),0 6px 0 rgba(27,52,95,.15)}
+.btn.sm{padding:10px 14px;font-size:13px;border-radius:12px}
+/* ticker */
+.tickwrap{overflow:hidden;padding:8px 0}
+main{overflow-x:clip}
+.ticker{background:var(--blue);color:#fff;overflow:hidden;padding:12px 0;transform:rotate(-1.5deg) scale(1.04)}
+.ticker div{display:flex;gap:26px;width:max-content;animation:run 26s linear infinite;font:700 19px 'Lora';font-style:italic;white-space:nowrap}
+.ticker i{color:var(--butter);font-style:normal}
+@keyframes run{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:52px 20px}
+.kick{font:800 11px 'Mulish';letter-spacing:2.6px;text-transform:uppercase;color:var(--jam);margin-bottom:8px}
+h2{font-size:clamp(30px,8.4vw,52px);line-height:1.04;color:var(--navy);margin-bottom:18px}
+h2 em{color:var(--blue)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* menu */
+.mtabs{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:2px solid var(--line);margin-bottom:16px}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs button{flex:none;border:0;background:none;padding:10px 12px;font:800 14px 'Mulish';color:var(--muted);cursor:pointer}
+.mtabs button.on{color:var(--navy)}
+.mtabs .bar{position:absolute;bottom:-2px;height:3px;border-radius:3px;background:var(--jam);transition:all .4s cubic-bezier(.3,1.4,.5,1)}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.item{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px;transform-style:preserve-3d;transition:transform .25s ease;overflow:hidden;cursor:pointer;text-align:left}
+.item::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.75),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.item:hover::after,.item.tilting::after{opacity:1}
+.item .art{height:78px;border-radius:14px;margin-bottom:10px;position:relative;overflow:hidden}
+.item h3{font-size:17px;color:var(--navy);line-height:1.15}
+.item p{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.item .add{margin-top:10px;display:inline-block;font:900 11px 'Mulish';letter-spacing:.8px;text-transform:uppercase;color:var(--blue)}
+/* css bakes */
+.a-bread{background:var(--sky)}
+.a-bread::before{content:"";position:absolute;left:50%;top:54%;width:96px;height:52px;transform:translate(-50%,-50%);background:#d79a55;border-radius:50px 50px 18px 18px;box-shadow:inset 0 -8px 0 #b8783a}
+.a-bread::after{content:"";position:absolute;left:50%;top:46%;width:60px;height:4px;transform:translate(-50%,0);background:repeating-linear-gradient(90deg,#f6dcb3 0 10px,transparent 10px 18px);border-radius:4px}
+.a-cake{background:#fbe3e8}
+.a-cake::before{content:"";position:absolute;left:50%;top:58%;width:84px;height:44px;transform:translate(-50%,-50%);background:linear-gradient(#fff 0 30%,#e5bd83 30% 55%,var(--jam) 55% 63%,#e5bd83 63%);border-radius:10px}
+.a-cake::after{content:"";position:absolute;left:50%;top:22%;width:16px;height:16px;transform:translateX(-50%);background:var(--jam);border-radius:50%}
+.a-roll{background:#fff0d1}
+.a-roll::before{content:"";position:absolute;left:50%;top:50%;width:62px;height:62px;transform:translate(-50%,-50%);border-radius:50%;background:repeating-radial-gradient(circle,#c98a49 0 5px,#e9bd82 5px 10px)}
+.a-pie{background:#e9eef7}
+.a-pie::before{content:"";position:absolute;left:50%;top:56%;width:92px;height:46px;transform:translate(-50%,-50%);border-radius:50%/40%;background:#d9a05f;box-shadow:inset 0 6px 0 #ebc285}
+.a-pie::after{content:"";position:absolute;left:50%;top:50%;width:36px;height:6px;transform:translate(-50%,-50%) rotate(-12deg);background:#b8783a;border-radius:4px;box-shadow:0 10px 0 #b8783a}
+.a-soup{background:#eaf3e0}
+.a-soup::before{content:"";position:absolute;left:50%;top:58%;width:84px;height:40px;transform:translate(-50%,-50%);background:var(--blue);border-radius:6px 6px 40px 40px}
+.a-soup::after{content:"";position:absolute;left:50%;top:40%;width:76px;height:12px;transform:translateX(-50%);background:#7da452;border-radius:50%}
+.a-sq{background:#f6e7cf}
+.a-sq::before{content:"";position:absolute;left:50%;top:50%;width:70px;height:50px;transform:translate(-50%,-50%) rotate(-6deg);background:linear-gradient(#5a3522 0 30%,#d39a4c 30% 62%,#e8c78f 62%);border-radius:6px}
+.a-wreath{background:#e7eefa}
+.a-wreath::before{content:"";position:absolute;left:50%;top:50%;width:70px;height:70px;transform:translate(-50%,-50%);border-radius:50%;border:16px solid #5b3a26;box-shadow:inset 0 0 0 3px #7a5036}
+.a-wreath::after{content:"";position:absolute;left:50%;top:16%;width:22px;height:12px;transform:translateX(-50%);background:var(--jam);border-radius:50% 50% 4px 4px}
+.a-tea{background:#fdf0f2}
+.a-tea::before{content:"";position:absolute;left:50%;top:56%;width:54px;height:40px;transform:translate(-50%,-50%);background:#fff;border:3px solid var(--blue);border-radius:4px 4px 26px 26px}
+.a-tea::after{content:"";position:absolute;left:calc(50% + 24px);top:44%;width:16px;height:18px;border:3px solid var(--blue);border-left:0;border-radius:0 12px 12px 0}
+/* wreath feature */
+.feature{margin:0 12px;border-radius:30px;background:var(--navy);color:#fff;padding:36px 22px;position:relative;overflow:hidden}
+.feature h2{color:#fff}
+.feature h2 em{color:var(--butter)}
+.feature p{color:#cbd6ea;line-height:1.6}
+.price{display:inline-flex;align-items:baseline;gap:6px;margin:16px 0 14px;font:700 44px 'Lora';color:var(--butter)}
+.price small{font:800 13px 'Mulish';color:#cbd6ea}
+.flav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.flav button{border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:30px;padding:9px 14px;font:800 13px 'Mulish';cursor:pointer;transition:all .25s}
+.flav button.on{background:var(--butter);color:var(--navy);border-color:var(--butter)}
+.ring{position:absolute;right:-50px;top:-50px;width:190px;height:190px;border-radius:50%;border:34px solid rgba(244,201,93,.14)}
+.notice{margin-top:18px;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);border-radius:16px;padding:12px 14px;font-size:13.5px;line-height:1.5;color:#e7edf8}
+/* tea */
+.tea{display:grid;gap:14px}
+.teacard{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px;position:relative;overflow:hidden}
+.teacard .stand{position:absolute;right:16px;top:16px;width:70px;height:90px}
+.teacard .stand i{position:absolute;left:50%;transform:translateX(-50%);height:8px;border-radius:50%;background:var(--sky);border:2px solid var(--blue)}
+.teacard .stand i:nth-child(1){top:12px;width:40px}.teacard .stand i:nth-child(2){top:40px;width:56px}.teacard .stand i:nth-child(3){top:70px;width:70px}
+.teacard .stand b{position:absolute;left:50%;top:0;bottom:6px;width:3px;background:var(--blue);transform:translateX(-50%)}
+.teacard h3{font-size:24px;color:var(--navy);padding-right:80px}
+.teacard p{color:var(--muted);line-height:1.6;margin:8px 0 16px;padding-right:10px}
+.tiers{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tiers span{background:var(--sky);color:var(--navy);font:800 12px 'Mulish';padding:6px 10px;border-radius:10px}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{aspect-ratio:1;border-radius:22px;position:relative;overflow:hidden}
+.tile .art{position:absolute;inset:0;height:auto;border-radius:0;margin:0;transform:scale(1.4)}
+.tile span{position:absolute;left:10px;bottom:10px;background:rgba(255,253,248,.92);color:var(--navy);font:800 11px 'Mulish';padding:5px 9px;border-radius:10px}
+.tile.big{grid-column:span 2;aspect-ratio:2/1}
+/* about + visit */
+.about{background:var(--crust);border-radius:30px;margin:0 12px;padding:36px 22px}
+.about p{line-height:1.65;color:#4b4740;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--paper);border-radius:12px;padding:8px 12px;font:800 13px 'Mulish';color:var(--navy)}
+.visit{display:grid;gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:18px}
+.card h3{font-size:19px;color:var(--navy);margin-bottom:8px}
+.card p{color:var(--muted);line-height:1.55;font-size:15px}
+.hours{width:100%;border-collapse:collapse;font-size:14.5px}
+.hours td{padding:6px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:800;color:var(--navy)}
+.map{height:170px;border-radius:22px;background:#e3ecf8;position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(28deg,transparent 0 46px,#fff 46px 54px),repeating-linear-gradient(-62deg,transparent 0 70px,#fff 70px 76px)}
+.map .road{position:absolute;left:-10%;right:-10%;top:58%;height:14px;background:var(--butter);transform:rotate(-8deg)}
+.map .road span{position:absolute;left:28%;top:-20px;font:800 10px 'Mulish';color:var(--navy);letter-spacing:1px}
+.pin{position:absolute;left:56%;top:36%;width:34px;height:34px;transform:translate(-50%,-50%);animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,-70%)}}
+footer{padding:36px 22px 100px;font-size:13px;color:var(--muted);text-align:center;line-height:1.7}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(27,52,95,.42);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{background:var(--cream);width:100%;max-width:560px;border-radius:28px 28px 0 0;padding:18px 18px 90px;max-height:92vh;overflow:auto;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.25,1.05)}
+.sheet.open .panel{transform:none}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.grab{width:44px;height:5px;border-radius:3px;background:#d9ccb5;margin:0 auto 12px}
+.x{border:0;background:var(--sky);color:var(--navy);width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer}
+.stepl{font:800 11px 'Mulish';letter-spacing:2px;text-transform:uppercase;color:var(--jam)}
+.panel h3{font-size:25px;color:var(--navy);margin:2px 0 12px}
+.lbl{font:800 13px 'Mulish';color:var(--muted);margin:16px 0 8px}
+.row2{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:8px;transition:border-color .2s}
+.row2.has{border-color:var(--blue)}
+.row2 b{display:block;font:700 16px 'Lora';color:var(--navy)}
+.row2 small{color:var(--muted);font-size:12.5px}
+.qty{display:flex;align-items:center;gap:8px;flex:none}
+.qty button{width:32px;height:32px;border-radius:50%;border:0;background:var(--sky);color:var(--navy);font:900 18px 'Mulish';cursor:pointer;transition:transform .2s cubic-bezier(.3,1.8,.5,1)}
+.qty button:active{transform:scale(.85)}
+.qty span{min-width:16px;text-align:center;font-weight:900}
+.subchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:2px solid var(--line);background:var(--paper);border-radius:14px;padding:9px 12px;font:800 13.5px 'Mulish';cursor:pointer;color:var(--ink);transition:transform .2s cubic-bezier(.3,1.8,.5,1)}
+.chip:active{transform:scale(.93)}
+.chip.sel{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip.off{opacity:.45;text-decoration:line-through;cursor:not-allowed;background:#f1ebe0}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.cut{margin-top:10px;background:#fff3d6;border:1px solid #f0d58e;border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.5;color:#5c4a1c}
+.field{display:block;margin-bottom:9px}
+.field input{width:100%;padding:13px 14px;border-radius:14px;border:2px solid var(--line);font-size:16px;background:var(--paper);color:var(--ink)}
+.field input:focus{outline:0;border-color:var(--blue)}
+.act{display:flex;gap:10px;margin-top:16px;align-items:center;justify-content:space-between}
+.sum{font-size:13px;color:var(--muted)}
+.demo{font-size:12px;color:var(--muted);margin-top:14px;text-align:center}
+.done{text-align:center;padding:16px 0}
+.tick{width:84px;height:84px;margin:0 auto 14px}
+.tick circle{fill:#2f9d62}
+.tick path{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:draw .6s .2s ease forwards}
+.tick svg{animation:pop .5s cubic-bezier(.3,1.7,.5,1)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(0)}}
+.receipt{background:var(--paper);border:1px dashed #cdbf9f;border-radius:16px;padding:14px;text-align:left;margin:12px 0;font-size:14px;line-height:1.7}
+.receipt b{color:var(--navy)}
+/* owner */
+#owner{display:none;padding:22px 16px 110px}
+#owner.on{display:block}
+body.own .fab,body.own .chat{display:none}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 16px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px}
+.kpi b{display:block;font:700 26px 'Lora';color:var(--navy)}
+.kpi span{font-size:11.5px;color:var(--muted);line-height:1.3;display:block}
+.bake{background:var(--navy);color:#fff;border-radius:20px;padding:16px;margin-bottom:14px}
+.bake h3{font-size:18px;margin-bottom:8px}
+.bake ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.bake li{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:800}
+.dayf{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.ord{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px;animation:slide .5s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes slide{from{opacity:0;transform:translateY(-12px)}}
+.ord .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.ord b{color:var(--navy)}
+.ord small{color:var(--muted);display:block;margin-top:3px;line-height:1.45}
+.src{flex:none;font:900 10px 'Mulish';letter-spacing:.6px;text-transform:uppercase;padding:4px 8px;border-radius:8px;background:var(--sky);color:var(--navy)}
+.src.ai{background:var(--jam);color:#fff}
+.src.new{background:#2f9d62;color:#fff}
+.contact{display:flex;gap:6px;margin-top:10px}
+.contact a{flex:1;text-align:center;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:9px 0;font:800 13px 'Mulish';color:var(--navy)}
+.contact a:active{background:var(--sky)}
+.cutbox{background:#fff3d6;border:1px solid #f0d58e;border-radius:18px;padding:14px;margin-bottom:14px;font-size:13.5px;line-height:1.5;color:#5c4a1c}
+.cutbox b{color:#3e3110}
+.empty{color:var(--muted);font-size:14px;padding:10px 2px}
+/* chat */
+.fab{position:fixed;right:14px;bottom:64px;z-index:45;width:62px;height:62px;border-radius:50%;border:0;background:var(--blue);color:#fff;font:900 13px 'Mulish';cursor:pointer;box-shadow:0 10px 26px rgba(27,52,95,.4);animation:pulse 2.2s ease-in-out infinite}
+.fab i{position:absolute;top:1px;right:1px;width:16px;height:16px;border-radius:50%;background:var(--jam);border:3px solid var(--cream)}
+@keyframes pulse{50%{box-shadow:0 10px 26px rgba(27,52,95,.4),0 0 0 11px rgba(45,95,168,.22)}}
+.chat{position:fixed;right:10px;bottom:62px;z-index:46;width:min(360px,calc(100vw - 20px));background:var(--paper);border-radius:24px;box-shadow:0 18px 50px rgba(27,52,95,.35);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.3,1.2)}
+.chat.open{transform:none;opacity:1;pointer-events:auto}
+.ch{background:var(--navy);color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ch b{font:700 16px 'Lora'}
+.ch small{display:block;font-size:11px;color:#c3d0e6}
+.ch button{background:rgba(255,255,255,.12);border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:20px;cursor:pointer}
+.cb{padding:12px;display:flex;flex-direction:column;gap:8px;min-height:220px;max-height:48vh;overflow:auto;background:var(--cream)}
+.time{align-self:center;font:800 10.5px 'Mulish';color:var(--muted);letter-spacing:1px}
+.m{max-width:84%;padding:10px 13px;border-radius:18px;font-size:14px;line-height:1.42;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:6px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:6px}
+.m.a small{display:block;font:900 9.5px 'Mulish';letter-spacing:.8px;color:var(--jam);margin-top:4px}
+.typing{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 14px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#b9b1a3;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:2px solid var(--blue);background:#fff;color:var(--blue);border-radius:14px;padding:8px 12px;font:800 13px 'Mulish';cursor:pointer}
+.cf{padding:10px 14px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);text-align:center;line-height:1.4}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-30px);opacity:0;z-index:80;background:var(--navy);color:#fff;font:800 13px 'Mulish';padding:10px 16px;border-radius:14px;transition:all .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:760px){.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:20px;padding:40px}.stage{order:2;height:440px;margin:0}section{padding:70px 40px;max-width:1100px;margin:0 auto}.feature,.about{max-width:1060px;margin-left:auto;margin-right:auto}.tea{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.w span{transform:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wmwrap"><div class="wmt" id="wmt"></div></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+<div class="toast" id="toast"></div>
+
+<nav>
+  <a class="logo" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S3 20 3 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 13 3.5C29 20 16 28 16 28z" fill="#2d5fa8"/></svg>
+    <span><b>Village Manor</b><small>Bakery · Waterhead</small></span>
+  </a>
+  <div class="tabs" id="tabs"><span class="ind" id="ind"></span><button class="on" id="tSite">Shop</button><button id="tOwner" data-step="12">Owner view</button></div>
+</nav>
+
+<main id="site">
+  <header class="hero" id="top">
+    <div class="stage">
+      <canvas id="cake" aria-hidden="true"></canvas>
+      <div class="cssCake" id="cssCake" aria-hidden="true"><div class="plate"></div><div class="l l1"></div><div class="l l2"></div><div class="l l3"></div><div class="l l4"></div><div class="st" style="left:40px"></div><div class="st" style="left:88px"></div><div class="st" style="left:136px"></div></div>
+      <div class="sticker">Pre-order<br>online now</div>
+    </div>
+    <div>
+      <div class="where">Waterhead · Oldham</div>
+      <h1 id="h1">Baked this morning, <em>saved</em> for you.</h1>
+      <p class="lead">Fresh bread, cream cakes, homemade pies and soups from your village bakery. Pick your bakes and a collection time, and it's waiting on the counter. No phone queue.</p>
+      <div class="ctas"><button class="btn jam" id="heroOrder" data-step="1">Pre-order bakes</button><button class="btn line" id="heroTea">Book afternoon tea</button></div>
+    </div>
+  </header>
+
+  <div class="tickwrap"><div class="ticker"><div id="tick"></div></div></div>
+
+  <section id="menu">
+    <div class="kick">From the ovens</div>
+    <h2 class="rv">What's on the <em>counter.</em></h2>
+    <div class="mtabs" id="mtabs"><span class="bar" id="bar"></span><button class="on" data-cat="bakery">Bakery</button><button data-cat="savoury">Pies &amp; soups</button><button data-cat="sweet">Sweet treats</button><button data-cat="seasonal">Seasonal</button></div>
+    <div class="items" id="items"></div>
+    <p class="demo" style="text-align:left">Tap any bake to add it to a pre-order.</p>
+  </section>
+
+  <div class="feature rv" id="wreath">
+    <div class="ring"></div>
+    <div class="kick" style="color:var(--butter)">Christmas special</div>
+    <h2>The brownie <em>wreath.</em></h2>
+    <p>A ring of rich brownie, finished in the flavour you choose. Made for the Christmas table, or for eating in the car on the way home.</p>
+    <div class="price">£18 <small>each</small></div>
+    <div class="flav" id="flav"><button class="on">Lotus Biscoff</button><button>Chocolate</button><button>Nutella</button><button>Bueno</button></div>
+    <button class="btn" style="background:var(--butter);color:var(--navy);box-shadow:0 6px 0 rgba(0,0,0,.25)" id="wreathBtn">Pre-order a wreath</button>
+    <div class="notice"><b>Pre-orders for 23 to 24 Dec are closed.</b> Extras will be on the counter on the day, first come first served. The online form closes those days by itself once the cut-off passes.</div>
+  </div>
+
+  <section id="tea">
+    <div class="kick">Sit in with us</div>
+    <h2 class="rv">Afternoon tea, <em>booked in a tap.</em></h2>
+    <div class="tea">
+      <div class="teacard rv"><div class="stand"><b></b><i></i><i></i><i></i></div>
+        <h3>Afternoon tea</h3>
+        <p>Sandwiches, cream cakes and sweet bakes from our own ovens, with a proper pot of tea. Choose a day, how many of you and a time.</p>
+        <div class="tiers"><span>Sandwiches</span><span>Cream cakes</span><span>Sweet bakes</span><span>Tea</span></div>
+        <button class="btn blue" id="teaBtn">Book a table</button>
+      </div>
+      <div class="teacard rv" style="background:var(--sky);border-color:#c5d6ef">
+        <h3 style="padding-right:0">Lunch in the café</h3>
+        <p>Homemade soups like vegetable or broccoli &amp; Stilton, homemade pies and fresh sandwiches. Walk in, or pre-order and collect.</p>
+        <button class="btn line" id="lunchBtn">See pies &amp; soups</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="kick">The bakehouse</div>
+    <h2 class="rv">Little things, <em>made daily.</em></h2>
+    <div class="gal">
+      <div class="tile big rv"><div class="art a-bread"></div><span>Fresh bread</span></div>
+      <div class="tile rv"><div class="art a-roll"></div><span>Cinnamon rolls</span></div>
+      <div class="tile rv"><div class="art a-cake"></div><span>Cream cakes</span></div>
+      <div class="tile rv"><div class="art a-sq"></div><span>Biscoff millionaire</span></div>
+      <div class="tile rv"><div class="art a-pie"></div><span>Homemade pies</span></div>
+    </div>
+  </section>
+
+  <div class="about rv">
+    <div class="kick">About us</div>
+    <h2>Your village bakery in <em>Waterhead.</em></h2>
+    <p>The Village Manor Bakery bakes fresh bread, cream cakes, sandwiches and homemade pies and soups at 499 to 501 Huddersfield Road. There's a café for lunch and afternoon tea, and seasonal menus for Halloween and Christmas.</p>
+    <p>With pre-orders online, customers can order the night before and you know exactly what to bake in the morning.</p>
+    <div class="chips"><span>Fresh bread</span><span>Cream cakes</span><span>Afternoon tea</span><span>Seasonal menus</span></div>
+  </div>
+
+  <section id="visit">
+    <div class="kick">Visit</div>
+    <h2 class="rv">Come and <em>see us.</em></h2>
+    <div class="visit">
+      <div class="map rv"><div class="road"><span>HUDDERSFIELD RD</span></div><svg class="pin" viewBox="0 0 32 32"><path d="M16 28S3 20 3 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 13 3.5C29 20 16 28 16 28z" fill="#d9506e"/></svg></div>
+      <div class="card rv"><h3>499 to 501 Huddersfield Rd</h3><p>Waterhead, Oldham OL4 2JG</p><div class="act" style="justify-content:flex-start"><a class="btn sm" href="tel:01616243174" id="callShop">Call the shop</a><button class="btn sm line" id="visitOrder">Pre-order</button></div></div>
+      <div class="card rv"><h3>Opening hours</h3>
+        <table class="hours"><tr><td>Tuesday to Friday</td><td>8:00 to 17:00</td></tr><tr><td>Café, Tue to Fri</td><td>8:00 to 14:30</td></tr><tr><td>Saturday</td><td>8:00 to 14:30</td></tr><tr><td>Sunday and Monday</td><td>Closed</td></tr></table>
+      </div>
+    </div>
+  </section>
+
+  <footer>Free preview made for The Village Manor Bakery by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged. Collection times are examples; the real site would use your own hours and cut-off dates.</footer>
+</main>
+
+<div id="owner">
+  <div class="kick">Owner view · demo</div>
+  <h2 style="font-size:32px">Pre-orders at the bakery</h2>
+  <div class="kpis"><div class="kpi"><b id="kOrd">4</b><span>pre-orders this week</span></div><div class="kpi"><b id="kWr">3</b><span>brownie wreaths</span></div><div class="kpi"><b>0</b><span>missed calls or messages</span></div></div>
+  <div class="bake"><h3>To bake for <span id="bakeDay">Saturday</span></h3><ul id="bakeList"></ul></div>
+  <div class="cutbox"><b>Cut-off on.</b> Christmas collection on 23 and 24 Dec closed by itself when your cut-off date passed. Customers see "extras on the counter on the day" instead of a form.</div>
+  <div class="dayf" id="dayf"></div>
+  <div id="list"></div>
+  <p class="demo">Orders come in from the website and the AI assistant with the bakes, collection time and contact details. Tap to call, text or email. Demo only: nothing is sent or charged.</p>
+</div>
+
+<button class="fab" id="fab" data-step="9" aria-label="Chat with the bakery assistant">Chat<i></i></button>
+<div class="chat" id="chat" role="dialog" aria-label="Bakery assistant"><div class="ch"><div><b>Village Manor Bakery</b><small>AI assistant · replies in seconds, day or night</small></div><button id="chatX" data-step="11" aria-label="Close chat">×</button></div><div class="cb" id="cb"></div><div class="cf">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+
+<script>
+// protection
+['contextmenu','copy','cut','dragstart','selectstart'].forEach(ev=>document.addEventListener(ev,e=>{if(!(e.target.closest&&e.target.closest('input')))e.preventDefault()}));
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p','a'].includes(e.key.toLowerCase())&&!(e.target.closest&&e.target.closest('input')))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),1800)};
+
+// headline words rise
+(function(){const h=$('#h1');let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(p=>{if(!p.trim()){f.appendChild(document.createTextNode(p));return}const w=document.createElement('span');w.className='w';const s=document.createElement('span');s.textContent=p;s.style.animationDelay=(i++*90)+'ms';w.appendChild(s);f.appendChild(w)});c.replaceWith(f)}else walk(c)})};walk(h)})();
+
+const ticks=['Fresh bread','Cream cakes','Cinnamon rolls','Homemade pies','Broccoli &amp; Stilton soup','Afternoon tea','Biscoff millionaire','Nutella brokie','Brownie wreaths'];
+$('#tick').innerHTML=[...ticks,...ticks].map(t=>`<span>${t}</span><i>♥</i>`).join('');
+
+// menu
+const MENU={
+ bakery:[['a-bread','Fresh bread','Baked every morning.','bread'],['a-cake','Cream cakes','Fresh cream, made daily.','cream'],['a-roll','Cinnamon rolls','Plain or with cream frosting.','roll'],['a-tea','Sandwiches','Freshly made for lunch.','sand']],
+ savoury:[['a-pie','Chilli con carne &amp; cheese pie','Homemade in our kitchen.','pie'],['a-soup','Vegetable soup','Homemade, by the pot.','soupv'],['a-soup','Broccoli &amp; Stilton soup','Homemade, by the pot.','soupb'],['a-tea','Afternoon tea','Book a table in the café.','TEA']],
+ sweet:[['a-sq','Biscoff millionaire','Caramel, biscuit and Biscoff.','mill'],['a-sq','Nutella brokie','Half brownie, half cookie.','brokie'],['a-roll','Cinnamon rolls','Plain or cream frosting.','roll'],['a-cake','Cream cakes','The counter favourite.','cream']],
+ seasonal:[['a-wreath','Christmas brownie wreath','£18 · Biscoff, Chocolate, Nutella or Bueno.','wreath'],['a-cake','Christmas menu','Seasonal bakes on the counter.','cream'],['a-roll','Halloween menu','Back next October.','roll'],['a-sq','Festive traybakes','Ask in the shop.','mill']]};
+function drawMenu(cat){$('#items').innerHTML=MENU[cat].map(m=>`<button class="item" data-id="${m[3]}"><div class="art ${m[0]}"></div><h3>${m[1]}</h3><p>${m[2]}</p><span class="add">${m[3]==='TEA'?'Book a table':'+ Pre-order'}</span></button>`).join('');
+ $$('#items .item').forEach((el,i)=>{el.style.opacity=0;el.style.transform='translateY(16px)';setTimeout(()=>{el.style.transition='opacity .5s,transform .5s cubic-bezier(.2,.9,.3,1.2)';el.style.opacity=1;el.style.transform=''},40+i*70);tilt(el);
+  el.onclick=()=>{if(el.dataset.id==='TEA')return openTea();openOrder(el.dataset.id)}})}
+function moveBar(b){const bar=$('#bar');bar.style.left=b.offsetLeft+'px';bar.style.width=b.offsetWidth+'px'}
+$$('#mtabs button').forEach(b=>b.onclick=()=>{$$('#mtabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');moveBar(b);drawMenu(b.dataset.cat)});
+drawMenu('bakery');requestAnimationFrame(()=>moveBar($('#mtabs button.on')));addEventListener('load',()=>moveBar($('#mtabs button.on')));
+function tilt(el){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.classList.add('tilting');el.style.transform=`perspective(600px) rotateY(${(x-.5)*12}deg) rotateX(${(.5-y)*12}deg)`;el.style.setProperty('--gx',x*100+'%');el.style.setProperty('--gy',y*100+'%')});
+ el.addEventListener('pointerleave',()=>{el.classList.remove('tilting');el.style.transform=''})}
+
+// reveals
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+// wreath flavours
+let wreathFlav='Lotus Biscoff';
+$$('#flav button').forEach(b=>b.onclick=()=>{$$('#flav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');wreathFlav=b.textContent;toast(b.textContent+' wreath selected')});
+
+// ===== pre-order flow =====
+const PRODUCTS=[
+ {id:'wreath',n:'Brownie wreath',d:'£18 each · pick a flavour',opts:['Lotus Biscoff','Chocolate','Nutella','Bueno'],price:18},
+ {id:'cream',n:'Fresh cream cake',d:'Shop price on collection'},
+ {id:'roll',n:'Cinnamon rolls',d:'Shop price on collection',opts:['Plain','Cream frosting']},
+ {id:'mill',n:'Biscoff millionaire',d:'Shop price on collection'},
+ {id:'brokie',n:'Nutella brokie',d:'Shop price on collection'},
+ {id:'pie',n:'Chilli con carne & cheese pie',d:'Shop price on collection'},
+ {id:'bread',n:'Fresh bread',d:'Shop price on collection'},
+ {id:'soupv',n:'Vegetable soup',d:'Shop price on collection'},
+ {id:'soupb',n:'Broccoli & Stilton soup',d:'Shop price on collection'},
+ {id:'sand',n:'Sandwich platter',d:'Shop price on collection'}];
+const DAYS=[['Thu 17 Dec','Thursday',0],['Fri 18 Dec','Friday',0],['Sat 19 Dec','Saturday',0],['Tue 22 Dec','Tuesday',0],['Wed 23 Dec','Wednesday',1],['Thu 24 Dec','Christmas Eve',1]];
+const TIMES={wk:['8:30','10:00','11:30','13:00','14:30','16:00'],sat:['8:30','9:00','10:00','11:30','13:00']};
+let cart={},opt={},sel={day:null,time:null};
+const sheet=$('#sheet'),panel=$('#panel');
+function openSheet(){sheet.classList.add('open')}
+function closeSheet(){sheet.classList.remove('open')}
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet()});
+function head(step,title){return `<div class="grab"></div><div class="ph"><div><div class="stepl">${step}</div><h3>${title}</h3></div><button class="x" data-close aria-label="Close">×</button></div>`}
+function wire(){panel.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeSheet)}
+function openOrder(pre){cart={};opt={};sel={day:null,time:null};if(pre&&pre!=='TEA'){cart[pre]=1;if(pre==='wreath')opt.wreath=wreathFlav}openSheet();orderStep1()}
+function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function orderStep1(){
+ panel.innerHTML=head('Pre-order · step 1 of 2','What would you like?')+PRODUCTS.map(p=>`<div class="row2 ${cart[p.id]?'has':''}" data-id="${p.id}"><div style="min-width:0"><b>${p.n}</b><small>${p.d}</small>${p.opts?`<div class="subchips">${p.opts.map((o,i)=>`<button class="chip ${opt[p.id]===o?'sel':''}" data-o="${o}" ${p.id==='wreath'&&i===0?'data-step="2"':''}>${o}</button>`).join('')}</div>`:''}</div><div class="qty"><button data-m aria-label="Less">−</button><span>${cart[p.id]||0}</span><button data-p aria-label="More">+</button></div></div>`).join('')+
+ `<div class="act"><span class="sum" id="sum"></span><button class="btn jam" id="next1" data-step="3">Choose collection</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;
+ wire();
+ const upd=()=>{panel.querySelectorAll('.row2').forEach(r=>{const id=r.dataset.id;r.querySelector('.qty span').textContent=cart[id]||0;r.classList.toggle('has',!!cart[id])});const n=count();$('#sum').textContent=n?n+(n>1?' items':' item')+' picked':'Nothing picked yet'};
+ panel.querySelectorAll('.row2').forEach(r=>{const id=r.dataset.id,p=PRODUCTS.find(x=>x.id===id);
+  r.querySelector('[data-p]').onclick=()=>{cart[id]=(cart[id]||0)+1;if(p.opts&&!opt[id]){opt[id]=p.opts[0];r.querySelector('.chip').classList.add('sel')}upd()};
+  r.querySelector('[data-m]').onclick=()=>{cart[id]=Math.max(0,(cart[id]||0)-1);if(!cart[id])delete cart[id];upd()};
+  r.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{r.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');opt[id]=c.dataset.o;if(!cart[id])cart[id]=1;upd()})});
+ upd();
+ $('#next1').onclick=()=>{if(!count()){toast('Pick at least one bake first');return}orderStep2()}}
+function timesFor(d){return d&&d.startsWith('Sat')?TIMES.sat:TIMES.wk}
+function orderStep2(){
+ panel.innerHTML=head('Pre-order · step 2 of 2','Collection and your details')+
+ `<div class="lbl">Collection day</div><div class="chips2" id="days">${DAYS.map(d=>`<button class="chip ${d[2]?'off':''} ${sel.day===d[0]?'sel':''}" data-d="${d[0]}" ${d[0].startsWith('Sat')?'data-step="4"':''}>${d[0]}</button>`).join('')}</div>
+ <div class="cut">Pre-orders for 23 to 24 Dec are closed. Extras will be on the counter on the day.</div>
+ <div class="lbl">Collection time</div><div class="chips2" id="times"></div>
+ <div class="lbl">Your details</div>
+ <label class="field"><input id="fn" placeholder="Your name" autocomplete="name" data-step="6" data-fill="Joanne"></label>
+ <label class="field"><input id="fm" placeholder="Mobile, e.g. 07700 900123" inputmode="tel"></label>
+ <label class="field"><input id="fe" placeholder="Email (optional)" inputmode="email"></label>
+ <div class="act"><button class="btn line sm" id="back">Back</button><button class="btn jam" id="conf" data-step="7">Confirm pre-order</button></div><p class="demo">Pay in the shop when you collect. Demo only: nothing is sent or charged.</p>`;
+ wire();
+ const drawTimes=()=>{$('#times').innerHTML=sel.day?timesFor(sel.day).map((t,i)=>`<button class="chip ${sel.time===t?'sel':''}" data-t="${t}" ${i===2?'data-step="5"':''}>${t}</button>`).join(''):'<span class="sum">Pick a day to see times.</span>';
+  $$('#times .chip').forEach(c=>c.onclick=()=>{$$('#times .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel.time=c.dataset.t})};
+ $$('#days .chip').forEach(c=>c.onclick=()=>{if(c.classList.contains('off')){toast('Closed for pre-orders. Extras on the counter on the day.');return}$$('#days .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel.day=c.dataset.d;sel.time=null;drawTimes()});
+ drawTimes();
+ $('#back').onclick=orderStep1;
+ $('#conf').onclick=()=>{if(!sel.day){toast('Pick a collection day');return}if(!sel.time){toast('Pick a collection time');return}
+  const name=($('#fn').value||'').trim()||'New customer';
+  const lines=Object.entries(cart).map(([id,q])=>{const p=PRODUCTS.find(x=>x.id===id);return q+' × '+p.n+(opt[id]?' ('+opt[id]+')':'')});
+  const total=(cart.wreath||0)*18;
+  addOrder({who:name,items:lines,day:sel.day,time:sel.time,src:'Website',wreaths:cart.wreath||0});
+  panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick"><svg viewBox="0 0 84 84" width="84" height="84"><circle cx="42" cy="42" r="42"/><path d="M25 43l12 12 22-24"/></svg></div><h3>Pre-order in, ${name.split(' ')[0]}!</h3><p style="color:var(--muted)">We'll have it ready for you.</p>
+  <div class="receipt">${lines.map(l=>'<div>'+l+'</div>').join('')}<div style="margin-top:6px"><b>Collect:</b> ${sel.day} at ${sel.time}</div><div><b>Where:</b> 499 to 501 Huddersfield Rd, Waterhead</div>${total?`<div><b>Brownie wreaths:</b> £${total}, pay on collection</div>`:''}</div>
+  <button class="btn" id="ok" data-step="8">Done</button><p class="demo">On the real site a confirmation and a reminder text go out by themselves. Demo only: nothing is sent or charged.</p></div>`;
+  $('#ok').onclick=closeSheet}}
+$('#heroOrder').onclick=()=>openOrder();
+$('#wreathBtn').onclick=()=>openOrder('wreath');
+$('#visitOrder').onclick=()=>openOrder();
+
+// ===== afternoon tea =====
+let tea={g:2,day:null,time:null};
+function openTea(){tea={g:2,day:null,time:null};openSheet();
+ panel.innerHTML=head('Afternoon tea','Book a table')+
+ `<div class="lbl">How many of you?</div><div class="row2" style="margin:0"><div><b id="tg">2 guests</b><small>Tables up to 8, bigger groups call us</small></div><div class="qty"><button id="gm" aria-label="Fewer">−</button><span id="gn">2</span><button id="gp" aria-label="More">+</button></div></div>
+ <div class="lbl">Day</div><div class="chips2" id="tdays">${['Thu 17 Dec','Fri 18 Dec','Sat 19 Dec','Tue 22 Dec'].map(d=>`<button class="chip" data-d="${d}">${d}</button>`).join('')}</div>
+ <div class="lbl">Time</div><div class="chips2" id="ttimes">${['12:00','12:30','13:00','13:30'].map((t,i)=>`<button class="chip ${i===1?'off':''}" data-t="${t}">${t}</button>`).join('')}</div>
+ <div class="lbl">Your details</div><label class="field"><input id="tn" placeholder="Your name"></label><label class="field"><input id="tm" placeholder="Mobile, e.g. 07700 900456" inputmode="tel"></label>
+ <div class="act"><span class="sum">Example times shown</span><button class="btn blue" id="tconf">Book table</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;
+ wire();
+ const g=d=>{tea.g=Math.min(8,Math.max(1,tea.g+d));$('#gn').textContent=tea.g;$('#tg').textContent=tea.g+(tea.g>1?' guests':' guest')};
+ $('#gm').onclick=()=>g(-1);$('#gp').onclick=()=>g(1);
+ $$('#tdays .chip').forEach(c=>c.onclick=()=>{$$('#tdays .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');tea.day=c.dataset.d});
+ $$('#ttimes .chip').forEach(c=>c.onclick=()=>{if(c.classList.contains('off')){toast('That time is fully booked');return}$$('#ttimes .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');tea.time=c.dataset.t});
+ $('#tconf').onclick=()=>{if(!tea.day||!tea.time){toast('Pick a day and a time');return}const name=($('#tn').value||'').trim()||'New customer';
+  addOrder({who:name,items:['Afternoon tea for '+tea.g],day:tea.day,time:tea.time,src:'Website',wreaths:0,tea:1});
+  panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick"><svg viewBox="0 0 84 84" width="84" height="84"><circle cx="42" cy="42" r="42"/><path d="M25 43l12 12 22-24"/></svg></div><h3>Table booked!</h3><div class="receipt"><div><b>Afternoon tea</b> for ${tea.g}</div><div>${tea.day} at ${tea.time}</div><div>499 to 501 Huddersfield Rd, Waterhead</div></div><button class="btn" id="ok2">Done</button><p class="demo">Demo only: nothing is sent or charged.</p></div>`;
+  $('#ok2').onclick=closeSheet}}
+$('#heroTea').onclick=openTea;$('#teaBtn').onclick=openTea;
+$('#lunchBtn').onclick=()=>{const b=$('#mtabs button[data-cat="savoury"]');b.click();$('#menu').scrollIntoView({behavior:'smooth'})};
+$('#callShop').addEventListener('click',()=>toast('Calling 0161 624 3174'));
+
+// ===== owner view =====
+let ORD=[
+ {who:'Example customer A',items:['2 × Brownie wreath (Chocolate)'],day:'Sat 19 Dec',time:'10:00',src:'Website',wreaths:2,tel:'07700900101'},
+ {who:'Example customer B',items:['1 × Fresh cream cake','6 × Cinnamon rolls (Cream frosting)'],day:'Sat 19 Dec',time:'8:30',src:'Website',wreaths:0,tel:'07700900102'},
+ {who:'Example customer C',items:['1 × Brownie wreath (Nutella)','2 × Chilli con carne & cheese pie'],day:'Fri 18 Dec',time:'11:30',src:'Website',wreaths:1,tel:'07700900103'},
+ {who:'Example customer D',items:['Afternoon tea for 4'],day:'Thu 17 Dec',time:'13:00',src:'Website',wreaths:0,tea:1,tel:'07700900104'}];
+let filt='Sat 19 Dec';
+function addOrder(o){o.tel=o.tel||'07700900'+(200+ORD.length);o.fresh=1;ORD.unshift(o);filt=o.day;renderOwner()}
+function renderOwner(){
+ const days=[...new Set(['Thu 17 Dec','Fri 18 Dec','Sat 19 Dec','Tue 22 Dec',...ORD.map(o=>o.day)])];
+ $('#dayf').innerHTML=days.map(d=>`<button class="chip ${d===filt?'sel':''}" data-d="${d}">${d}</button>`).join('');
+ $$('#dayf .chip').forEach(c=>c.onclick=()=>{filt=c.dataset.d;renderOwner()});
+ const list=ORD.filter(o=>o.day===filt);
+ $('#list').innerHTML=list.length?list.map(o=>`<div class="ord"><div class="top"><div><b>${o.who}</b><small>${o.items.join('<br>')}</small><small>${o.tea?'Table':'Collect'}: ${o.day} at ${o.time}</small></div><span class="src ${o.src==='AI assistant'?'ai':(o.fresh?'new':'')}">${o.src==='AI assistant'?'AI assistant':(o.fresh?'New · Website':'Website')}</span></div><div class="contact"><a href="tel:${o.tel}">Call</a><a href="sms:${o.tel}">Text</a><a href="mailto:name@example.com">Email</a></div></div>`).join(''):'<p class="empty">No pre-orders for this day yet.</p>';
+ $('#kOrd').textContent=ORD.length;$('#kWr').textContent=ORD.reduce((a,o)=>a+(o.wreaths||0),0);
+ const name=DAYS.find(d=>d[0]===filt);$('#bakeDay').textContent=name?name[1]:filt;
+ const tally={};list.forEach(o=>{if(o.tea)return;o.items.forEach(l=>{const m=l.match(/^(\d+) × (.*)$/);if(m)tally[m[2]]=(tally[m[2]]||0)+ +m[1]})});
+ const t=Object.entries(tally);$('#bakeList').innerHTML=t.length?t.map(([k,v])=>`<li>${v} × ${k}</li>`).join(''):'<li>Nothing to pre-bake</li>';
+ $$('#list .contact a').forEach(a=>a.addEventListener('click',()=>toast(a.textContent+' opens on your phone')))}
+renderOwner();
+const tS=$('#tSite'),tO=$('#tOwner'),ind=$('#ind');
+function moveInd(b){ind.style.left=b.offsetLeft+'px';ind.style.width=b.offsetWidth+'px'}
+requestAnimationFrame(()=>moveInd(tS));addEventListener('load',()=>moveInd($('#tabs button.on')));addEventListener('resize',()=>moveInd($('#tabs button.on')));
+tO.onclick=()=>{closeSheet();tO.classList.add('on');tS.classList.remove('on');moveInd(tO);$('#site').style.display='none';$('#owner').classList.add('on');document.body.classList.add('own');scrollTo(0,0)};
+tS.onclick=()=>{tS.classList.add('on');tO.classList.remove('on');moveInd(tS);$('#site').style.display='';$('#owner').classList.remove('on');document.body.classList.remove('own');scrollTo(0,0)};
+$('.logo').addEventListener('click',e=>{if($('#owner').classList.contains('on')){e.preventDefault();tS.click()}});
+
+// ===== demo AI chat (pre-written; no AI service is called) =====
+(function(){
+ const fab=$('#fab'),box=$('#chat'),body=$('#cb');let started=false;
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ const add=(cls,html)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ async function bot(html,ms){const t=add('typing','<span></span><span></span><span></span>');await wait(ms);t.remove();add('m a',html+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;
+  add('time','TONIGHT · 23:48');
+  add('m c','Hiya, sorry it\'s late! Can I order a brownie wreath for Saturday? Biscoff if you\'ve got it');
+  await bot('No need to be sorry, I\'m here day and night. A Lotus Biscoff brownie wreath is £18. I can have it ready on Saturday at 9:00 or 11:30. Which suits you?',600);
+  const q=add('qr','<button data-step="10">Sat 9:00</button><button>Sat 11:30</button>');
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('m c',b.textContent);
+   const t=b.textContent.split(' ')[1];
+   await bot('Done! One Lotus Biscoff brownie wreath for Saturday at '+t+'. Pay when you collect at Huddersfield Road. We\'ll text you a reminder on Friday 💙',650);
+   ORD.unshift({who:'Late-night customer',items:['1 × Brownie wreath (Lotus Biscoff)'],day:'Sat 19 Dec',time:t,src:'AI assistant',wreaths:1,tel:'07700900321'});filt='Sat 19 Dec';renderOwner()});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.visibility='hidden';if(!started)run()};
+ $('#chatX').onclick=()=>{box.classList.remove('open');fab.style.visibility=''};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: a strawberry cream sponge on a blue-rimmed plate
+(function(){
+ const cv=document.getElementById('cake'),fb=document.getElementById('cssCake');
+ const fallback=()=>{cv.style.display='none';fb.classList.add('on')};
+ if(!window.THREE){fallback();return}
+ let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});}catch(e){fallback();return}
+ if(!r.getContext()){fallback();return}
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,1,.1,100);cam.position.set(0,4.2,9.5);cam.lookAt(0,.6,0);
+ sc.add(new THREE.HemisphereLight(0xfff6e6,0xbcd0ee,.85));
+ const dl=new THREE.DirectionalLight(0xffffff,.75);dl.position.set(4,8,6);sc.add(dl);
+ const rim=new THREE.DirectionalLight(0x9fbef0,.35);rim.position.set(-6,2,-4);sc.add(rim);
+ const g=new THREE.Group();sc.add(g);
+ const mat=(c,s=20)=>new THREE.MeshPhongMaterial({color:c,shininess:s});
+ const cyl=(rt,rb,h,c,y,s)=>{const m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,48),mat(c,s));m.position.y=y;g.add(m);return m};
+ // plate
+ cyl(3.0,2.7,.16,0x2d5fa8,-.08,60);cyl(2.75,2.6,.18,0xfdfaf2,-.02,80);
+ // sponge, jam, cream, sponge, cream top
+ cyl(2,2,.75,0xe2b47a,.45,8);
+ cyl(2.02,2.02,.12,0xd9506e,.88,40);
+ cyl(2.03,2.03,.16,0xfffaf0,1.02,30);
+ cyl(2,2,.75,0xe2b47a,1.47,8);
+ cyl(2.04,2.04,.22,0xfffbf3,1.95,40);
+ // jam drips on the side
+ for(let i=0;i<10;i++){const a=i/10*Math.PI*2,h=.18+Math.random()*.25;const d=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,h,8),mat(0xfffbf3,40));d.position.set(Math.cos(a)*2.04,1.85-h/2,Math.sin(a)*2.04);g.add(d)}
+ // piped cream swirls around the rim
+ for(let i=0;i<14;i++){const a=i/14*Math.PI*2;const s=new THREE.Mesh(new THREE.ConeGeometry(.24,.42,10),mat(0xffffff,50));s.position.set(Math.cos(a)*1.65,2.26,Math.sin(a)*1.65);s.rotation.y=a;g.add(s);
+  const b=new THREE.Mesh(new THREE.SphereGeometry(.22,16,12),mat(0xffffff,50));b.position.set(Math.cos(a)*1.65,2.12,Math.sin(a)*1.65);b.scale.y=.6;g.add(b)}
+ // strawberries
+ const berry=(x,z,rot)=>{const s=new THREE.Group();const body=new THREE.Mesh(new THREE.SphereGeometry(.32,20,16),mat(0xd9384f,90));body.scale.set(1,1.25,1);s.add(body);
+  const leaf=new THREE.Mesh(new THREE.ConeGeometry(.2,.12,6),mat(0x5f9b46,10));leaf.position.y=.4;leaf.rotation.x=Math.PI;s.add(leaf);
+  s.position.set(x,2.42,z);s.rotation.z=rot;g.add(s)};
+ berry(0,0,0);berry(.7,.4,.4);berry(-.65,.45,-.3);berry(.1,-.75,.2);
+ // blue heart topper
+ const hs=new THREE.Shape();hs.moveTo(0,-.35);hs.bezierCurveTo(-.6,.05,-.35,.55,0,.25);hs.bezierCurveTo(.35,.55,.6,.05,0,-.35);
+ const heart=new THREE.Mesh(new THREE.ExtrudeGeometry(hs,{depth:.12,bevelEnabled:true,bevelSize:.04,bevelThickness:.04,bevelSegments:3}),mat(0x2d5fa8,90));heart.position.set(0,3.05,0);heart.scale.setScalar(1.15);g.add(heart);
+ const pick=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,.6,6),mat(0xf4c95d,40));pick.position.set(0,2.75,.05);g.add(pick);
+ // sugar sprinkles floating
+ const dots=[];for(let i=0;i<26;i++){const d=new THREE.Mesh(new THREE.SphereGeometry(.05+Math.random()*.05,8,8),mat([0xf4c95d,0x2d5fa8,0xd9506e,0xffffff][i%4],60));d.position.set((Math.random()-.5)*8,Math.random()*5,(Math.random()-.5)*4-1);d.userData=Math.random()*6;sc.add(d);dots.push(d)}
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);r.setPixelRatio(Math.min(1.75,devicePixelRatio));cam.aspect=w/h;cam.updateProjectionMatrix();const f=w<420?1.02:1.15;g.scale.setScalar(f*.92);g.position.y=-.35}
+ addEventListener('resize',size);size();
+ let tx=0,ty=0,cx=0,cy=0;
+ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/60))}});
+ let vis=true;new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(cv);
+ let t=0;(function loop(){requestAnimationFrame(loop);if(!vis||document.hidden||document.getElementById('sheet').classList.contains('open')||document.getElementById('owner').classList.contains('on'))return;t+=.016;cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;
+  g.rotation.y=(reduce?0:t*.35)+cx*.9;g.rotation.x=cy*.25;heart.rotation.y=-g.rotation.y+Math.sin(t)*.3;
+  if(!reduce){g.position.y=-.35+Math.sin(t*1.4)*.06;dots.forEach(d=>{d.position.y-=.008;d.position.x+=Math.sin(t+d.userData)*.003;if(d.position.y<-.5)d.position.y=5})}
+  r.render(sc,cam)})();
+})();
+</script>
+</body>
+</html>

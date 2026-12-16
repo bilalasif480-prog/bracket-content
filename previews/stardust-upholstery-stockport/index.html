@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a1430">
+<title>Stardust Upholstery · Manchester &amp; Cheshire · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2a1430;--plum2:#3d1d45;--velvet:#5a2a63;--rose:#e7b3b0;--blush:#f7e6e1;--gold:#d8b26e;--gold2:#f1d9a4;--cream:#fbf6f0;--ink:#1c1220;--mut:#7a6b77;--ln:#eadbd6;--ok:#2f9a6a;--spring:cubic-bezier(.25,1.6,.45,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;line-height:1.5}
+input,textarea{-webkit-user-select:text;user-select:text;font:inherit;color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:inherit}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:-.3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hid{display:none!important}
+/* branding */
+.wmt{position:fixed;inset:-30%;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-28deg);opacity:.055;font:800 22px Manrope;color:var(--ink)}
+.wmt span{padding:44px 26px;white-space:nowrap}
+.badge{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:70;background:var(--ink);color:#fff;font:700 12.5px Manrope;padding:9px 15px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);white-space:nowrap;text-decoration:none;border:1px solid rgba(216,178,110,.4)}
+.badge b{color:#ec3013}
+body.sheet-open .badge{bottom:auto;top:10px;transition:top .3s}
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:rgba(42,20,48,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(216,178,110,.25)}
+.logo{display:flex;align-items:center;gap:9px;font:600 21px 'Cormorant Garamond';line-height:1}
+.logo small{display:block;font:600 10px Manrope;letter-spacing:2px;text-transform:uppercase;color:var(--gold2);margin-top:3px}
+.star{width:26px;height:26px;flex:none}
+.tabs{position:relative;display:flex;background:rgba(255,255,255,.1);border-radius:30px;padding:3px}
+.tabs button{position:relative;z-index:1;font:700 12px Manrope;padding:7px 11px;border-radius:20px;color:#e9dbe9;transition:color .3s}
+.tabs button.on{color:var(--plum)}
+.tabs i{position:absolute;top:3px;bottom:3px;left:3px;border-radius:20px;background:var(--gold2);transition:all .45s var(--spring)}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 52px);background:radial-gradient(120% 80% at 70% 20%,#6b3374 0,#3d1d45 40%,#2a1430 75%);color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:22px 20px 96px}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px);pointer-events:none}
+#chair{position:relative;width:100%;height:min(40vh,330px);display:block;touch-action:pan-y}
+.fallback{position:relative;height:min(40vh,330px);display:grid;place-items:center}
+.fallback svg{width:70%;max-width:280px;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(-6px)}}
+.kicker{position:relative;font:700 11px Manrope;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);display:flex;align-items:center;gap:8px}
+.kicker:before{content:"";width:22px;height:1px;background:var(--gold)}
+.hero h1{position:relative;font-size:clamp(44px,12.5vw,86px);line-height:.95;margin:8px 0 12px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.hero h1 .w span{display:inline-block;transform:translateY(105%);animation:rise .9s var(--spring) forwards}
+.hero h1 em{font-style:italic;color:var(--rose)}
+@keyframes rise{to{transform:none}}
+.hero p{position:relative;max-width:520px;color:#ead9ea;font-size:16px;margin-bottom:20px}
+.cta{position:relative;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 15px Manrope;padding:14px 19px;border-radius:40px;background:var(--gold2);color:var(--plum);text-decoration:none;transition:transform .35s var(--spring),box-shadow .3s;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.btn:active{transform:scale(.93)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px dashed rgba(241,217,164,.7);box-shadow:none}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.full{width:100%}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.sparkle{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(241,217,164,.8);animation:tw 3s ease-in-out infinite;pointer-events:none}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+/* ticker */
+.tick{background:var(--gold2);color:var(--plum);overflow:hidden;white-space:nowrap;padding:12px 0;font:italic 600 21px 'Cormorant Garamond';border-top:2px dashed var(--plum2);border-bottom:2px dashed var(--plum2)}
+.tick div{display:inline-block;animation:run 30s linear infinite}
+.tick span:after{content:"✦";margin:0 18px;font-style:normal;font-size:14px;color:var(--velvet)}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:56px 20px 0}
+.eyebrow{font:800 11px Manrope;letter-spacing:3px;text-transform:uppercase;color:var(--velvet);margin-bottom:6px}
+h2{font-size:clamp(34px,9vw,56px);line-height:1;margin-bottom:12px;color:var(--plum)}
+.lead{color:var(--mut);font-size:15.5px;margin-bottom:20px;max-width:560px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .9s var(--spring)}
+.rv.in{opacity:1;transform:none}
+/* services: stitched tilt cards */
+.svcs{display:grid;gap:14px;perspective:900px}
+.svc{position:relative;background:#fff;border-radius:22px;padding:20px 18px 18px 78px;box-shadow:0 10px 26px rgba(42,20,48,.08);transform-style:preserve-3d;transition:transform .3s;text-align:left;width:100%;overflow:hidden}
+.svc:before{content:"";position:absolute;inset:7px;border:1.5px dashed var(--ln);border-radius:16px;pointer-events:none}
+.svc .gl{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(241,217,164,.45),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.svc:hover .gl,.svc.tilt .gl{opacity:1}
+.svc .ic{position:absolute;left:16px;top:18px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--velvet),var(--plum));}
+.svc .ic svg{width:28px;height:28px;stroke:var(--gold2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:24px;color:var(--plum);line-height:1.1}
+.svc p{color:var(--mut);font-size:14px;margin-top:4px}
+.svc .go{display:inline-block;margin-top:10px;font:800 12px Manrope;color:var(--velvet);letter-spacing:.5px}
+/* before / after */
+.ba-wrap{background:var(--plum);border-radius:28px;padding:16px;color:#fff;box-shadow:0 20px 50px rgba(42,20,48,.25)}
+.pieces{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.pieces::-webkit-scrollbar{display:none}
+.pieces button{flex:none;font:700 13px Manrope;padding:9px 13px;border-radius:20px;background:rgba(255,255,255,.1);color:#ecdcec;transition:all .35s var(--spring)}
+.pieces button.on{background:var(--gold2);color:var(--plum);transform:scale(1.04)}
+.ba{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;touch-action:none;cursor:ew-resize;background:#f4ece4}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .before{clip-path:inset(0 50% 0 0)}
+.ba .lab{position:absolute;top:12px;font:800 11px Manrope;letter-spacing:2px;text-transform:uppercase;padding:6px 10px;border-radius:14px;z-index:3}
+.ba .lb1{left:12px;background:rgba(28,18,32,.75);color:#fff}
+.ba .lb2{right:12px;background:var(--gold2);color:var(--plum)}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;z-index:2;box-shadow:0 0 12px rgba(0,0,0,.3)}
+.ba .handle b{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;color:var(--plum);display:grid;place-items:center;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.ba-cap{margin-top:14px}
+.ba-cap h3{font-size:26px;color:var(--gold2);line-height:1.1}
+.ba-cap p{color:#e2d0e2;font-size:14.5px;margin-top:4px}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+.ba-wrap .note{color:#bda9bd}
+/* process */
+.steps{counter-reset:s;display:grid;gap:12px}
+.stp{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:16px;border-radius:20px;background:var(--blush)}
+.stp:before{counter-increment:s;content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:600 28px 'Cormorant Garamond';background:var(--plum);color:var(--gold2);border:2px dashed var(--gold)}
+.stp h3{font-size:22px;color:var(--plum);line-height:1.1}
+.stp p{font-size:14px;color:var(--mut)}
+/* areas */
+.area{display:grid;gap:14px}
+.mapc{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#f3e6ee,#efe2d6);aspect-ratio:4/3}
+.mapc svg{width:100%;height:100%;display:block}
+.ring{transform-origin:200px 160px;animation:pulse 3s ease-out infinite}
+@keyframes pulse{from{transform:scale(.4);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 13.5px Manrope;padding:10px 14px;border-radius:18px;background:#fff;border:1.5px solid var(--ln);transition:all .3s var(--spring)}
+.chip.sel{background:var(--plum);color:#fff;border-color:var(--plum);transform:scale(1.03)}
+.chip.off{opacity:.35;text-decoration:line-through;pointer-events:none}
+.areamsg{font-size:14px;color:var(--velvet);font-weight:700;min-height:22px}
+/* quote banner */
+.qband{margin:56px 14px 0;border-radius:30px;background:radial-gradient(90% 120% at 10% 0,var(--velvet),var(--plum));color:#fff;padding:34px 22px;position:relative;overflow:hidden}
+.qband:after{content:"";position:absolute;inset:9px;border:1.5px dashed rgba(241,217,164,.45);border-radius:22px;pointer-events:none}
+.qband h2{color:#fff}
+.qband p{color:#e8d6e8;margin-bottom:18px}
+.contact{display:grid;gap:12px}
+.card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 8px 22px rgba(42,20,48,.06)}
+.card h3{font-size:22px;color:var(--plum)}
+.card p{color:var(--mut);font-size:14.5px}
+.card a{font-weight:700;color:var(--velvet)}
+footer{padding:44px 22px 96px;font-size:13px;color:var(--mut);text-align:center;line-height:1.7}
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(28,18,32,.55);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;width:100%;max-width:560px;max-height:92vh;overflow:auto;background:var(--cream);border-radius:28px 28px 0 0;z-index:51;transform:translate(-50%,105%);transition:transform .5s cubic-bezier(.2,.9,.25,1.1);padding:12px 18px 96px}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:44px;height:5px;border-radius:3px;background:#d9c9cf;margin:0 auto 12px}
+.sh-top{display:flex;justify-content:space-between;align-items:center}
+.sh-top small{font:800 11px Manrope;letter-spacing:2px;text-transform:uppercase;color:var(--velvet)}
+.x{width:36px;height:36px;border-radius:50%;background:#efe4e6;font-size:20px;line-height:1}
+.bar{height:5px;border-radius:4px;background:#eadfe2;margin:10px 0 14px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--velvet),var(--gold));transition:width .5s var(--spring)}
+.sheet h3{font-size:28px;color:var(--plum);line-height:1.05;margin-bottom:4px}
+.lbl{display:block;font-weight:800;font-size:13.5px;margin:16px 0 8px}
+.items{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.it{background:#fff;border:1.5px solid var(--ln);border-radius:16px;padding:12px;text-align:left;font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;transition:all .3s var(--spring)}
+.it svg{width:26px;height:26px;flex:none;stroke:var(--velvet);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.it.sel{border-color:var(--plum);background:var(--blush);transform:scale(1.03)}
+.up{display:flex;gap:12px;align-items:center;width:100%;background:#fff;border:2px dashed #cdb7c2;border-radius:16px;padding:14px;text-align:left;font-weight:800}
+.up small{display:block;font-weight:500;color:var(--mut);font-size:12.5px}
+.up .pl{width:40px;height:40px;border-radius:12px;background:var(--plum);color:var(--gold2);display:grid;place-items:center;font-size:24px;flex:none}
+.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.th{position:relative;width:64px;height:64px;border-radius:12px;overflow:hidden;animation:pop .45s var(--spring)}
+.th svg{width:100%;height:100%}
+.th button{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:rgba(28,18,32,.75);color:#fff;font-size:12px;line-height:1}
+@keyframes pop{from{transform:scale(0)}}
+.opts{display:grid;gap:8px}
+.opt{background:#fff;border:1.5px solid var(--ln);border-radius:16px;padding:13px 14px;text-align:left;font-size:13.5px;color:var(--mut);transition:all .3s var(--spring)}
+.opt b{display:block;font-size:15px;color:var(--ink)}
+.opt.sel{border-color:var(--plum);background:var(--blush)}
+.sw{display:flex;gap:10px;flex-wrap:wrap}
+.sw button{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);transition:transform .35s var(--spring)}
+.sw button.sel{transform:scale(1.12);box-shadow:0 0 0 3px var(--cream),0 0 0 5px var(--plum)}
+.swl{font-size:13px;color:var(--mut);margin-top:6px;min-height:20px}
+.field{display:block;margin-bottom:10px}
+.field input,.field textarea{width:100%;padding:14px;border-radius:14px;border:1.5px solid var(--ln);font-size:16px;background:#fff}
+.field textarea{min-height:70px;resize:vertical}
+.row{display:flex;gap:10px;margin-top:16px}
+.row .btn{flex:1}
+.back{background:#efe4e6;color:var(--plum);box-shadow:none;flex:0 0 auto!important}
+.demo{font-size:12px;color:#6b4a14;background:#f8ecd2;border-radius:12px;padding:9px 12px;margin-top:14px}
+.err{color:#b3261e;font-size:13px;font-weight:700;min-height:18px;margin-top:6px}
+.done{text-align:center;padding:6px 0}
+.tk{width:86px;height:86px;display:block;margin:6px auto 10px}
+.tk circle{fill:none;stroke:var(--ok);stroke-width:4;stroke-dasharray:252;stroke-dashoffset:252;animation:dr .7s forwards}
+.tk path{fill:none;stroke:var(--ok);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:dr .5s .5s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.sum{background:#fff;border-radius:16px;padding:14px 16px;text-align:left;font-size:14px;line-height:1.75;margin:12px 0;overflow-wrap:anywhere}
+.sum b{color:var(--plum)}
+/* owner */
+#owner{padding:26px 18px 110px;min-height:80vh}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 18px}
+.kpi{background:#fff;border-radius:16px;padding:12px;box-shadow:0 6px 16px rgba(42,20,48,.06)}
+.kpi b{display:block;font:600 30px 'Cormorant Garamond';color:var(--plum);line-height:1}
+.kpi span{font-size:11.5px;color:var(--mut)}
+.rq{background:#fff;border-radius:20px;padding:15px;margin-bottom:12px;box-shadow:0 8px 20px rgba(42,20,48,.07)}
+.rq.new{outline:2.5px solid var(--gold);animation:pop .5s var(--spring)}
+.rq-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.rq-h b{font:600 21px 'Cormorant Garamond';color:var(--plum);line-height:1.1}
+.rq-h small{display:block;color:var(--mut);font-size:12.5px}
+.src{flex:none;font:800 10.5px Manrope;letter-spacing:.5px;text-transform:uppercase;padding:5px 8px;border-radius:10px;background:var(--blush);color:var(--velvet)}
+.src.ai{background:var(--plum);color:var(--gold2)}
+.rq ul{list-style:none;font-size:13.5px;color:#4b3e49;margin:10px 0;display:grid;gap:3px}
+.rq .ths{display:flex;gap:6px;margin:8px 0}
+.rq .ths span{width:40px;height:40px;border-radius:10px;overflow:hidden;display:block}
+.rq .ths svg{width:100%;height:100%}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.acts a{text-align:center;text-decoration:none;font:800 13.5px Manrope;padding:11px 0;border-radius:14px;background:var(--plum);color:#fff;transition:transform .3s var(--spring)}
+.acts a:active{transform:scale(.93)}
+.acts a+a{background:#efe4e6;color:var(--plum)}
+/* chat */
+.fab{position:fixed;right:16px;bottom:64px;z-index:45;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--velvet),var(--plum));color:var(--gold2);font:800 13px Manrope;box-shadow:0 10px 26px rgba(42,20,48,.4);animation:fp 2.4s ease-in-out infinite;border:1.5px dashed rgba(241,217,164,.6)}
+.fab i{position:absolute;top:2px;right:2px;width:15px;height:15px;border-radius:50%;background:#ec3013;border:3px solid var(--cream)}
+@keyframes fp{50%{box-shadow:0 10px 26px rgba(42,20,48,.4),0 0 0 11px rgba(216,178,110,.3)}}
+.chat{position:fixed;right:10px;bottom:62px;z-index:46;width:min(370px,calc(100vw - 20px));background:#fff;border-radius:24px;box-shadow:0 20px 56px rgba(28,18,32,.4);overflow:hidden;transform:scale(.6) translateY(40px);transform-origin:bottom right;opacity:0;pointer-events:none;transition:all .38s var(--spring)}
+.chat.on{transform:none;opacity:1;pointer-events:auto}
+.ch-h{background:linear-gradient(135deg,var(--velvet),var(--plum));color:#fff;padding:13px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ch-h b{font:600 20px 'Cormorant Garamond';display:block;line-height:1.1}
+.ch-h small{font-size:11px;color:#e3cfe3}
+.ch-h button{color:#fff;font-size:22px;width:34px;height:34px}
+.ch-b{padding:12px;display:flex;flex-direction:column;gap:8px;min-height:250px;max-height:50vh;overflow:auto;background:var(--cream)}
+.tm{align-self:center;font-size:11px;color:var(--mut);background:#efe4e6;padding:3px 10px;border-radius:10px}
+.m{max-width:84%;padding:10px 13px;border-radius:18px;font-size:14px;line-height:1.4;animation:pop .3s ease}
+.m.c{align-self:flex-end;background:var(--plum);color:#fff;border-bottom-right-radius:6px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid var(--ln);border-bottom-left-radius:6px}
+.m.a small{display:block;font-size:10px;color:var(--velvet);font-weight:800;letter-spacing:.5px;margin-top:4px}
+.m .pics{display:flex;gap:5px;margin-bottom:5px}
+.m .pics span{width:58px;height:58px;border-radius:10px;overflow:hidden;display:block}
+.m .pics svg{width:100%;height:100%}
+.typing{align-self:flex-start;background:#fff;border:1px solid var(--ln);border-radius:18px;padding:10px 14px}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#c3b0bd;animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;align-self:flex-end}
+.qr button{border:1.5px solid var(--plum);background:#fff;border-radius:16px;padding:8px 12px;font:800 13px Manrope;color:var(--plum)}
+.ch-f{padding:10px 14px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--ln);text-align:center}
+.toast{position:fixed;left:50%;top:68px;transform:translate(-50%,-24px);opacity:0;background:var(--ink);color:#fff;padding:11px 16px;border-radius:14px;font-weight:700;font-size:13px;z-index:90;transition:all .45s var(--spring);pointer-events:none;max-width:86vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,1fr)}.area,.contact{grid-template-columns:1fr 1fr}section,.qband{max-width:1000px;margin-left:auto;margin-right:auto}.ba-wrap{max-width:560px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .w span{transform:none}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt" aria-hidden="true"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+<div class="toast" id="toast"></div>
+
+<nav>
+  <div class="logo"><svg class="star" viewBox="0 0 24 24"><path d="M12 1l2.6 7.2L22 9l-5.8 4.6L18 21l-6-4.2L6 21l1.8-7.4L2 9l7.4-.8z" fill="#f1d9a4"/></svg><div>Stardust<small>Upholstery</small></div></div>
+  <div class="tabs" id="tabs"><i id="tabI"></i><button class="on" id="tSite">Website</button><button id="tOwner">Owner view</button></div>
+</nav>
+
+<main id="site">
+  <header class="hero" id="hero">
+    <div class="kicker">Stockport · Manchester &amp; Cheshire</div>
+    <canvas id="chair" aria-hidden="true"></canvas>
+    <h1 id="h1"></h1>
+    <p>Modern upholstery and reupholstery for homes and businesses. Send a few photos of your piece, choose your fabric and pick a collection day. We'll come back with your quote.</p>
+    <div class="cta"><button class="btn" id="qTop" data-step="1">Request a quote</button><a class="btn ghost" href="#work">See our work</a></div>
+  </header>
+
+  <div class="tick" aria-hidden="true"><div id="tickT"></div></div>
+
+  <section id="services" class="rv">
+    <div class="eyebrow">What we do</div>
+    <h2>Stitched with care, start to finish.</h2>
+    <p class="lead">From a bare frame to a finished seat, for your living room or your business.</p>
+    <div class="svcs" id="svcs"></div>
+  </section>
+
+  <section id="work" class="rv">
+    <div class="eyebrow">Before &amp; after</div>
+    <h2>Drag to see the difference.</h2>
+    <p class="lead">Some of our recent pieces. Pick one, then slide.</p>
+    <div class="ba-wrap">
+      <div class="pieces" id="pieces"></div>
+      <div class="ba" id="ba">
+        <div id="baA"></div><div id="baB" class="before"></div>
+        <span class="lab lb1">Before</span><span class="lab lb2">After</span>
+        <div class="handle" id="hdl"><b>⇆</b></div>
+        <input type="range" min="0" max="100" value="50" id="baR" aria-label="Before and after slider">
+      </div>
+      <div class="ba-cap"><h3 id="baT"></h3><p id="baD"></p></div>
+      <p class="note">Drawn illustrations of real recent jobs. Your own before and after photos would go here.</p>
+      <div class="row"><button class="btn full" id="baQ">Get a quote for something like this</button></div>
+    </div>
+  </section>
+
+  <section id="how" class="rv">
+    <div class="eyebrow">How it works</div>
+    <h2>Four easy steps.</h2>
+    <div class="steps">
+      <div class="stp"><div><h3>Send photos</h3><p>Front, side and any worn spots. Takes a minute on your phone.</p></div></div>
+      <div class="stp"><div><h3>Choose your fabric</h3><p>Use your own fabric, or ask for help choosing.</p></div></div>
+      <div class="stp"><div><h3>Collection or drop off</h3><p>We collect and deliver, or you can bring it to us in Stockport.</p></div></div>
+      <div class="stp"><div><h3>Your quote</h3><p>We look at your photos and come back to you with a quote.</p></div></div>
+    </div>
+  </section>
+
+  <section id="areas" class="rv">
+    <div class="eyebrow">Areas covered</div>
+    <h2>Manchester &amp; Cheshire.</h2>
+    <p class="lead">Based in Stockport, with collection and delivery across Greater Manchester and Cheshire.</p>
+    <div class="area">
+      <div class="mapc"><svg viewBox="0 0 400 300" aria-hidden="true">
+        <path d="M20 90 C80 40 160 60 220 40 S360 30 390 70 L390 140 C330 150 290 130 240 150 S120 170 20 150Z" fill="#e5cfe0" opacity=".8"/>
+        <path d="M20 160 C120 175 210 160 260 165 S360 160 390 150 L390 290 L20 290Z" fill="#ead9c9" opacity=".9"/>
+        <path d="M0 200 Q120 140 200 160 T400 120" stroke="#fff" stroke-width="6" fill="none" opacity=".8"/>
+        <path d="M80 0 Q150 120 200 160 T260 300" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+        <circle class="ring" cx="200" cy="160" r="60" fill="none" stroke="#5a2a63" stroke-width="2"/>
+        <circle cx="200" cy="160" r="9" fill="#5a2a63"/><circle cx="200" cy="160" r="4" fill="#f1d9a4"/>
+        <text x="215" y="156" font-family="Manrope" font-weight="800" font-size="14" fill="#2a1430">Stockport</text>
+        <text x="40" y="80" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="22" fill="#5a2a63">Greater Manchester</text>
+        <text x="230" y="255" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="22" fill="#7a5a3a">Cheshire</text>
+      </svg></div>
+      <div>
+        <p class="lbl" style="margin-top:0">Where's your piece?</p>
+        <div class="chips" id="areaChips"><button class="chip">Stockport</button><button class="chip">Manchester</button><button class="chip">Cheshire</button><button class="chip">Somewhere else</button></div>
+        <p class="areamsg" id="areaMsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="qband rv">
+    <div class="eyebrow" style="color:var(--gold2)">Quotes, any time</div>
+    <h2>Got a chair that deserves better?</h2>
+    <p>No more waiting on a message thread. Send your photos here, day or night, and your request lands straight with us.</p>
+    <button class="btn" id="qBand">Start my quote</button>
+  </div>
+
+  <section id="contact" class="rv">
+    <div class="eyebrow">Contact</div>
+    <h2>Say hello.</h2>
+    <div class="contact">
+      <div class="card"><h3>Stockport workshop</h3><p>Covering Manchester and Cheshire, with collection and delivery.</p></div>
+      <div class="card"><h3>Call or email</h3><p><a href="tel:07700900417">07700 900417</a> · <a href="mailto:hello@example.com">hello@example.com</a><br><small>Example contact details for this preview.</small></p></div>
+      <div class="card"><h3>Domestic &amp; commercial</h3><p>Armchairs, sofas, dining chairs, stools, headboards and seating for salons, cafés and offices.</p></div>
+    </div>
+  </section>
+
+  <footer>Free preview made for Stardust Upholstery by Bracket · <a href="https://bracketkw.com" target="_blank" rel="noopener">bracketkw.com</a><br>Demo only: nothing is sent or charged. Dates shown are examples.</footer>
+</main>
+
+<div id="owner" class="hid">
+  <div class="eyebrow">Owner view · demo</div>
+  <h2 style="font-size:40px">Quote requests</h2>
+  <p class="lead" style="margin-bottom:0">Every request arrives with photos, the fabric choice and a collection day, ready to price.</p>
+  <div class="kpis"><div class="kpi"><b id="kN">2</b><span>new requests</span></div><div class="kpi"><b id="kP">5</b><span>photos to view</span></div><div class="kpi"><b>24/7</b><span>quotes open</span></div></div>
+  <div id="rqs"></div>
+  <p class="demo">Demo only: nothing is sent or charged. Example customers and numbers.</p>
+</div>
+
+<button class="fab" id="fab" data-step="12" aria-label="Chat with our assistant">Chat<i></i></button>
+<div class="chat" id="chat" role="dialog" aria-label="Demo chat">
+  <div class="ch-h"><div><b>Stardust Upholstery</b><small>AI assistant · replies in seconds, day or night</small></div><button id="chX" aria-label="Close chat">×</button></div>
+  <div class="ch-b" id="chB"></div>
+  <div class="ch-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Request a quote"><div class="grab"></div><div id="sh"></div></div>
+
+<script>
+// protection
+document.addEventListener('contextmenu',e=>e.preventDefault());
+['copy','cut','dragstart','selectstart'].forEach(ev=>document.addEventListener(ev,e=>{if(!(e.target.closest&&e.target.closest('input,textarea')))e.preventDefault()}));
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)}
+
+// headline words rise
+$('h1').innerHTML='Old chair. <em>New</em> story.'.split(' ').map((w,i)=>`<span class="w"><span style="animation-delay:${.15+i*.12}s">${w}</span></span>`).join(' ');
+// sparkles
+for(let i=0;i<14;i++){const s=document.createElement('i');s.className='sparkle';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.transform='scale('+(.4+Math.random()*.6)+')';$('hero').appendChild(s)}
+// ticker
+const TK=['Reupholstery','Bespoke seating','Velvet & boucle','Dining chairs','Nursing chairs','Piano stools','Commercial seating','Collection & delivery','Your own fabric welcome'];
+$('tickT').innerHTML=[...TK,...TK].map(t=>`<span>${t}</span>`).join('');
+
+// services
+const IC={
+ chair:'<path d="M6 11V6a2 2 0 012-2h8a2 2 0 012 2v5"/><path d="M4 11h16v5H4z"/><path d="M6 16v4M18 16v4"/>',
+ frame:'<path d="M5 20V8l3-4h8l3 4v12"/><path d="M5 13h14M9 4v9M15 4v9"/>',
+ shop:'<path d="M3 10h18v6H3z"/><path d="M5 10V6h14v4M5 16v4M19 16v4M10 13h4"/>',
+ cush:'<rect x="4" y="6" width="16" height="12" rx="4"/><path d="M8 10h8M8 14h5"/>',
+ van:'<path d="M2 7h11v9H2zM13 10h4l3 3v3h-7z"/><circle cx="6" cy="17" r="2"/><circle cx="16" cy="17" r="2"/>',
+ roll:'<circle cx="7" cy="12" r="4"/><path d="M7 8h13v8H7"/><path d="M11 12h6"/>'};
+const SVC=[
+ ['chair','Reupholstery','New fabric, fresh foam and proper finishing for armchairs, sofas and dining chairs.'],
+ ['frame','Bespoke seating','Built from a bare frame to fit your space, like curved corner seating.'],
+ ['shop','Commercial seating','Salons, cafés, bars and offices. Seating that looks good and lasts.'],
+ ['cush','Cushions & details','Bespoke cushions, piping, side pockets and the little touches.'],
+ ['roll','Your own fabric','Found a fabric you love? Send it in and we will work with it.'],
+ ['van','Collection & delivery','Across Manchester and Cheshire, or drop off in Stockport.']];
+$('svcs').innerHTML=SVC.map((s,i)=>`<button class="svc" data-i="${i}"><span class="gl"></span><span class="ic"><svg viewBox="0 0 24 24">${IC[s[0]]}</svg></span><h3>${s[1]}</h3><p>${s[2]}</p><span class="go">Request a quote →</span></button>`).join('');
+document.querySelectorAll('.svc').forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(RM)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*10}deg)`;c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%');c.classList.add('tilt')});
+ c.addEventListener('pointerleave',()=>{c.style.transform='';c.classList.remove('tilt')});
+ c.onclick=()=>openQuote(['Armchair','Bespoke seating','Commercial seating','Armchair','Armchair','Armchair'][c.dataset.i]);
+});
+// scroll reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// ===== SVG art for pieces =====
+function defs(){return `<defs>
+<linearGradient id="vP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a4a93"/><stop offset=".5" stop-color="#5a2a63"/><stop offset="1" stop-color="#3a1a40"/></linearGradient>
+<linearGradient id="vB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe3f0"/><stop offset=".55" stop-color="#9fc2da"/><stop offset="1" stop-color="#7ea6c2"/></linearGradient>
+<linearGradient id="vR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c2c0"/><stop offset="1" stop-color="#c98384"/></linearGradient>
+<linearGradient id="vG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7d6a"/><stop offset="1" stop-color="#2f5446"/></linearGradient>
+<pattern id="flo" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#f6ece2"/><circle cx="6" cy="6" r="3.2" fill="#d77a8a"/><circle cx="6" cy="6" r="1.2" fill="#f3d27a"/><circle cx="17" cy="16" r="3" fill="#8fb0d8"/><circle cx="17" cy="16" r="1.1" fill="#fff"/><path d="M9 9q3 1 4 4M14 4q2 2 0 5" stroke="#7aa07a" stroke-width="1.2" fill="none"/></pattern>
+<pattern id="str" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#f5eee4"/><rect width="5" height="18" fill="#c0463b"/><rect x="8" width="2" height="18" fill="#2f4d6e"/><rect x="12" width="3" height="18" fill="#e3b75a"/></pattern>
+<pattern id="worn" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#b8a993"/><path d="M0 8h16M8 0v16" stroke="#a39581" stroke-width="1"/><circle cx="4" cy="4" r="1.3" fill="#9c8c76"/></pattern>
+<pattern id="worn2" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#a9a08c"/><path d="M0 0l14 14M14 0L0 14" stroke="#968d7a" stroke-width=".8"/></pattern>
+<pattern id="wood" width="10" height="40" patternUnits="userSpaceOnUse"><rect width="10" height="40" fill="#c9a272"/><path d="M3 0q2 20 0 40M7 0q-2 20 0 40" stroke="#b08857" stroke-width=".8" fill="none"/></pattern>
+<pattern id="vel" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="rgba(255,255,255,.08)" stroke-width="2"/></pattern>
+</defs>`}
+const BG=(a)=>a?`<rect width="400" height="400" fill="#f6eee9"/><rect y="300" width="400" height="100" fill="#e6d6c8"/><path d="M0 300h400" stroke="#fff" stroke-width="4"/>`:`<rect width="400" height="400" fill="#dcd5cc"/><rect y="300" width="400" height="100" fill="#c7bcae"/><path d="M0 300h400" stroke="#eee" stroke-width="3"/>`;
+const stitch=(d,c='#f1d9a4')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="5 4" opacity=".9"/>`;
+const tear=`<path d="M150 230l14 6-8 6 12 4" stroke="#6d5f4f" stroke-width="2.5" fill="none"/><ellipse cx="250" cy="200" rx="22" ry="12" fill="#8d7e69" opacity=".55"/><path d="M120 180q10 -4 20 2" stroke="#fff" stroke-width="2" opacity=".5" fill="none"/>`;
+const ART={
+ corner:a=>{const f=a?'url(#vP)':'none',st=a?'':'stroke="#8b6a45" stroke-width="5"';
+  return BG(a)+(a?`<path d="M40 300 L40 170 Q40 110 110 105 L360 105 L360 300Z" fill="url(#vP)"/><path d="M40 300 L40 170 Q40 110 110 105 L360 105 L360 300Z" fill="url(#vel)"/>${[80,130,180,230,280,330].map((x,i)=>`<path d="M${x-22} 120 v120" stroke="#3a1a40" stroke-width="2" opacity=".55"/>`).join('')}<path d="M60 240 Q60 220 90 220 L360 220 L360 300 L60 300Z" fill="#6b3374"/>${stitch('M60 232 Q66 226 90 226 L356 226')}<rect x="40" y="296" width="320" height="10" fill="#c9a26e"/>`
+  :`<path d="M40 300 L40 170 Q40 110 110 105 L360 105 L360 300" fill="none" stroke="#8b6a45" stroke-width="6"/><path d="M40 220 L360 220 M60 220 L60 300 M120 105 L120 300 M200 105 L200 300 M280 105 L280 300" stroke="url(#wood)" stroke-width="10"/><path d="M40 160 L360 160" stroke="#c9a272" stroke-width="8"/><text x="200" y="80" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="800" fill="#7a6a58">bare frame</text>`)},
+ nursing:a=>BG(a)+`<path d="M80 330 Q200 372 320 330" stroke="${a?'#8a6236':'#9b8a74'}" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M120 300l-14 34M280 300l14 34" stroke="${a?'#8a6236':'#9b8a74'}" stroke-width="8"/>
+  <path d="M120 300 L120 110 Q200 70 280 110 L280 300Z" fill="${a?'url(#flo)':'url(#worn)'}"/>
+  <rect x="96" y="200" width="40" height="100" rx="16" fill="${a?'url(#flo)':'url(#worn)'}"/><rect x="264" y="200" width="40" height="100" rx="16" fill="${a?'url(#flo)':'url(#worn)'}"/>
+  <rect x="134" y="236" width="132" height="46" rx="14" fill="${a?'url(#vR)':'#9e927f'}"/>${a?stitch('M142 244 h116'):''}
+  ${a?`<rect x="150" y="140" width="100" height="70" rx="20" fill="url(#vR)"/>${stitch('M160 150 h80')}<rect x="270" y="236" width="26" height="40" rx="6" fill="#c98384"/><path d="M272 246h22" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>`:tear}`,
+ child:a=>BG(a)+`<path d="M140 320v-70M260 320v-70M150 330v-60M250 330v-60" stroke="${a?'#7c5734':'#9b8a74'}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M135 260 L135 150 Q200 125 265 150 L265 260Z" fill="${a?'url(#str)':'url(#worn2)'}"/>
+  <rect x="120" y="240" width="160" height="40" rx="12" fill="${a?'url(#str)':'url(#worn2)'}"/>${a?stitch('M126 250 h148','#2f4d6e')+stitch('M140 156 Q200 134 260 156','#2f4d6e'):tear}
+  <text x="200" y="90" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="22" fill="${a?'#5a2a63':'#7a6a58'}">${a?'three generations on':'well loved'}</text>`,
+ dining:a=>BG(a)+[0,1].map(k=>{const o=k*170;return `<g transform="translate(${o} 0)"><path d="M70 320 L60 230M150 320 L160 230M80 230 L80 120M140 230 L140 120" stroke="${a?'#8a5a32':'#8e806d'}" stroke-width="8" stroke-linecap="round"/><rect x="66" y="120" width="88" height="54" rx="14" fill="${a?'url(#vG)':'url(#worn)'}"/><rect x="52" y="212" width="116" height="30" rx="12" fill="${a?'url(#vG)':'url(#worn)'}"/>${a?stitch('M58 220 h104')+stitch('M74 130 h72'):`<path d="M90 222 l20 8" stroke="#6d5f4f" stroke-width="2.5"/>`}</g>`}).join('')+`<text x="200" y="80" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="22" fill="${a?'#2f5446':'#7a6a58'}">mid-century pair</text>`,
+ stools:a=>BG(a)+`<g><path d="M70 320l12-80M150 320l-12-80" stroke="${a?'#c9a26e':'#9b8a74'}" stroke-width="8" stroke-linecap="round"/><ellipse cx="110" cy="236" rx="58" ry="24" fill="${a?'url(#vB)':'url(#worn2)'}"/>${a?`<ellipse cx="110" cy="232" rx="50" ry="18" fill="url(#vel)"/>`+stitch('M62 240 Q110 262 158 240','#fff'):''}</g>
+  <g><path d="M230 320v-60M350 320v-60" stroke="${a?'#3a2a24':'#8e806d'}" stroke-width="10"/><rect x="214" y="250" width="152" height="18" rx="4" fill="${a?'#3a2a24':'#8e806d'}"/><rect x="210" y="214" width="160" height="40" rx="10" fill="${a?'url(#vB)':'url(#worn)'}"/>${a?`<rect x="210" y="214" width="160" height="40" rx="10" fill="url(#vel)"/>`+stitch('M218 224 h144','#fff')+[240,290,340].map(x=>`<circle cx="${x}" cy="234" r="3" fill="#6d95b2"/>`).join(''):`<path d="M250 226 l26 10" stroke="#6d5f4f" stroke-width="2.5"/>`}</g>
+  <text x="200" y="110" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="22" fill="${a?'#4d7695':'#7a6a58'}">${a?'pale blue velvet':'tired and flat'}</text>`
+};
+function svgFor(k,a){return `<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs()}${ART[k](a)}${a?'<g fill="#fff">'+[[330,60],[60,70],[300,150]].map(p=>`<path transform="translate(${p[0]} ${p[1]}) scale(.6)" d="M0-10L2.5-2.5 10 0 2.5 2.5 0 10-2.5 2.5-10 0-2.5-2.5z" opacity=".9"/>`).join('')+'</g>':''}</svg>`}
+const WORK=[
+ ['corner','Curved corner seating','Built from a bare frame in velvet for a lash salon. Bespoke from the ground up.'],
+ ['nursing','Rocking nursing chair','Reupholstered in the customer\'s own floral fabric, with bespoke cushions and side pockets.'],
+ ['child','Heirloom child\'s chair','Three generations old, given a new life in a cheerful striped fabric.'],
+ ['dining','Mid-century dining chairs','A classic pair brought back to their best.'],
+ ['stools','Stool & piano stool','A handmade stool and a piano stool, both in pale blue velvet.']];
+let wk=0;
+function showWork(i){wk=i;const w=WORK[i];$('baA').innerHTML=svgFor(w[0],1);$('baB').innerHTML=svgFor(w[0],0);$('baT').textContent=w[1];$('baD').textContent=w[2];
+ document.querySelectorAll('#pieces button').forEach((b,j)=>b.classList.toggle('on',j===i));setBA(50,true)}
+$('pieces').innerHTML=WORK.map((w,i)=>`<button>${w[1]}</button>`).join('');
+document.querySelectorAll('#pieces button').forEach((b,i)=>b.onclick=()=>{if(i===wk){setBA(82,true);setTimeout(()=>setBA(50,true),650)}else showWork(i);b.scrollIntoView({inline:'center',block:'nearest',behavior:RM?'auto':'smooth'})});
+function setBA(v,anim){v=Math.max(0,Math.min(100,v));$('baB').style.transition=anim&&!RM?'clip-path .6s cubic-bezier(.25,1.4,.45,1)':'none';$('hdl').style.transition=anim&&!RM?'left .6s cubic-bezier(.25,1.4,.45,1)':'none';$('baB').style.clipPath=`inset(0 ${100-v}% 0 0)`;$('hdl').style.left=v+'%';$('baR').value=v}
+$('baR').addEventListener('input',e=>setBA(+e.target.value,false));
+$('baR').addEventListener('click',e=>{const r=$('ba').getBoundingClientRect();setBA((e.clientX-r.left)/r.width*100,true)});
+showWork(0);
+// gentle hint once visible
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){o.disconnect();if(RM)return;setTimeout(()=>setBA(78,true),300);setTimeout(()=>setBA(28,true),1000);setTimeout(()=>setBA(50,true),1700)}})},{threshold:.5}).observe($('ba'));
+$('baQ').onclick=()=>openQuote(['Bespoke seating','Armchair','Armchair','Dining chairs','Stool / ottoman'][wk]);
+
+// areas
+document.querySelectorAll('#areaChips .chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('#areaChips .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');
+ $('areaMsg').textContent=c.textContent==='Somewhere else'?'Just ask in your quote request and we\'ll let you know.':'Yes, we cover '+c.textContent+'. Collection and delivery available.'});
+
+// ===== Quote flow =====
+const ITEMS=[['Armchair','chair'],['Sofa','cush'],['Dining chairs','chair'],['Stool / ottoman','roll'],['Headboard','frame'],['Commercial seating','shop'],['Bespoke seating','frame'],['Something else','cush']];
+const SWATCH=[['Plum velvet','linear-gradient(135deg,#8a4a93,#3a1a40)'],['Pale blue velvet','linear-gradient(135deg,#cfe3f0,#7ea6c2)'],['Forest velvet','linear-gradient(135deg,#4f7d6a,#2f5446)'],['Blush velvet','linear-gradient(135deg,#f0c2c0,#c98384)'],['Oat boucle','radial-gradient(circle,#efe6d8 40%,#ddd0bc 41%) 0 0/8px 8px,#e8dcc9'],['Stripe','repeating-linear-gradient(90deg,#c0463b 0 5px,#f5eee4 5px 9px,#2f4d6e 9px 11px,#f5eee4 11px 14px)']];
+const dd=new Date(2026,11,16);const DAYS=[];for(let i=1;DAYS.length<6;i++){const d=new Date(dd);d.setDate(dd.getDate()+i);if(d.getDay()!==0)DAYS.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}
+let q;
+function reset(item){q={item:item||null,photos:0,fabric:null,swatch:null,how:null,day:null,name:'',mobile:'',email:'',area:'',notes:''}}
+function openQuote(item){reset(item);closeChat();$('scrim').classList.add('on');$('sheet').classList.add('on');document.body.classList.add('sheet-open');s1()}
+function closeQuote(){document.body.classList.remove('sheet-open');$('scrim').classList.remove('on');$('sheet').classList.remove('on')}
+$('scrim').onclick=closeQuote;
+const head=(n,t,sub)=>`<div class="sh-top"><small>Step ${n} of 3</small><button class="x" data-close aria-label="Close">×</button></div><div class="bar"><i style="width:${n*33.3}%"></i></div><h3>${t}</h3>${sub?`<p style="color:var(--mut);font-size:14.5px">${sub}</p>`:''}`;
+const wireClose=()=>$('sh').querySelectorAll('[data-close]').forEach(b=>b.onclick=closeQuote);
+const thumbArt=i=>`<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">${defs()}${ART[['dining','nursing','child','stools'][i%4]](0)}</svg>`;
+function s1(){
+ $('sh').innerHTML=head(1,'What needs doing?','Pick the piece, then add a few photos.')+
+ `<span class="lbl">Item</span><div class="items">${ITEMS.map((it,i)=>`<button class="it ${q.item===it[0]?'sel':''}" data-i="${i}" ${it[0]==='Dining chairs'?'data-step="2"':''}><svg viewBox="0 0 24 24">${IC[it[1]]}</svg>${it[0]}</button>`).join('')}</div>
+ <span class="lbl">Photos</span><button class="up" id="addP" data-step="3"><span class="pl">+</span><span>Add photos<small>Front, side and any worn spots. Up to 4.</small></span></button>
+ <div class="thumbs" id="ths"></div>
+ <p class="demo">Demo: sample photos appear here. Nothing is uploaded.</p>
+ <p class="err" id="e1"></p>
+ <div class="row"><button class="btn dark" id="n1" data-step="4">Continue</button></div>`;
+ wireClose();
+ $('sh').querySelectorAll('.it').forEach(b=>b.onclick=()=>{$('sh').querySelectorAll('.it').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');q.item=ITEMS[b.dataset.i][0];$('e1').textContent=''});
+ const draw=()=>{$('ths').innerHTML=Array.from({length:q.photos},(_,i)=>`<div class="th">${thumbArt(i)}<button data-r="${i}" aria-label="Remove photo">×</button></div>`).join('');$('ths').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{q.photos--;draw()});$('addP').querySelector('small').textContent=q.photos?q.photos+' added. Tap to add another.':'Front, side and any worn spots. Up to 4.'};
+ $('addP').onclick=()=>{if(q.photos>=4){toast('That\'s 4 photos, plenty to quote from');return}q.photos++;draw();$('e1').textContent=''};
+ draw();
+ $('n1').onclick=()=>{if(!q.item){$('e1').textContent='Pick the item first.';return}if(!q.photos){$('e1').textContent='Add at least one photo so we can quote.';return}s2()};
+}
+function s2(){
+ $('sh').innerHTML=head(2,'Fabric & collection')+
+ `<span class="lbl">Fabric</span><div class="opts"><button class="opt ${q.fabric==='own'?'sel':''}" data-f="own" data-step="5"><b>I have my own fabric</b>We'll collect it with the piece.</button><button class="opt ${q.fabric==='choose'?'sel':''}" data-f="choose"><b>Help me choose</b>Pick a feel you like, we'll bring samples.</button></div>
+ <div id="swb" class="${q.fabric==='choose'?'':'hid'}" style="margin-top:12px"><div class="sw">${SWATCH.map((s,i)=>`<button data-s="${i}" aria-label="${s[0]}" style="background:${s[1]}"></button>`).join('')}</div><p class="swl" id="swl">Tap a swatch. Example fabrics for this preview.</p></div>
+ <span class="lbl">Collection or drop-off</span><div class="opts"><button class="opt ${q.how==='Collect from me'?'sel':''}" data-h="Collect from me" data-step="6"><b>Collect from me</b>Manchester and Cheshire.</button><button class="opt ${q.how==='I\'ll drop it off'?'sel':''}" data-h="I'll drop it off"><b>I'll drop it off</b>At the Stockport workshop.</button></div>
+ <span class="lbl">Preferred date</span><div class="chips" id="days">${DAYS.map((d,i)=>`<button class="chip ${i===4?'off':''} ${q.day===d?'sel':''}" ${i===1?'data-step="7"':''}>${d}</button>`).join('')}</div>
+ <p class="err" id="e2"></p>
+ <div class="row"><button class="btn back" id="b2">Back</button><button class="btn dark" id="n2" data-step="8">Continue</button></div>`;
+ wireClose();
+ $('sh').querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{$('sh').querySelectorAll('[data-f]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');q.fabric=b.dataset.f;$('swb').classList.toggle('hid',q.fabric!=='choose');$('e2').textContent=''});
+ $('sh').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{$('sh').querySelectorAll('[data-s]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');q.swatch=SWATCH[b.dataset.s][0];$('swl').textContent=q.swatch+' it is. We\'ll bring samples.'});
+ $('sh').querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{$('sh').querySelectorAll('[data-h]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');q.how=b.dataset.h;$('e2').textContent=''});
+ $('days').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{$('days').querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');q.day=c.textContent;$('e2').textContent=''});
+ $('b2').onclick=s1;
+ $('n2').onclick=()=>{if(!q.fabric){$('e2').textContent='Choose a fabric option.';return}if(!q.how){$('e2').textContent='Choose collection or drop-off.';return}if(!q.day){$('e2').textContent='Pick a preferred date.';return}s3()};
+}
+function s3(){
+ $('sh').innerHTML=head(3,'Your details','So we can send your quote.')+
+ `<label class="field"><input id="fN" placeholder="Your name" autocomplete="name" data-step="9" data-fill="Emma"></label>
+ <label class="field"><input id="fM" placeholder="Mobile, e.g. 07700 900123" inputmode="tel" autocomplete="tel"></label>
+ <label class="field"><input id="fE" placeholder="Email, e.g. name@example.com" inputmode="email" autocomplete="email"></label>
+ <label class="field"><input id="fA" placeholder="Postcode or area"></label>
+ <label class="field"><textarea id="fT" placeholder="Anything else? e.g. wobbly leg, pet friendly fabric"></textarea></label>
+ <p class="err" id="e3"></p>
+ <div class="row"><button class="btn back" id="b3">Back</button><button class="btn dark" id="n3" data-step="10">Send request</button></div>
+ <p class="demo">Demo only: nothing is sent or charged.</p>`;
+ wireClose();
+ $('b3').onclick=s2;
+ $('n3').onclick=()=>{q.name=$('fN').value.trim();q.mobile=$('fM').value.trim()||'07700 900123';q.email=$('fE').value.trim()||'name@example.com';q.area=$('fA').value.trim()||'Stockport';q.notes=$('fT').value.trim();
+  if(!q.name){$('e3').textContent='Add your name so we know who to quote.';return}
+  addRq({src:'Website',name:q.name,item:q.item,photos:q.photos,fabric:q.fabric==='own'?'Own fabric':'Help choosing'+(q.swatch?' ('+q.swatch+')':''),how:q.how,day:q.day,mobile:q.mobile,email:q.email,area:q.area,notes:q.notes});
+  done()};
+}
+function done(){
+ $('sh').innerHTML=`<div class="sh-top"><small>Sent</small><button class="x" data-close aria-label="Close">×</button></div><div class="done"><svg class="tk" viewBox="0 0 90 90"><circle cx="45" cy="45" r="40"/><path d="M27 46l12 12 24-26"/></svg><h3>Request sent, ${esc(q.name)}!</h3><p style="color:var(--mut)">Your photos and details are with Stardust Upholstery. They'll look at them and come back to you with a quote.</p>
+ <div class="sum"><b>${esc(q.item)}</b> · ${q.photos} photo${q.photos>1?'s':''}<br>Fabric: ${q.fabric==='own'?'your own':'help choosing'+(q.swatch?', '+q.swatch:'')}<br>${esc(q.how)} · ${esc(q.day)}<br>${esc(q.area)}</div>
+ <div class="row"><button class="btn back" id="dO" data-step="11">See owner view</button><button class="btn dark" data-close>Done</button></div><p class="demo">Demo only: nothing is sent or charged.</p></div>`;
+ wireClose();$('dO').onclick=()=>{closeQuote();showOwner()};
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('qTop').onclick=()=>openQuote();$('qBand').onclick=()=>openQuote();
+
+// ===== Owner view =====
+const RQ=[
+ {src:'Website',name:'Example customer A',item:'Armchair',photos:3,fabric:'Help choosing (Blush velvet)',how:'Collect from me',day:DAYS[2],mobile:'07700 900211',email:'name@example.com',area:'Didsbury'},
+ {src:'Website',name:'Example customer B',item:'Headboard',photos:2,fabric:'Own fabric',how:'I\'ll drop it off',day:DAYS[3],mobile:'07700 900384',email:'name@example.com',area:'Wilmslow'}];
+function renderRq(){$('rqs').innerHTML=RQ.map((r,i)=>`<div class="rq ${r.fresh?'new':''}"><div class="rq-h"><div><b>${esc(r.item)}</b><small>${esc(r.name)} · ${esc(r.area)}</small></div><span class="src ${r.src==='AI assistant'?'ai':''}">${r.src}</span></div>
+ <div class="ths">${Array.from({length:r.photos},(_,k)=>`<span>${thumbArt(k+i)}</span>`).join('')}</div>
+ <ul><li>Fabric: ${esc(r.fabric)}</li><li>${esc(r.how)} · ${esc(r.day)}</li>${r.notes?`<li>Note: ${esc(r.notes)}</li>`:''}</ul>
+ <div class="acts"><a href="tel:${r.mobile.replace(/\s/g,'')}">Call</a><a href="sms:${r.mobile.replace(/\s/g,'')}">Text</a><a href="mailto:${r.email}?subject=Your%20upholstery%20quote">Email</a></div></div>`).join('');
+ $('kN').textContent=RQ.length;$('kP').textContent=RQ.reduce((a,r)=>a+r.photos,0);
+ $('rqs').querySelectorAll('.acts a').forEach(a=>a.addEventListener('click',()=>toast('Opens your phone: '+a.textContent.toLowerCase()+' the customer')));}
+function addRq(r){RQ.forEach(x=>x.fresh=false);r.fresh=true;RQ.unshift(r);renderRq()}
+renderRq();
+function moveTab(b){$('tabI').style.left=b.offsetLeft+'px';$('tabI').style.width=b.offsetWidth+'px'}
+function showOwner(){closeQuote();$('tOwner').classList.add('on');$('tSite').classList.remove('on');moveTab($('tOwner'));$('site').classList.add('hid');$('owner').classList.remove('hid');scrollTo(0,0)}
+function showSite(){if(!$('site').classList.contains('hid'))scrollTo({top:0,behavior:RM?'auto':'smooth'});$('tSite').classList.add('on');$('tOwner').classList.remove('on');moveTab($('tSite'));$('site').classList.remove('hid');$('owner').classList.add('hid')}
+$('tOwner').onclick=showOwner;$('tSite').onclick=showSite;
+addEventListener('load',()=>moveTab($('tSite')));moveTab($('tSite'));addEventListener('resize',()=>moveTab(document.querySelector('.tabs button.on')));
+
+// ===== Demo AI chat (pre-written; no AI service is called) =====
+let started=false;
+const chB=$('chB');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;chB.appendChild(d);chB.scrollTop=chB.scrollHeight;return d};
+async function bot(html,ms=800){const t=document.createElement('div');t.className='typing';t.innerHTML='<span></span><span></span><span></span>';chB.appendChild(t);chB.scrollTop=chB.scrollHeight;await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+async function runChat(){started=true;
+ chB.innerHTML='<div class="tm">Today 23:48</div>';
+ await wait(250);add('c','Hi, sorry it\'s so late! Could I get a quote to recover two dining chairs?');
+ await bot('Not late at all, I\'m here day and night. Could you send a photo or two of the chairs, front and side?',700);
+ await wait(400);add('c',`<div class="pics"><span>${thumbArt(0)}</span><span>${thumbArt(0)}</span></div>Here you go`);
+ await bot('Thank you, lovely pair. We can collect them to check the frames and foam, then send your quote. I have Friday 18 Dec or Monday 21 Dec free for collection. Which suits you?',900);
+ const qr=document.createElement('div');qr.className='qr';qr.innerHTML='<button data-step="13">Fri 18 Dec</button><button>Mon 21 Dec</button>';chB.appendChild(qr);chB.scrollTop=chB.scrollHeight;
+ qr.querySelectorAll('button').forEach(b=>b.onclick=async()=>{qr.remove();add('c',b.textContent);
+  await bot('All booked. Collection on '+b.textContent.replace('Fri','Friday').replace('Mon','Monday')+' for your two dining chairs, with your photos passed to the workshop. You\'ll get a text the day before ✨',900);
+  addRq({src:'AI assistant',name:'Chat customer',item:'Dining chairs (x2)',photos:2,fabric:'To discuss',how:'Collect from me',day:b.textContent,mobile:'07700 900468',email:'name@example.com',area:'Via chat'});
+  const d=document.createElement('div');d.className='qr';d.innerHTML='<button id="chOw">See it in owner view</button>';chB.appendChild(d);chB.scrollTop=chB.scrollHeight;
+  $('chOw').onclick=()=>{closeChat();showOwner()};
+ });
+}
+function openChat(){$('chat').classList.add('on');$('fab').classList.add('hid');if(!started)runChat()}
+function closeChat(){$('chat').classList.remove('on');$('fab').classList.remove('hid')}
+$('fab').onclick=openChat;$('chX').onclick=closeChat;
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: a velvet armchair turning slowly, with stardust
+(function(){
+ const cv=document.getElementById('chair');
+ function fallback(){const f=document.createElement('div');f.className='fallback';f.innerHTML='<svg viewBox="0 0 200 200"><defs><linearGradient id="fc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a55a3"/><stop offset="1" stop-color="#3d1d45"/></linearGradient></defs><rect x="40" y="30" width="120" height="100" rx="30" fill="url(#fc)"/><rect x="20" y="80" width="36" height="80" rx="16" fill="url(#fc)"/><rect x="144" y="80" width="36" height="80" rx="16" fill="url(#fc)"/><rect x="50" y="110" width="100" height="44" rx="14" fill="#6b3374"/><path d="M58 120h84" stroke="#f1d9a4" stroke-width="2" stroke-dasharray="5 4"/><path d="M40 160l-6 24M160 160l6 24" stroke="#d8b26e" stroke-width="6" stroke-linecap="round"/></svg>';cv.replaceWith(f)}
+ if(!window.THREE){fallback();return}
+ let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});if(!r.getContext())throw 0}catch(e){fallback();return}
+ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.6,7.4);cam.lookAt(0,.3,0);
+ sc.add(new THREE.HemisphereLight(0xffe9f2,0x2a1430,.75));
+ const key=new THREE.DirectionalLight(0xfff1d6,1.1);key.position.set(3,5,4);sc.add(key);
+ const rim=new THREE.DirectionalLight(0xe7b3b0,.9);rim.position.set(-4,2,-3);sc.add(rim);
+ // velvet texture
+ const tc=document.createElement('canvas');tc.width=tc.height=128;const g=tc.getContext('2d');g.fillStyle='#6b3374';g.fillRect(0,0,128,128);
+ for(let i=0;i<2200;i++){g.fillStyle=`rgba(${Math.random()<.5?'255,220,255':'30,10,35'},${Math.random()*.12})`;g.fillRect(Math.random()*128,Math.random()*128,1.5,1.5)}
+ const tex=new THREE.CanvasTexture(tc);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(2,2);
+ const vel=new THREE.MeshStandardMaterial({map:tex,roughness:.85,metalness:0,color:0xffffff});
+ const vel2=new THREE.MeshStandardMaterial({map:tex,roughness:.75,color:0xe9c7ee});
+ const gold=new THREE.MeshStandardMaterial({color:0xd8b26e,metalness:.85,roughness:.3});
+ const chair=new THREE.Group();
+ const box=(w,h,d,m,x,y,z)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d,4,4,4),m);b.position.set(x,y,z);chair.add(b);return b};
+ // seat base + cushion
+ box(2.4,.5,2.0,vel,0,0,0);
+ const cush=new THREE.Mesh(new THREE.CylinderGeometry(.22,.22,2.1,24),vel2);cush.rotation.z=Math.PI/2;cush.position.set(0,.36,.92);chair.add(cush);
+ box(2.1,.3,1.8,vel2,0,.38,.05);
+ // curved back
+ const back=new THREE.Mesh(new THREE.CylinderGeometry(1.45,1.45,1.9,40,1,true,-Math.PI*0.42,Math.PI*0.84),vel);back.material.side=THREE.DoubleSide;back.position.set(0,1.05,.55);back.rotation.y=Math.PI;chair.add(back);
+ const topRoll=new THREE.Mesh(new THREE.TorusGeometry(1.45,.16,16,48,Math.PI*0.84),vel2);topRoll.rotation.x=Math.PI/2;topRoll.rotation.z=Math.PI*0.08+Math.PI;topRoll.position.set(0,2.0,.55);chair.add(topRoll);
+ // tufting buttons
+ for(let row=0;row<2;row++)for(let k=-2;k<=2;k++){const a=k*0.28+Math.PI,bt=new THREE.Mesh(new THREE.SphereGeometry(.06,12,12),gold);bt.position.set(Math.sin(a)*1.42,.8+row*.55,.55+Math.cos(a)*1.42+0.02);if(row===1&&Math.abs(k)===2)continue;chair.add(bt)}
+ // arms
+ [-1,1].forEach(s=>{box(.42,.75,1.9,vel,s*1.28,.55,.05);const roll=new THREE.Mesh(new THREE.CylinderGeometry(.27,.27,1.95,24),vel2);roll.rotation.x=Math.PI/2;roll.position.set(s*1.3,.98,.05);chair.add(roll);
+  const cap=new THREE.Mesh(new THREE.CircleGeometry(.27,32),vel2);cap.position.set(s*1.3,.98,1.031);chair.add(cap);const bt=new THREE.Mesh(new THREE.SphereGeometry(.06,12,12),gold);bt.position.set(s*1.3,.98,1.05);chair.add(bt)});
+ // legs
+ [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([x,z])=>{const l=new THREE.Mesh(new THREE.CylinderGeometry(.07,.04,.6,12),gold);l.position.set(x*1.05,-.52,z*.8);l.rotation.z=x*.12;l.rotation.x=-z*.1;chair.add(l)});
+ // piping
+ const pipe=new THREE.Mesh(new THREE.TorusGeometry(1,.03,8,60),gold);pipe.scale.set(1.2,1,1);pipe.rotation.x=Math.PI/2;pipe.position.set(0,.25,0);chair.add(pipe);
+ chair.position.y=-.15;sc.add(chair);
+ // floor glow
+ const fl=new THREE.Mesh(new THREE.CircleGeometry(2.4,48),new THREE.MeshBasicMaterial({color:0xd8b26e,transparent:true,opacity:.07}));fl.rotation.x=-Math.PI/2;fl.position.y=-.85;sc.add(fl);
+ // stardust
+ const N=260,pos=new Float32Array(N*3);for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*9;pos[i*3+1]=Math.random()*5-1.2;pos[i*3+2]=(Math.random()-.5)*6}
+ const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0xf1d9a4,size:.05,transparent:true,opacity:.85}));sc.add(dust);
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setPixelRatio(Math.min(1.5,devicePixelRatio));r.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<500?44:36;cam.updateProjectionMatrix()}
+ addEventListener('resize',size);size();
+ let tx=0,ty=0,cx=0,cy=0;
+ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)});
+ addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/90))}});
+ let t=0,vis=true,last=0;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(cv);
+ (function loop(now){requestAnimationFrame(loop);if(!vis||document.body.classList.contains('sheet-open')||document.getElementById('site').classList.contains('hid')||now-last<30)return;last=now;t+=.03;cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;
+  chair.rotation.y=(RM?0.5:t*.35)+cx*.9;chair.rotation.x=cy*.18;chair.position.y=-.15+(RM?0:Math.sin(t*1.2)*.05);
+  if(!RM){dust.rotation.y=t*.03;const p=pg.attributes.position.array;for(let i=0;i<N;i++){p[i*3+1]+=.004;if(p[i*3+1]>3.8)p[i*3+1]=-1.2}pg.attributes.position.needsUpdate=true}
+  r.render(sc,cam)})();
+})();
+</script>
+</body>
+</html>
