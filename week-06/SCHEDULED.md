@@ -37,3 +37,5 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | C1 | Tue 15 Dec | 12:58 | carousel christmas-hours (7 slides) | Facebook page | https://www.facebook.com/1481588185026996_122119243251540614 |
 | 7 | Tue 15 Dec | 21:00 | reel 07-decorator-old-website | Instagram | https://www.instagram.com/reel/Dg-nzuhzDhd/ (live, checked 21:05) |
 | 7 | Tue 15 Dec | 21:00 | reel 07-decorator-old-website | Facebook page | https://www.facebook.com/reel/2654528435052318/ (published, checked 21:05) |
+| 2 | Wed 16 Dec | 21:00 | reel 02-florist-form-not-sending | Instagram | https://www.instagram.com/reel/DhBMmjhBzCd/ (live, checked 21:05) |
+| 2 | Wed 16 Dec | 21:00 | reel 02-florist-form-not-sending | Facebook page | https://www.facebook.com/reel/1004274379045150/ (published, checked 21:05) |
