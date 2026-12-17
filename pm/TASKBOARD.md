@@ -482,3 +482,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-17 PM: Bilal approved (17 Dec 16:29) short first message: one problem + one question, no link; preview only after a reply (§41). CLAUDE.md, brief, salesman daily + email tasks updated.
 - 2026-12-17 PM: Bilal (17 Dec 16:30) gave standing permission to switch Chrome's Instagram from his personal account to @bracketkw automatically; CLAUDE.md, salesman + comments tasks updated.
 - 2026-12-17 PM: Bilal (17 Dec 16:32): DMs, comments and emails now run 7 days a week (§42); bank holidays still skipped.
+- 2026-12-17 PM: Bilal (16:33): no days off for DMs, comments, forms, emails and forum (§42 updated).
