@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Holy Grain Sourdough · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--crust:#5a3418;--bark:#2a1a10;--rye:#8c5a2b;--oat:#efe3cc;--flour:#faf6ee;--brick:#a34a2e;--sage:#6f7d55;--wheat:#d9a441;--ok:#1fa86b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;background:var(--flour);color:var(--bark);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,select{-webkit-user-select:text;user-select:text;font-family:inherit;font-size:16px}
+button{font-family:inherit;cursor:pointer}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+/* flour grain texture */
+.grain{background-color:var(--oat);background-image:radial-gradient(rgba(90,52,24,.10) 1px,transparent 1.4px),radial-gradient(rgba(255,255,255,.7) 1px,transparent 1.6px);background-size:14px 14px,22px 22px;background-position:0 0,7px 11px}
+/* brick arches */
+.bricks{background-color:#8f3f26;background-image:linear-gradient(335deg,rgba(0,0,0,.08) 23px,transparent 23px),linear-gradient(155deg,rgba(255,255,255,.05) 23px,transparent 23px),linear-gradient(335deg,rgba(0,0,0,.08) 23px,transparent 23px),linear-gradient(155deg,rgba(255,255,255,.05) 23px,transparent 23px);background-size:58px 58px;background-position:0 2px,4px 35px,29px 31px,34px 6px}
+
+.wmt{position:fixed;inset:-40%;z-index:60;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-27deg);opacity:.06;font:800 22px 'Bricolage Grotesque';color:var(--bark)}
+.wmt span{padding:40px 24px;white-space:nowrap}
+.badge{position:fixed;left:12px;bottom:14px;z-index:70;background:var(--bark);color:#fff;font:700 12.5px 'Bricolage Grotesque';padding:9px 14px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);white-space:nowrap;text-decoration:none}
+.badge b{color:#ec3013}
+
+.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(42,26,16,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--oat)}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.arch{width:34px;height:38px;border:3px solid var(--wheat);border-bottom:0;border-radius:17px 17px 0 0;display:grid;place-items:center;font:italic 20px 'Instrument Serif';color:var(--wheat)}
+.mark b{font:800 15px/1 'Bricolage Grotesque';letter-spacing:.14em}
+.mark small{display:block;font-size:10.5px;letter-spacing:.12em;opacity:.75;margin-top:3px}
+.burger{border:1px solid rgba(239,227,204,.4);background:none;color:var(--oat);border-radius:22px;padding:8px 14px;font-weight:700;font-size:13px}
+.drawer{position:fixed;inset:0;z-index:45;background:var(--bark);color:var(--oat);clip-path:circle(0 at calc(100% - 44px) 32px);transition:clip-path .6s cubic-bezier(.7,0,.2,1);padding:96px 26px}
+.drawer.open{clip-path:circle(150% at calc(100% - 44px) 32px)}
+.drawer a{display:block;font:44px/1.15 'Instrument Serif';color:var(--oat);text-decoration:none;padding:6px 0}
+.drawer a i{color:var(--wheat)}
+.drawer .cl{position:absolute;top:16px;right:16px;border:0;background:var(--wheat);color:var(--bark);border-radius:22px;padding:8px 14px;font-weight:800}
+
+.hero{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(110% 80% at 50% 30%,#4a2c17 0,#2a1a10 60%,#1b100a 100%);color:var(--oat);padding:84px 20px 110px}
+.hero:before{content:'';position:absolute;left:-10%;right:-10%;bottom:-40px;height:220px;background:radial-gradient(60% 100% at 50% 100%,rgba(217,164,65,.28),transparent 70%)}
+#loaf{position:absolute;left:0;top:64px;width:100%;height:40vh;z-index:1}
+.fb{display:none;position:absolute;left:50%;top:120px;transform:translateX(-50%);width:220px}
+.hero .copy{position:relative;z-index:2;margin-top:36vh}
+.stamp{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--wheat)}
+.dot{width:9px;height:9px;border-radius:50%;background:#7dd87d;box-shadow:0 0 0 0 rgba(125,216,125,.7);animation:live 1.6s infinite}
+.dot.shut{background:#c9a27a;animation:none}
+@keyframes live{70%{box-shadow:0 0 0 9px rgba(125,216,125,0)}}
+h1{font:400 50px/.98 'Instrument Serif';margin:12px 0 12px;letter-spacing:-.01em}
+h1 i{color:var(--wheat)}
+h1 .l{display:block;overflow:hidden}h1 .l span{display:inline-block;transform:translateY(110%);animation:up .9s cubic-bezier(.2,1,.3,1) forwards}
+@keyframes up{to{transform:none}}
+.lead{color:#d9c9ae;line-height:1.5;font-size:16px;margin-bottom:20px;max-width:460px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:15px 20px;font-weight:800;font-size:15px;background:var(--wheat);color:var(--bark);box-shadow:0 10px 26px rgba(217,164,65,.3);transition:transform .25s cubic-bezier(.2,1.6,.4,1);text-decoration:none;display:inline-block}
+.btn:active{transform:scale(.94)}
+.btn.line{background:transparent;color:var(--oat);border:1.5px solid rgba(239,227,204,.45);box-shadow:none}
+.btn.dark{background:var(--bark);color:var(--oat);box-shadow:0 10px 24px rgba(42,26,16,.3)}
+.strip{position:absolute;left:0;right:0;bottom:60px;z-index:2;border-top:1px solid rgba(239,227,204,.18);border-bottom:1px solid rgba(239,227,204,.18);overflow:hidden;padding:9px 0}
+.strip div{display:flex;gap:30px;white-space:nowrap;animation:roll 30s linear infinite;font:italic 18px 'Instrument Serif';color:var(--oat)}
+.strip b{color:var(--wheat);font-style:normal}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+section{padding:64px 20px;position:relative}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+h2{font:400 40px/1 'Instrument Serif';margin:8px 0 10px}
+h2 i{color:var(--brick)}
+.sub{color:#6a5442;line-height:1.5;margin-bottom:22px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,1.1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* today board */
+.board{background:var(--bark);color:var(--oat);border-radius:22px;padding:16px;box-shadow:0 20px 40px rgba(42,26,16,.28);border:6px solid #3b2617}
+.bh{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px dashed rgba(239,227,204,.25);margin-bottom:6px}
+.bh b{font:italic 24px 'Instrument Serif'}.bh small{font-size:12px;color:#c9b393}
+.it{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(239,227,204,.08);gap:10px}
+.it span{font-weight:600}.it em{display:block;font-style:normal;font-size:12px;color:#bba584;font-weight:400}
+.lvl{font-size:11.5px;font-weight:800;letter-spacing:.05em;border-radius:20px;padding:5px 10px;white-space:nowrap;transition:background .3s,color .3s}
+.lvl.p{background:#2f5a2f;color:#bff0b6}.lvl.f{background:#6b4a12;color:#ffd88a}.lvl.s{background:#4a2a20;color:#e0a48c;text-decoration:line-through}
+.res{border:0;background:var(--wheat);color:var(--bark);border-radius:10px;padding:7px 10px;font-weight:800;font-size:12.5px}
+.res:disabled{opacity:.35}
+.bnote{font-size:12px;color:#bba584;margin-top:10px}
+
+/* specials */
+.week{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.wd{border:0;background:#fff;border-radius:14px;padding:12px 2px;font-weight:800;font-size:13px;color:var(--bark);box-shadow:0 6px 14px rgba(42,26,16,.08);position:relative}
+.wd small{display:block;font-weight:600;font-size:10.5px;color:var(--rye);margin-top:3px}
+.wd.on{background:var(--brick);color:#fff}.wd.on small{color:#ffd9c9}
+.wd .star{position:absolute;top:-6px;right:-4px;background:var(--wheat);color:var(--bark);border-radius:10px;font-size:9.5px;padding:2px 5px}
+.wbox{background:#fff;border-radius:18px;padding:16px;margin-top:12px;box-shadow:0 8px 20px rgba(42,26,16,.08);min-height:96px}
+.wbox b{font:italic 24px 'Instrument Serif'}
+
+/* bakes */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cd{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 24px rgba(42,26,16,.1);transition:transform .2s;border:0;text-align:left;color:inherit;position:relative}
+.cd .art{height:110px;display:grid;place-items:center}
+.cd div.t{padding:10px 12px 13px}.cd b{display:block;font-size:14.5px}.cd small{color:#7a634f;font-size:12px}
+.cd .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.5),transparent 55%);opacity:0;transition:opacity .2s}
+.cd:hover .gl{opacity:1}
+.boule{width:78px;height:56px;border-radius:50% 50% 44% 44%/62% 62% 38% 38%;background:radial-gradient(circle at 40% 30%,#d79a55,#9a5b26 60%,#6a3a18);position:relative;box-shadow:inset 0 -6px 10px rgba(0,0,0,.25)}
+.boule:after{content:'';position:absolute;left:22%;right:22%;top:26%;height:9px;border-radius:50%;background:#f1d8ac;transform:rotate(-12deg);box-shadow:0 0 0 2px rgba(106,58,24,.4)}
+.cro{width:84px;height:40px;background:radial-gradient(circle at 50% 20%,#e7b064,#b9772f);border-radius:50% 50% 20% 20%/80% 80% 20% 20%;position:relative;transform:rotate(-8deg);box-shadow:inset 0 -5px 8px rgba(0,0,0,.2)}
+.cro:before{content:'';position:absolute;inset:6px 12px;border-left:3px solid rgba(106,58,24,.35);border-right:3px solid rgba(106,58,24,.35)}
+.cup{width:52px;height:56px;background:#fff;border:4px solid var(--bark);border-radius:4px 4px 16px 16px;position:relative}
+.cup:after{content:'';position:absolute;right:-16px;top:12px;width:12px;height:18px;border:4px solid var(--bark);border-left:0;border-radius:0 10px 10px 0}
+.pie{width:64px;height:30px;border-radius:8px 8px 22px 22px;background:#c98a46;position:relative;box-shadow:inset 0 -5px 6px rgba(0,0,0,.18)}
+.pie:before{content:'★';position:absolute;left:50%;top:-14px;transform:translateX(-50%);font-size:26px;color:#e4b071}
+
+/* visit */
+.visit{color:#fff}
+.visit h2{color:#fff}.visit .eyebrow{color:var(--wheat)}
+.vcard{background:rgba(42,26,16,.78);backdrop-filter:blur(6px);border-radius:22px;padding:18px;line-height:1.7}
+.hrs div{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(239,227,204,.2);padding:6px 0}
+.hrs div.now{color:var(--wheat);font-weight:800}
+.archway{height:160px;margin:16px 0;border-radius:90px 90px 0 0;background:linear-gradient(#2a1a10,#4a2c17);border:10px solid #c46a45;border-bottom:0;position:relative;overflow:hidden}
+.archway:after{content:'HOLY GRAIN';position:absolute;left:0;right:0;bottom:22px;text-align:center;font-weight:800;letter-spacing:.3em;font-size:13px;color:var(--wheat)}
+.archway i{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;background:radial-gradient(#ffe2a0,#d9a441 60%,transparent 62%);animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{opacity:.6;transform:translateX(-50%) scale(1.1)}}
+footer{background:var(--bark);color:#cdb995;text-align:center;padding:38px 20px 110px;font-size:13.5px;line-height:1.6}
+footer b{display:block;font:italic 30px 'Instrument Serif';color:var(--oat)}
+
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:80;background:rgba(27,16,10,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.sheet.open{opacity:1;pointer-events:auto}
+.panel{position:absolute;left:0;right:0;bottom:0;max-height:90svh;overflow:auto;background:var(--flour);border-radius:24px 24px 0 0;padding:10px 18px 24px;transform:translateY(100%);transition:transform .55s cubic-bezier(.2,1.2,.35,1)}
+.sheet.open .panel{transform:none}
+.grab{width:44px;height:5px;border-radius:4px;background:#d8c7aa;margin:4px auto 12px}
+.ph{display:flex;justify-content:space-between;align-items:center}
+.ph h3{font:400 30px 'Instrument Serif'}
+.x{border:0;width:36px;height:36px;border-radius:50%;background:var(--oat);font-size:19px;color:var(--bark)}
+.bar{height:5px;border-radius:5px;background:#eadcc4;margin:10px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brick);transition:width .4s}
+.line2{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:14px;padding:12px;margin-bottom:8px}
+.line2 em{display:block;font-style:normal;font-size:12px;color:#7a634f}
+.qty{display:flex;align-items:center;gap:8px}.qty button{border:0;width:32px;height:32px;border-radius:50%;background:var(--oat);font-weight:800;font-size:17px;color:var(--bark)}.qty b{min-width:16px;text-align:center}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 12px}
+.slots button{border:2px solid #e5d5ba;background:#fff;border-radius:12px;padding:10px 0;font-weight:800;font-size:13.5px;color:var(--bark)}
+.slots button.sel,.dayp button.sel{background:var(--brick);border-color:var(--brick);color:#fff}
+.dayp{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:6px}
+.dayp button{flex:none;border:2px solid #e5d5ba;background:#fff;border-radius:12px;padding:8px 12px;font-weight:800;font-size:13px;color:var(--bark)}
+label.f{display:block;font-weight:800;font-size:13px;margin:10px 0 5px}
+.inp{width:100%;border:2px solid #e5d5ba;border-radius:12px;padding:12px;background:#fff;color:var(--bark)}
+.demo{font-size:12px;color:#7a634f;text-align:center;margin-top:10px}
+.ok{text-align:center;padding:14px 0}
+.tick{width:84px;height:84px;margin:8px auto 14px;border-radius:50%;background:var(--ok);display:grid;place-items:center;animation:pop .6s cubic-bezier(.2,1.8,.4,1)}
+@keyframes pop{from{transform:scale(0)}}
+.tick svg{width:44px;stroke:#fff;stroke-width:6;fill:none;stroke-dasharray:60;stroke-dashoffset:60;animation:draw .5s .35s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.slip{background:#fff;border-radius:14px;padding:14px;text-align:left;margin:12px 0;font-size:14px;line-height:1.6;border-left:5px solid var(--wheat)}
+
+/* owner */
+.owner{background:#1f140c;color:var(--oat)}
+.owner h2{color:#fff}.owner .sub{color:#c9b393}.owner .eyebrow{color:var(--wheat)}
+.otabs{display:flex;background:rgba(255,255,255,.08);border-radius:14px;padding:4px;position:relative;margin-bottom:12px}
+.otabs button{flex:1;border:0;background:none;color:var(--oat);padding:10px 0;font-weight:800;font-size:13px;position:relative;z-index:1}
+.otabs .ind{position:absolute;top:4px;bottom:4px;border-radius:10px;background:var(--brick);transition:all .45s cubic-bezier(.2,1.4,.4,1)}
+.oc{display:none}.oc.on{display:block}
+.rq{background:#fff;color:var(--bark);border-radius:14px;padding:12px;margin-bottom:9px;animation:sl .5s cubic-bezier(.2,1.3,.4,1)}
+@keyframes sl{from{opacity:0;transform:translateY(-10px)}}
+.rq .a{display:flex;justify-content:space-between;font-weight:800;gap:8px}
+.tag{font-size:10.5px;font-weight:900;letter-spacing:.06em;border-radius:8px;padding:3px 7px;background:var(--oat);color:var(--crust);white-space:nowrap}
+.tag.ai{background:#e7f6ee;color:#137a4b}
+.rq p{font-size:13px;color:#6a5442;margin:4px 0 9px}
+.acts{display:flex;gap:7px}.acts a{flex:1;text-align:center;text-decoration:none;border-radius:10px;padding:8px 0;font-weight:800;font-size:13px;background:var(--oat);color:var(--crust)}
+.stk{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.07);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-weight:600}
+.stk button{border:0;border-radius:18px;padding:6px 12px;font-weight:800;font-size:12px}
+.toast{position:fixed;left:50%;top:74px;z-index:95;transform:translate(-50%,-30px);opacity:0;background:var(--wheat);color:var(--bark);border-radius:30px;padding:10px 16px;font-weight:800;font-size:13px;transition:.4s cubic-bezier(.2,1.4,.4,1);white-space:nowrap}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* chat */
+.ai-fab{position:fixed;right:14px;bottom:14px;z-index:75;border:0;border-radius:16px;background:var(--brick);color:#fff;font-weight:800;font-size:14px;padding:12px 17px;box-shadow:0 10px 24px rgba(163,74,46,.45);animation:pulse 2s infinite}
+.ai-fab i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9cf09c;margin-left:8px;vertical-align:middle}
+@keyframes pulse{50%{box-shadow:0 10px 24px rgba(163,74,46,.45),0 0 0 11px rgba(163,74,46,0)}0%,100%{box-shadow:0 10px 24px rgba(163,74,46,.45),0 0 0 0 rgba(163,74,46,.45)}}
+.ai{position:fixed;left:10px;right:10px;bottom:10px;z-index:90;max-width:400px;margin-left:auto;height:min(560px,78svh);background:var(--flour);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;overflow:hidden;transform:translateY(24px) scale(.96);opacity:0;pointer-events:none;transition:.4s cubic-bezier(.2,1.4,.4,1)}
+.ai.open{transform:none;opacity:1;pointer-events:auto}
+.ai-h{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;background:var(--bark);color:var(--oat)}
+.ai-h b{font:italic 22px 'Instrument Serif'}.ai-h small{display:block;font-size:11.5px;color:#c9b393}
+.ai-h button{border:0;background:rgba(255,255,255,.12);color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px}
+.ai-b{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.ai-f{font-size:11.5px;color:#7a634f;text-align:center;padding:9px 12px;border-top:1px solid #eadcc4}
+.m{max-width:84%;padding:10px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:sl .35s}
+.m.c{align-self:flex-end;background:var(--crust);color:#fff;border-bottom-right-radius:4px}
+.m.a{align-self:flex-start;background:#fff;border-bottom-left-radius:4px;box-shadow:0 2px 6px rgba(42,26,16,.06)}
+.m.a small{display:block;margin-top:5px;font-size:9.5px;font-weight:900;letter-spacing:.08em;color:#137a4b}
+.clock{align-self:center;font-size:11px;font-weight:800;color:#7a634f;background:var(--oat);border-radius:10px;padding:3px 9px}
+.typing{align-self:flex-start;background:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:4px}
+.typing span{width:7px;height:7px;border-radius:50%;background:var(--wheat);animation:tb 1s infinite}.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes tb{50%{transform:translateY(-5px)}}
+.qr{display:flex;gap:8px;align-self:flex-end}.qr button{border:2px solid var(--crust);background:#fff;color:var(--crust);border-radius:14px;padding:8px 12px;font-weight:800;font-size:13px}
+@media (min-width:860px){.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:100px 6vw}#loaf{position:relative;top:0;height:70vh;order:2}.hero .copy{margin:0}section{padding:80px 8vw}.cards{grid-template-columns:repeat(4,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}h1 .l span{transform:none}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt" aria-hidden="true"></div>
+<a class="badge" href="https://bracketkw.com" target="_blank" rel="noopener">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</a>
+
+<header class="top"><a class="mark" href="#top"><span class="arch">h</span><span><b>HOLY GRAIN</b><small>SOURDOUGH · ARCH 122</small></span></a><button class="burger" id="burger" aria-label="Open menu">Menu</button></header>
+<nav class="drawer" id="drawer"><button class="cl" id="dClose">Close</button><a href="#today">What's <i>left today</i></a><a href="#week">Specials</a><a href="#bakes">The bakes</a><a href="#visit">Visit us</a><a href="#owner">Owner view</a></nav>
+
+<main id="top">
+<section class="hero">
+ <canvas id="loaf" aria-hidden="true"></canvas>
+ <svg class="fb" id="fb" viewBox="0 0 220 140"><ellipse cx="110" cy="80" rx="96" ry="54" fill="#9a5b26"/><path d="M50 70 Q110 40 170 74" stroke="#f1d8ac" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
+ <div class="copy">
+  <span class="stamp"><i class="dot" id="hdot"></i><span id="hstatus">Open today</span></span>
+  <h1><span class="l"><span>Slow bread,</span></span><span class="l"><span style="animation-delay:.12s"><i>baked under</i></span></span><span class="l"><span style="animation-delay:.24s">the arches.</span></span></h1>
+  <p class="lead">Organic sourdough, viennoisery and coffee at Great Northern, Manchester. See what's still on the counter and keep a loaf for later, without emailing or asking in the comments.</p>
+  <div class="row"><button class="btn" id="keepTop" data-step="1">Keep me a loaf</button><a class="btn line" href="#today">What's left today</a></div>
+ </div>
+ <div class="strip" aria-hidden="true"><div id="strip"></div></div>
+</section>
+
+<section id="today" class="grain">
+ <div class="reveal"><span class="eyebrow">Live from the counter</span><h2>What's <i>left</i> today</h2><p class="sub">The team taps a button as things sell, so you know before you travel in.</p></div>
+ <div class="board reveal">
+  <div class="bh"><b id="bday">Today</b><small id="bupd">updated 11:20</small></div>
+  <div id="items"></div>
+  <p class="bnote">Example board: the bakers set the real list each morning.</p>
+ </div>
+</section>
+
+<section id="week">
+ <div class="reveal"><span class="eyebrow">Tuesday to Saturday</span><h2>This week's <i>specials</i></h2><p class="sub">Specials on Wednesday, Friday and Saturday. Tap a day.</p></div>
+ <div class="week reveal" id="wk"></div>
+ <div class="wbox reveal" id="wbox"></div>
+</section>
+
+<section id="bakes" class="grain">
+ <div class="reveal"><span class="eyebrow">From the oven</span><h2>The <i>bakes</i></h2><p class="sub">Tap one to keep it for collection.</p></div>
+ <div class="cards">
+  <button class="cd reveal" data-keep="Organic seeded sourdough"><div class="art" style="background:linear-gradient(160deg,#f6ead6,#fff)"><i class="boule"></i></div><div class="t"><b>Organic seeded sourdough</b><small>Every day, Tuesday to Saturday</small></div><span class="gl"></span></button>
+  <button class="cd reveal" data-keep="Almond croissant"><div class="art" style="background:linear-gradient(160deg,#fbe7c8,#fff)"><i class="cro"></i></div><div class="t"><b>Viennoisery</b><small>Croissants and pastries</small></div><span class="gl"></span></button>
+  <button class="cd reveal" data-keep="Mince pies (box of 4)"><div class="art" style="background:linear-gradient(160deg,#f2dccb,#fff)"><i class="pie"></i></div><div class="t"><b>Mince pies</b><small>Homemade mincemeat, this December</small></div><span class="gl"></span></button>
+  <button class="cd reveal" data-keep="Retail coffee beans"><div class="art" style="background:linear-gradient(160deg,#e9e2d2,#fff)"><i class="cup"></i></div><div class="t"><b>Coffee</b><small>Filter rotation and retail bags</small></div><span class="gl"></span></button>
+ </div>
+</section>
+
+<section id="visit" class="visit bricks">
+ <div class="reveal"><span class="eyebrow">Find the arch</span><h2>Visit <i style="color:var(--wheat)">us</i></h2></div>
+ <div class="vcard reveal">
+  <div class="archway"><i></i></div>
+  Arch 122, Woollam Place, Great Northern, Manchester M3 4JJ
+  <div class="hrs" id="hrs" style="margin-top:10px"></div>
+  <div class="row" style="margin-top:14px"><button class="btn" id="keepVisit">Keep me a loaf</button><button class="btn line" id="toOwner">Owner view</button></div>
+ </div>
+</section>
+
+<section id="owner" class="owner">
+ <div class="reveal"><span class="eyebrow">What the team sees</span><h2>Owner <i style="color:var(--wheat)">view</i></h2><p class="sub">Reservations come in with every detail, and one tap updates what customers see on the board.</p></div>
+ <div class="otabs reveal" id="ot"><span class="ind" id="oind"></span><button class="on" data-o="r">Reservations</button><button data-o="s">Counter stock</button></div>
+ <div class="oc on" id="o-r"></div>
+ <div class="oc" id="o-s"></div>
+</section>
+</main>
+<footer><b>Holy Grain Sourdough</b>Sourdough bread, viennoisery and coffee · Arch 122, Great Northern, Manchester<br><br>Free preview made for Holy Grain Sourdough by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged.</footer>
+
+<button class="ai-fab" id="aiFab" data-step="8" aria-label="Chat with the Holy Grain assistant">Chat<i></i></button>
+<div class="ai" id="ai" role="dialog" aria-label="Demo chat"><div class="ai-h"><div><b>Holy Grain</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close chat">×</button></div><div class="ai-b" id="aiB"></div><div class="ai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('cut',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>{if(!e.target.closest||!e.target.closest('input'))e.preventDefault()});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p','a'].includes(e.key.toLowerCase())&&e.target.tagName!=='INPUT')e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>[ BRACKET ] preview</span>').join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const sh=d=>DN[d.getDay()].slice(0,3)+' '+d.getDate()+' '+MN[d.getMonth()];
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),2600)}
+const HRS={2:['8:00','14:30'],3:['8:00','14:30'],4:['8:00','14:30'],5:['8:00','14:30'],6:['8:30','14:30']};
+const now=new Date();const openDay=d=>!!HRS[d.getDay()];
+function nextOpen(from){const d=new Date(from);d.setDate(d.getDate()+1);while(!openDay(d))d.setDate(d.getDate()+1);return d}
+// status
+(function(){const h=HRS[now.getDay()];let txt='Closed today · back '+DN[nextOpen(now).getDay()],open=false;
+ if(h){const m=now.getHours()*60+now.getMinutes(),[a,b]=h.map(t=>{const[x,y]=t.split(':');return +x*60+ +y});if(m<a)txt='Opens today at '+h[0];else if(m<b){txt='Open now · until '+h[1];open=true}else txt='Closed for today · back '+DN[nextOpen(now).getDay()]}
+ $('#hstatus').textContent=txt;if(!open)$('#hdot').classList.add('shut');
+ $('#hrs').innerHTML=[2,3,4,5,6,0,1].map(k=>'<div class="'+(k===now.getDay()?'now':'')+'"><span>'+DN[k]+'</span><span>'+(HRS[k]?HRS[k][0]+' to '+HRS[k][1]:'Closed')+'</span></div>').join('');
+ $('#bday').textContent=openDay(now)?'Today, '+sh(now):'Next open: '+sh(nextOpen(now))})();
+$('#strip').innerHTML=Array(2).fill('<span><b>✶</b> organic sourdough</span><span><b>✶</b> slow fermented</span><span><b>✶</b> viennoisery</span><span><b>✶</b> filter coffee</span><span><b>✶</b> mince pies this December</span><span><b>✶</b> keep a loaf online</span>').join('');
+// menu
+$('#burger').onclick=()=>$('#drawer').classList.add('open');$('#dClose').onclick=()=>$('#drawer').classList.remove('open');
+$$('#drawer a').forEach(a=>a.onclick=()=>$('#drawer').classList.remove('open'));
+// board
+const L={p:'PLENTY',f:'A FEW LEFT',s:'SOLD OUT'};
+let stock=[['Organic seeded sourdough','Every day','p'],['Country white','Every day','f'],['Almond croissant','Viennoisery','f'],['Cinnamon swirl','Viennoisery','p'],['Mince pies','Homemade mincemeat','p'],['Wednesday special','Old bread porridge loaf','s']];
+function renderBoard(){$('#items').innerHTML=stock.map((s,i)=>'<div class="it"><span>'+s[0]+'<em>'+s[1]+'</em></span><span style="display:flex;gap:8px;align-items:center"><span class="lvl '+s[2]+'">'+L[s[2]]+'</span><button class="res" data-i="'+i+'" '+(s[2]==='s'?'disabled':'')+' '+'>Keep</button></span></div>').join('');
+ $$('.res').forEach(b=>b.onclick=()=>keep(stock[+b.dataset.i][0]));renderStock()}
+// week specials
+const WK=[[2,'Tue','Breads and pastries as usual. No special today.'],[3,'Wed','Special: Old bread porridge loaf, made from the day\'s leftover wilds, toasted into a porridge.'],[4,'Thu','Breads and pastries as usual. No special today.'],[5,'Fri','Special loaf of the week. Announced on the board each Friday morning.'],[6,'Sat','Saturday special. Opens 8:30. Get here early or keep one below.']];
+$('#wk').innerHTML=WK.map(w=>'<button class="wd" data-d="'+w[0]+'">'+w[1]+(/Special/.test(w[2])?'<span class="star">SPECIAL</span>':'')+'<small>'+(HRS[w[0]][0])+'</small></button>').join('');
+function pickDay(d){$$('.wd').forEach(b=>b.classList.toggle('on',+b.dataset.d===d));const w=WK.find(x=>x[0]===d);$('#wbox').innerHTML='<b>'+DN[d]+'</b><p class="sub" style="margin:6px 0 10px">'+w[2]+'</p><button class="btn dark" id="wkKeep">Keep something for '+DN[d]+'</button>';$('#wkKeep').onclick=()=>keep(/Special:/.test(w[2])?w[2].split(':')[1].split(',')[0].trim():'Organic seeded sourdough',d)}
+$$('.wd').forEach(b=>b.onclick=()=>pickDay(+b.dataset.d));pickDay(openDay(now)?now.getDay():nextOpen(now).getDay());
+// cards tilt
+$$('.cd').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform='perspective(520px) rotateY('+((x-.5)*12)+'deg) rotateX('+((.5-y)*12)+'deg)';c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')};c.onpointerleave=()=>c.style.transform='';c.onclick=()=>keep(c.dataset.keep)});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(el=>io.observe(el));
+
+// keep flow
+const CAT=['Organic seeded sourdough','Country white','Almond croissant','Cinnamon swirl','Mince pies (box of 4)','Retail coffee beans','Old bread porridge loaf'];
+let basket={},kday=null,kslot=null;
+const openDays=(()=>{const a=[];let d=openDay(now)?new Date(now):nextOpen(now);while(a.length<5){a.push(new Date(d));d=nextOpen(d)}return a})();
+function panel(pct,title,html){$('#panel').innerHTML='<div class="grab"></div><div class="ph"><h3>'+title+'</h3><button class="x" id="px" aria-label="Close">×</button></div><div class="bar"><i style="width:'+pct+'%"></i></div>'+html;$('#px').onclick=closeS}
+function closeS(){$('#sheet').classList.remove('open')}
+$('#sheet').onclick=e=>{if(e.target.id==='sheet')closeS()};
+function keep(item,dayIdx){basket={};const name=CAT.find(c=>item&&c.toLowerCase().startsWith(item.toLowerCase().slice(0,10)))||item||CAT[0];if(!CAT.includes(name))CAT.push(name);basket[name]=1;kday=null;kslot=null;
+ if(dayIdx!=null){kday=openDays.find(d=>d.getDay()===dayIdx)||null}
+ $('#sheet').classList.add('open');s1()}
+function s1(){panel(33,'Keep it for me',CAT.map((c,i)=>'<div class="line2"><span>'+c+'<em>'+(i<2?'Loaf':i<4?'Viennoisery':i===4?'Box of 4':i===5?'250 g bag':'Special')+'</em></span><span class="qty"><button data-m="'+i+'">−</button><b id="q'+i+'">'+(basket[c]||0)+'</b><button data-p="'+i+'" '+(i===0?'data-step="3"':'')+'>+</button></span></div>').join('')+'<button class="btn dark" style="width:100%;margin-top:8px" id="n1" data-step="4">Choose a day</button><p class="demo">Demo only: nothing is sent or charged. Pay at the counter.</p>');
+ $$('[data-p]').forEach(b=>b.onclick=()=>{const c=CAT[+b.dataset.p];basket[c]=Math.min(6,(basket[c]||0)+1);$('#q'+b.dataset.p).textContent=basket[c]});
+ $$('[data-m]').forEach(b=>b.onclick=()=>{const c=CAT[+b.dataset.m];basket[c]=Math.max(0,(basket[c]||0)-1);$('#q'+b.dataset.m).textContent=basket[c]});
+ $('#n1').onclick=()=>{if(!Object.values(basket).some(v=>v)){toast('Add something first');return}s2()}}
+function slotsFor(d){const[a]=HRS[d.getDay()];const start=+a.split(':')[0]+(a.endsWith('30')?.5:0);const out=[];for(let t=start;t<14.5;t+=1.5)out.push(String(Math.floor(t)).padStart(2,'0')+':'+(t%1?'30':'00'));return out}
+function s2(){if(!kday)kday=openDays[0];
+ panel(66,'When are you coming?','<div class="dayp">'+openDays.map((d,i)=>'<button data-d="'+i+'" class="'+(d.toDateString()===kday.toDateString()?'sel':'')+'">'+sh(d)+'</button>').join('')+'</div><div class="slots" id="sl"></div>'+
+ '<label class="f">Name</label><input class="inp" id="nm" value="Alex Example"><label class="f">Mobile</label><input class="inp" id="mb" inputmode="tel" value="07700 900358"><label class="f">Email</label><input class="inp" id="em" inputmode="email" value="name@example.com">'+
+ '<button class="btn" style="width:100%;margin-top:14px" id="n2" data-step="6">Keep it for me</button><p class="demo">Demo only: nothing is sent or charged.</p>');
+ const drawSlots=()=>{$('#sl').innerHTML=slotsFor(kday).map((t,i)=>'<button '+(i===1?'data-step="5"':'')+'>'+t+'</button>').join('');$$('#sl button').forEach(b=>b.onclick=()=>{$$('#sl button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');kslot=b.textContent})};drawSlots();
+ $$('.dayp button').forEach(b=>b.onclick=()=>{$$('.dayp button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');kday=openDays[+b.dataset.d];kslot=null;drawSlots()});
+ $('#n2').onclick=()=>{if(!kslot){toast('Pick a collection time');return}const items=Object.entries(basket).filter(e=>e[1]).map(e=>e[1]+' x '+e[0]).join(', ');const nm=$('#nm').value||'Customer';
+  addRq({title:items,when:sh(kday)+' at '+kslot,name:nm,mob:$('#mb').value,mail:$('#em').value,src:'WEBSITE'});
+  Object.entries(basket).forEach(([k,v])=>{const s=stock.find(x=>x[0]===k);if(s&&v&&s[2]==='p'&&kday.toDateString()===now.toDateString())s[2]='f'});renderBoard();
+  panel(100,'Kept for you','<div class="ok"><div class="tick"><svg viewBox="0 0 50 50"><path d="M12 26l9 9 18-19"/></svg></div><b style="font-size:19px">See you '+DN[kday.getDay()]+', '+nm.split(' ')[0]+'</b><div class="slip"><b>'+items+'</b><br>'+sh(kday)+' at '+kslot+'<br>Arch 122, Woollam Place</div><p class="sub">It waits behind the counter with your name on it. No email needed.</p><button class="btn dark" id="seeO" data-step="7">See it in the owner view</button><p class="demo">Demo only: nothing is sent or charged.</p></div>');
+  $('#seeO').onclick=()=>{closeS();setTimeout(()=>$('#owner').scrollIntoView({behavior:'smooth'}),300)}}}
+['#keepTop','#keepVisit'].forEach(s=>$(s).onclick=()=>keep());
+$('#toOwner').onclick=()=>$('#owner').scrollIntoView({behavior:'smooth'});
+
+// owner
+let rqs=[{title:'2 x Organic seeded sourdough',when:sh(openDays[0])+' at 11:00',name:'Customer 1',mob:'07700 900121',mail:'name@example.com',src:'WEBSITE'},{title:'4 x Almond croissant, 1 x Country white',when:sh(openDays[1])+' at 09:30',name:'Customer 2',mob:'07700 900232',mail:'name@example.com',src:'WEBSITE'}];
+function addRq(r){rqs.unshift(r);renderRq();toast('New reservation in the owner view')}
+function renderRq(){$('#o-r').innerHTML=rqs.map(r=>'<div class="rq"><div class="a"><span>'+r.title+'</span><span class="tag '+(r.src==='AI ASSISTANT'?'ai':'')+'">'+r.src+'</span></div><p>Collect '+r.when+' · '+r.name+'</p><div class="acts"><a href="tel:'+r.mob.replace(/ /g,'')+'">Call</a><a href="sms:'+r.mob.replace(/ /g,'')+'">Text</a><a href="mailto:'+r.mail+'">Email</a></div></div>').join('')}
+function renderStock(){$('#o-s').innerHTML='<p class="sub" style="margin-bottom:10px">Tap to change. The board on the website updates straight away.</p>'+stock.map((s,i)=>'<div class="stk"><span>'+s[0]+'</span><button data-c="'+i+'" style="background:'+(s[2]==='p'?'#2f5a2f;color:#bff0b6':s[2]==='f'?'#6b4a12;color:#ffd88a':'#4a2a20;color:#e0a48c')+'">'+L[s[2]]+'</button></div>').join('');
+ $$('[data-c]').forEach(b=>b.onclick=()=>{const s=stock[+b.dataset.c];s[2]=s[2]==='p'?'f':s[2]==='f'?'s':'p';renderBoard();toast(s[0]+': '+L[s[2]].toLowerCase()+' on the website');const t=new Date();$('#bupd').textContent='updated '+String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0')})}
+const ot=$('#ot'),oind=$('#oind');function mv(){const b=ot.querySelector('.on');oind.style.left=b.offsetLeft+'px';oind.style.width=b.offsetWidth+'px'}
+ot.querySelectorAll('button').forEach(b=>b.onclick=()=>{ot.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mv();$$('.oc').forEach(c=>c.classList.remove('on'));$('#o-'+b.dataset.o).classList.add('on')});
+addEventListener('resize',mv);document.fonts&&document.fonts.ready.then(mv);mv();
+renderBoard();renderRq();
+
+// AI assistant demo chat (pre-written, no AI service is called)
+(function(){
+ const fab=$('#aiFab'),box=$('#ai'),body=$('#aiB');let started=false;const nd=nextOpen(now);
+ const add=(cls,html)=>{const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight};
+ const typing=()=>{const d=document.createElement('div');d.className='typing';d.innerHTML='<span></span><span></span><span></span>';body.appendChild(d);body.scrollTop=body.scrollHeight;return d};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ async function bot(html,ms=850){const t=typing();await wait(ms);t.remove();add('a',html+'<small>AI ASSISTANT</small>')}
+ async function run(){started=true;
+  const c=document.createElement('div');c.className='clock';c.textContent='Today 21:37';body.appendChild(c);
+  await wait(150);add('c','Hi! Are you having almond croissants '+DN[nd.getDay()]+'? Could you keep me 2 and a seeded loaf? I can\'t get there till lunch');
+  await bot('Hi! Yes, almond croissants are on for '+DN[nd.getDay()]+' and the seeded sourdough is baked every day. I can keep 2 almond croissants and 1 seeded loaf behind the counter for you. What time will you come?',650);
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button data-step="9">12:30</button><button>13:30</button>';body.appendChild(q);body.scrollTop=body.scrollHeight;
+  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{q.remove();add('c',b.textContent+' please');
+   await bot('All kept for you: 2 almond croissants and 1 organic seeded sourdough, '+sh(nd)+' at '+b.textContent+'. Pay at the counter at Arch 122. We close at 14:30.',950);
+   addRq({title:'2 x Almond croissant, 1 x Organic seeded sourdough',when:sh(nd)+' at '+b.textContent,name:'Chat customer',mob:'07700 900611',mail:'name@example.com',src:'AI ASSISTANT'})});
+ }
+ fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
+ $('#aiX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+ const cv=document.getElementById('loaf');const fail=()=>{cv.style.display='none';document.getElementById('fb').style.display='block'};
+ if(!window.THREE){fail();return}let r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){fail();return}
+ r.setPixelRatio(Math.min(devicePixelRatio,2));
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(34,1,.1,100);cam.position.set(0,3.4,9);cam.lookAt(0,.3,0);
+ sc.add(new THREE.HemisphereLight(0xffe7c2,0x2a1a10,.7));const kl=new THREE.DirectionalLight(0xffd59a,1.0);kl.position.set(-4,6,5);sc.add(kl);const rim=new THREE.DirectionalLight(0xffa860,.6);rim.position.set(5,2,-4);sc.add(rim);
+ // crust texture
+ const tc=document.createElement('canvas');tc.width=tc.height=256;const x=tc.getContext('2d');const gr=x.createRadialGradient(128,90,20,128,128,180);gr.addColorStop(0,'#d99a52');gr.addColorStop(.6,'#9a5b26');gr.addColorStop(1,'#5a3418');x.fillStyle=gr;x.fillRect(0,0,256,256);
+ for(let i=0;i<900;i++){x.fillStyle='rgba('+(Math.random()<.5?'255,240,210,':'60,30,10,')+(Math.random()*.25)+')';x.beginPath();x.arc(Math.random()*256,Math.random()*256,Math.random()*2.2,0,7);x.fill()}
+ const tex=new THREE.CanvasTexture(tc);
+ const g=new THREE.Group();sc.add(g);
+ // boule: deformed sphere
+ const geo=new THREE.SphereGeometry(2,96,64);const p=geo.attributes.position;
+ for(let i=0;i<p.count;i++){let X=p.getX(i),Y=p.getY(i),Z=p.getZ(i);Y=Y>0?Y*.62:Y*.28;const n=Math.sin(X*3.1)*Math.cos(Z*2.7)*.05+Math.sin(X*7+Z*5)*.02;const k=1+n;
+  // ear: raise a ridge along the score line
+  const d=Math.abs(Z+X*.18);if(Y>.6&&d<.22){Y+=(.22-d)*.9}
+  p.setXYZ(i,X*k,Y,Z*k)}
+ geo.computeVertexNormals();
+ const loaf=new THREE.Mesh(geo,new THREE.MeshPhongMaterial({map:tex,shininess:14,specular:0x332211}));g.add(loaf);
+ // score line (pale)
+ const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(-1.4,1.02,.25),new THREE.Vector3(-.5,1.27,.09),new THREE.Vector3(.5,1.27,-.09),new THREE.Vector3(1.4,1.0,-.25)]);
+ const score=new THREE.Mesh(new THREE.TubeGeometry(curve,40,.07,8,false),new THREE.MeshPhongMaterial({color:0xf2d9a8,shininess:5}));g.add(score);
+ // board
+ const board=new THREE.Mesh(new THREE.CylinderGeometry(3.2,3.2,.22,64),new THREE.MeshPhongMaterial({color:0x5e3a1c,shininess:30}));board.position.y=-.68;g.add(board);
+ // wheat stalks
+ for(let s=0;s<2;s++){const st=new THREE.Group();const stem=new THREE.Mesh(new THREE.CylinderGeometry(.03,.03,2.4,6),new THREE.MeshPhongMaterial({color:0xd9a441}));stem.position.y=1.2;st.add(stem);
+  for(let k=0;k<9;k++){const gk=new THREE.Mesh(new THREE.SphereGeometry(.09,8,8),new THREE.MeshPhongMaterial({color:0xe6b65a,shininess:40}));gk.scale.set(1,1.8,1);gk.position.set((k%2?.09:-.09),2.1+k*.13,0);gk.rotation.z=k%2?-.5:.5;st.add(gk)}
+  st.position.set(s?2.3:-2.4,-.6,-1);st.rotation.z=s?-.35:.3;g.add(st)}
+ // flour dust
+ const N=260,pg=new THREE.BufferGeometry(),pa=new Float32Array(N*3),sp=[];for(let i=0;i<N;i++){pa[i*3]=(Math.random()-.5)*9;pa[i*3+1]=Math.random()*6-1;pa[i*3+2]=(Math.random()-.5)*5;sp.push(.004+Math.random()*.01)}
+ pg.setAttribute('position',new THREE.BufferAttribute(pa,3));const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0xfff3dc,size:.06,transparent:true,opacity:.75}));sc.add(dust);
+ let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});addEventListener('deviceorientation',e=>{if(e.gamma!=null){tx=e.gamma/60;ty=(e.beta-40)/80}});
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();g.scale.setScalar(w<600?.8:1)}addEventListener('resize',size);size();
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ (function loop(t){t=(t||0)/1000;if(!reduce)g.rotation.y+=.005;g.rotation.x+=((ty*.3)-g.rotation.x)*.05;g.position.x+=((tx*.7)-g.position.x)*.05;g.position.y=Math.sin(t*1.2)*.07;
+  for(let i=0;i<N;i++){let y=pa[i*3+1]-sp[i];if(y<-1.2)y=5;pa[i*3+1]=y;pa[i*3]+=Math.sin(t+i)*.002}pg.attributes.position.needsUpdate=true;
+  r.render(sc,cam);requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
