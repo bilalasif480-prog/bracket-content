@@ -41,3 +41,5 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 2 | Wed 16 Dec | 21:00 | reel 02-florist-form-not-sending | Facebook page | https://www.facebook.com/reel/1004274379045150/ (published, checked 21:05) |
 | C2 | Thu 17 Dec | 13:00 | carousel take-card-payments (7 slides) | Instagram | https://www.instagram.com/p/DhC6g-Cmzfz/ |
 | C2 | Thu 17 Dec | 13:00 | carousel take-card-payments (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122119797885540614 |
+| 3 | Thu 17 Dec | 21:00 | reel 03-barber-broken-on-phone | Instagram | https://www.instagram.com/reel/DhDxaBKiI5f/ (live, checked 21:05) |
+| 3 | Thu 17 Dec | 21:00 | reel 03-barber-broken-on-phone | Facebook page | https://www.facebook.com/reel/1865986708056800/ (published, checked 21:05) |
