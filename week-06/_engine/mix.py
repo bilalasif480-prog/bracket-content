@@ -1,5 +1,6 @@
 # usage: python3 mix.py <cfg.json> <out.wav>   (voice af_heart 1.0, music ducked ~0.22, SFX; music fades over the last 1.8 s)
 # cfg: {dur, music:[style,seed], lines:[[at,text]], sfx:{name:[times]}}
+# optional (17 Dec 2026, director rules): sfx_wav (from audio-kit/dsfx.js), sfx_gain (.35), hush:[[from,to]] music drops just before the payoff
 import sys, json, subprocess, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 cfg = json.load(open(sys.argv[1])); OUT = sys.argv[2]
@@ -51,6 +52,10 @@ FX = dict(sting=sting, ping=ping, buzz=buzz, pop=pop, tap=tap, ding=ding, whoosh
 sfx = np.zeros(N)
 for name, times in cfg.get('sfx', {}).items():
     for at in times: place(sfx, FX[name](), at, cfg.get('gain', {}).get(name, .8))
+if cfg.get('sfx_wav'):  # Director sound kit, rendered by dsfx.js
+    d, dsr = sf.read(cfg['sfx_wav']); d = d.mean(1) if d.ndim > 1 else d
+    d = np.interp(np.arange(N) * dsr / sr, np.arange(len(d)), d, right=0)
+    sfx += d
 k = Kokoro("/home/claude/kmodel/kokoro-v1.0.onnx", "/home/claude/kmodel/voices-v1.0.bin")
 vo = np.zeros(N); end = 0; info = []
 for at, txt in cfg['lines']:
@@ -69,7 +74,11 @@ m = m / np.abs(m).max() * .9
 env = np.convolve(np.abs(vo), np.ones(2205) / 2205, 'same'); dv = 1 - np.clip(env * 6, 0, .55)
 x = sfx / (np.abs(sfx).max() + 1e-9) * .9
 mf = np.ones(N); mfn = int(1.8 * sr); mf[-mfn:] = np.linspace(1, 0, mfn) ** 1.5  # music fades out gently over the end card (rule 10)
-mix = vo + m * .22 * dv * mf + x * .35
+hush = np.ones(N)
+for h0, h1 in cfg.get('hush', []):
+    i0, i1 = int(h0 * sr), int(h1 * sr); r = int(.25 * sr)
+    hush[i0:i1] = .15; hush[i0 - r:i0] = np.linspace(1, .15, r); hush[i1:i1 + r] = np.linspace(.15, 1, r)
+mix = vo + m * .22 * dv * mf * hush + x * cfg.get('sfx_gain', .35)
 fade = np.ones(N); fn = int(.3 * sr); fade[-fn:] = np.linspace(1, 0, fn)
 sf.write(OUT, (mix / np.abs(mix).max() * .95 * fade).astype(np.float32), sr)
 json.dump({'lines': info, 'end': end / sr}, open(OUT + '.json', 'w'))

@@ -87,6 +87,7 @@ A daily research agent studies reference accounts (website builders, app builder
    - Check nothing overlaps or runs off the edge.
    - Keep reel content between y=240 and y=1540, clear of Instagram's buttons.
 5. Render reels at 1080x1920, 30fps, about 9–20 seconds, with audio from `audio-kit/` (voice + original music + SFX). If profile section 10 says trending audio, also save a no-music version for Bilal or the client to add the sound in the app.
+   - **Motion and sound (17 Dec 2026):** every reel moves and sounds by `pm/briefs/reel-motion-sound.md`: eased moves with a small pull-back before big ones, loose parts settling after a stop, staggered starts, one bright spot on the hero, one slow camera per beat, and a sound from `audio-kit/dsfx.js` on every visible move (music drops just before the fix). Use `_engine/dmotion.js`.
 6. Convert carousel slides to JPG (Instagram needs JPG). Commit and push to the repo (`git pull --rebase` first) and, in a chat, send the files too.
 7. Post it yourself on Instagram: follow "Posting on Instagram" below.
 

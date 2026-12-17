@@ -117,6 +117,9 @@ Content now posts without Bilal checking first, so every reel, carousel and stor
 **New mistakes are added here (Bilal, 8 Dec 2026):** whenever the daily review, a report or Bilal finds a new mistake, the PM/daily review adds it as a new numbered item in this list in the same run (one short line: what to check + the date and what went wrong), commits it, and every later reel is checked against it.
 If any item fails, fix it or drop that piece. Never post "nearly right".
 
+## Motion and sound in every reel (Bilal, 17 Dec 2026: from the "director" skill, "keep only the useful parts")
+Every reel built from now on moves and sounds by `pm/briefs/reel-motion-sound.md`: no flat-speed moves, a small pull-back before big moves, loose parts keep moving a moment after a stop, things land with weight, related parts start 0.05-0.15 s apart, no popping in from nothing; one bright spot on the hero and one slow eased camera per beat (headlines drawn on top, never moving); a fitting sound on every visible move, landing on the contact frame, music dropping just before the fix, never more than 4 sounds a second. Code: `_engine/dmotion.js` (copy into the week's `_engine/`), sounds: `audio-kit/dsfx.js` + `audio-kit/director-sound.js`, `mix.py` options `sfx_wav`, `sfx_gain`, `hush`. The winning shape, story, voice, text and brand colours do not change.
+
 ## No shortcuts (Bilal, 2 Dec 2026)
 **Repeated 8 Dec 2026 (Bilal, angry: "no shortcuts in making videos or anything else, ever"):** speed is never a reason. Every reel is made in full, in this order, and no step is skipped even when Bilal is waiting or a fix is "urgent":
 1. Problem: a sourced row from the research sheet (item 16) that the owner can't fix alone (item 14).
