@@ -391,6 +391,15 @@ Checked and skipped: The Dressing Room Wigan Ltd (online appointment booking wor
 Checked and for other channels: Crunch Bakehouse Ltd, Wrightington, Wigan (11365503, 1 director): its website is the Wix "coming soon" template with the template's phone, info@mysite.com and a San Francisco address, © 2035; no public business email found → DM/form lead. Kylie's Cakes for Occasions, Edgeley (site last updated 2014, still says classes "starting March 2015"; no Ltd found → DM/form lead).
 Checked and skipped: KCP Cleans Ltd, Stockport (contact form with message box works); The Timperley Flower Co Ltd and Spring Cakes (Ivy Cakes & Crafts Ltd) (online ordering works); Goodsoil Music School Ltd (online booking works); Paws Doggy Day Care Leigh Ltd (booking app works); Heavenly Diner, Hyde (ordering works, Ltd dissolved); Brambles Florist Whitefield (new shop site works); The Beauty Sanctuary Bramhall (online booking works, bigger clinic); Just Art Tattoo, Fifi Clinic (no Ltd / booking works); All Blooming Things Ltd, Bury (site blocks cloud reads).
 
+## Emails 17 Dec 2026, 15:47 UK run (email task, brief §16–§42)
+1 sent, 15:59 UK, plain text, SHORT first email (§41: subject "Quick question about <business>", one problem, one question, no link, no picture, no price, no AI line), 4-line CEO & Founder signature once (§40), opt-out line. Spam check 2026-12-17: OK; Gmail since: 0 bounces, 0 complaints, 0 real replies (inbox: tool/forum notices only). Day total 2. No follow-ups due (no short first email is 3 days old yet).
+| # | business | type, area | source | problem type | finding (public) | fix pitched | company | status |
+|---|---|---|---|---|---|---|---|---|
+| E41 | Short, Bark & Sides | cage-free dog grooming parlour, Higginshaw Lane, Heyside, Royton (Oldham) | Places search → own site | Enquiries lost / no online booking | scan 2026-12-17: the Contact Us button in the menu on every page emails a .com domain that does not exist (DNS: no such domain), only the Services page "Book With Us" uses the working .co.uk address; "Book Now" is just a phone link, no online booking; FAQ says message on Facebook/Instagram to enquire; full groom prices "depend on breed", none listed; opening hours conflict on the About page (Tue–Fri vs Mon–Fri). | Short first email: the dead Contact Us address, one question (customers saying they emailed and heard nothing?) | Ltd 13236316 (2 directors) | email sent 2026-12-17 (short first email); follow-up due 2026-12-20 if no reply |
+
+For a later run (Ltd confirmed, own site not readable from the cloud this run, so not scanned yet, no contact): Targamar Luxury Dog Grooming Ltd, Royton (09879284); Sanctuary Tattoo Ltd, Westhoughton (14754851); Still Life Story Ltd, Stockport florist (12627233); Bare Beauty Altrincham Ltd (17616734).
+Checked and skipped: A Star Beauty, Timperley, and Fifi Hair & Beauty, Ashton (online booking works via Treatwell).
+
 ## Weekly totals
 | week | sent | replies | calls | wins |
 |---|---|---|---|---|
