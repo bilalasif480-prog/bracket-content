@@ -6,6 +6,7 @@
 //    Red end card that rises from below (last three: peach 16 Dec, paper 15 Dec, ink 14 Dec).
 //  - items 23/25: the story beat is no longer an empty chair held for 2.8 s. He checks his site on his laptop (looks perfect),
 //    shrugs, while people outside walk past on their phones. The fix ends with the chair full.
+// - item 26: he looks worried while he checks his site, never smiling during the loss.
 // Voice, timings, story and CTA unchanged (cues/r63.json).
 // Owner feels: confused, then embarrassed (it looks fine to him). Customer feels: irritated, gives up.
 const { C, clamp, seg, eo, eb, f, confetti } = require('./lib');
@@ -115,7 +116,7 @@ function story(t) {
   s += W.pop(800, 1120, lk, `<rect x="640" y="990" width="320" height="220" rx="12" fill="${INK}"/>` + goodSite(654, 1004, 292, 192) + `<path d="M610 1210 h380 l-20 30 h-340 z" fill="${GREY}"/>`);
   if (lt > 1.0) s += W.pop(890, 960, eb(seg(lt, 1.0, 1.25)), `<rect x="760" y="914" width="260" height="72" rx="36" fill="${C.green}"/>` + W.T('Looks fine ✓', 890, 962, 34, '#fff', { ls: 0 }));
   const pose = lt > 1.4 ? 'shrug' : 'point';
-  s += Ch.person(470, 1560, t, { ...barber, pose, mood: lt > 1.4 ? 'sad' : 'smile', s: 1, dir: lt > 1.4 ? -1 : 1 });
+  s += Ch.person(470, 1560, t, { ...barber, pose, mood: 'sad', s: 1, dir: lt > 1.4 ? -1 : 1 });
   if (lt > 1.5) [[380, 840, 0], [450, 790, .15], [520, 830, .3]].forEach(([x, y, d]) => s += W.T('?', x, y - 20 * Math.sin((lt + d) * 6), 90, RED, { op: seg(lt, 1.5 + d, 1.7 + d) }));
   s += S.head(t, STORY + .05, 'His chair: *empty.* | He had no idea why.', { col: INK, acc: RED, size: 84, y: 180 });
   return s;
