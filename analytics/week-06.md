@@ -50,5 +50,5 @@ Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels.
 | Extra salon AI DM (AI) | Sun 13 Dec 23:28 | ~94 h | 154 | 148 | 0 | 0 | 0 | 0 | 5.8 s | flat |
 | Café stamp card (LOYAL) | Sun 13 Dec 21:00 | ~96 h | 1,017 | 942 | 4 | 0 | 0 | 0 | 7.7 s | flat |
 | Nails no-show (REMIND) | Sat 12 Dec 21:00 | ~120 h | 568 | 519 | 7 | 0 | 0 | 0 | 10.5 s | flat |
-| Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~144 h | 341 | 322 | 1 | 1 | 0 | 0 | 6.5 s | flat |
+| Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~144 h | 341 | 322 | 1 | 0 | 1 | 0 | 6.5 s | flat |
 | Dentist not in AI (AI) | Thu 10 Dec 21:00 | ~168 h | 0 | 0 | 0 | 0 | 0 | 0 | 4.6 s | 0 reach |
