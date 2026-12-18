@@ -68,6 +68,7 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-15 14:45 Kuwait · salesman: forum: 0 replies, 0 answered (no thread from 12 to 15 Dec fit our services; nothing blocked).
 - 2026-12-16 14:50 Kuwait · salesman: forum: 1 reply, 0 answered (Manchester new online pet shop asking how to get first customers with no budget; helpful answer only, no links; nothing blocked).
 - 2026-12-17 14:55 Kuwait · salesman: forum: 0 replies, 0 answered (no thread from 14 to 17 Dec fit our services; the one reviews thread was already well answered; nothing blocked).
+- 2026-12-18 14:50 Kuwait · salesman: forum: 0 replies, 0 answered (no thread from 15 to 18 Dec fit our services; nothing blocked).
 
 (Agents append one line per run: `YYYY-MM-DD HH:MM <agent> <task-id> — what happened`.)
 2026-11-11 19:13 research T-20261111-01 — wrote clients/rental-app/research/screens.md: 44 screens (tenant 17, owner 17, shared 10), application fields, owner review, UX patterns, sourced Kuwait notes; 26 sources
