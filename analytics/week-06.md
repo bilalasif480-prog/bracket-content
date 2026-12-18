@@ -53,6 +53,24 @@ Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels.
 | Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~144 h | 341 | 322 | 1 | 0 | 1 | 0 | 6.5 s | flat |
 | Dentist not in AI (AI) | Thu 10 Dec 21:00 | ~168 h | 0 | 0 | 0 | 0 | 0 | 0 | 4.6 s | 0 reach |
 
+
+### Evening check Fri 18 Dec 2026, 21:13 Kuwait (API)
+Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels (FB /posts needs pages_read_user_content, not granted; FB reel views read from video_reels).
+
+| Item | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Café old reviews (REVIEWS) reel | Fri 18 Dec 21:00 | ~0 h | 0 | 0 | 0 | 0 | 0 | 0 | – | too new |
+| Barber broken on phone (MOBILE) | Thu 17 Dec 21:00 | ~24 h | 15 | 14 | 1 | 0 | 0 | 0 | 8.3 s | near-zero IG reach (FB 93) |
+| Card payments carousel (PAY) | Thu 17 Dec 13:00 | ~32 h | 1 | 0 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Florist form not sending (FORM) | Wed 16 Dec 21:00 | ~48 h | 135 | 127 | 0 | 0 | 0 | 0 | 6.2 s | <7 s: weak hook |
+| Decorator old website (SITE) | Tue 15 Dec 21:00 | ~72 h | 117 | 109 | 0 | 0 | 0 | 0 | 5.8 s | <7 s: weak hook |
+| Christmas opening hours carousel | Tue 15 Dec 12:58 | ~80 h | 1 | 1 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Electrician page 3 (PAGE) | Mon 14 Dec 21:00 | ~96 h | 13 | 14 | 0 | 0 | 0 | 0 | 5.8 s | flat |
+| Extra salon AI DM (AI) | Sun 13 Dec 23:28 | ~118 h | 154 | 148 | 0 | 0 | 0 | 0 | 5.8 s | flat |
+| Café stamp card (LOYAL) | Sun 13 Dec 21:00 | ~120 h | 1,017 | 942 | 4 | 0 | 0 | 0 | 7.7 s | flat |
+| Nails no-show (REMIND) | Sat 12 Dec 21:00 | ~144 h | 568 | 519 | 7 | 0 | 0 | 0 | 10.5 s | flat |
+| Takeaway no online orders (ORDER) | Fri 11 Dec 21:00 | ~168 h | 341 | 322 | 1 | 0 | 1 | 0 | 6.5 s | flat |
+
 ---
 
 ## Friday weekly report · Fri 18 Dec 2026, 17:43 Kuwait (instapulse, Meta Graph API + YouTube Data API, read-only)
