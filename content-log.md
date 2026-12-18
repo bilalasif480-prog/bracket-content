@@ -104,3 +104,11 @@ Used topics (don't repeat the same angle within 6 weeks):
 - 05 Sat 19: "Twelve people wanted to buy from her tonight. She sold nothing." (Websites; no gift vouchers online at Christmas; salon; Comment GIFT; row 51)
 - 06 Sun 20: "Forty people needed him today. Not one found him." (SEO; not on the map; bike repair shop; Comment MAP; rows 55, 2)
 - 07 Mon 21: "Twenty people looked at his website today. Nobody called." (Websites; old site looks closed, dead number; decorator; Comment SITE; row 63)
+
+## Week 7 (22–28 Dec 2026), files in week-07/ (instamake via PM, built 18 Dec; 4 reels a week, Tue/Thu/Sat/Mon 21:00 Kuwait, IG + FB + YouTube Shorts, 2 winner remakes; 2 carousels 13:00 Kuwait)
+- C1 Tue 22 13:00 carousel: "You close on the 24th. Customers don't stop booking." (5 ways to keep taking bookings while closed; Comment BOOK; rows 68, 15, 29, 60, 77)
+- 01 Tue 22: "Eight jobs this week. Paid for three." (AI agent: pay link + reminders by itself; jobs done, not paid; window cleaner; Comment PAY; rows 72, 61, 21, 78)
+- C2 Thu 24 13:00 carousel: "January: everyone wants to start. Who answers them first?" (5 ways not to miss new customers' messages; Comment REPLY; rows 75, 76, 77, 79, 80)
+- 02 Thu 24: "Christmas Eve. Three dogs never came." (WINNER REMAKE of 12 Dec no-shows; AI agent reminders + waiting list; dog groomer; Comment REMIND; rows 73, 60, 29)
+- 03 Sat 26: "Six drivers wanted a price. All six went elsewhere." (Website: prices + booking, no figures shown; garage; Comment PRICE; rows 70, 71)
+- 04 Mon 28: "11 p.m. Five new clients. All missed." (WINNER REMAKE of 5 Dec "11 pm"; AI agent instant reply books a first session; personal trainer; Comment REPLY; rows 75, 79)

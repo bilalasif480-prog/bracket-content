@@ -1,0 +1,182 @@
+[
+  {
+    "n": "C1",
+    "type": "carousel",
+    "name": "closed-for-christmas",
+    "slides": [
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-1.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-2.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-3.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-4.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-5.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-6.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/closed-for-christmas/slide-7.jpg"
+    ],
+    "slides_png": [
+      "week-07/carousels/closed-for-christmas/slide-1.png",
+      "week-07/carousels/closed-for-christmas/slide-2.png",
+      "week-07/carousels/closed-for-christmas/slide-3.png",
+      "week-07/carousels/closed-for-christmas/slide-4.png",
+      "week-07/carousels/closed-for-christmas/slide-5.png",
+      "week-07/carousels/closed-for-christmas/slide-6.png",
+      "week-07/carousels/closed-for-christmas/slide-7.png"
+    ],
+    "date": "2026-12-22",
+    "time": "13:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "10:00",
+    "platforms": [
+      "instagram",
+      "facebook"
+    ],
+    "caption": "Manchester small business owners: closing for Christmas? Your customers don't stop booking.\n\nPeople plan January over the holidays, on their phones, late at night. Five ways to keep taking bookings while you're off. Save this for next year too.\n\nComment BOOK and I'll check for free how easy it is to book you from a phone, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #OnlineBooking",
+    "cta": "BOOK",
+    "post_via": "api",
+    "status": "approved",
+    "note": "Instagram's API only takes JPEG images, so slides points to the JPG copies of the PNG slides."
+  },
+  {
+    "n": 1,
+    "type": "reel",
+    "file": "week-07/01-window-cleaner-unpaid-jobs.mp4",
+    "cover": "week-07/covers/cover-01-window-cleaner-unpaid-jobs.jpg",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "18:00",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "location": "Manchester, United Kingdom",
+    "caption": "Manchester window cleaners, trades and mobile businesses: how many jobs this week are still \"I'll pay you later\"?\n\nYou did the work. They mean to pay, they just don't carry cash, and by the weekend they've forgotten. A pay link that goes out by itself after every job, with a friendly reminder, means you stop chasing and more people pay on the day.\n\nComment PAY and I'll check for free how easy it is for your customers to pay you, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #WindowCleaning",
+    "hook": "Eight jobs this week. Paid for three.",
+    "problem": "Jobs done but not paid (no easy way to pay)",
+    "service": "AI agent (pay link + reminders sent by itself)",
+    "research_rows": "72, 61, 21, 78",
+    "style": "illustrated rehook story",
+    "winner_remake": false,
+    "youtube_title": "Eight jobs this week. Paid for three. #Shorts",
+    "cta": "PAY",
+    "post_via": "api",
+    "status": "approved"
+  },
+  {
+    "n": "C2",
+    "type": "carousel",
+    "name": "january-messages",
+    "slides": [
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-1.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-2.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-3.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-4.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-5.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-6.jpg",
+      "https://raw.githubusercontent.com/bilalasif480-prog/bracket-content/main/week-07/carousels/january-messages/slide-7.jpg"
+    ],
+    "slides_png": [
+      "week-07/carousels/january-messages/slide-1.png",
+      "week-07/carousels/january-messages/slide-2.png",
+      "week-07/carousels/january-messages/slide-3.png",
+      "week-07/carousels/january-messages/slide-4.png",
+      "week-07/carousels/january-messages/slide-5.png",
+      "week-07/carousels/january-messages/slide-6.png",
+      "week-07/carousels/january-messages/slide-7.png"
+    ],
+    "date": "2026-12-24",
+    "time": "13:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "10:00",
+    "platforms": [
+      "instagram",
+      "facebook"
+    ],
+    "caption": "Manchester small business owners: January is coming. Who answers your new customers first?\n\nNew customers message at night and book whoever replies. Five ways not to miss them in the January rush. Save this.\n\nComment REPLY and I'll check for free what happens when a new customer messages you, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #CustomerService",
+    "cta": "REPLY",
+    "post_via": "api",
+    "status": "approved",
+    "note": "Instagram's API only takes JPEG images, so slides points to the JPG copies of the PNG slides."
+  },
+  {
+    "n": 2,
+    "type": "reel",
+    "file": "week-07/02-dog-groomer-christmas-no-shows.mp4",
+    "cover": "week-07/covers/cover-02-dog-groomer-christmas-no-shows.jpg",
+    "date": "2026-12-24",
+    "time": "21:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "18:00",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "location": "Manchester, United Kingdom",
+    "caption": "Manchester dog groomers, salons and barbers: how many no-shows did Christmas week cost you?\n\nThey booked weeks ago by message, then life got busy and they forgot. Meanwhile you'd turned other customers away. A reminder the day before, sent by itself, asks them to confirm, and a cancelled slot goes straight to your waiting list.\n\nComment REMIND and I'll check for free how your bookings and reminders work now, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #DogGroomer",
+    "hook": "Christmas Eve. Three dogs never came.",
+    "problem": "No-shows (no reminder)",
+    "service": "AI agent (reminders + waiting list)",
+    "research_rows": "73, 60, 29",
+    "style": "illustrated rehook story",
+    "winner_remake": true,
+    "youtube_title": "Christmas Eve. Three dogs never came. #Shorts",
+    "cta": "REMIND",
+    "post_via": "api",
+    "status": "approved"
+  },
+  {
+    "n": 3,
+    "type": "reel",
+    "file": "week-07/03-garage-no-prices.mp4",
+    "cover": "week-07/covers/cover-03-garage-no-prices.jpg",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "18:00",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "location": "Manchester, United Kingdom",
+    "caption": "Manchester garages, mechanics and trades: can a new customer see a price and book you from their phone?\n\nDrivers want a rough price and a time before they choose. If your page just says \"call for prices\", many won't call. They tap the garage that shows it. Clear prices for your main jobs and a Book button means bookings land while you're under a car.\n\nComment PRICE and I'll check for free what a new customer sees when they look you up on their phone, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterGarage",
+    "hook": "Six drivers wanted a price. All six went elsewhere.",
+    "problem": "Prices hard to find, no way to book online",
+    "service": "Website (prices + booking)",
+    "research_rows": "70, 71",
+    "style": "illustrated rehook story",
+    "winner_remake": false,
+    "youtube_title": "Six drivers wanted a price. All six went elsewhere. #Shorts",
+    "cta": "PRICE",
+    "post_via": "api",
+    "status": "approved"
+  },
+  {
+    "n": 4,
+    "type": "reel",
+    "file": "week-07/04-personal-trainer-11pm.mp4",
+    "cover": "week-07/covers/cover-04-personal-trainer-11pm.jpg",
+    "date": "2026-12-28",
+    "time": "21:00",
+    "tz": "Asia/Kuwait",
+    "uk_time": "18:00",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "location": "Manchester, United Kingdom",
+    "caption": "Manchester personal trainers, gyms and studios: who answers your new-year enquiries at 11 p.m.?\n\nJanuary is when people decide to start, often late at night. If nobody replies until morning, they've already signed up somewhere else. An instant reply that answers in your words and books a free first session means you get them first, even while you sleep.\n\nComment REPLY and I'll check for free what happens when a new customer messages you at night, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterPersonalTrainer",
+    "hook": "11 p.m. Five new clients. All missed.",
+    "problem": "Messages at night go unanswered",
+    "service": "AI agent (instant reply + booking)",
+    "research_rows": "75, 79",
+    "style": "illustrated rehook story",
+    "winner_remake": true,
+    "youtube_title": "11 p.m. Five new clients. All missed. #Shorts",
+    "cta": "REPLY",
+    "post_via": "api",
+    "status": "approved"
+  }
+]

@@ -93,3 +93,7 @@ week-05 (built 5 Dec 2026, illustrated rehook stories, one a day 8–14 Dec)
 | 2026-12-11 | week-06 05-salon-gift-vouchers | ambient | 9605 |
 | 2026-12-11 | week-06 06-bike-shop-not-on-map | lofi | 9606 |
 | 2026-12-11 | week-06 07-decorator-old-website | piano | 9607 |
+| 2026-12-18 | week-07 01-window-cleaner-unpaid-jobs | piano | 9701 |
+| 2026-12-18 | week-07 02-dog-groomer-christmas-no-shows | ambient | 9702 |
+| 2026-12-18 | week-07 03-garage-no-prices | lofi | 9703 |
+| 2026-12-18 | week-07 04-personal-trainer-11pm | piano | 9704 |

@@ -1,0 +1,14 @@
+{"dur": 17.4, "cues": [
+ {"t": 0.15, "s": "knock", "for": "row 1 later"}, {"t": 0.48, "s": "tick", "for": "row 2 paid"}, {"t": 0.81, "s": "knock", "for": "row 3 later"},
+ {"t": 1.14, "s": "knock", "for": "row 4 later"}, {"t": 1.47, "s": "tick", "for": "row 5 paid"}, {"t": 1.8, "s": "knock", "for": "row 6 later"},
+ {"t": 2.13, "s": "tick", "for": "row 7 paid"}, {"t": 2.46, "s": "thud", "for": "row 8 later, unpaid 5 lands"},
+ {"t": 3.15, "s": "whoosh", "for": "wipe to terrace"}, {"t": 3.8, "s": "creak", "for": "door 1 opens"}, {"t": 4.35, "s": "creak", "for": "door 2"},
+ {"t": 4.9, "s": "creak", "for": "door 3"}, {"t": 5.45, "s": "creak", "for": "door 4"}, {"t": 5.95, "s": "whoosh", "for": "wipe to turn"},
+ {"t": 6.4, "s": "paper", "for": "pockets out"}, {"t": 6.85, "s": "paper", "for": "week flips"}, {"t": 7.2, "s": "paper", "for": "week flips"},
+ {"t": 7.55, "s": "paper", "for": "week flips"}, {"t": 7.95, "s": "slide", "for": "note slips away"}, {"t": 8.05, "s": "whoosh", "for": "wipe to night"},
+ {"t": 8.6, "s": "drop", "for": "slips pinned"}, {"t": 9.1, "s": "tap", "for": "typing"}, {"t": 9.8, "s": "click", "for": "deleting"},
+ {"t": 10.0, "s": "whoosh", "for": "wipe to fix"}, {"t": 10.5, "s": "slide", "for": "phone rises"}, {"t": 10.65, "s": "chime", "for": "pay link sent"},
+ {"t": 11.0, "s": "tap", "for": "thumb taps pay"}, {"t": 11.3, "s": "pop", "for": "paid 4"}, {"t": 11.75, "s": "pop", "for": "paid 5"},
+ {"t": 12.15, "s": "pop", "for": "paid 6"}, {"t": 12.55, "s": "pop", "for": "paid 7"}, {"t": 12.95, "s": "shimmer", "for": "paid 8 of 8"},
+ {"t": 13.85, "s": "whoosh-big", "for": "end card"}, {"t": 14.5, "s": "click", "for": "CTA pill"}
+]}

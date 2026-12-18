@@ -1,0 +1,13 @@
+{"dur": 17.4, "cues": [
+ {"t": 0.1, "s": "tick", "for": "clock starts"}, {"t": 0.35, "s": "hit", "for": "NO SHOW stamp 1"}, {"t": 0.8, "s": "tick", "for": "clock"},
+ {"t": 1.25, "s": "hit", "for": "NO SHOW stamp 2"}, {"t": 1.7, "s": "tick", "for": "clock"}, {"t": 2.15, "s": "thud", "for": "NO SHOW stamp 3, loudest loss"},
+ {"t": 3.15, "s": "whoosh", "for": "wipe to messages"}, {"t": 3.55, "s": "slide", "for": "phone rises"}, {"t": 3.75, "s": "pop", "for": "message 1"},
+ {"t": 4.2, "s": "pop", "for": "message 2"}, {"t": 4.65, "s": "pop", "for": "message 3"}, {"t": 5.95, "s": "whoosh", "for": "wipe to home"},
+ {"t": 6.6, "s": "paper", "for": "present lands"}, {"t": 6.95, "s": "paper", "for": "present lands"}, {"t": 7.3, "s": "paper", "for": "present lands"},
+ {"t": 7.35, "s": "power-down", "for": "no reminder"}, {"t": 8.05, "s": "whoosh", "for": "wipe to turned away"},
+ {"t": 8.45, "s": "knock", "for": "turned away 1"}, {"t": 8.8, "s": "knock", "for": "turned away 2"}, {"t": 9.15, "s": "knock", "for": "turned away 3"},
+ {"t": 9.5, "s": "thud", "for": "turned away 4"}, {"t": 10.0, "s": "whoosh", "for": "wipe to fix"}, {"t": 10.5, "s": "slide", "for": "phone rises"},
+ {"t": 10.6, "s": "chime", "for": "reminder sent by itself"}, {"t": 11.05, "s": "pop", "for": "YES"}, {"t": 11.25, "s": "click", "for": "confirmed"},
+ {"t": 11.55, "s": "slide", "for": "offered to waiting list"}, {"t": 12.15, "s": "click", "for": "filled"}, {"t": 12.65, "s": "shimmer", "for": "all confirmed"},
+ {"t": 13.0, "s": "pop", "for": "happy dog"}, {"t": 13.85, "s": "whoosh-big", "for": "end card"}, {"t": 14.5, "s": "click", "for": "CTA pill"}
+]}
