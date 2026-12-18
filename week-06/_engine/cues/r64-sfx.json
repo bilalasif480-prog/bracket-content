@@ -1,0 +1,13 @@
+{"dur": 17.4, "cues": [
+ {"t": 0.12, "s": "tick", "for": "chalk mark 1"}, {"t": 0.45, "s": "tick", "for": "mark 2"}, {"t": 0.78, "s": "tick", "for": "mark 3"},
+ {"t": 1.1, "s": "tick", "for": "mark 4"}, {"t": 1.42, "s": "knock", "for": "mark 5, slash"}, {"t": 1.74, "s": "tick", "for": "mark 6"},
+ {"t": 2.06, "s": "tick", "for": "mark 7"}, {"t": 2.38, "s": "tick", "for": "mark 8"}, {"t": 2.7, "s": "thud", "for": "mark 9, the loss lands"},
+ {"t": 3.15, "s": "whoosh", "for": "wipe to inside"}, {"t": 4.2, "s": "paper", "for": "cloth wipes table"},
+ {"t": 5.95, "s": "whoosh", "for": "wipe to phone"}, {"t": 6.3, "s": "slide", "for": "her card rises"}, {"t": 6.65, "s": "slide", "for": "opposite card rises"},
+ {"t": 7.45, "s": "tap", "for": "thumb taps Directions"}, {"t": 8.05, "s": "whoosh", "for": "wipe to old reviews"},
+ {"t": 8.45, "s": "paper", "for": "review card 1 lands"}, {"t": 8.59, "s": "paper", "for": "card 2"}, {"t": 8.73, "s": "paper", "for": "card 3"},
+ {"t": 9.1, "s": "creak", "for": "cobwebs grow"}, {"t": 10.0, "s": "whoosh", "for": "wipe to fix"}, {"t": 10.65, "s": "chime", "for": "review request sent"},
+ {"t": 11.2, "s": "click", "for": "five stars"}, {"t": 11.4, "s": "pop", "for": "count 9"}, {"t": 11.9, "s": "pop", "for": "count 15"},
+ {"t": 12.4, "s": "pop", "for": "count 21"}, {"t": 12.75, "s": "slide", "for": "reply drafted"}, {"t": 12.9, "s": "shimmer", "for": "count 27, biggest moment"},
+ {"t": 13.85, "s": "whoosh-big", "for": "end card"}, {"t": 14.5, "s": "click", "for": "CTA pill"}
+]}

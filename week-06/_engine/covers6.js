@@ -4,7 +4,7 @@ const SET = {
   61: { r: 'r61', t: 2.5, l1: 'Four jobs lost.', l2: 'Hands full.', bg: C.ink, c1: '#fff', c2: C.peach, s: 120 },
   62: { r: 'r62', t: 3.0, l1: 'Three quotes.', l2: 'Never arrived.', bg: C.red, c1: '#fff', c2: C.ink, s: 118 }, // rebuilt 16 Dec: brand colours (item 21)
   63: { r: 'r63', t: 2.95, l1: 'Five tried.', l2: 'All gave up.', bg: C.paper, c1: C.ink, c2: C.red, s: 132 }, // rebuilt 17 Dec: brand colours, paper band (last two covers red, ink)
-  64: { r: 'r64', t: 2.0, l1: 'Nine customers.', l2: 'Gone opposite.', bg: '#8fd0c0', c1: C.ink, c2: C.red, s: 112 },
+  64: { r: 'r64', t: 2.95, l1: 'Nine customers.', l2: 'Gone opposite.', bg: C.ink, c1: '#fff', c2: C.peach, s: 112 },
   65: { r: 'r65', t: 2.9, l1: 'Twelve wanted.', l2: 'None sold.', bg: '#1d1b3a', c1: '#fff', c2: '#f5c451', s: 120 },
   66: { r: 'r66', t: 2.6, l1: 'Forty searched.', l2: 'None found him.', bg: '#2a7f8f', c1: '#fff', c2: '#ffe28a', s: 112 },
   67: { r: 'r67', t: 3.05, l1: 'Twenty looked.', l2: 'Nobody called.', bg: '#201e1d', c1: '#fff', c2: '#ff8360', s: 116, band: 745 },
