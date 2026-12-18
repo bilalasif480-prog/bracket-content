@@ -1,24 +1,27 @@
-# Website facts (research agent) · updated Fri 11 Dec 2026
+# Website facts (research agent) · updated Fri 18 Dec 2026
 
-Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud (read-only, ~8 s between pages; nothing submitted, chat not used). Pages read: all 25 in sitemap.xml plus llms.txt, /demo-cafe and /careers; all returned 200. Sitemap is unchanged since last week (same 25 pages, same last-modified dates 25–29 Nov). Every page's server "last-modified" is **Wed 9 Dec 2026 07:32 GMT** (a whole-site upload that day; the only content change found is the Clarity one below).
+Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud (read-only, one load per page, 8 s apart; nothing submitted, chat not used). Pages read: all 29 in sitemap.xml plus llms.txt, /demo-cafe and /careers; all returned 200. Every page's server "last-modified" is **Sun 13 Dec 2026** (09:03 GMT pages, 11:21 GMT articles, 07:56 GMT llms.txt). **Nothing has changed on the site since 13 Dec.** The 13 Dec changes below are new to this file (last week's check was on 11 Dec, before them).
 
 ## PROFILE NEEDS UPDATE (for the PM; research doesn't edit the profile)
-`business/bracket.md` is still dated 27 Nov, so last week's 7 items are all still open:
-1. **Email:** the live site uses **hello@bracketkw.com** everywhere; profile §1 still says bracketkw@gmail.com.
-2. **Hosting isn't included:** each website goes on a hosting account in the client's own name, paid by the client (Bilal can help set it up). Not in the profile.
-3. **Care plan limit:** £43/month covers small fixes and technical updates; **changes to text or photos are quoted separately**. Not in the profile.
-4. **Payment:** the site says only "By bank transfer or PayPal"; the profile's **50/20/30 split isn't on the site** (agents must not quote it publicly unless Bilal confirms).
-5. **Terms page:** Bracket is Bilal's trading name; laws of Kuwait; liability limited to what the client paid for that project; no promises of rank, AI mentions, traffic or sales. Not in the profile.
-6. **Website AI chat** (answers from the site's content, saves no messages). Not in the profile.
-7. Profile §1 still says the website is "Not deployed yet" (Mac folder line); it has been live since 1 Dec.
+`business/bracket.md` was updated 13 Dec (AI agents first, /ai-agent/ demo, 3 new articles: all match the site). Still open from earlier weeks:
+1. **Email:** the site uses **hello@bracketkw.com** everywhere (40 mentions); profile §1 still says bracketkw@gmail.com.
+2. Profile §1 still says the website is "Not deployed yet" (Mac folder line, §1 and §8); it has been live since 1 Dec.
+3. **Hosting isn't included:** each site goes on a hosting account in the client's own name, paid by the client. Not in the profile.
+4. **Care plan limit:** £43/month covers small fixes and technical updates; **changes to text or photos are quoted separately**. Not in the profile.
+5. **Payment:** the site says only "By bank transfer or PayPal"; the profile's 50/20/30 split isn't on the site.
+6. **Terms page** (trading name, laws of Kuwait, liability capped at the project fee, no promises of rank/AI mentions/traffic/sales). Not in the profile.
+7. **Website AI chat**, **Microsoft Clarity after cookie consent**, and the AI agents page's four public names ("AI receptionist & booking", "Lead finder & outreach", "Social media agent", "Custom agent"). Not in the profile.
+8. **Old reel lines in the profile:** §2 "the end card is only [ BRACKET ] + Comment START" and §10 (comment keyword START, 20:00 posting, cartoon style, prices in reels, "Comment START" end card) contradict CLAUDE.md reel rules 1, 2, 4 and the 21:00 posting time. Agents follow CLAUDE.md, but the profile should match.
 New this week:
-8. **Microsoft Clarity** (session recordings/heatmaps) now runs on the site **only after cookie consent**, next to Google Analytics; the privacy page has a Clarity paragraph and the footer a "Cookie settings" link (live since 6 Dec per the TASKBOARD). Not in the profile.
-9. **AI agent names on the site:** the AI agents page now labels the four agents **"AI receptionist & booking"**, **"Lead finder & outreach"**, **"Social media agent"** and **"Custom agent"** (page URLs still /customer-agent, /sales-agent, /marketing-agent, /custom-agent). Profile §2 says customer / sales / marketing / custom agent. Wording only; agents should use the site's names in public.
+9. **Homepage hero (13 Dec):** small label "Freelance web developer · AI agents"; three cards under the hero: **Instagram agent**, **WhatsApp agent**, **Websites**. The profile describes the headline but not the "WhatsApp agent" card.
+10. **/ai-agent/ live demo:** the demo business is called **"Example Salon"** ("Demo assistant · made-up business"); it lists who it's for ("salons, nail techs, barbers, cafés, groomers and trades"), says the assistant "goes quiet when you step in", and offers "A website, an AI agent, or both together". AI agents from £875 setup plus £109 a month (matches).
+11. **llms.txt is behind the homepage:** it still says "Main service: websites" and lists only the 5 older guides (not the 3 AI-agent articles from 13 Dec). For the PM (site change needs Bilal's yes), not a profile edit.
 
-Prices, services and offers all **match** the profile. The founding client offer is **not on the live site** (only inside HTML comments in the page source, invisible to visitors; matches "paused").
+Prices, services and offers all **match** the profile. The founding client offer is **not visible** on the live site.
 
 ## Current facts (live)
 - **Who:** "Bracket is me, Bilal: a freelance web developer." First person throughout. Works remotely from Kuwait at UK-friendly hours by WhatsApp, email and video call; "There's no UK office" and no team. Serves "the UK and internationally". Slogan: "Websites that get it done."
+- **Lead service (since 13 Dec):** AI agents that reply on Instagram, WhatsApp and the website, day and night; homepage headline "Your business, answering itself."; live demo at /ai-agent/ ("Example Salon", made-up); the Instagram agent answers DMs and hands tricky ones to Bilal with a summary. Websites further down the page.
 - **Services and "from" prices:** websites from £655 · mobile apps from £3,995 · AI agents from £875 setup + £109/month · local SEO from £325/month (an optional extra) · GEO from £215/month, or £490/month with SEO · care plan £43/month (optional, cancel any month). Exact price always in a written scope and quote before any work starts.
 - **Websites include:** design for phone and desktop (phones first); card payments for the client's customers (e.g. Stripe, PayPal, Square); a way to edit text and images yourself; contact, WhatsApp or booking built in; ready for Google and a Google Business Profile; checked on real phones before launch; page text written from one short call ("I write the text").
 - **After launch:** every website includes **30 days of free fixes** for anything not working as agreed; then the optional care plan. The client owns the domain (in their name from the start), code and accounts; files and logins handed over after payment; can move host/developer any time with handover help. Apps and agents get "a support window" as agreed in the scope.
@@ -36,7 +39,14 @@ Prices, services and offers all **match** the profile. The founding client offer
 - **Articles (5, by Bilal):** website cost UK · do you need a website if you sell on Instagram · how long a website takes · WhatsApp auto-reply vs chatbot vs AI agent/AI receptionist · show up in ChatGPT and Google AI answers. No new articles this week.
 - **Privacy:** Cloudflare Web Analytics (no cookies); Google Analytics and Microsoft Clarity only after cookie consent (footer "Cookie settings"); form messages are emailed to hello@bracketkw.com and not stored; hashed IP kept up to 24 h for spam limits.
 
-## Changed since last week (4 Dec)
+## Changed since last week (11 Dec → 18 Dec)
+- **13 Dec: AI agents now lead the homepage.** Title "AI Agents & Websites for UK Businesses"; headline "Your business, answering itself."; subline "My AI agents reply on Instagram, WhatsApp and your website, day and night, so no customer waits. I build websites too, further down this page."; cards Instagram agent / WhatsApp agent / Websites; an "Instagram AI agent" section ("Your messages, answered for you": replies by itself, knows your answers, hands over to you) with "Try the live demo". The websites section, 4 steps and "Why Bracket" follow below, unchanged.
+- **New page /ai-agent/** (in the sitemap, 13 Dec): "An AI assistant that answers your Instagram messages, day and night", a typed demo with "Example Salon", a looping example chat, problem / what it does / 3 steps / "Send @bracketkw a message" / website-agent-both choice / FAQ.
+- **Three new articles (13 Dec):** "Can an AI Agent Answer Your Instagram DMs?", "What Can an AI Agent Do for a Small Business?", "Will an AI Agent Say the Wrong Thing to Customers?". The articles index now lists 8 guides.
+- No change to prices, services, offers, payment methods, contact routes or process. Nothing changed after 13 Dec.
+- Still open for the PM: /careers is linked in the footer but not in the sitemap ("Nothing posted right now"); /demo-cafe is linked from llms.txt but not in the sitemap; llms.txt not updated for the AI-first homepage (item 11).
+
+## 4 Dec → 11 Dec changes (kept for history)
 - **Microsoft Clarity added** (consent only): privacy page paragraph, cookie banner text, footer "Cookie settings" link; CSP allows *.clarity.ms and c.bing.com.
 - **AI agents page labels:** "AI receptionist & booking", "Lead finder & outreach", "Social media agent", "Custom agent" (not noted last week; may have been there already).
 - GEO page and the ChatGPT article name **Bing Places** as one of the listings AI tools draw on.

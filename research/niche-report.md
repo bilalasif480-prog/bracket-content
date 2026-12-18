@@ -1,6 +1,50 @@
 Hooks bank: see research/hooks-bank.md (added 26 Nov from @theo.vizuals).
 
-# Niche report for instamake (last updated 2026-12-11)
+# Niche report for instamake (last updated 2026-12-18)
+
+## This week (18 Dec): new outliers + trends
+How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views from each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels, posted in the last 14 days. Accounts checked (12): @febtech.in, @makeuforward, @alphaagency1, @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. **UK/Manchester:** #manchestersmallbusiness now shows recent posts (9–18 Dec) for the first time, but they are photos (products, Christmas menus, price lists as images, service businesses posting "cancellation policy update: deposit required"); no UK small-business reels with view counts to compare.
+
+| Account | URL | Date | Views (x median) | Likes / comments / shares | Hook (frame 1 / caption) | Beats | Seen |
+|---|---|---|---|---|---|---|---|
+| honeywavecreative (US web designer) | https://www.instagram.com/reel/DhDdywjzD3q/ | 17 Dec | 34.5K (~6x of ~5.5K) | 483 / 31 / 510 shares | Filmed office skit; caption "A hot pan? OUCH! Spending hours trying to figure out your own website? Also OUCH!" | everyday pain → the same pain in your business → "imagine going into 2027 with a website that brings in enquiries while you work" → **Comment ONEDAY** | first frame + caption; filmed, so **not a format for Bracket**, but the New-Year deadline line is usable |
+| codefactorykw (Kuwait) | https://www.instagram.com/reel/Dg5X2MCv9TO/ | 13 Dec | 1,400 (~8x of ~170) | 7 / 0 | Illustrated (labelled "AI content"): a big app crossed out, a simple website instead, "they started with a website" | a known start-up began as a simple booking website → listened to customers → grew → "a big idea starts with a small problem; what's yours? write it in the comments" | first frame + caption; very low likes for the views, so likely paid reach |
+| aiwithhazim | https://www.instagram.com/reel/Dg0VzbJoFFM/ | 11 Dec | 146K (~3.5x of ~40K) | 2,862 / 35 / 2,130 shares | "This is how every company builds its AI assistant" | 7 layers in one line each → the joke (one bad change and it says "I'm ChatGPT") → **"save it as a map and send it to your tech team"** | caption; tech-education, **not for Bracket's audience**, but the share engine is clear |
+| aiwithhazim | https://www.instagram.com/reel/DhC9zdpohH_/ | 17 Dec | 124K (~3x) | 2,339 / 8 / 1,793 shares | "There are 8 levels, and most people are still on level 1" | numbered levels from basic to advanced → "big difference between asking it questions and letting it do your work" → follow | caption; the **"levels"** framing is format card O |
+| febtech.in · makeuforward · alphaagency1 · genesisworks.jo · moujtabakhalifa · theo.vizuals · trywebsight · madeinkwt_ · tocaan | – | – | no new reel ≥3x since 4 Dec | – | febtech posts daily (115–574, median ~300; its 7 Dec "11:47" reel is now 1,293); alphaagency1 1–4K near its median; trywebsight, genesisworks.jo and moujtabakhalifa have posted no reels since late Nov | – | – |
+
+**Trends this week**
+1. **Shares are what lifts the big outliers:** aiwithhazim's two get ~1,800–2,100 shares each, honeywave's skit 510. Each caption asks for it ("save it as a map and send it to your team"). Bracket had 1 share in 14 days: end captions with one plain share line, e.g. "Know a salon owner who misses messages? Send them this."
+2. **"Instagram auto reply" just took off in UK Google searches:** zero all year, then 100 in the week of 6 Dec and 77 the week of 13 Dec (Google Trends, UK, 12 months). AnswerThePublic UK: ~260 searches a month, cost per click about US$19.59 (advertisers pay a lot for it, so businesses are buying). Autocomplete adds "can AI answer Instagram messages" and "AI assistant for Instagram DMs". This is exactly the AI agent Bracket now leads with (/ai-agent/). Sheet rows 76–77.
+3. **"AI receptionist for small business" is up 190%** over the year in the UK (Trends), with UK questions "Is an AI receptionist worth it?", "Is there a free one?" (AlsoAsked, row 80).
+4. **The New-Year deadline:** honeywave's "go into 2027 with…" line. For week 07: Mon 28 Dec (PT, January sign-ups) and the Sun 27 Dec carousel.
+5. **UK owners are posting deposit and cancellation policies in December** (#manchestersmallbusiness): no-shows are hurting right now. Supports the Thu 24 Dec groomer REMIND remake (rows 73, 60, 29).
+
+### Format card O: "The levels" (aiwithhazim DhC9zdpohH_)
+- **Best as the Sun 27 Dec carousel**, not a reel (the reel shape stays locked). Slide 1: "5 levels of answering customer messages. Most small businesses are stuck on level 1." Slides: 1 phone in your pocket (they wait) → 2 an auto-reply ("We'll get back to you") → 3 saved quick replies → 4 a booking link in your bio → 5 an assistant that answers and books, day and night. Last slide: "Which level are you on? Comment REPLY and I'll check yours for free. No sales call." + a share line.
+- **Why:** numbered levels make people place themselves and send it on; it maps straight onto the AI agent offer without a price or a feature list.
+
+### Format card P: "Before the year turns" (honeywave DhDdywjzD3q, New-Year line only)
+- **Use inside the locked shape** for 28 Dec–early Jan reels: the loss today still opens (0–1 s), and the ending adds one dated line before the CTA, e.g. "Don't start January missing messages. I can fix this for you."
+- No skit, no filming, no other account's words.
+
+### 10 reel ideas for next week (UK, British spelling, no price, locked winning shape, a counted loss the owner feels today, CTA word + "no sales call")
+Week 07 (Instapulse plan) is ideas 1–4; each now has a sourced sheet row. 5–10 are spares for week 08 (rule 9 and the "2 remakes" rule still apply).
+| # | Business type | Problem | First line (0 s) → turn at ~6 s | Service | CTA | Website fact | Sheet rows |
+|---|---|---|---|---|---|---|---|
+| 1 | Car garage | Prices hard to find, drivers go elsewhere | "Six drivers wanted a price today. All six went elsewhere." → a driver scrolls for "MOT price", finds nothing, books the garage that shows one | Websites | PRICE | Websites: "Contact, WhatsApp or booking built in"; phones first | 70, 71 |
+| 2 | Dog groomer (remake) | No-shows, nobody reminded them | "Christmas Eve. Three dogs booked. Two never turned up." → towel ready, the owners simply forgot | AI agents (books and confirms) | REMIND | AI receptionist & booking | 73, 60, 29 |
+| 3 | Window cleaner | Unpaid jobs, no way to pay on the spot | "He did eight jobs this week. He's been paid for three." → "I'll transfer it later", the notebook of IOUs grows | Websites (card payments) | PAY | Websites include card payments for your customers (Stripe, PayPal, Square) | 72, 37, 61 |
+| 4 | Personal trainer (remake) | January enquiries at night, missed | "Eleven p.m. Five people wanted to start in January. All five missed." → he's asleep; by morning they joined the gym down the road | AI agents | REPLY | "My AI agents reply on Instagram, WhatsApp and your website, day and night" | 75, 74 |
+| 5 | Nail tech | Auto-reply that answers nothing (replies topic) | "Her auto-reply said 'We'll get back to you.' Nine clients didn't wait." → each message gets the same line, each client books elsewhere | AI agents (Instagram agent) | REPLY | /ai-agent/ live demo | 77, 76 |
+| 6 | Nail tech / beautician | No way to book while her hands are busy | "Her hands were full. Six clients tried to book. No way to." → DMs pile up mid-set | Websites (booking) | BOOK | Websites: booking built in | 88 |
+| 7 | Gift shop / café | Not on Apple Maps | "Half his customers use iPhones. Their map didn't show his shop." → two phones side by side, one map has the pin, one doesn't | SEO | MAP | SEO page: listings incl. Google Business Profile; GEO page names Bing Places | 83 |
+| 8 | Salon | Reviews that don't show | "Twenty happy clients reviewed her. Strangers can see three." → a new client checks, sees 3 old reviews, books elsewhere | SEO | REVIEWS | SEO FAQ "How do I get more Google reviews?" | 86, 19 |
+| 9 | Plumber / electrician | Slow reply loses the job | "He replied in three hours. She'd booked someone in three minutes." → two clocks: his phone face-down, her thumb booking the next one | AI agents | FAST | "Every message gets an answer straight away" | 82, 53 |
+| 10 | Café | Regulars drift away in January | "January. Eight regulars stopped coming. Nobody asked them back." → empty usual tables, cups stacked | App / Websites | BACK | Café FAQ "How can my café get regulars to come back?" | 87, 16 |
+Note: 5 and 9 count as the replies topic (rule 9); 4 already uses it in week 07, so they belong to week 08 or later. Hold "not in AI answers" (rows 57, 85) until views recover (item 19).
+
+---
 
 ## This week (11 Dec): new outliers + trends
 How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views are the numbers on each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels. Accounts checked (13 of 16): @febtech.in, @makeuforward, @alphaagency1 (Bilal's 3 refs), @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. @saoudalajme and @linekwt not re-checked (no reels / grid didn't load last two weeks). **UK/Manchester:** #manchesterwebdesign shows mostly old carousels (2020–2026), no recent reels, so **no UK small-business reel outliers again** (third week running; Instagram doesn't surface UK reels to this Kuwait-based browser).
