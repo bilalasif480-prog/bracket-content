@@ -1,4 +1,37 @@
-# Strategy brief (Instapulse) · updated Fri 11 Dec 2026, 17:43 Kuwait (Meta Graph API)
+# Strategy brief (Instapulse) · updated Fri 18 Dec 2026, 17:43 Kuwait (Meta Graph API + YouTube Data API)
+
+## Next week's plan (week 07: Tue 22 – Mon 28 Dec 2026): for instamake (the 19:37 reel task), the PM and research
+Follows CLAUDE.md and Bilal's new plan (18 Dec): **4 reels a week, Tue/Thu/Sat/Mon at 21:00 Kuwait (18:00 UK)** on Instagram + Facebook + YouTube Shorts, **2 of them remakes of the winners' format** (counted loss of bookings/customers from missed messages, slow replies or no-shows) for different business types, never back to back, never the same type as each other or the last 3 reels; the other 2 follow rule 9. Plus 2 carousels. Illustrated story style, the locked winning shape, every Past-mistakes item (esp. 14, 16, 17, 20, 21, 23, 25, 26), motion/sound brief. No panel test, no filming, no extra reels on the same night. Full numbers: `analytics/week-06.md` (Friday report).
+
+### What the numbers say (14 days, 15 reels, 6,259 views)
+- **Worked (all the same format):** salon "She lost five bookings today. With her hands full of hair dye." 1,711 / 10.3 s; "Eleven p.m. Three new customers. All three missed." 1,581 / 10.1 s; nails "Saturday, 10 a.m. Her best slot… empty. Again." 568 / 10.5 s.
+- **Average:** café stamp card 1,017 / 7.7 s; takeaway orders 341 / 6.5 s; salon Maps 223 / 7.9 s; barber review 148 / 8.2 s.
+- **Flopped (≤6.3 s):** decorator SITE 117 / 5.8 s; florist FORM 135 / 6.2 s; extra AI DM 154 / 5.8 s; groomer 108 / 6.0 s; bakery 132 / 6.3 s.
+- **Not shown (Instagram near-zero reach):** dentist 0, electrician 13, barber MOBILE 11 at 0.9 d (but Facebook 93, YouTube 48). Both carousels ~1 view. Reach has been broken on Instagram since 14 Dec; Bilal to check Account status / recommendation eligibility in the app.
+- 0 comments, 0 CTA words, 1 save, 1 share. Followers 5 → **6**. Facebook 150 reel views in 14 days. YouTube Shorts **649 views** in 14 days (now readable via the API). Countries: not available (<100 followers).
+
+### The plan for week 07
+| # | Day (21:00 Kuwait / 18:00 UK) | Type | Business | Problem | First line (0 s) | Turn at ~6 s (shown happening) | Fix working by itself | CTA |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tue 22 Dec | new (rule 9) | Car garage / mechanic | Prices hard to find, so drivers go elsewhere (research sheet row needed: prices/quotes) | "Six drivers wanted a price today. All six went elsewhere." | a driver scrolls his site and Facebook for "MOT price", finds nothing, taps the garage next door that shows prices and books | a clear price + "Book" page; a booking lands in his phone while he's under a car | PRICE |
+| 2 | Thu 24 Dec | **remake** (no-shows, like 12 Dec nails) | Dog groomer | No-shows on Christmas Eve | "Christmas Eve. Three dogs booked. Two never turned up." | the owner forgot; nobody reminded them; the groomer stands with the towel ready, worried | a reminder text goes out by itself the day before, "Reply YES to confirm", the slot is filled from a waiting list | REMIND |
+| 3 | Sat 26 Dec | new (rule 9) | Window cleaner (works for any trade) | Can't be paid online, so jobs go unpaid (row 37, card payments) | "He did eight jobs this week. He's been paid for three." | customers say "I'll transfer it later"; his notebook of IOUs grows, he's gutted | a pay link goes out after each job by itself; "Paid ✓" ticks land one by one | PAY |
+| 4 | Mon 28 Dec | **remake** (late missed messages, like 5 Dec "11 pm") | Personal trainer | Messages at night in New Year week go unanswered | "Eleven p.m. Five people wanted to start in January. All five missed." | he's asleep; the messages stack up; by morning each one has signed up at the gym down the road | an instant reply answers at 11 pm and books a free first session | REPLY |
+Checks: the two remakes are not back to back (Thu, Mon), not the same type as each other or the last 3 reels (salon 19, bike shop 20, plumber 21 / garage, groomer, window cleaner). New problems PRICE and PAY aren't in the last 7 (SITE, FORM, MOBILE, REVIEWS, GIFT, MAP, REPLY). Instamake must confirm a sourced research-sheet row for every reel (item 16) and swap if none. Every layout, colour use and end card must differ from the last 3 (item 20), brand colours only (item 21).
+**Carousels (2):** Wed 23 Dec "Closed over Christmas? 5 things that keep taking bookings while you're off" (CTA BOOK) and Sun 27 Dec "January rush: 5 ways to never miss a new customer's message" (CTA REPLY). They get ~1 view right now, so keep them light and don't count on them for reach.
+
+### Keep / drop
+- **Keep:** a counted loss of bookings/customers/money visible and growing in the first 3 s; owner worried, busy or asleep; "booked the place next door"; one reel per evening; 21:00 Kuwait; UK-keyword captions; Facebook + YouTube on every reel (they still show reels when Instagram doesn't).
+- **Drop:** counting visitors or views; losses the owner can't see ("She never knew"); one-trade problems; clinics; ChatGPT/Google as the hook word; extra reels the same night.
+- **Boost:** only a reel holding ~9 s+ in its first hours (item 19). None this week.
+
+### Needs Bilal
+1. Check the Instagram app: Professional dashboard → Account status (recommendation eligibility). Three near-zero reels and ~1-view carousels since 14 Dec.
+2. Optional: add `read_insights` to the Meta app (Facebook watch time) and enable the YouTube Analytics API in Google Cloud project 967055020813 (Shorts watch time).
+
+---
+
+# Earlier brief · Fri 11 Dec 2026, 17:43 Kuwait (week 06 plan; superseded above)
 
 ## Next week's plan (week 06: Tue 15 – Mon 21 Dec 2026): for instamake (the 19:37 reel task), the PM and research
 Follows CLAUDE.md: 7 reels, **one a day at 21:00 Kuwait (18:00 UK)** on Instagram + Facebook + YouTube Shorts, illustrated story style, reel rules 1–10, the locked winning shape (loss today → feeling → real turn ~6 s → fix working by itself → "I can fix this for you." + CTA), every Past-mistakes item (esp. 13, 14, 16, 17, 19). No panel test, no filming. Full numbers: `analytics/week-05.md` (Friday report).

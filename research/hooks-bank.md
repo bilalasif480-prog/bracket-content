@@ -129,31 +129,36 @@ Distilled from the reels above (visual hooks) and turned into Bracket formulas. 
 
 ---
 
-## Bracket's own results (instapulse, updated Fri 11 Dec 2026, Meta Graph API)
-Judged mainly on average watch time (winners 10–12 s) and views. Full table: `analytics/week-05.md`.
+## Bracket's own results (instapulse, updated Fri 18 Dec 2026, Meta Graph API)
+Judged mainly on average watch time (winners 10–12 s) and views. Full table: `analytics/week-06.md` (Friday report).
 
 ### Worked
 - "She lost five bookings today. With her hands full of hair dye." (salon, REPLY, 4 Dec): 1,711 views, 10.3 s.
 - "Eleven p.m. Three new customers. All three missed." (REPLY, 5 Dec): 1,581 views, 10.1 s.
-- "Lost 3 customers. Asleep." (1 Dec): 252 views, 11.7 s.
-- "Lost by one button." (contact form, 1 Dec): 145 views, 10.8 s.
-- Pattern: a counted loss today + nobody answered + "booked the place next door".
+- "Saturday, 10 a.m. Her best slot… empty. Again." (nails no-shows, REMIND, 12 Dec): 568 views, 10.5 s.
+- "Lost 3 customers. Asleep." (1 Dec): 252 views, 11.7 s · "Lost by one button." (1 Dec): 145, 10.8 s.
+- Pattern: a counted loss of bookings/customers TODAY from missed messages, slow replies or no-shows; the owner busy or asleep; "booked the place next door". This is the format the 2 weekly remakes copy.
 
 ### Average
-- "A new client stood outside her salon, and booked one a mile down the road." (Maps, 6 Dec): 223, 7.9 s. Too long (16 words).
-- "One bad review. Two years old. Still costing him clients." (reviews, 7 Dec): 148, 8.2 s. Old cause, not today's loss.
+- "His best regular walked straight past… for three weeks." (café stamp card, 13 Dec): 1,017 views but 7.7 s. Reach came, hold didn't (slow drift, café-only).
+- "Friday, 7 pm. His phone won't stop… and he's losing orders." (takeaway, 11 Dec): 341, 6.5 s.
+- "A new client stood outside her salon…" (Maps, 6 Dec): 223, 7.9 s. Too long (16 words).
+- "One bad review. Two years old." (reviews, 7 Dec): 148, 8.2 s. Old cause, not today's loss.
 
 ### Flopped
-- "Her dog photos get loads of likes. Her diary's empty." (groomer, 8 Dec): 108, 6.0 s. One-trade, no counted loss.
-- "She baked his birthday cake. He never came." (bakery deposit, 9 Dec): 132, 6.4 s. One-trade problem.
-- "He lost three customers today. He never knew." / ChatGPT dentist (10 Dec): 0 reach at 0.9 d. Clinic + brand name.
-- "5.2s / No number. No 'Book'. Gone." (3 Dec): 6, 7.1 s · "Booked at 11:48 pm." (2 Dec): 16, 9.8 s · "Still loading…" cartoon: 4, 7.5 s.
+- "Twenty people looked at his website today. Nobody called." (decorator, SITE, 15 Dec): 117, 5.8 s. Counted visitors, not losses.
+- "Three people asked her for a quote. She never knew." (florist, FORM, 16 Dec): 135, 6.2 s. Invisible loss, no feeling.
+- "Eleven people messaged to book. She answered three." (extra AI DM, 13 Dec 23:28): 154, 5.8 s. Second reel that night.
+- "Her dog photos get loads of likes. Her diary's empty." (groomer, 8 Dec): 108, 6.0 s · "She baked his birthday cake. He never came." (bakery, 9 Dec): 132, 6.3 s. One-trade problems.
+- Older: "5.2s / No number. No 'Book'. Gone." 6 · "Booked at 11:48 pm." 16 · "Still loading…" cartoon 4.
 
-### To try next (week 06)
-- "He lost four jobs today. Both hands under a sink." (REPLY)
-- "Three people asked her for a quote. She never knew." (FORM)
-- "Five people tried to book him today. All five gave up." (MOBILE)
-- "Same street. Same coffee. Only one got customers today." (REVIEWS)
-- "Twelve people wanted her gift vouchers tonight. She sold none." (GIFT)
-- "Forty people searched for his shop today. Nobody found it." (MAP)
-- "Twenty people looked at his website today. Nobody called." (SITE)
+### Not shown (near-zero reach: no content verdict)
+- "He lost three customers today. He never knew." (dentist/ChatGPT, 10 Dec): 0 views.
+- "Four people needed an electrician. None called him." (PAGE, 14 Dec): 13 views.
+- "Five people tried to book him today. All five gave up." (barber MOBILE, 17 Dec): 11 views at 0.9 d (Facebook 93, YouTube 48).
+
+### To try next (week 07, Tue 22 – Mon 28 Dec)
+- Tue 22 · garage, prices hard to find: "Six drivers wanted a price today. All six went elsewhere." (PRICE)
+- Thu 24 · REMAKE, dog groomer no-shows on Christmas Eve: "Christmas Eve. Three dogs booked. Two never turned up." (REMIND)
+- Sat 26 · window cleaner, can't be paid online so jobs go unpaid: "He did eight jobs this week. He's been paid for three." (PAY)
+- Mon 28 · REMAKE, personal trainer, late messages in New Year week: "Eleven p.m. Five people wanted to start in January. All five missed." (REPLY)
