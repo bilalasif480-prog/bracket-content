@@ -15,3 +15,14 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 | 4 | Mon 28 Dec | 21:00 | reel | 04-personal-trainer-11pm (winner remake) | REPLY | approved, API |
 
 ## YouTube Shorts (scheduled by the YouTube Data API, publishAt 18:00 UTC = 21:00 Kuwait)
+
+| # | Date | publishAt (UTC) | Video | Status |
+|---|---|---|---|---|
+| 1 | Tue 22 Dec | 2026-12-22 18:00 | https://youtube.com/shorts/QPvOZIrZ5iQ | scheduled (private until publishAt), uploaded 18 Dec |
+| 2 | Thu 24 Dec | 2026-12-24 18:00 | https://youtube.com/shorts/7iOai3kQHr4 | scheduled, uploaded 18 Dec |
+| 3 | Sat 26 Dec | 2026-12-26 18:00 | https://youtube.com/shorts/w2jFc5DcBSE | scheduled, uploaded 18 Dec |
+| 4 | Mon 28 Dec | 2026-12-28 18:00 | https://youtube.com/shorts/PDDqDoaZwWU | scheduled, uploaded 18 Dec |
+
+Title ends "#Shorts", description = caption + "More: bracketkw.com", not made for kids. If the daily review changes a reel, upload the new file for the same slot and set the old Short to Private (these API scopes can't edit an existing video).
+
+## Posted (filled in by the daily API posting task)
