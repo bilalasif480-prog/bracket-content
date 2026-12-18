@@ -13,3 +13,4 @@ qa-dashboard/data/
 qa/**/test-results/
 qa/**/playwright-report/
 *.zip
+**/_engine/qa/
