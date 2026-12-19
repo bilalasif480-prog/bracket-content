@@ -4,6 +4,53 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2026-12-19 (Sat, 10:23 Kuwait)
+
+**Verdict: PASS, nothing broken.** No new problems. The 2 small notes from last run are still open. Search impressions up a little; still 0 enquiries.
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. Numbers read in Chrome on Bilal's Mac (Search Console + GA4, read-only, own tab, closed after); bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap + /thanks) | PASS | All 200 at 390 and 1366. Load 0.24–0.95 s; homepage 1.4–1.9 s |
+| Horizontal overflow | PASS | 0 px on every page, both widths |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | 18 screenshots looked at (7 pages x 2 widths + 4 retakes after the page loader finished), 18 of 18 fine apart from note 1. First shots of /contact and /cafes caught the black "BRACKET" loader mid-fade; retaken after 6 s, both fine |
+| One H1 per page | PASS | Exactly 1 on all 30 |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling (lazy images loaded) |
+| Console errors | PASS | 0 on every page, both widths; 0 failed requests (the old /work `blob:` note didn't show this time) |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 41 unique internal links, all 200 |
+| Mobile menu | PASS | Opens (aria-expanded true, visible) and closes (false) at 390 |
+| HTTPS certificate | PASS (expiry NOT TESTED) | Valid. The cloud proxy re-signs HTTPS and crt.sh didn't answer, so the real expiry date couldn't be read. cPanel AutoSSL normally renews by itself |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP with frame-ancestors 'none', HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10–6, Sat 9–4) and offered a booking; no console errors |
+| Contact form endpoint | PASS | Invalid entry (bad email, empty message): JSON call rejected with HTTP 422 "Please check your email address."; plain form post redirects to /contact?form=error. No real enquiry or email sent |
+| Content vs business/bracket.md | PASS | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. No "studio/agency", no founding offer, no KD/$, no placeholder text (one automated "nan" hit was inside the word "unanswered") |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: homepage under the headline ("My AI agents reply…"), and the same kind of thing on /websites and /cafes (pieces cross the headline and first paragraph). Still readable. Suggest keeping the floating pieces out of the text column or behind it (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. Google indexing unchanged since 17 Dec: 13 indexed (incl. /ai-agent/ and the AI-agent articles), 16 "Discovered, currently not indexed", 4 redirects, 3 noindex on purpose.
+
+### Numbers
+| | Last 7 days | Last 28 days | Change since 17 Dec |
+|---|---|---|---|
+| Google clicks | 0 | 2 (both "bracket") | same |
+| Google impressions | 31 | 52 | 7 d: 27 → 31, 28 d: 41 → 52 |
+| Average position | 36.1 | 38.5 | 7 d: 41.1 → 36.1 (better) |
+| Top queries (7 d) | "online café bookings" 5, "ai assistant for booking on instagram" 4, "which sites should i get listed on to show up in chatgpt answers?" 2, "online reservations for cafés" 2, "appear in chatgpt search uk" 1 | | |
+| GA4 active users (12–18 Dec) | 3 (UK 1, Kuwait 1, US 1) | | 3 → 3 |
+| GA4 views | 30 (top: AI agents page 7, /ai-agent/ demo 5, Articles 4) | | 32 → 30 |
+| Sessions by source | Organic Search 8, Organic Social 1, Direct 1 | | 14 → 10 |
+| Enquiries (key events) | 0 | | same |
+
+GA4 only counts visitors who press Accept on the cookie banner, so real visits are higher.
+
+---
+
 ## Run 2026-12-17 (Thu, 10:23 Kuwait)
 
 **Verdict: PASS, nothing broken.** 1 new small note (cosmetic), 1 old note still open, Google indexing much better.
