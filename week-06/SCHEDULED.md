@@ -45,3 +45,5 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 3 | Thu 17 Dec | 21:00 | reel 03-barber-broken-on-phone | Facebook page | https://www.facebook.com/reel/1865986708056800/ (published, checked 21:05) |
 | 4 | Fri 18 Dec | 21:00 | reel 04-cafe-old-reviews | Instagram | https://www.instagram.com/reel/DhGWNBow5KG/ (live, checked 21:05) |
 | 4 | Fri 18 Dec | 21:00 | reel 04-cafe-old-reviews | Facebook page | https://www.facebook.com/reel/1028672583069850/ (published, checked 21:05) |
+| 5 | Sat 19 Dec | 21:00 | reel 05-salon-gift-vouchers | Instagram | https://www.instagram.com/reel/DhI6_cQhv9S/ (live, checked 21:05) |
+| 5 | Sat 19 Dec | 21:00 | reel 05-salon-gift-vouchers | Facebook page | https://www.facebook.com/reel/2382728345825734/ (published, checked 21:05) |
