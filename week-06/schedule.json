@@ -188,14 +188,15 @@
     ],
     "location": "Manchester, United Kingdom",
     "caption": "Manchester salons, barbers, cafés and shops: can people buy your gift vouchers online tonight?\n\nChristmas shoppers buy late at night. If your page says \"ask in the salon\", they buy a voucher from somewhere else in two taps. A voucher page on your own website sells and emails vouchers by itself, even at 11 pm on Christmas Eve.\n\nComment GIFT and I'll check for free how a customer could buy a voucher from you today, with a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterSalon #ShopLocalManchester",
-    "hook": "Twelve people wanted to buy from her tonight. She sold nothing.",
+    "hook": "She lost twelve sales tonight. To the salon next door.",
     "problem": "Can't buy gift vouchers online",
     "service": "Websites",
     "research_rows": "51",
     "style": "illustrated rehook story",
     "cta": "GIFT",
     "post_via": "api",
-    "status": "approved"
+    "status": "approved",
+    "note": "rebuilt 19 Dec by the daily review (brand colours, counts lost sales, owner worried in the hook)"
   },
   {
     "n": 6,
