@@ -26,7 +26,7 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 2 | 2026-12-16 | 02-florist-form-not-sending | https://youtube.com/shorts/Z90Sz5CvwxM (rebuilt version, uploaded 16 Dec ~11:55 Kuwait by the daily review; old b9f0g-CdB3Y set to Private in Studio, not published) | scheduled 2026-12-16T18:00:00Z |
 | 3 | 2026-12-17 | 03-barber-broken-on-phone | https://youtube.com/shorts/2xXWGmJWwgo (rebuilt version, uploaded 17 Dec ~12:35 Kuwait by the daily review; old g3-eWFMxsto and an earlier re-upload TObQnl--vc0 set to Private in Studio, not published) | scheduled 2026-12-17T18:00:00Z |
 | 4 | 2026-12-18 | 04-cafe-old-reviews | https://youtube.com/shorts/1AUBHhwnTDE (rebuilt version, uploaded 18 Dec ~15:00 Kuwait by the daily review; old EMMIhFlDBq8 set to Private in Studio, not published) | scheduled 2026-12-18T18:00:00Z |
-| 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/qq1Fg9Fsif8 | scheduled 2026-12-19T18:00:00Z |
+| 5 | 2026-12-19 | 05-salon-gift-vouchers | https://youtube.com/shorts/Fg4T_RSPo9c (rebuilt version, uploaded 19 Dec ~17:40 Kuwait by the daily review; old qq1Fg9Fsif8 set to Private in Studio, not published) | scheduled 2026-12-19T18:00:00Z |
 | 6 | 2026-12-20 | 06-bike-shop-not-on-map | https://youtube.com/shorts/1tVtsbGvp4s | scheduled 2026-12-20T18:00:00Z |
 | 7 | 2026-12-15 | 07-decorator-old-website | https://youtube.com/shorts/3eE8H0dKc6o (rebuilt version, uploaded 15 Dec 12:10 Kuwait by the daily review, scheduled 2026-12-15T18:00:00Z; old y2-GqOYBddA set to Private, not published) | scheduled 2026-12-15T18:00:00Z (moved in Studio 13 Dec) (uploaded 12 Dec 21:30 Kuwait, after YouTube's upload limit cleared) |
 
