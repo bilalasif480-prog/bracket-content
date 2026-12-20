@@ -42,6 +42,7 @@ Sections 3 and 4 below say **what** to check. These files say **how**, with the 
 | `references/launch-and-security.md` | Attack test, web/API and mobile security, App Store and Google Play rules, privacy, production readiness | No | Section 3 + what applies in 4 | 1A, 1B, 3, 4 | All |
 | `references/client-test-cases.md` | Test cases for the client, in simple words, in one document | Update the ones the change touched | Yes | Yes | Yes |
 | `references/scripts.md` | The scripts in `scripts/`: setup and what each one does | If you run one | Yes | Yes | If you run one |
+| `references/real-bug-library.md` | Tests learned from Bilal's own real bugs (forms, OTP, Arabic, money and stock, timed jobs, both sides of a flow, notifications, app lifecycle, layout, uploads) and his ticket format | The sections the change touched | Yes | Yes | Yes |
 
 The rules that matter most, at every depth:
 
@@ -166,6 +167,7 @@ Do NOT do for T1: cart, checkout, payments, customer accounts, discounts, load t
 - Use Playwright (or the platform tool) for flows and screenshots so the person isn't asked to approve every click.
 - Sandbox/test mode only: no real payments, no real SMS/WhatsApp to customers, no production data changes (revert any test edits).
 - Test from a page/screen inventory, not memory.
+- Test the way Bilal does (`references/real-bug-library.md`): go back and forward, stop halfway and come back, do things twice and in a different order, refresh mid-flow, kill and reopen the app, switch to Arabic, and check the other side of every flow (guest/host, patient/doctor, customer/admin).
 
 ## 6. Bug tickets
 
@@ -178,6 +180,7 @@ One ticket per bug, in plain English:
 - **Expected / Actual**
 - **Evidence:** screenshot path or recording
 - **Suggested fix** (optional)
+- Also in Bilal's tickets: App and test account, Probable cause (marked as a guess), what else to check (Android/iOS, Arabic, small screens), and a "Not confirmed" line for anything assumed. Full format at the end of `references/real-bug-library.md`.
 
 Severity: Blocker = can't use/buy/log in/launch; Critical = wrong money, data or security; Major = broken feature or bad UX on a main flow; Minor = small issue; Cosmetic = polish.
 
