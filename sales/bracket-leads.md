@@ -455,6 +455,10 @@ Checked and skipped this run: Scottie's Tea Rooms (already emailed 15 Dec as E33
 
 Checked and skipped this run: Valley Upholstery, Independent Fitters, Danebank Flooring (quote forms, hours and phone already work well); AMS Laundry Services (collection widget looks fine, broken "Book" buttons not confirmed live); Vogue Flooring Installations (problems only seen in an old stored copy, and the email shown is a named person's address); Andrew Lees Upholstery, NSF Upholstery, Bolton Ironing & Alteration (already in this log).
 
+## Emails 20 Dec 2026, 15:47 UK run (email task, brief §16–§42)
+0 sent. Spam check used: 2026-12-20 (OK); Gmail since: 0 bounces, 0 complaints, 0 replies (inbox: tool/forum notices only). No DM leads with "email due" today that have a public email (#112 Carrot Didsbury was first DM'd today, email only after its §20 gap and a company check). No follow-ups due (E42–E44 due 21 Dec, E45–E49 22 Dec, E50–E52 23 Dec). Day total stays 3 first emails + 1 follow-up.
+Why none: 4 Places searches (Wigan groomers, Oldham catteries, Stockport florists, Oldham cake shops) gave 12 new Ltd-possible candidates with their own sites (Bardsley Fold Farm Cattery, Pet au Purrs, TangledWood cat hotel, Jaque's Dog Grooming, Hot Dogs Dog Grooming, Washy's Dog Grooming, Honey Rose Floral Designs, Poppies and Daisies, MillieBuds, Flower Basket, Sparkles Cakes, Cake Hut), but the cloud page reader was not allowed to open sites found through the Places API in this unattended run, and none of these sites show up in web search, so no full scan (§30) was possible and nothing was sent. Not contacted, not scanned: carry to the next run.
+
 ## Weekly totals
 | week | sent | replies | calls | wins |
 |---|---|---|---|---|
