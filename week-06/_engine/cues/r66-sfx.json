@@ -1,0 +1,150 @@
+{
+"dur": 17.4,
+"cues": [
+{
+"t": 0.12,
+"s": "knock",
+"for": "customer 1 lost"
+},
+{
+"t": 0.43,
+"s": "tick",
+"for": "customer 2 lost"
+},
+{
+"t": 0.74,
+"s": "tick",
+"for": "customer 3 lost"
+},
+{
+"t": 1.05,
+"s": "tick",
+"for": "customer 4 lost"
+},
+{
+"t": 1.36,
+"s": "knock",
+"for": "customer 5 lost"
+},
+{
+"t": 1.67,
+"s": "tick",
+"for": "customer 6 lost"
+},
+{
+"t": 1.98,
+"s": "tick",
+"for": "customer 7 lost"
+},
+{
+"t": 2.29,
+"s": "tick",
+"for": "customer 8 lost"
+},
+{
+"t": 2.6,
+"s": "thud",
+"for": "customer 9 lost"
+},
+{
+"t": 3.15,
+"s": "whoosh",
+"for": "wipe to shop"
+},
+{
+"t": 3.9,
+"s": "click",
+"for": "clock racing"
+},
+{
+"t": 5.95,
+"s": "whoosh",
+"for": "wipe to phone"
+},
+{
+"t": 6.6,
+"s": "drop",
+"for": "pin 1"
+},
+{
+"t": 6.74,
+"s": "drop",
+"for": "pin 2"
+},
+{
+"t": 6.88,
+"s": "drop",
+"for": "pin 3"
+},
+{
+"t": 6.95,
+"s": "pop",
+"for": "his shop?"
+},
+{
+"t": 7.2,
+"s": "thud",
+"for": "NOT ON THE MAP stamp"
+},
+{
+"t": 8.05,
+"s": "whoosh",
+"for": "wipe to street"
+},
+{
+"t": 8.95,
+"s": "pop",
+"for": "her phone 2.1 miles"
+},
+{
+"t": 10.0,
+"s": "whoosh",
+"for": "wipe to map"
+},
+{
+"t": 10.77,
+"s": "knock",
+"for": "his pin lands"
+},
+{
+"t": 10.9,
+"s": "chime",
+"for": "Open now"
+},
+{
+"t": 11.55,
+"s": "pop",
+"for": "found 1"
+},
+{
+"t": 11.95,
+"s": "pop",
+"for": "found 2"
+},
+{
+"t": 12.35,
+"s": "pop",
+"for": "found 3"
+},
+{
+"t": 12.75,
+"s": "pop",
+"for": "found 4"
+},
+{
+"t": 13.15,
+"s": "shimmer",
+"for": "found 5"
+},
+{
+"t": 13.85,
+"s": "whoosh-big",
+"for": "end card"
+},
+{
+"t": 14.5,
+"s": "click",
+"for": "CTA pill"
+}
+]
+}

@@ -214,14 +214,15 @@
     ],
     "location": "Manchester, United Kingdom",
     "caption": "Manchester shops, repairs and local services: do you show up when people nearby search for what you do?\n\nWhen someone searches \"near me\", they go to whoever shows up on the map. If your listing is missing or half filled in, they walk right past your door. A complete, checked listing with your hours, photos and services puts you on the map.\n\nComment MAP and I'll check for free how you show up in local searches and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #LocalSEO",
-    "hook": "Forty people needed him today. Not one found him.",
+    "hook": "He lost nine customers today. None of them found him.",
     "problem": "Not showing on the map / local search",
     "service": "SEO",
     "research_rows": "55, 2",
     "style": "illustrated rehook story",
     "cta": "MAP",
     "post_via": "api",
-    "status": "approved"
+    "status": "approved",
+    "note": "rebuilt 20 Dec by the daily review (brand colours, counts lost customers 1→9, owner worried in the hook)"
   },
   {
     "n": 7,
