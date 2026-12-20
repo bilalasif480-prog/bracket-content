@@ -518,3 +518,4 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 - 2026-12-20 11:07 UK · pm: DM bot quiet time 24 h -> 2 minutes (Bilal, 20 Dec), deployed as version dbe5e8ab. Chats already marked quiet before this keep their old 24 h until it runs out.
 - 2026-12-20 11:14 UK · pm: bracket-qa-all learned from Bilal's real bug chat (Bilal, 20 Dec): new references/real-bug-library.md (10 sections of tests + his ticket format), SKILL.md loads it at every depth. Repo copy done; .skill package sent; Mac copy waits for Bilal.
 - 2026-12-20 11:21 UTC · pm: bracket-qa-all real bug library rebuilt after reading all 668 messages of Bilal's QA chat line by line (11 sections + spec check + ticket format). Repo done; .skill sent; Mac copy waits for Bilal.
+- 2026-12-20 11:40 UK · salesman: forum: 0 replies, 0 answered (no thread from 17 to 20 Dec fit; no replies to us, no warnings)
