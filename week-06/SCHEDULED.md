@@ -47,3 +47,5 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 | 4 | Fri 18 Dec | 21:00 | reel 04-cafe-old-reviews | Facebook page | https://www.facebook.com/reel/1028672583069850/ (published, checked 21:05) |
 | 5 | Sat 19 Dec | 21:00 | reel 05-salon-gift-vouchers | Instagram | https://www.instagram.com/reel/DhI6_cQhv9S/ (live, checked 21:05) |
 | 5 | Sat 19 Dec | 21:00 | reel 05-salon-gift-vouchers | Facebook page | https://www.facebook.com/reel/2382728345825734/ (published, checked 21:05) |
+| 6 | Sun 20 Dec | 21:00 | reel 06-bike-shop-not-on-map | Instagram | https://www.instagram.com/reel/DhLfyMWBTrO/ (live, checked 21:05) |
+| 6 | Sun 20 Dec | 21:00 | reel 06-bike-shop-not-on-map | Facebook page | https://www.facebook.com/reel/1688642399309605/ (published, checked 21:05) |
