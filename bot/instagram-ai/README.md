@@ -5,7 +5,7 @@ Answers DMs to @bracketkw and the Bracket Facebook page with Claude, in Bracket'
 - Replies to new messages and to people who comment a reel word and then message.
 - Gives only official "from" prices; never quotes, discounts or invented results.
 - Hands to Bilal (and then stays quiet in that thread for 30 days) on pay / quote / contract / complaint / unsure.
-- Stays quiet for 24 h in any thread where Bilal (or the salesman) writes himself, so it never talks over a lead conversation.
+- Stays quiet for 2 minutes (Bilal, 20 Dec 2026; was 24 h) in any thread where Bilal (or the salesman) writes himself, so it never talks over a lead conversation.
 - Checks Meta's webhook signature; ignores duplicates; keeps the last 10 messages per person for 7 days (Cloudflare KV).
 - Tests: `node bot/instagram-ai/test.mjs` (fake Meta + Claude, no keys needed).
 

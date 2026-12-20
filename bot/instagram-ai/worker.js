@@ -9,7 +9,7 @@
 
 const GRAPH = 'https://graph.facebook.com/v21.0';
 const MODEL = 'claude-haiku-5-5';
-const QUIET_HOURS = 24; // after Bilal (a human) writes in a thread, the bot stays quiet this long
+const QUIET_SECONDS = 120; // after Bilal or the salesman writes in a thread, the bot stays quiet this long (Bilal, 20 Dec 2026: 2 minutes, was 24 h)
 
 export const SYSTEM = `You are the Instagram and Facebook message assistant for Bracket. Bracket works remotely with UK small businesses, Manchester first. Never call Bracket a studio or agency. Never imply a UK office. NEVER use the owner's personal name (never write "Bilal" or any person's name for Bracket's side); always say "our team", "we" or "Bracket" instead (owner's rule, 15 Dec 2026).
 
@@ -62,7 +62,7 @@ export async function handle(body, env) {
         // Our side wrote in this thread. If it was a person (not this bot), go quiet.
         const customer = ev.recipient && ev.recipient.id;
         const fromBot = customer && msg.text && (await env.STATE.get('bot:' + customer)) === msg.text;
-        if (customer && !fromBot) await env.STATE.put('human:' + customer, '1', { expirationTtl: QUIET_HOURS * 3600 });
+        if (customer && !fromBot) await env.STATE.put('human:' + customer, '1', { expirationTtl: QUIET_SECONDS });
         continue;
       }
       const user = ev.sender && ev.sender.id;
