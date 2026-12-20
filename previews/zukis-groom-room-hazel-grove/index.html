@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#121212;--ink2:#1e1e1e;--paper:#f6f4ef;--white:#fff;--line:#e4e0d7;--muted:#6b675f;--honey:#f2a33a;--honey2:#fde7c4;--ok:#2f9e5f}
+:root{--ink:#3d4a44;--ink2:#4a5852;--paper:#faf7f2;--white:#fff;--line:#e8e2d8;--muted:#6f6c66;--honey:#e7b3a6;--honey2:#f8e6e0;--ok:#5e8f72}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
 main{overflow-x:clip}
@@ -24,10 +24,10 @@ button{font-family:inherit}
 .badge{position:fixed;left:12px;bottom:14px;z-index:70;background:var(--white);color:var(--ink);font:700 12.5px 'Figtree';padding:9px 14px;border-radius:12px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);white-space:nowrap}
 .badge b{color:#ec3013}
 /* top bar */
-.bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:rgba(18,18,18,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:rgba(61,74,68,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
 .brand{display:flex;align-items:center;gap:7px;font:800 16px 'Bricolage Grotesque';white-space:nowrap;min-width:0}
 .brand svg{width:30px;height:30px;flex:none}
-.seg{position:relative;display:flex;background:#2a2a2a;border-radius:12px;padding:3px}
+.seg{position:relative;display:flex;background:#55645d;border-radius:12px;padding:3px}
 .seg button{position:relative;z-index:1;border:0;background:none;color:#bdbab3;font:700 12px 'Figtree';padding:8px 10px;white-space:nowrap;cursor:pointer;transition:color .3s}
 .seg button.on{color:var(--ink)}
 .seg i{position:absolute;top:3px;bottom:3px;left:3px;border-radius:9px;background:var(--honey);transition:left .4s cubic-bezier(.3,1.4,.5,1),width .4s cubic-bezier(.3,1.4,.5,1)}
@@ -104,7 +104,7 @@ h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--honey2)
 .dog small{font-size:12.5px;opacity:.75}
 .dog.flip svg{animation:wig .6s ease}
 @keyframes wig{30%{transform:rotate(-6deg)}60%{transform:rotate(5deg)}}
-.d1{background:#fff;color:var(--ink)}.d2{background:var(--honey);color:var(--ink)}.d3{background:#2b2b2b}.d4{background:#efeae0;color:var(--ink)}.d5{background:#3a3a3a}
+.d1{background:#fff;color:var(--ink)}.d2{background:var(--honey);color:var(--ink)}.d3{background:#55645d}.d4{background:#efeae0;color:var(--ink)}.d5{background:#3a3a3a}
 .galnote{font-size:13px;color:#a9a6a0;margin-top:6px}
 .dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
 .dots button{width:8px;height:8px;border-radius:5px;border:0;background:#555;cursor:pointer;transition:width .3s,background .3s}
@@ -124,6 +124,7 @@ h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--honey2)
 .slot{border:2px solid var(--ink);background:#fff;border-radius:12px;padding:10px 14px;font:800 15px 'Figtree';cursor:pointer;animation:pop .35s cubic-bezier(.3,1.6,.5,1) both}
 .slot.taken{opacity:.35;text-decoration:line-through;pointer-events:none;border-style:dashed}
 @keyframes pop{from{transform:scale(.4);opacity:0}}
+.btn.big{width:100%;justify-content:center;font-size:20px;padding:18px}.btn.wide{width:100%;justify-content:center;margin-top:12px}
 .callout{margin-top:14px;font-size:13.5px;color:var(--muted);line-height:1.5}
 /* visit */
 .visit{display:grid;gap:12px}
@@ -193,6 +194,7 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
 .acts button{flex:1;border:1.5px solid var(--ink);background:var(--paper);border-radius:10px;padding:8px 4px;font:700 13px 'Figtree';cursor:pointer;color:var(--ink)}
 .empty{border:2px dashed #cfcac0;border-radius:18px;padding:20px;text-align:center;color:var(--muted);line-height:1.5;font-size:14.5px}
 .empty .btn{margin-top:12px;font-size:14px;padding:11px 16px}
+.aisum{background:var(--ink);color:#fff;border-radius:18px;padding:14px 16px;margin-top:14px;font-size:14.5px;line-height:1.5}.aisum b{color:var(--honey)}
 .left{margin-top:20px}
 .left h3{font-size:20px;margin-bottom:8px}
 .lslots{display:flex;flex-wrap:wrap;gap:6px}
@@ -212,13 +214,13 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
 .ch .av{width:36px;height:36px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}
 .ch .av svg{width:28px;height:28px}
 .ch b{font:800 16px 'Bricolage Grotesque'}.ch small{display:block;font-size:11px;color:#bdbab3}
-.ch button{background:#2a2a2a;border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:19px;cursor:pointer}
+.ch button{background:#55645d;border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:19px;cursor:pointer}
 .cb{padding:12px;display:flex;flex-direction:column;gap:8px;height:min(330px,48vh);overflow:auto;background:var(--paper)}
 .cb .time{align-self:center;font:700 11px 'Figtree';color:var(--muted);background:#e9e5dc;padding:3px 9px;border-radius:8px}
 .m{max-width:84%;padding:10px 12px;border-radius:16px;font-size:14px;line-height:1.42;animation:pop .3s ease}
 .m.c{align-self:flex-end;background:var(--ink);color:#fff;border-bottom-right-radius:5px}
 .m.a{align-self:flex-start;background:#fff;border:1.5px solid var(--line);border-bottom-left-radius:5px}
-.m.a small{display:block;font:800 10px 'Figtree';letter-spacing:.06em;color:#b06e12;margin-top:4px}
+.m.a small{display:block;font:800 10px 'Figtree';letter-spacing:.06em;color:#9a5a4c;margin-top:4px}
 .typing{align-self:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:10px 13px}
 .typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#b9b4aa;animation:dot 1s infinite}
 .typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
@@ -237,7 +239,7 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
-  <symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#fff"/><g fill="#121212"><circle cx="32" cy="14" r="7"/><circle cx="25" cy="18" r="5"/><circle cx="39" cy="18" r="5"/><ellipse cx="32" cy="30" rx="10" ry="11"/><circle cx="20" cy="31" r="6"/><circle cx="44" cy="31" r="6"/><circle cx="19" cy="40" r="5"/><circle cx="45" cy="40" r="5"/><path d="M27 36h10l-1 14h-8z"/></g><circle cx="28" cy="29" r="1.6" fill="#fff"/><circle cx="36" cy="29" r="1.6" fill="#fff"/><ellipse cx="32" cy="35" rx="2.4" ry="1.8" fill="#f2a33a"/></symbol>
+  <symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#fff"/><g fill="#3d4a44"><circle cx="32" cy="14" r="7"/><circle cx="25" cy="18" r="5"/><circle cx="39" cy="18" r="5"/><ellipse cx="32" cy="30" rx="10" ry="11"/><circle cx="20" cy="31" r="6"/><circle cx="44" cy="31" r="6"/><circle cx="19" cy="40" r="5"/><circle cx="45" cy="40" r="5"/><path d="M27 36h10l-1 14h-8z"/></g><circle cx="28" cy="29" r="1.6" fill="#fff"/><circle cx="36" cy="29" r="1.6" fill="#fff"/><ellipse cx="32" cy="35" rx="2.4" ry="1.8" fill="#e7b3a6"/></symbol>
  </defs>
 </svg>
 
@@ -252,8 +254,8 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
       <div class="fallback"><svg viewBox="0 0 64 64"><use href="#logo"/></svg></div></div>
     <div class="tagrow"><span class="hot">1-2-1 grooming</span><span>Hazel Grove</span><span>Fully insured</span></div>
     <h1 id="h1"><span class="w">One</span> <span class="w">dog.</span> <span class="w">One</span> <span class="w">groomer.</span> <span class="w"><em>All</em></span> <span class="w"><em>the</em></span> <span class="w"><em>fuss.</em></span></h1>
-    <p class="lead">Professional 1-2-1 dog grooming in Hazel Grove. Your dog is the only dog in the room, start to finish. Pick a free January slot and book yourself in, any time of day.</p>
-    <div class="cta"><button class="btn" id="bookTop">See January slots</button><a class="btn line" href="#services">Services</a></div>
+    <p class="lead">Professional 1-2-1 dog grooming in Hazel Grove. Your dog is the only dog in the room, start to finish. Booking is by phone, so we can hear all about your dog first. Give us a ring, or leave your number and we'll call you back.</p>
+    <div class="cta"><a class="btn" id="callTop" href="tel:+447930329936">Call to book</a><button class="btn line" id="cbTop">Ask for a call back</button></div>
   </div>
 
   <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
@@ -277,7 +279,7 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
     <div class="kick">Services</div>
     <h2 class="rv">Every coat, <em>done right.</em></h2>
     <div class="svcs" id="svcs"></div>
-    <p class="note">Example services, we'll use your own list. No prices shown: the real site would show only what you choose to share.</p>
+    <p class="note">Prices are the ones on your Instagram. We'd add the rest from your own price list.</p>
   </section>
 
   <section class="galwrap" id="gallery">
@@ -289,13 +291,13 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
   </section>
 
   <section id="slots">
-    <div class="kick">Book online</div>
-    <h2 class="rv">January's <em>free slots.</em></h2>
+    <div class="kick">Book by phone</div>
+    <h2 class="rv">Give us <em>a ring.</em></h2>
     <div class="cal rv">
-      <div class="calh"><h3>January</h3><span>Live diary</span></div>
-      <div class="days" id="days"></div>
-      <div class="slots" id="slotList"></div>
-      <p class="callout">Tap a time to book it. New clients can book in seconds, without waiting for a reply.</p>
+      <div class="calh"><h3>07930 329936</h3><span>Bookings</span></div>
+      <a class="btn big" id="callMid" href="tel:+447930329936">Call 07930 329936</a>
+      <p class="callout">Mid groom and can't answer? Leave your number and we'll ring you back. Messages on Instagram are answered straight away, day or night, by your AI assistant.</p>
+      <button class="btn white wide" id="cbMid">Ask for a call back</button>
     </div>
   </section>
 
@@ -306,31 +308,30 @@ footer{padding:30px 22px 110px;font-size:13px;color:var(--muted);text-align:cent
       <div class="map rv"><div class="road"></div><svg class="pin" viewBox="0 0 64 64"><use href="#logo"/></svg><div class="lbl">Unit 2 Watchgate</div></div>
       <div>
         <div class="card rv"><h3>Walkeze Pet Services</h3><p>Unit 2 Watchgate, Newby Industrial Estate, Hazel Grove, Stockport SK7 5DB</p><a class="btn white" id="dirs" href="https://www.google.com/maps/search/?api=1&amp;query=Unit+2+Watchgate+Newby+Industrial+Estate+Hazel+Grove+SK7+5DB" target="_blank" rel="noopener">Get directions</a></div>
-        <div class="card rv" style="margin-top:12px"><h3>Opening hours</h3><p>By appointment only. Pick a free slot online, or message us to ask about other times.</p><button class="btn dark" id="hoursBook">See free slots</button></div>
+        <div class="card rv" style="margin-top:12px"><h3>Opening hours</h3><p>By appointment only. Call 07930 329936 to book, or ask us to call you back.</p><button class="btn dark" id="hoursBook">Ask for a call back</button></div>
       </div>
     </div>
   </section>
 
   <div class="contact rv" id="contact">
     <h2>Say hello.</h2>
-    <p>Questions about your dog's coat, or a time that isn't listed? Message us on Instagram and we'll get back to you.</p>
-    <div class="row"><a class="btn dark" id="igLink" href="https://www.instagram.com/zukis_groomroom/" target="_blank" rel="noopener">Message us on Instagram</a><button class="btn white" id="contactBook">Or book a slot now</button></div>
+    <p>Questions about your dog's coat? Ring us, or message us on Instagram and you'll get a reply straight away.</p>
+    <div class="row"><a class="btn dark" id="igLink" href="https://www.instagram.com/zukis_groomroom/" target="_blank" rel="noopener">Message us on Instagram</a><a class="btn white" id="contactBook" href="tel:+447930329936">Call 07930 329936</a></div>
   </div>
 
-  <footer>Free preview made for Zuki's Groom Room by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged. Services are examples; the January slots are the ones you shared.</footer>
+  <footer>Free preview made for Zuki's Groom Room by Bracket · bracketkw.com<br>Demo only: nothing is sent or charged. Services and prices are from your Instagram.</footer>
 </main>
 
 <div id="owner">
   <div class="kick">Owner view · demo</div>
-  <h2 style="font-size:36px;margin-bottom:6px">New bookings</h2>
-  <p style="color:var(--muted);line-height:1.5">What you'd see when a new client books, with their details ready to reply.</p>
-  <div class="kpis"><div class="kpi"><b id="kNew">0</b><span>new bookings</span></div><div class="kpi"><b id="kLeft">12</b><span>Jan slots left</span></div><div class="kpi"><b>24/7</b><span>booking open</span></div></div>
+  <h2 style="font-size:36px;margin-bottom:6px">People to call back</h2>
+  <p style="color:var(--muted);line-height:1.5">Everyone who wants a groom, from the website and from your AI assistant on Instagram, with their number ready. Tap Call.</p>
+  <div class="aisum" id="aisum"></div>
+  <div class="kpis"><div class="kpi"><b id="kNew">0</b><span>to call back</span></div><div class="kpi"><b id="kAi">0</b><span>from the AI assistant</span></div><div class="kpi"><b>24/7</b><span>messages answered</span></div></div>
   <div id="list"></div>
-  <div class="left"><h3>January diary</h3><div class="lslots" id="lslots"></div></div>
-  <p class="demo">Bookings arrive from the website and from the AI assistant, with the dog, service, time and contact details. Demo only.</p>
-</div>
+  <p class="demo">No online booking: people call you, or you call them. Demo only, the names and numbers are examples.</div>
 
-<button class="fab" id="fab" aria-label="Open chat"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Chat</button>
+<button class="fab" id="fab" aria-label="Open chat"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4a44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Chat</button>
 <div class="chat" id="chat" role="dialog" aria-label="Demo chat">
   <div class="ch"><div class="who"><div class="av"><svg><use href="#logo"/></svg></div><div><b>Zuki's Groom Room</b><small>AI assistant · replies in seconds</small></div></div><button id="chatX" aria-label="Close chat">×</button></div>
   <div class="cb" id="cb"></div>
@@ -359,14 +360,14 @@ const SLOTS=[
 const taken=new Set();
 const key=(d,t)=>d+'|'+t;
 const ICON={
- full:'<svg viewBox="0 0 32 32" fill="none" stroke="#121212" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="23" r="4"/><circle cx="23" cy="23" r="4"/><path d="M12 20 24 5M20 20 8 5"/></svg>',
- bath:'<svg viewBox="0 0 32 32" fill="none" stroke="#121212" stroke-width="2.2" stroke-linecap="round"><path d="M4 16h24v3a7 7 0 0 1-7 7H11a7 7 0 0 1-7-7z"/><circle cx="12" cy="8" r="2.5"/><circle cx="19" cy="6" r="1.8"/><circle cx="21" cy="11" r="1.5"/></svg>',
- pup:'<svg viewBox="0 0 32 32" fill="none" stroke="#121212" stroke-width="2.2" stroke-linecap="round"><path d="M9 9c-3 0-5 3-4 7l3-1M23 9c3 0 5 3 4 7l-3-1"/><circle cx="16" cy="17" r="8"/><circle cx="13" cy="16" r="1" fill="#121212"/><circle cx="19" cy="16" r="1" fill="#121212"/><path d="M14 21h4"/></svg>',
- nail:'<svg viewBox="0 0 32 32" fill="#121212"><ellipse cx="16" cy="21" rx="6" ry="5"/><circle cx="8" cy="13" r="2.8"/><circle cx="13" cy="8.5" r="2.8"/><circle cx="19" cy="8.5" r="2.8"/><circle cx="24" cy="13" r="2.8"/></svg>'};
+ full:'<svg viewBox="0 0 32 32" fill="none" stroke="#3d4a44" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="23" r="4"/><circle cx="23" cy="23" r="4"/><path d="M12 20 24 5M20 20 8 5"/></svg>',
+ bath:'<svg viewBox="0 0 32 32" fill="none" stroke="#3d4a44" stroke-width="2.2" stroke-linecap="round"><path d="M4 16h24v3a7 7 0 0 1-7 7H11a7 7 0 0 1-7-7z"/><circle cx="12" cy="8" r="2.5"/><circle cx="19" cy="6" r="1.8"/><circle cx="21" cy="11" r="1.5"/></svg>',
+ pup:'<svg viewBox="0 0 32 32" fill="none" stroke="#3d4a44" stroke-width="2.2" stroke-linecap="round"><path d="M9 9c-3 0-5 3-4 7l3-1M23 9c3 0 5 3 4 7l-3-1"/><circle cx="16" cy="17" r="8"/><circle cx="13" cy="16" r="1" fill="#3d4a44"/><circle cx="19" cy="16" r="1" fill="#3d4a44"/><path d="M14 21h4"/></svg>',
+ nail:'<svg viewBox="0 0 32 32" fill="#3d4a44"><ellipse cx="16" cy="21" rx="6" ry="5"/><circle cx="8" cy="13" r="2.8"/><circle cx="13" cy="8.5" r="2.8"/><circle cx="19" cy="8.5" r="2.8"/><circle cx="24" cy="13" r="2.8"/></svg>'};
 const SVC=[
  ['full','Full groom','Bath, dry, a full cut and style to suit the breed, plus nails and ears.'],
- ['bath','Bath and tidy','A proper bath and blow dry with a tidy of face, feet and bottom.'],
- ['pup',"Puppy's first groom",'A gentle, unhurried first visit so they learn grooming is fun.'],
+ ['pup',"Puppy groom",'A gentle, unhurried first groom so they learn it is fun. From £25.'],
+ ['bath','De-shed','A deep de-shed for thick, moulting coats, so less fluff at home. From £46.'],
  ['nail','Nail trim','A quick nail trim, on its own or added to any groom.']];
 const DOGS=[
  ['d1','Poodle','Classic pom-poms','poodle'],['d2','Cockapoo','Teddy bear face','cockapoo'],['d3','Terrier','Neat and tidy','terrier'],['d4','Spaniel','Soft, silky ears','spaniel'],['d5','Golden retriever','Big fluffy feathers','golden']];
@@ -376,7 +377,7 @@ const tickWords=['Full grooms','Bath and tidy',"Puppy's first groom",'Nail trims
 $('#tick').innerHTML=[...tickWords,...tickWords].map(w=>`<span>${w}</span><b>✦</b>`).join('');
 
 // ---- services with tilt + glare
-$('#svcs').innerHTML=SVC.map((s,i)=>`<button class="svc rv" data-i="${i}" id="svc${i}"><span class="glare"></span><span class="ico">${ICON[s[0]]}</span><h3>${s[1]}</h3><p>${s[2]}</p><span class="go">Book this groom</span></button>`).join('');
+$('#svcs').innerHTML=SVC.map((s,i)=>`<button class="svc rv" data-i="${i}" id="svc${i}"><span class="glare"></span><span class="ico">${ICON[s[0]]}</span><h3>${s[1]}</h3><p>${s[2]}</p><span class="go">Ask about this groom</span></button>`).join('');
 $$('.svc').forEach(c=>{
  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`perspective(700px) rotateX(${(.5-y)*6}deg) rotateY(${(x-.5)*8}deg)`;c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')});
  c.addEventListener('pointerleave',()=>c.style.transform='');
@@ -385,15 +386,15 @@ $$('.svc').forEach(c=>{
 
 // ---- gallery (illustrated, not their photos)
 function dogSVG(kind,dark){
- const fur=dark?'#f6f4ef':'#121212',f2=dark?'#d9d4c9':'#2c2c2c',eye=dark?'#121212':'#fff';
- const bauble=`<g><line x1="150" y1="0" x2="150" y2="26" stroke="${dark?'#777':'#999'}" stroke-width="1.5"/><rect x="145" y="24" width="10" height="6" rx="1.5" fill="#bbb"/><circle cx="150" cy="40" r="12" fill="#f2a33a"/><circle cx="146" cy="36" r="3" fill="#fff" opacity=".6"/></g>`;
+ const fur=dark?'#f6f4ef':'#3d4a44',f2=dark?'#d9d4c9':'#55645d',eye=dark?'#3d4a44':'#fff';
+ const bauble=`<g><line x1="150" y1="0" x2="150" y2="26" stroke="${dark?'#777':'#999'}" stroke-width="1.5"/><rect x="145" y="24" width="10" height="6" rx="1.5" fill="#bbb"/><circle cx="150" cy="40" r="12" fill="#e7b3a6"/><circle cx="146" cy="36" r="3" fill="#fff" opacity=".6"/></g>`;
  let head='';
  if(kind==='poodle')head=`<circle cx="100" cy="52" r="20" fill="${fur}"/><circle cx="86" cy="58" r="13" fill="${fur}"/><circle cx="114" cy="58" r="13" fill="${fur}"/><ellipse cx="100" cy="92" rx="26" ry="28" fill="${fur}"/><circle cx="68" cy="100" r="16" fill="${f2}"/><circle cx="132" cy="100" r="16" fill="${f2}"/><circle cx="66" cy="122" r="13" fill="${f2}"/><circle cx="134" cy="122" r="13" fill="${f2}"/><ellipse cx="100" cy="112" rx="11" ry="13" fill="${f2}"/>`;
  if(kind==='cockapoo')head=`${[...Array(9)].map((_,i)=>{const a=i/9*Math.PI*2;return `<circle cx="${100+Math.cos(a)*30}" cy="${92+Math.sin(a)*30}" r="16" fill="${fur}"/>`}).join('')}<circle cx="100" cy="92" r="30" fill="${fur}"/><ellipse cx="64" cy="108" rx="14" ry="26" fill="${f2}"/><ellipse cx="136" cy="108" rx="14" ry="26" fill="${f2}"/>`;
  if(kind==='terrier')head=`<path d="M70 60 78 30 92 58z M130 60 122 30 108 58z" fill="${fur}"/><rect x="72" y="56" width="56" height="58" rx="18" fill="${fur}"/><path d="M76 104h48l-8 30H84z" fill="${f2}"/><path d="M80 70h16M104 70h16" stroke="${f2}" stroke-width="6" stroke-linecap="round"/>`;
  if(kind==='spaniel')head=`<ellipse cx="100" cy="84" rx="28" ry="32" fill="${fur}"/><path d="M74 70c-22 6-26 50-10 66 10 6 16-6 16-20z M126 70c22 6 26 50 10 66-10 6-16-6-16-20z" fill="${f2}"/><ellipse cx="100" cy="108" rx="14" ry="12" fill="${f2}"/>`;
  if(kind==='golden')head=`<ellipse cx="100" cy="86" rx="32" ry="34" fill="${fur}"/><path d="M70 66c-16 4-18 36-6 44 8 2 12-10 12-22z M130 66c16 4 18 36 6 44-8 2-12-10-12-22z" fill="${f2}"/><ellipse cx="100" cy="110" rx="16" ry="13" fill="${f2}"/><path d="M76 120c6 20 42 20 48 0" fill="${fur}"/>`;
- return `<svg viewBox="0 0 200 170" aria-hidden="true">${bauble}${head}<circle cx="90" cy="86" r="3.6" fill="${eye}"/><circle cx="110" cy="86" r="3.6" fill="${eye}"/><ellipse cx="100" cy="100" rx="6" ry="4.5" fill="#f2a33a"/><path d="M100 104v6" stroke="${eye}" stroke-width="2" stroke-linecap="round"/></svg>`}
+ return `<svg viewBox="0 0 200 170" aria-hidden="true">${bauble}${head}<circle cx="90" cy="86" r="3.6" fill="${eye}"/><circle cx="110" cy="86" r="3.6" fill="${eye}"/><ellipse cx="100" cy="100" rx="6" ry="4.5" fill="#e7b3a6"/><path d="M100 104v6" stroke="${eye}" stroke-width="2" stroke-linecap="round"/></svg>`}
 $('#gal').innerHTML=DOGS.map((d,i)=>`<div class="dog ${d[0]}" data-i="${i}">${dogSVG(d[3],d[0]==='d3'||d[0]==='d5')}<b>${d[1]}</b><small>${d[2]}</small></div>`).join('');
 $('#dots').innerHTML=DOGS.map((_,i)=>`<button aria-label="Dog ${i+1}" class="${i?'':'on'}" data-i="${i}"></button>`).join('');
 const gal=$('#gal');
@@ -406,79 +407,47 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 $$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*80)+'ms';io.observe(el)});
 $$('#h1 .w').forEach((w,i)=>w.style.animationDelay=(150+i*90)+'ms');
 
-// ---- January diary on the page
-let selDay=0;
-function freeCount(s){return s.t.filter(t=>!taken.has(key(s.d,t))).length}
-function renderDays(){
- $('#days').innerHTML=SLOTS.map((s,i)=>`<button class="day ${i===selDay?'sel':''}" data-i="${i}" id="day${s.d}">${s.w}<b>${s.d}</b><em>${freeCount(s)} free</em></button>`).join('');
- $$('#days .day').forEach(b=>b.onclick=()=>{selDay=+b.dataset.i;renderDays()});
- const s=SLOTS[selDay];
- $('#slotList').innerHTML=s.t.map((t,i)=>`<button class="slot ${taken.has(key(s.d,t))?'taken':''}" style="animation-delay:${i*60}ms" data-t="${t}">${t}</button>`).join('');
- $$('#slotList .slot').forEach(b=>b.onclick=()=>openBook({day:s.d,time:b.dataset.t}));
-}
-renderDays();
-
-// ---- booking sheet
+// ---- call-back sheet
 const sheet=$('#sheet'),panel=$('#panel');
 let st={};
-function openBook(pre={}){st={svc:null,day:null,time:null,...pre};sheet.classList.add('open');pre.svc?stepWhen():stepSvc()}
+function openBook(pre={}){st={svc:pre.svc||null,when:null};sheet.classList.add('open');stepDetails()}
 function closeBook(){sheet.classList.remove('open')}
 sheet.addEventListener('click',e=>{if(e.target===sheet)closeBook()});
-const head=(n,title)=>`<div class="grab"></div><div class="ph"><div class="stepl">Step ${n} of 3</div><button class="xbtn" id="x" aria-label="Close">×</button></div><div class="prog"><i style="width:${n/3*100}%"></i></div><h3>${title}</h3>`;
-const bindX=()=>panel.querySelector('#x').onclick=closeBook;
-function stepSvc(){
- panel.innerHTML=head(1,'Which groom?')+`<div class="opts">${SVC.map((s,i)=>`<button class="opt" data-i="${i}" id="opt${i}"><b>${s[1]}</b>${s[2]}</button>`).join('')}</div><p class="demo">Example services, we'll use your own list. Demo only: nothing is sent or charged.</p>`;
- bindX();
- panel.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{b.classList.add('sel');st.svc=SVC[b.dataset.i][1];setTimeout(()=>st.day&&st.time?stepDetails():stepWhen(),260)});
-}
-function stepWhen(){
- const day=SLOTS.find(s=>s.d===st.day)||SLOTS.find(s=>freeCount(s))||SLOTS[0];st.day=day.d;
- const draw=()=>{const s=SLOTS.find(x=>x.d===st.day);
-  panel.querySelector('#bd').innerHTML=SLOTS.map(x=>`<button class="day ${x.d===st.day?'sel':''}" data-d="${x.d}" id="bday${x.d}">${x.w}<b>${x.d}</b><em>${freeCount(x)} free</em></button>`).join('');
-  panel.querySelector('#bt').innerHTML=s.t.map(t=>`<button class="slot ${taken.has(key(s.d,t))?'taken':''} ${st.time===t?'sel-t':''}" data-t="${t}" id="bt${s.d}-${t.replace('.','')}">${t}</button>`).join('');
-  panel.querySelectorAll('#bd .day').forEach(b=>b.onclick=()=>{st.day=+b.dataset.d;st.time=null;draw()});
-  panel.querySelectorAll('#bt .slot').forEach(b=>b.onclick=()=>{st.time=b.dataset.t;panel.querySelectorAll('#bt .slot').forEach(x=>{x.style.background='';x.style.color=''});b.style.background='#121212';b.style.color='#f2a33a'});
- };
- panel.innerHTML=head(2,'Pick a January slot')+`<div class="sum">${st.svc}</div><div class="lab">Day</div><div class="days" id="bd"></div><div class="lab">Free times</div><div class="slots" id="bt"></div><p class="err" id="e2"></p><div class="rowb"><button class="btn dark" id="n2">Continue</button></div>`;
- bindX();draw();
- panel.querySelector('#n2').onclick=()=>{if(!st.time){panel.querySelector('#e2').textContent='Pick a time to carry on.';return}stepDetails()};
-}
 function stepDetails(){
- if(!st.svc){stepSvc();return}
- const w=SLOTS.find(s=>s.d===st.day).w;
- panel.innerHTML=head(3,'Your details')+`<div class="sum"><b>${st.svc}</b><br>${w} ${st.day} January at ${st.time}</div>
- <label class="field"><input id="fn" placeholder="Your name" autocomplete="off"></label>
+ panel.innerHTML=`<div class="grab"></div><div class="ph"><div class="stepl">Call back</div><button class="xbtn" id="x" aria-label="Close">×</button></div><h3>We'll ring you back</h3>
+ <div class="lab">Which groom?</div><div class="opts">${SVC.map((s,i)=>`<button class="opt ${st.svc===s[1]?'sel':''}" data-i="${i}" id="opt${i}"><b>${s[1]}</b></button>`).join('')}</div>
+ <div class="lab">Best time to call</div><div class="qr" style="justify-content:flex-start" id="when">${['Morning','Afternoon','Evening'].map(w=>`<button data-w="${w}" id="w${w}">${w}</button>`).join('')}</div>
+ <label class="field" style="margin-top:12px"><input id="fn" placeholder="Your name" autocomplete="off"></label>
  <label class="field"><input id="fdog" placeholder="Dog's name and breed" autocomplete="off"></label>
  <label class="field"><input id="fm" placeholder="Mobile, e.g. 07700 900123" inputmode="tel" autocomplete="off"></label>
- <label class="field"><input id="fe" placeholder="Email, e.g. name@example.com" inputmode="email" autocomplete="off"></label>
- <p class="err" id="e3"></p><div class="rowb"><button class="btn" id="cf">Confirm booking</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;
- bindX();
+ <p class="err" id="e3"></p><div class="rowb"><button class="btn" id="cf">Ask for a call back</button></div><p class="demo">Demo only: nothing is sent.</p>`;
+ panel.querySelector('#x').onclick=closeBook;
+ panel.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{panel.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');st.svc=SVC[b.dataset.i][1]});
+ panel.querySelectorAll('#when button').forEach(b=>b.onclick=()=>{panel.querySelectorAll('#when button').forEach(x=>{x.style.background='';x.style.color=''});b.style.background='#3d4a44';b.style.color='#fff';st.when=b.dataset.w});
  panel.querySelector('#cf').onclick=()=>{
   const v=id=>panel.querySelector(id).value.trim();
-  if(!v('#fn')){panel.querySelector('#e3').textContent='Add your name so we know who is coming.';panel.querySelector('#fn').focus();return}
-  if(taken.has(key(st.day,st.time))){panel.querySelector('#e3').textContent='Sorry, that slot has just gone. Pick another.';setTimeout(stepWhen,900);return}
-  const b={svc:st.svc,day:st.day,w,time:st.time,name:v('#fn'),dog:v('#fdog')||'Dog details to follow',mob:v('#fm')||'07700 900123',mail:v('#fe')||'name@example.com',src:'Website'};
+  if(!v('#fn')){panel.querySelector('#e3').textContent='Add your name so we know who to ring.';panel.querySelector('#fn').focus();return}
+  if(!v('#fm')){panel.querySelector('#e3').textContent='Add your mobile so we can ring you back.';panel.querySelector('#fm').focus();return}
+  const b={svc:st.svc||'Groom, to chat about',when:st.when||'Any time',name:v('#fn'),dog:v('#fdog')||'Dog details to follow',mob:v('#fm'),src:'Website',at:'Just now'};
   addBooking(b);
-  panel.innerHTML=`<div class="grab"></div><div class="done"><svg class="tick" viewBox="0 0 86 86"><circle cx="43" cy="43" r="43"/><path d="M25 44l12 12 24-26"/></svg><h3>You're booked in!</h3><p style="color:var(--muted);line-height:1.6">${b.svc}${v('#fdog')?' for '+esc(b.dog):''}<br>${w} ${b.day} January at ${b.time}<br>Unit 2 Watchgate, Hazel Grove SK7 5DB</p><div class="rowb"><button class="btn dark" id="ok">Done</button><button class="btn white" id="seeOwner">See Owner view</button></div><p class="demo">On the real site a confirmation goes to you and the groomer straight away. Demo only.</p></div>`;
+  panel.innerHTML=`<div class="grab"></div><div class="done"><svg class="tick" viewBox="0 0 86 86"><circle cx="43" cy="43" r="43"/><path d="M25 44l12 12 24-26"/></svg><h3>Thanks, we'll ring you!</h3><p style="color:var(--muted);line-height:1.6">${esc(b.svc)}${v('#fdog')?' for '+esc(b.dog):''}<br>Best time: ${b.when.toLowerCase()}<br>Can't wait? Call ${'07930 329936'}</p><div class="rowb"><button class="btn dark" id="ok">Done</button><button class="btn white" id="seeOwner">See Owner view</button></div><p class="demo">On the real site this lands on your phone straight away. Demo only.</p></div>`;
   panel.querySelector('#ok').onclick=closeBook;
   panel.querySelector('#seeOwner').onclick=()=>{closeBook();showOwner()};
  };
 }
-$('#bookTop').onclick=()=>{document.getElementById('slots').scrollIntoView({behavior:'smooth'});setTimeout(()=>openBook(),500)};
-$('#hoursBook').onclick=()=>document.getElementById('slots').scrollIntoView({behavior:'smooth'});
-$('#contactBook').onclick=()=>openBook();
+$('#cbTop').onclick=()=>openBook();
+$('#cbMid').onclick=()=>openBook();
+$('#hoursBook').onclick=()=>openBook();
 
 // ---- owner view
-const books=[];
-function addBooking(b){taken.add(key(b.day,b.time));books.unshift(b);renderOwner();renderDays()}
+const books=[{svc:'Bath and tidy',when:'Afternoon',name:'Jen',dog:'Shih Tzu',mob:'07700 900321',src:'AI assistant',at:'Asked at 10.18pm last night'}];
+function addBooking(b){books.unshift(b);renderOwner()}
 function renderOwner(){
- const total=SLOTS.reduce((a,s)=>a+s.t.length,0);
- $('#kNew').textContent=books.length;$('#kLeft').textContent=total-taken.size;
- $('#list').innerHTML=books.length?books.map((b,i)=>`<div class="bk"><div class="top"><div><h4>${b.svc}</h4><small>${b.w} ${b.day} Jan at ${b.time}<br>${esc(b.name)} · ${esc(b.dog)}<br>${esc(b.mob)} · ${esc(b.mail)}</small></div><span class="src ${b.src==='AI assistant'?'ai':''}">${b.src}</span></div><div class="acts"><button data-a="Calling" data-i="${i}">Call</button><button data-a="Texting" data-i="${i}">Text</button><button data-a="Emailing" data-i="${i}">Email</button></div></div>`).join('')
- :`<div class="empty">No new bookings yet.<br>Book a slot on the website, or try the chat, and watch it land here.<br><button class="btn" id="emptyBook">Try booking a slot</button></div>`;
- $$('#list .acts button').forEach(x=>x.onclick=()=>toast(`${x.dataset.a} ${books[x.dataset.i].name}: on the real site this opens your phone`));
- const eb=$('#emptyBook');if(eb)eb.onclick=()=>{showSite();openBook()};
- $('#lslots').innerHTML=SLOTS.flatMap(s=>s.t.map(t=>`<span class="${taken.has(key(s.d,t))?'gone':''}">${s.d} Jan ${t}</span>`)).join('');
+ const ai=books.filter(b=>b.src==='AI assistant').length;
+ $('#kNew').textContent=books.length;$('#kAi').textContent=ai;
+ $('#aisum').innerHTML=`<b>Today:</b> ${books.length===1?'1 person wants':books.length+' people want'} a groom, ${ai} of them from your AI assistant on Instagram. Their numbers are below, ready to call. The assistant also gave them your number in case they'd rather ring you.`;
+ $('#list').innerHTML=books.map((b,i)=>`<div class="bk"><div class="top"><div><h4>${esc(b.name)} · ${esc(b.dog)}</h4><small>${esc(b.svc)} · best time: ${esc(b.when.toLowerCase())}<br>${esc(b.mob)}<br>${esc(b.at)}</small></div><span class="src ${b.src==='AI assistant'?'ai':''}">${b.src}</span></div><div class="acts"><button data-a="Calling" data-i="${i}">Call</button><button data-a="Texting" data-i="${i}">Text</button><button data-a="Done" data-i="${i}">Called ✓</button></div></div>`).join('');
+ $$('#list .acts button').forEach(x=>x.onclick=()=>toast(x.dataset.a==='Done'?`${books[x.dataset.i].name} marked as called`:`${x.dataset.a} ${books[x.dataset.i].name}: on the real site this opens your phone`));
 }
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 renderOwner();
@@ -499,23 +468,20 @@ addEventListener('load',()=>moveSeg(tS));moveSeg(tS);document.fonts&&document.fo
  async function run(){started=true;
   const tm=document.createElement('div');tm.className='time';tm.textContent='Today 11.42pm';body.appendChild(tm);
   await wait(250);add('c',"Hi! Sorry it's so late. Could I book a full groom for my cockapoo in January?");
-  await bot("Hi, no need to be sorry, I'm here day and night. A full groom for your cockapoo, lovely. Here are some free January slots:");
-  const free=SLOTS.flatMap(s=>s.t.map(t=>({s,t}))).filter(o=>!taken.has(key(o.s.d,o.t)));
-  const pick=[free.find(o=>o.s.d===13),free.find(o=>o.s.d===14),free.find(o=>o.s.d===16)].filter(Boolean);
-  while(pick.length<3&&free.length>pick.length){const o=free.find(x=>!pick.includes(x));if(!o)break;pick.push(o)}
-  const q=document.createElement('div');q.className='qr';q.id='qr';
-  q.innerHTML=pick.map((o,i)=>`<button id="qr${i}" data-d="${o.s.d}" data-t="${o.t}">${o.s.w} ${o.s.d} Jan, ${o.t}</button>`).join('');
-  body.appendChild(q);scroll();
-  q.querySelectorAll('button').forEach(b=>b.onclick=async()=>{
-   q.remove();add('c',b.textContent);
-   const d=+b.dataset.d,t=b.dataset.t,s=SLOTS.find(x=>x.d===d);
-   if(taken.has(key(d,t))){await bot('Sorry, that one was just booked on the website. Have a look at the other times in the diary.');return}
-   await bot(`Booked! Full groom for your cockapoo on ${({Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Sat:'Saturday'})[s.w]} ${d} January at ${t}, at Unit 2 Watchgate, Hazel Grove. See you both then 🐾`,1000);
-   addBooking({svc:'Full groom',day:d,w:s.w,time:t,name:'New client (chat)',dog:'Cockapoo',mob:'07700 900456',mail:'name@example.com',src:'AI assistant'});
+  await bot("Hi, no need to be sorry, I'm here day and night. We book every groom by phone, so we can hear about your cockapoo first. Shall I pass your number on so we ring you tomorrow? Or you can call us on 07930 329936.");
+  const q=document.createElement('div');q.className='qr';q.innerHTML='<button id="qr0">Yes, ring me tomorrow</button><button id="qr1">I\'ll call you myself</button>';body.appendChild(q);scroll();
+  const done=async()=>{
+   addBooking({svc:'Full groom',when:'Morning',name:'Sarah',dog:'Cockapoo',mob:'07700 900456',src:'AI assistant',at:'Asked at 11.42pm'});
    await wait(400);
    const g=document.createElement('div');g.className='qr';g.innerHTML='<button id="chatOwner">See it in the Owner view</button>';body.appendChild(g);scroll();
    g.querySelector('button').onclick=()=>{box.classList.remove('open');fab.style.display='';showOwner()};
-  });
+  };
+  q.querySelector('#qr0').onclick=async()=>{q.remove();add('c',"Yes please, mornings are best. I'm Sarah, 07700 900456.");
+   await bot("Thanks Sarah! You're on our call-back list for tomorrow morning, for a full groom for your cockapoo. If you'd rather not wait, call us on 07930 329936 🐾",1000);done()};
+  q.querySelector('#qr1').onclick=async()=>{q.remove();add('c',"I'll give you a call myself.");
+   await bot("Lovely, the number is 07930 329936. If we're mid groom, I can pop you on the call-back list so you don't miss us. Shall I?");
+   const y=document.createElement('div');y.className='qr';y.innerHTML='<button id="qr2">Yes please, Sarah, 07700 900456</button>';body.appendChild(y);scroll();
+   y.querySelector('button').onclick=async()=>{y.remove();add('c','Yes please. Sarah, 07700 900456, mornings.');await bot("Done! We'll ring you tomorrow morning 🐾");done()}};
  }
  fab.onclick=()=>{box.classList.add('open');fab.style.display='none';if(!started)run()};
  $('#chatX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
@@ -531,10 +497,10 @@ addEventListener('load',()=>moveSeg(tS));moveSeg(tS);document.fonts&&document.fo
  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.set(0,.6,13);
  sc.add(new THREE.AmbientLight(0xffffff,.55));
  const key=new THREE.DirectionalLight(0xffffff,.9);key.position.set(5,8,8);sc.add(key);
- const warm=new THREE.PointLight(0xf2a33a,1.1,30);warm.position.set(-6,2,6);sc.add(warm);
+ const warm=new THREE.PointLight(0xe7b3a6,1.1,30);warm.position.set(-6,2,6);sc.add(warm);
  const white=new THREE.MeshStandardMaterial({color:0xf6f4ef,roughness:.85});
- const black=new THREE.MeshStandardMaterial({color:0x1b1b1b,roughness:.7});
- const honey=new THREE.MeshStandardMaterial({color:0xf2a33a,roughness:.25,metalness:.45});
+ const black=new THREE.MeshStandardMaterial({color:0x3a3d3b,roughness:.7});
+ const honey=new THREE.MeshStandardMaterial({color:0xe7b3a6,roughness:.25,metalness:.45});
  const dog=new THREE.Group();sc.add(dog);
  const geo=new THREE.SphereGeometry(1,24,24);
  function fluff(x,y,z,rad,mat,n=10){const g=new THREE.Group();for(let i=0;i<n;i++){const m=new THREE.Mesh(geo,mat);const a=Math.random()*Math.PI*2,b=Math.random()*Math.PI,s=rad*(.45+Math.random()*.25);m.scale.setScalar(s);m.position.set(Math.cos(a)*Math.sin(b)*rad*.55,Math.cos(b)*rad*.55,Math.sin(a)*Math.sin(b)*rad*.55);g.add(m)}const core=new THREE.Mesh(geo,mat);core.scale.setScalar(rad*.75);g.add(core);g.position.set(x,y,z);dog.add(g);return g}
@@ -559,7 +525,7 @@ addEventListener('load',()=>moveSeg(tS));moveSeg(tS);document.fonts&&document.fo
  const str=new THREE.Mesh(new THREE.CylinderGeometry(.015,.015,3,6),new THREE.MeshStandardMaterial({color:0x888888}));str.position.y=2.4;bau.add(str);
  bau.position.set(-3.4,2.3,-1);sc.add(bau);
  // sparkles
- const sp=[];for(let i=0;i<40;i++){const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:i%4?0xffffff:0xf2a33a,transparent:true,opacity:.5}));m.scale.setScalar(.04+Math.random()*.06);m.position.set((Math.random()-.5)*16,(Math.random()-.5)*9,(Math.random()-.5)*6-2);m.userData.v=.004+Math.random()*.01;sc.add(m);sp.push(m)}
+ const sp=[];for(let i=0;i<40;i++){const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:i%4?0xffffff:0xe7b3a6,transparent:true,opacity:.5}));m.scale.setScalar(.04+Math.random()*.06);m.position.set((Math.random()-.5)*16,(Math.random()-.5)*9,(Math.random()-.5)*6-2);m.userData.v=.004+Math.random()*.01;sc.add(m);sp.push(m)}
  dog.position.set(-.5,-.4,0);dog.rotation.y=-.5;
  function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);r.setPixelRatio(Math.min(2,devicePixelRatio||1));cam.aspect=w/h;cam.position.z=w<500?15:12;cam.updateProjectionMatrix()}
  addEventListener('resize',size);size();
