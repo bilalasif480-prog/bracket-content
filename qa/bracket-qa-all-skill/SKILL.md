@@ -42,7 +42,7 @@ Sections 3 and 4 below say **what** to check. These files say **how**, with the 
 | `references/launch-and-security.md` | Attack test, web/API and mobile security, App Store and Google Play rules, privacy, production readiness | No | Section 3 + what applies in 4 | 1A, 1B, 3, 4 | All |
 | `references/client-test-cases.md` | Test cases for the client, in simple words, in one document | Update the ones the change touched | Yes | Yes | Yes |
 | `references/scripts.md` | The scripts in `scripts/`: setup and what each one does | If you run one | Yes | Yes | If you run one |
-| `references/real-bug-library.md` | Tests learned from Bilal's own real bugs (forms, OTP, Arabic, money and stock, timed jobs, both sides of a flow, notifications, app lifecycle, layout, uploads) and his ticket format | The sections the change touched | Yes | Yes | Yes |
+| `references/real-bug-library.md` | Tests learned from Bilal's own real bugs (forms, drafts, OTP and accounts, Arabic, money and stock, timed jobs, both sides of a flow, web vs app vs admin, notifications and emails, app lifecycle, layout, regression) and his ticket format | The sections the change touched | Yes | Yes | Yes |
 
 The rules that matter most, at every depth:
 
