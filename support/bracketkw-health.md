@@ -4,6 +4,55 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2026-12-21 (Mon, 15:20 Kuwait)
+
+**Verdict: PASS, nothing broken.** No new site problems. The 2 small notes are still open. One thing to watch: Google Analytics counted far fewer visits this week (2 views, was 30); the tracking itself was checked and works.
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. Numbers read in Chrome on Bilal's Mac (Search Console + GA4, read-only, own tab, closed after); bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap + /thanks) | PASS | All 200 at 390 and 1366. Load 0.23–1.03 s; homepage 1.4–1.9 s |
+| Horizontal overflow | PASS | 0 px on every page, both widths (also /careers) |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | 15 screenshots looked at (6 pages x 2 widths + careers, open mobile menu, AI demo reply), 15 of 15 fine apart from note 1 |
+| One H1 per page | PASS | Exactly 1 on all 30 (and /careers) |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling |
+| Console errors | PASS | 0 on every page, both widths; 0 failed requests |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 42 unique internal links, all 200 (incl. /careers, which is noindex and not in the sitemap, on purpose) |
+| Mobile menu | PASS | Opens (aria-expanded true) and closes (false) at 390 |
+| HTTPS certificate | PASS | Newest public certificate for bracketkw.com + *.bracketkw.com (certificate logs): 26 Nov 2026 to 24 Feb 2027, **65 days left**. The cloud proxy re-signs HTTPS, so the served certificate itself can't be read from here |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP with frame-ancestors 'none' (now also allows Microsoft Clarity), HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10–6, Sat 9–4, closed Sun/Mon) and offered a booking; chat-demo.php 200; no console errors |
+| Contact form endpoint | PASS | Invalid entry (bad email, empty message, normal fill time): JSON call rejected with HTTP 422 "Please check your email address."; plain form post redirects to /contact?form=error. A post with no fill time gets the silent fake OK (bot trap), as designed. No real enquiry or email sent |
+| Analytics after cookie consent | PASS | Nothing loads before Accept; after Accept, GA4 (collect call sent) and Microsoft Clarity both load. Clarity is named in the cookie banner and the privacy page |
+| Content vs business/bracket.md | PASS | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. No "studio/agency/software house", no founding offer, no KD/$, no placeholder text |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: still seen on /cafes (piece over "booking" in the headline and over the first paragraph) and /websites (paragraph). Still readable. Suggest keeping the pieces out of the text column (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. **Watch: GA4 visits fell sharply** (14–20 Dec: 2 users, 2 views, vs 30 views the week before). Tracking was tested and works after Accept, so it's fewer visits and/or fewer people pressing Accept since the banner now also names Microsoft Clarity. Search Console impressions went up, so Google traffic itself didn't drop. Microsoft Clarity's own dashboard may show more.
+4. Google indexing unchanged: 13 indexed, 16 "Discovered, currently not indexed", 5 redirects (was 4), 3 noindex on purpose.
+
+### Numbers
+| | Last 7 days | Last 28 days | Change since 19 Dec |
+|---|---|---|---|
+| Google clicks | 0 | 2 (both "bracket") | same |
+| Google impressions | 36 | 58 | 7 d: 31 → 36, 28 d: 52 → 58 |
+| Average position | 37.0 | 38.3 | 7 d: 36.1 → 37.0 |
+| Top queries (7 d) | "online reservations for cafés" 5, "online café bookings" 5, "ai assistant for booking on instagram" 4, "which sites should i get listed on to show up in chatgpt answers?" 3, "appear in chatgpt search uk" 1 | | |
+| GA4 active users (14–20 Dec) | 2 (Kuwait 1, US 1) | | 3 → 2 |
+| GA4 views | 2 (AI agents homepage 1, Articles 1) | | 30 → 2 |
+| Sessions by source | Organic Search 1, Organic Social (Facebook) 1 | | 10 → 2 |
+| Enquiries (key events) | 0 | | same |
+
+Search Console data runs to 19 Dec (Google's normal 2-day delay). GA4 only counts visitors who press Accept on the cookie banner, so real visits are higher.
+
+---
+
 ## Run 2026-12-19 (Sat, 10:23 Kuwait)
 
 **Verdict: PASS, nothing broken.** No new problems. The 2 small notes from last run are still open. Search impressions up a little; still 0 enquiries.
