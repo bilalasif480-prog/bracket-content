@@ -1,0 +1,140 @@
+{
+"dur": 17.4,
+"cues": [
+{
+"t": 0.55,
+"s": "knock",
+"for": "job 1 LOST stamp"
+},
+{
+"t": 1.35,
+"s": "thud",
+"for": "job 2 LOST stamp"
+},
+{
+"t": 2.15,
+"s": "thud",
+"for": "job 3 LOST stamp"
+},
+{
+"t": 2.95,
+"s": "knock",
+"for": "job 4 LOST stamp"
+},
+{
+"t": 3.15,
+"s": "whoosh",
+"for": "wipe to the callers"
+},
+{
+"t": 3.45,
+"s": "pop",
+"for": "caller 1 card"
+},
+{
+"t": 3.95,
+"s": "pop",
+"for": "caller 2 card"
+},
+{
+"t": 4.45,
+"s": "pop",
+"for": "caller 3 card"
+},
+{
+"t": 4.95,
+"s": "pop",
+"for": "caller 4 card"
+},
+{
+"t": 5.95,
+"s": "whoosh-big",
+"for": "wipe to the phone"
+},
+{
+"t": 6.3,
+"s": "tick",
+"for": "text 1 lands"
+},
+{
+"t": 6.65,
+"s": "tick",
+"for": "text 2 lands"
+},
+{
+"t": 7.0,
+"s": "tick",
+"for": "text 3 lands"
+},
+{
+"t": 7.35,
+"s": "tick",
+"for": "text 4 lands"
+},
+{
+"t": 8.05,
+"s": "whoosh",
+"for": "wipe to the diary"
+},
+{
+"t": 8.4,
+"s": "knock",
+"for": "diary slot 1 GONE"
+},
+{
+"t": 8.7,
+"s": "thud",
+"for": "diary slot 2 GONE"
+},
+{
+"t": 9.0,
+"s": "knock",
+"for": "diary slot 3 GONE"
+},
+{
+"t": 9.3,
+"s": "thud",
+"for": "diary slot 4 GONE"
+},
+{
+"t": 10.0,
+"s": "whoosh",
+"for": "wipe to the fix"
+},
+{
+"t": 10.5,
+"s": "pop",
+"for": "auto reply"
+},
+{
+"t": 11.15,
+"s": "click",
+"for": "customer answers"
+},
+{
+"t": 11.75,
+"s": "pop",
+"for": "offer 4 pm"
+},
+{
+"t": 12.35,
+"s": "click",
+"for": "yes please"
+},
+{
+"t": 12.9,
+"s": "chime",
+"for": "BOOKED"
+},
+{
+"t": 13.0,
+"s": "shimmer",
+"for": "confetti"
+},
+{
+"t": 13.9,
+"s": "whoosh",
+"for": "end card slides in"
+}
+]
+}
