@@ -22,7 +22,7 @@ Channel Bracket @bracketkw. Private + publishAt 18:00 UTC (21:00 Kuwait) on each
 
 | # | Date | Reel | Short | Status |
 |---|---|---|---|---|
-| 1 | 2026-12-21 | 01-plumber-missed-calls | https://youtube.com/shorts/WL4CrvGomow | scheduled 2026-12-21T18:00:00Z (moved in Studio 13 Dec) |
+| 1 | 2026-12-21 | 01-plumber-missed-calls | https://youtube.com/shorts/fLAdnahYBNQ (rebuilt version, uploaded 21 Dec ~15:45 Kuwait by the daily review; old WL4CrvGomow set to Private in Studio, not published) | scheduled 2026-12-21T18:00:00Z |
 | 2 | 2026-12-16 | 02-florist-form-not-sending | https://youtube.com/shorts/Z90Sz5CvwxM (rebuilt version, uploaded 16 Dec ~11:55 Kuwait by the daily review; old b9f0g-CdB3Y set to Private in Studio, not published) | scheduled 2026-12-16T18:00:00Z |
 | 3 | 2026-12-17 | 03-barber-broken-on-phone | https://youtube.com/shorts/2xXWGmJWwgo (rebuilt version, uploaded 17 Dec ~12:35 Kuwait by the daily review; old g3-eWFMxsto and an earlier re-upload TObQnl--vc0 set to Private in Studio, not published) | scheduled 2026-12-17T18:00:00Z |
 | 4 | 2026-12-18 | 04-cafe-old-reviews | https://youtube.com/shorts/1AUBHhwnTDE (rebuilt version, uploaded 18 Dec ~15:00 Kuwait by the daily review; old EMMIhFlDBq8 set to Private in Studio, not published) | scheduled 2026-12-18T18:00:00Z |
