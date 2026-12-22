@@ -26,3 +26,8 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 Title ends "#Shorts", description = caption + "More: bracketkw.com", not made for kids. If the daily review changes a reel, upload the new file for the same slot and set the old Short to Private (these API scopes can't edit an existing video).
 
 ## Posted (filled in by the daily API posting task)
+
+| Date | Kuwait time | Type | Item | Platform | Link |
+|---|---|---|---|---|---|
+| Tue 22 Dec 2026 | 13:00 | carousel | C1 closed-for-christmas (7 slides) | Instagram | https://www.instagram.com/p/DhPygAbDHF_/ |
+| Tue 22 Dec 2026 | 13:00 | carousel | C1 closed-for-christmas (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122120857359540614 |
