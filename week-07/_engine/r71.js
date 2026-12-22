@@ -211,7 +211,7 @@ module.exports = {
   frame(t) {
     let s = t < STORY ? hook(t) : t < TURN ? story(t) : t < COST ? turn(t) : t < FIX ? cost(t) : fix(t);
     s += S.wipe(t, STORY, PALE, 0.4) + S.wipe(t, TURN, RED, 0.4) + S.wipe(t, COST, INK, 0.4) + S.wipe(t, FIX, PEACH, 0.45);
-    s += V.endCard(t, END, 'red', 'Comment PAY', 'Free check · no sales call', { reveal: 'side' });
+    s += V.endCard(t, END, 'dark', 'Comment PAY', 'Free check · no sales call', { reveal: 'circle' });
     return s;
   },
 };
