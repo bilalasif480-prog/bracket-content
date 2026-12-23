@@ -64,20 +64,26 @@ function hook(t) {
 
 // ---------- 3.3–6.1 STORY: they booked weeks ago, by message ----------
 const MSG = [['Biscuit', 'Can we book the 24th?', '3 weeks ago'], ['Pepper', 'Christmas Eve trim please!', '4 weeks ago'], ['Teddy', '11am on the 24th?', '2 weeks ago']];
+// 23 Dec 2026 daily review (Past mistakes 27 + 28): she stays BIG and gutted in her own shop, phone in hand,
+// while the three bookings land on it; the frame is as full as the hook (no small inset, no empty phone).
 function story(t) {
   let sc = `<rect width="1080" height="1920" fill="${PEACH}"/>`;
-  for (let i = 0; i < 8; i++) sc += `<circle cx="${(i * 197) % 1080}" cy="${600 + (i * 331) % 900}" r="${40 + (i % 3) * 20}" fill="${PALE}" opacity=".3"/>`;
-  let inner = `<rect x="182" y="500" width="676" height="96" fill="${INK}"/>` + W.T('Messages', 210, 562, 36, '#fff', { a: 'start' });
+  sc += `<rect y="1600" width="1080" height="320" fill="${INK}"/><rect y="1600" width="1080" height="16" fill="${GREY}"/>`;
+  sc += tinsel(430, t);
+  // the empty grooming table behind her, towel still folded
+  sc += `<rect x="20" y="1330" width="330" height="36" rx="10" fill="${INK}" opacity=".55"/><path d="M50 1366 L36 1610 M320 1366 L334 1610" stroke="${INK}" stroke-width="14" opacity=".55"/>`;
+  let inner = `<rect x="470" y="578" width="560" height="92" fill="${INK}"/>` + W.T('Messages', 496, 638, 36, '#fff', { a: 'start' });
   MSG.forEach(([dog, q, ago], i) => {
-    const a = D.stagger(STORY + .2, i, .45), k = seg(t, a, a + .35), y = 630 + i * 250;
-    inner += rise(k, `<rect x="200" y="${y}" width="640" height="220" rx="24" fill="#fff" stroke="#e4e1df" stroke-width="4"/>` + W.T(dog + "'s owner", 230, y + 52, 32, INK, { a: 'start', ls: -.5 }) + W.T(ago, 812, y + 52, 24, RED, { a: 'end', mono: 1, w: 700, ls: 0 }) + `<rect x="230" y="${y + 74}" width="${q.length * 19 + 40}" height="60" rx="20" fill="#ecebea"/>` + W.T(q, 250, y + 115, 30, INK, { a: 'start', w: 800, ls: 0 }) + `<rect x="620" y="${y + 146}" width="190" height="56" rx="20" fill="${GREEN}"/>` + W.T('Booked!', 715, y + 184, 30, '#fff', { ls: 0 }), 70);
+    const a = D.stagger(STORY + .2, i, .45), k = seg(t, a, a + .35), y = 700 + i * 262;
+    inner += rise(k, `<rect x="482" y="${y}" width="536" height="236" rx="24" fill="#fff" stroke="#e4e1df" stroke-width="4"/>` + W.T(dog + "'s owner", 506, y + 54, 32, INK, { a: 'start', ls: -.5 }) + W.T(ago, 996, y + 54, 24, RED, { a: 'end', mono: 1, w: 700, ls: 0 }) + `<rect x="506" y="${y + 76}" width="${q.length * 17 + 36}" height="62" rx="20" fill="#ecebea"/>` + W.T(q, 524, y + 118, 28, INK, { a: 'start', w: 800, ls: 0 }) + `<rect x="814" y="${y + 156}" width="182" height="58" rx="20" fill="${GREEN}"/>` + W.T('Booked!', 905, y + 195, 30, '#fff', { ls: 0 }), 70);
   });
+  // her, big: holding the phone (phone drawn over her hand so every line stays readable), slow head shake
+  const shake = Math.sin((t - STORY) * 5) * 3 * clamp((t - STORY - .6) / .4);
+  sc += Ch.person(220, 1700, t, { ...owner, pose: 'phoneIdle', dir: 1, mood: (t > 4.7 && t < 5.4) ? 'shock' : 'sad', s: 1.9, headTilt: shake });
   const py = 260 * (1 - eo(seg(t, STORY, STORY + .45)));
-  sc += `<g transform="translate(0 ${f(py)})">` + W.phone(160, 420, 760, 1060, inner, { demo: false }) + `</g>`;
-  sc += D.light(540, 1000, 560, .16);
-  let s = D.cam(sc, t, STORY, TURN, 1.0, 1.04, 540, 1000);
-  // her worried face, bottom right
-  s += rise(seg(t, STORY + .5, STORY + .9), `<circle cx="900" cy="1580" r="120" fill="#fff" stroke="${INK}" stroke-width="6"/>` + Ch.head(900, 1590, t, { ...owner, mood: 'sad', s: .9 }), 120);
+  sc += `<g transform="translate(0 ${f(py)})">` + W.phone(450, 500, 600, 1040, inner, { demo: false }) + `</g>`;
+  sc += D.light(300, 1150, 560, .14);
+  let s = D.cam(sc, t, STORY, TURN, 1.0, 1.045, 420, 1150);
   s += S.head(t, STORY + .05, 'Booked weeks ago. | *By* *message.*', { col: INK, acc: '#fff', size: 88, y: 170 });
   return s;
 }
@@ -158,7 +164,15 @@ module.exports = {
   frame(t) {
     let s = t < STORY ? hook(t) : t < TURN ? story(t) : t < COST ? turn(t) : t < FIX ? cost(t) : fix(t);
     s += S.wipe(t, STORY, PEACH, 0.4) + S.wipe(t, TURN, INK, 0.4) + S.wipe(t, COST, RED, 0.4) + S.wipe(t, FIX, PAPER, 0.45);
-    s += V.endCard(t, END, 'peach', 'Comment REMIND', 'Free check · no sales call', { reveal: 'up' });
+    // 23 Dec daily review (item 20): the peach end card rising from below copied the 20 Dec bike-shop reel; now paper
+    // (the one brand colour not in the last three end cards) with a soft edge shadow and her happy dog trotting in under the CTA.
+    if (t >= END) {
+      const lt = t - END, ey = 1920 * (1 - eo(seg(lt, 0, 0.3)));
+      s += `<rect x="0" y="${f(ey - 24)}" width="1080" height="24" fill="${INK}" opacity="${f(.12 * (1 - seg(lt, .25, .35)))}"/>`;
+      s += V.endCard(t, END, 'paper', 'Comment REMIND', 'Free check · no sales call', { reveal: 'up' });
+      const k = seg(lt, .9, 1.6);
+      if (k > 0) s += V.dog(f(-160 + 700 * eo(k)), 1420, t, { s: .8, happy: true, hop: k < 1 });
+    }
     return s;
   },
 };

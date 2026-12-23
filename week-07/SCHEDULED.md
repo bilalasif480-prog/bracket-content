@@ -19,7 +19,7 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 | # | Date | publishAt (UTC) | Video | Status |
 |---|---|---|---|---|
 | 1 | Tue 22 Dec | 2026-12-22 18:00 | https://youtube.com/shorts/-6tkUEdW9pc | scheduled, uploaded 22 Dec by the daily review (ink end card); old QPvOZIrZ5iQ set to Private |
-| 2 | Thu 24 Dec | 2026-12-24 18:00 | https://youtube.com/shorts/7iOai3kQHr4 | scheduled, uploaded 18 Dec |
+| 2 | Thu 24 Dec | 2026-12-24 18:00 | https://youtube.com/shorts/GEM0gNclM00 | scheduled, uploaded 23 Dec by the daily review (owner big in the story beat, paper end card); old 7iOai3kQHr4 set to Private |
 | 3 | Sat 26 Dec | 2026-12-26 18:00 | https://youtube.com/shorts/w2jFc5DcBSE | scheduled, uploaded 18 Dec |
 | 4 | Mon 28 Dec | 2026-12-28 18:00 | https://youtube.com/shorts/PDDqDoaZwWU | scheduled, uploaded 18 Dec |
 
