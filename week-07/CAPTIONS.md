@@ -51,7 +51,7 @@ More: bracketkw.com
 YouTube title: Christmas Eve. Three dogs never came. #Shorts
 
 ```
-Manchester dog groomers, salons and barbers: how many no-shows did Christmas week cost you?
+Manchester small business owners: how many no-shows did Christmas week cost you?
 
 They booked weeks ago by message, then life got busy and they forgot. Meanwhile you'd turned other customers away. A reminder the day before, sent by itself, asks them to confirm, and a cancelled slot goes straight to your waiting list.
 
@@ -59,7 +59,7 @@ Comment REMIND and I'll check for free how your bookings and reminders work now,
 
 More: bracketkw.com
 
-#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #DogGroomer
+#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #NoShows
 ```
 
 ## Reel 3 · 2026-12-26 · 03-garage-no-prices.mp4 · Comment PRICE
