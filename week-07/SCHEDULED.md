@@ -33,5 +33,7 @@ Title ends "#Shorts", description = caption + "More: bracketkw.com", not made fo
 | Tue 22 Dec 2026 | 13:00 | carousel | C1 closed-for-christmas (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122120857359540614 |
 | Tue 22 Dec 2026 | 21:00 | reel | 1 01-window-cleaner-unpaid-jobs | Instagram | https://www.instagram.com/reel/DhQpYDUBZ-m/ |
 | Tue 22 Dec 2026 | 21:00 | reel | 1 01-window-cleaner-unpaid-jobs | Facebook page | https://www.facebook.com/reel/1486464290358256/ |
+| Thu 24 Dec 2026 | 12:59 | carousel | C2 january-messages (7 slides) | Instagram | https://www.instagram.com/p/DhU75tEmyP9/ |
+| Thu 24 Dec 2026 | 12:59 | carousel | C2 january-messages (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122121289851540614 |
 
 Live check Tue 22 Dec 21:03 Kuwait (API): Instagram reel live (18:00:29 UTC); Facebook reel published (18:00:37 UTC, no copyright matches).
