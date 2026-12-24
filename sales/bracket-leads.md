@@ -536,3 +536,7 @@ New leads (search-first, §30): Little Button Bakery, Marple (no Ltd or company 
 - #87 · 12 Dec 2026: Bilal: leave for now (no corrected link, no follow-up until he says).
 - #83, #73 · 12 Dec 2026: pages.dev link likely blocked in Instagram; corrected bracketkw.com/preview link due Mon 14 Dec.
 - #87 · 12 Dec 2026: said not interested; Bilal replied politely. CLOSED: no follow-up, no more messages.
+
+## Emails 24 Dec 2026, 15:47 UK run (email task, brief §16–§43, §30 search-first)
+0 first emails, 0 follow-ups (none due: E55 25 Dec, E57 26 Dec, E56 moved to 8 Jan), 0 new replies, 0 bounces, 0 complaints since the morning (inbox: forum/tool notices and the E56 out-of-office already logged). Spam check used: 2026-12-24 (OK). Day total stays 0 first emails + 2 follow-ups. No DM leads with an email due.
+New leads (Places → WebSearch name + town; only links returned by search were read, §30): Viaduct Upholstery, Heaton Mersey (scan 2026-12-24: no booking or quote form, contact by phone or a free webmail address only, no prices or hours, footer ©2023; no Ltd found on Companies House → not emailed, possible DM/form lead); Ambience Interiors, Oldham (own site body is script-rendered and unreadable from the cloud, no Ltd found → skipped). Harmony Blinds Oldham, GN Carpet & Flooring Heywood, Carpet & Flooring Depot Rochdale, Sewing Love Grasscroft, Norden Carpets, Direct Flooring & Carpets Norden, Carpet Creations Milnrow, Saddlewood Pianos: own sites not returned by search (only directories/press), so not scanned or emailed. Christmas Eve: fewer is safer.
