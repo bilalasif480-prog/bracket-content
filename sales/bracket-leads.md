@@ -514,6 +514,10 @@ New leads (search-first, §30): Cafe Italia, Bolton (Ltd 10687165 per footer; sc
 
 Checked and skipped: Lace and Love Bridal and Prom, Wigan (Ltd 15803720, 1 director; own site would not load for the cloud, no public email found: not emailed, possible DM lead); Every Street Garage, Bury (own site unreadable, email only from a directory: not emailed); Valley Blinds, Radcliffe (wholesale, 97 Trustpilot reviews, own site not in search); Rich Interiors Wigan, Russells Keys Hazel Grove, Exotic Feathers Bury (no active Ltd found); Casey's Autos Rochdale (own site not in search results).
 
+## Emails 24 Dec 2026, 10:47 UK run (email task, brief §16–§43, §30 search-first)
+0 first emails, 2 follow-ups (E53 Framing Madness, E54 Best Tailor: one line each offering a free example, no link, threaded under the first email, recipients copied from the Sent thread), about 10:53 and 10:56 UK. Spam check used: 2026-12-24 (OK); Gmail since: 0 bounces, 0 complaints, 0 real replies. E56 Brighter Blinds: automatic out-of-office only (office closed until Mon 5 Jan); it asks for nothing, so no reply sent; E56 follow-up moves to Thu 8 Jan (3 days after they reopen). E55 follow-up due 25 Dec, E57 due 26 Dec.
+New leads (search-first, §30): Little Button Bakery, Marple (no Ltd or company number on any listing, no public email: skipped); kennels/catteries Rochdale and framers Stockport searches returned only directories or businesses already checked (Allingham Stuart). No new first emails this run (Christmas Eve, fewer is safer).
+
 ## Weekly totals
 | week | sent | replies | calls | wins |
 |---|---|---|---|---|
