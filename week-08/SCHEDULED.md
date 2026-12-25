@@ -1,0 +1,25 @@
+# Week 08: scheduled posts (Tue 29 Dec 2026 – Mon 4 Jan 2027)
+
+Approved by the PM on Fri 25 Dec 2026 under Bilal's standing approval (8 Dec: "say yes to everything yourself"). No boosts. 4 reels (2 winner remakes) + 2 carousels.
+
+## Instagram + Facebook page (Meta API, daily task "Bracket: post today's reel via Meta API", 12:57 + 20:57 Kuwait)
+Not scheduled in Business Suite (that would post twice). The daily task posts each approved `schedule.json` entry at its time and logs the links below.
+
+| # | Date | Kuwait time | Type | Item | CTA | Status |
+|---|---|---|---|---|---|---|
+| C1 | Tue 29 Dec | 13:00 | carousel | menu-on-a-phone (7 slides) | MENU | approved, API |
+| 1 | Tue 29 Dec | 21:00 | reel | 01-cafe-menu-wont-open | MENU | approved, API |
+| C2 | Thu 31 Dec | 13:00 | carousel | more-google-reviews (7 slides) | REVIEWS | approved, API |
+| 2 | Thu 31 Dec | 21:00 | reel | 02-barber-new-years-eve-replies (winner remake) | REPLY | approved, API |
+| 3 | Sat 2 Jan | 21:00 | reel | 03-locksmith-old-reviews | REVIEWS | approved, API |
+| 4 | Mon 4 Jan | 21:00 | reel | 04-driving-instructor-no-shows (winner remake) | REMIND | approved, API |
+
+## YouTube Shorts (scheduled by the YouTube Data API, publishAt 18:00 UTC = 21:00 Kuwait)
+| # | Date | publishAt (UTC) | Link | Status |
+|---|---|---|---|---|
+| 1 | Tue 29 Dec | 2026-12-29 18:00 | https://youtube.com/shorts/9zoB1yfAtGI | scheduled, uploaded 25 Dec by the weekly run |
+| 2 | Thu 31 Dec | 2026-12-31 18:00 | https://youtube.com/shorts/YOrjwKktUdg | scheduled, uploaded 25 Dec by the weekly run |
+| 3 | Sat 2 Jan | 2027-01-02 18:00 | https://youtube.com/shorts/HjKztnWRKr8 | scheduled, uploaded 25 Dec by the weekly run |
+| 4 | Mon 4 Jan | 2027-01-04 18:00 | https://youtube.com/shorts/JrtMDHqK6XA | scheduled, uploaded 25 Dec by the weekly run |
+
+## Posted (filled in by the daily posting task)

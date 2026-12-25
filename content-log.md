@@ -112,3 +112,11 @@ Used topics (don't repeat the same angle within 6 weeks):
 - 02 Thu 24: "Christmas Eve. Three dogs never came." (WINNER REMAKE of 12 Dec no-shows; AI agent reminders + waiting list; dog groomer; Comment REMIND; rows 73, 60, 29)
 - 03 Sat 26: "Six drivers wanted a price. All six went elsewhere." (Website: prices + booking, no figures shown; garage; Comment PRICE; rows 70, 71)
 - 04 Mon 28: "11 p.m. Five new clients. All missed." (WINNER REMAKE of 5 Dec "11 pm"; AI agent instant reply books a first session; personal trainer; Comment REPLY; rows 75, 79)
+
+## Week 8 (29 Dec 2026 – 4 Jan 2027), files in week-08/ (instamake via PM, built 25 Dec; 4 reels, 15 s, Tue/Thu/Sat/Mon 21:00 Kuwait, IG + FB + YouTube Shorts, 2 winner remakes; 2 carousels 13:00 Kuwait)
+- C1 Tue 29 13:00 carousel: "Your menu won't open? They won't wait." (5 fixes so your menu opens on a phone; Comment MENU; rows 90, 91)
+- 01 Tue 29: "She lost six customers this morning." (Website: fast phone menu + ordering; menu won't open on a phone; café; Comment MENU; rows 90, 91)
+- C2 Thu 31 13:00 carousel: "Three old reviews? They'll call someone else." (5 ways to get fresh reviews; Comment REVIEWS; rows 92, 93, 94)
+- 02 Thu 31: "He lost six bookings today. Clippers in both hands." (WINNER REMAKE of 4 Dec salon hands full; AI agent instant reply + booking; barber, New Year's Eve; Comment REPLY; rows 11, 80, 97, 109)
+- 03 Sat 2: "He lost five customers today. They read his reviews." (SEO: automatic review requests + replies; locksmith; Comment REVIEWS; rows 92, 93, 94)
+- 04 Mon 4: "He lost three lessons this morning." (WINNER REMAKE of 12 Dec nails no-shows; AI agent reminders + waiting list; driving instructor; Comment REMIND; rows 95, 96, 60)
