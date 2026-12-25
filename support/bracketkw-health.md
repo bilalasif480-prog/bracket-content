@@ -4,6 +4,53 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2026-12-25 (Fri, 12:10 Kuwait)
+
+**Verdict: PASS, nothing broken.** No new site problems. The 2 small notes are still open. Visits are still very low (GA4: 1 visitor, US, in 18–24 Dec) and still 0 enquiries. Google impressions dipped this week (34 → 21) but the average position improved (37.8 → 26.9).
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. Numbers read in Chrome on Bilal's Mac (Search Console + GA4, read-only, own tab, closed after); bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap incl. /ai-agent/, + /thanks) | PASS | All 200 at 390 and 1366. Load 0.23–0.93 s; homepage 1.4–2.2 s; /contact 1.9 s at 1366 |
+| Horizontal overflow | PASS | 0 px on every page, both widths |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | 35 screenshots looked at (homepage, /cafes, /ai-agent/, /contact at 390 and 1366, 4 screens each; open mobile menu; AI demo reply; contact form error state), 35 of 35 fine apart from note 1 |
+| One H1 per page | PASS | Exactly 1 on all 30 |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling |
+| Console errors | PASS | 0 on every page, both widths. One aborted `blob:` request on /work at 390 (the old harmless video/canvas note, nothing visible) |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 42 unique internal links, all 200 |
+| Mobile menu | PASS | Opens (aria-expanded true) and closes (false) at 390 |
+| HTTPS certificate | PASS | Newest public certificate for bracketkw.com + *.bracketkw.com (Cert Spotter logs): 26 Nov 2026 to 24 Feb 2027, **61 days left** |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP (frame-ancestors 'none'), HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10am–6pm, Sat 9am–4pm, closed Sun/Mon) and offered a booking; chat-demo.php 200; no console errors |
+| Contact form endpoint | PASS | In the page, a bad email + empty fields is stopped in the browser (email and "What do you need?" outlined red, nothing sent). Direct JSON call with a bad email, empty message and normal fill time: HTTP 422 "Please check your email address." No real enquiry or email sent |
+| Content vs business/bracket.md | PASS | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. No "studio/agency/software house", no KD/$, no placeholder text |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: still on /cafes (pieces over "booking" and "ordering" in the headline). Still readable. Suggest keeping the pieces out of the text column (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. **Watch: very few visits.** GA4 18–24 Dec: 1 user (US), 1 session from Organic Social, 3 events, 0 engaged sessions. GA4 only counts people who press Accept, so real visits are higher.
+4. Google indexing: 13 indexed (same), 16 "Discovered, currently not indexed" (same), redirects 5 → 6, 3 noindex on purpose.
+
+### Numbers
+| | Last 7 days | Last 28 days | Change since 23 Dec |
+|---|---|---|---|
+| Google clicks | 0 | 2 (both "bracket") | same |
+| Google impressions | 21 | 68 | 7 d: 34 → 21, 28 d: 65 → 68 |
+| Average position | 26.9 | 36.0 | 7 d: 37.8 → 26.9, 28 d: 37.5 → 36.0 |
+| Top queries (7 d) | "online reservations for cafés" 6, "identify cafe online" 1, "which sites should i get listed on to show up in chatgpt answers?" 1 | | |
+| GA4 active users (18–24 Dec) | 1 (US) | | 1 → 1 |
+| GA4 sessions by source | Organic Social 1 | | same |
+| Enquiries (key events) | 0 | | same |
+
+Search Console data runs to 23 Dec (Google's normal 2-day delay).
+
+---
+
 ## Run 2026-12-23 (Wed, 10:23 Kuwait)
 
 **Verdict: PASS, nothing broken.** No new site problems. The 2 small notes are still open. Visits are still very low (GA4: 1 visitor this week) and still 0 enquiries.
