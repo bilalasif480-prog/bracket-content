@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kate Beauty Studio · Bridal make-up and skin, Chorlton · free preview by Bracket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2b0f26;--plum2:#4a1c40;--wine:#6e2a5c;--gold:#c9a35a;--gold2:#e7cf98;--blush:#f7ecef;--cream:#fdf9f4;--ink:#1d0c19;--muted:#7a6874}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text;font-family:'Jost',sans-serif}
+img{-webkit-user-drag:none}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.3px}
+button{font-family:'Jost',sans-serif}
+/* protection: watermark + badge */
+.wmt{position:fixed;inset:-20%;z-index:61;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-24deg);opacity:.06;font:600 24px 'Jost';color:var(--plum)}
+.wmt span{padding:40px 26px;white-space:nowrap}
+.badge{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:70;background:var(--ink);color:#fff;font:600 12.5px 'Jost';padding:9px 16px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);white-space:nowrap;letter-spacing:.2px}
+.badge b{color:#ec3013}
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:rgba(43,15,38,.92);backdrop-filter:blur(10px);color:#fff}
+.logo{font:italic 600 26px 'Cormorant Garamond';color:var(--gold2);line-height:1}
+.logo small{display:block;font:500 8.5px 'Jost';letter-spacing:3.5px;color:#fff;font-style:normal;margin-top:2px}
+.tabs{display:flex;gap:4px;background:rgba(255,255,255,.1);border-radius:30px;padding:4px}
+.tabs button{border:0;background:none;font:600 12px 'Jost';padding:7px 12px;border-radius:20px;cursor:pointer;color:#e9dbe4}
+.tabs button.on{background:var(--gold);color:var(--plum)}
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 110px;overflow:hidden;background:radial-gradient(120% 80% at 70% 20%,#5b2350 0%,var(--plum) 55%,#1a0817 100%);color:#fff}
+#rings{position:absolute;inset:0;width:100%;height:100%}
+.hero .kick{position:relative;font:500 11px 'Jost';letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:12px;opacity:0;animation:up .9s .2s forwards}
+.hero h1{position:relative;font-size:clamp(46px,13vw,100px);line-height:.92;font-weight:600;opacity:0;animation:up 1s .35s forwards}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{position:relative;max-width:520px;margin:16px 0 22px;font-size:17px;line-height:1.55;color:#eadde6;opacity:0;animation:up 1s .55s forwards}
+.cta{position:relative;display:flex;gap:10px;flex-wrap:wrap;opacity:0;animation:up 1s .75s forwards}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.btn{border:0;cursor:pointer;font:600 15.5px 'Jost';padding:15px 22px;border-radius:40px;background:var(--gold);color:var(--plum);transition:transform .3s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
+.btn:active{transform:scale(.95)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn.plum{background:var(--plum);color:#fff}
+.btn.line{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+.strip{overflow:hidden;background:var(--gold);color:var(--plum);padding:13px 0;font:italic 600 21px 'Cormorant Garamond';white-space:nowrap}
+.strip div{display:inline-flex;gap:30px;animation:run 26s linear infinite;padding-left:30px}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:56px 22px;position:relative}
+.wrap{max-width:1080px;margin:0 auto}
+.eyebrow{font:600 11px 'Jost';letter-spacing:3.5px;text-transform:uppercase;color:var(--wine);margin-bottom:8px}
+h2{font-size:clamp(34px,9vw,58px);line-height:1;margin-bottom:20px;color:var(--plum)}
+h2 em{color:var(--wine)}
+.lead{color:var(--muted);font-size:16px;line-height:1.6;max-width:600px;margin-bottom:24px}
+.rv{transform:translateY(34px);opacity:0;transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{transform:none;opacity:1}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.svc{background:#fff;border-radius:22px;padding:20px;border:1px solid #efe2e8;cursor:pointer;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;right:-40px;top:-40px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,var(--blush),transparent 70%)}
+.svc .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin-bottom:12px;font-size:20px;background:var(--plum);color:var(--gold2)}
+.svc h3{font-size:25px;margin-bottom:6px;color:var(--plum)}
+.svc p{color:var(--muted);font-size:14px;line-height:1.55}
+.svc .tag{display:inline-block;margin-top:12px;font:600 11px 'Jost';letter-spacing:1px;text-transform:uppercase;color:var(--wine);border-bottom:1.5px solid var(--gold);padding-bottom:2px}
+/* date checker */
+.checker{background:var(--plum);color:#fff;border-radius:28px;padding:24px 18px;position:relative;overflow:hidden}
+.checker h2{color:#fff}.checker h2 em{color:var(--gold2)}
+.checker .lead{color:#dccbd6}
+.months{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px;scrollbar-width:none}
+.months::-webkit-scrollbar{display:none}
+.months button{flex:0 0 auto;border:1px solid rgba(255,255,255,.25);background:none;color:#fff;padding:8px 14px;border-radius:20px;cursor:pointer;font:500 13px 'Jost'}
+.months button.on{background:var(--gold);color:var(--plum);border-color:var(--gold)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal .h{font:600 10px 'Jost';text-align:center;color:var(--gold2);letter-spacing:1px;padding:4px 0}
+.cal button{aspect-ratio:1;border:0;border-radius:10px;background:rgba(255,255,255,.07);color:#fff;font:500 13px 'Jost';cursor:pointer;position:relative}
+.cal button.wk{background:rgba(201,163,90,.18)}
+.cal button.full{color:rgba(255,255,255,.3);text-decoration:line-through;cursor:not-allowed;background:rgba(255,255,255,.03)}
+.cal button.sel{background:var(--gold);color:var(--plum)}
+.cal .e{aspect-ratio:1}
+.left{margin:14px 0 4px;font-size:14px;color:#eadde6}
+.left b{color:var(--gold2)}
+.result{margin-top:12px;background:rgba(255,255,255,.08);border-radius:16px;padding:14px;font-size:15px;line-height:1.5;display:none}
+.result.on{display:block;animation:up .5s}
+.legend{display:flex;gap:14px;font-size:12px;color:#cdb9c6;margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* how it works */
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{background:var(--blush);border-radius:22px;padding:20px}
+.step .n{font:italic 600 44px 'Cormorant Garamond';color:var(--wine);line-height:1}
+.step h3{font-size:22px;margin:6px 0;color:var(--plum)}
+.step p{font-size:14px;color:var(--muted);line-height:1.55}
+/* looks gallery (css art) */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.look{aspect-ratio:3/4;border-radius:22px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px;color:#fff;font:italic 600 22px 'Cormorant Garamond'}
+.look .face{position:absolute;left:50%;top:44%;width:56%;aspect-ratio:3/4;transform:translate(-50%,-50%);border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 50% 40%,#f2d3c4,#d9ac97)}
+.look .face::before,.look .face::after{content:"";position:absolute;top:40%;width:22%;height:9%;border-radius:50%;background:var(--lid,#7a4a60);box-shadow:0 -3px 0 -1px rgba(0,0,0,.25)}
+.look .face::before{left:20%}.look .face::after{right:20%}
+.look .lip{position:absolute;left:50%;top:63%;width:20%;height:5%;transform:translateX(-50%);border-radius:50%;background:var(--lipc,#a8455f);z-index:2}
+.look .hair{position:absolute;left:50%;top:18%;width:78%;height:72%;transform:translateX(-50%);border-radius:50% 50% 20% 20%;background:var(--hairc,#3a2420)}
+.look .veil{position:absolute;left:8%;top:6%;width:84%;height:90%;border-radius:50% 50% 8% 8%;background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,.05));z-index:3}
+.look span{position:relative;z-index:4;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.look .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold2);animation:tw 2.4s infinite}
+@keyframes tw{0%,100%{opacity:.1;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+/* studio */
+.studio{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;border:1px solid #efe2e8;border-radius:22px;padding:20px}
+.card h3{font-size:24px;color:var(--plum);margin-bottom:8px}
+.card p,.card li{font-size:14.5px;color:var(--muted);line-height:1.6}
+.card ul{list-style:none}
+.card li{padding:6px 0;border-bottom:1px dashed #eadde3}
+.map{height:190px;border-radius:18px;position:relative;overflow:hidden;background:linear-gradient(135deg,#efe4e9,#f8f0e5)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:52%;top:46%;width:34px;height:34px;border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);background:var(--wine);box-shadow:0 6px 16px rgba(110,42,92,.45);animation:bob 2s ease-in-out infinite}
+.pin::after{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--gold2)}
+@keyframes bob{50%{transform:translate(-50%,-112%) rotate(-45deg)}}
+.map .lbl{position:absolute;left:52%;top:52%;transform:translateX(-50%);font:600 12px 'Jost';color:var(--plum);background:#fff;padding:4px 10px;border-radius:12px;white-space:nowrap}
+footer{background:var(--ink);color:#cdb9c6;padding:40px 22px 90px;text-align:center;font-size:13px;line-height:1.7}
+footer .logo{font-size:34px}
+/* sheet (booking) */
+.sheet{position:fixed;inset:0;z-index:80;background:rgba(29,12,25,.55);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.sheet.open{opacity:1;pointer-events:auto}
+.panel{width:100%;max-width:520px;max-height:90vh;overflow:auto;background:var(--cream);border-radius:26px 26px 0 0;padding:16px 20px 30px;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.2,1)}
+.sheet.open .panel{transform:none}
+.grab{width:44px;height:5px;border-radius:3px;background:#dccbd4;margin:0 auto 14px}
+.stepl{font:600 11px 'Jost';letter-spacing:2px;text-transform:uppercase;color:var(--wine)}
+.panel h3{font-size:30px;color:var(--plum);margin:4px 0 14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;border:1.5px solid #ead9e1;background:#fff;border-radius:16px;padding:13px 14px;cursor:pointer;font-size:13px;color:var(--muted);line-height:1.4}
+.opt b{display:block;color:var(--plum);font-size:15px}
+.opt.sel{border-color:var(--wine);background:var(--blush)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid #ead9e1;background:#fff;border-radius:20px;padding:8px 13px;cursor:pointer;font:500 13px 'Jost';color:var(--plum)}
+.chip.sel{background:var(--plum);color:#fff;border-color:var(--plum)}
+.field{display:block;margin-bottom:10px}
+.field input{width:100%;border:1.5px solid #ead9e1;border-radius:14px;padding:13px;font-size:15px;background:#fff}
+.row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.demo{font-size:12px;color:var(--muted);margin-top:12px}
+.done{text-align:center;padding:10px 0}
+.tick{width:66px;height:66px;border-radius:50%;background:var(--gold);color:var(--plum);display:grid;place-items:center;font-size:32px;margin:0 auto 12px;animation:pop .5s cubic-bezier(.3,1.7,.5,1)}
+@keyframes pop{from{transform:scale(0)}}
+/* owner view */
+.owner{display:none;padding:22px 18px 100px;max-width:760px;margin:0 auto}
+.owner.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpi{background:#fff;border:1px solid #efe2e8;border-radius:16px;padding:12px}
+.kpi b{display:block;font:600 28px 'Cormorant Garamond';color:var(--plum)}
+.kpi small{font-size:11px;color:var(--muted)}
+.bk{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid #efe2e8;border-radius:16px;padding:12px 14px;margin-bottom:8px;font-size:14px}
+.bk small{color:var(--muted)}
+.new{font:600 10px 'Jost';letter-spacing:1px;background:var(--gold);color:var(--plum);padding:4px 8px;border-radius:10px;white-space:nowrap}
+.ai-tag{background:var(--wine);color:#fff}
+.price{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed #eadde3;font-size:14px}
+/* chat */
+.ai-fab{position:fixed;right:14px;bottom:64px;z-index:75;border:0;cursor:pointer;background:var(--wine);color:#fff;font:600 14px 'Jost';padding:13px 18px;border-radius:30px;box-shadow:0 10px 28px rgba(110,42,92,.45);display:flex;align-items:center;gap:8px}
+.ai-fab i{width:9px;height:9px;border-radius:50%;background:#5be08a;box-shadow:0 0 0 0 rgba(91,224,138,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(91,224,138,0)}}
+.ai{position:fixed;right:10px;bottom:60px;z-index:78;width:min(380px,calc(100vw - 20px));height:min(560px,calc(100vh - 120px));background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(29,12,25,.35);display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.96);opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.2,.9,.2,1)}
+.ai.open{transform:none;opacity:1;pointer-events:auto}
+.ai-h{background:var(--plum);color:#fff;padding:13px 14px;display:flex;justify-content:space-between;align-items:center}
+.ai-h b{font:italic 600 20px 'Cormorant Garamond';color:var(--gold2)}
+.ai-h small{display:block;font-size:11px;color:#dccbd6}
+.ai-h button{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1;padding:0 4px}
+.ai-b{flex:1;overflow-y:auto;padding:12px;background:var(--blush);display:flex;flex-direction:column;gap:7px}
+.m{max-width:84%;padding:9px 12px;border-radius:16px;font-size:14px;line-height:1.45;animation:up .3s}
+.m.a{background:#fff;color:var(--ink);border-bottom-left-radius:5px;align-self:flex-start}
+.m.c{background:var(--wine);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.m small{display:block;font-size:9.5px;letter-spacing:1px;color:var(--muted);margin-top:4px}
+.m .note{display:block;font-size:11px;color:var(--muted);margin-top:5px;font-style:italic}
+.typing{align-self:flex-start;background:#fff;border-radius:16px;padding:10px 12px;display:flex;gap:4px}
+.typing span{width:6px;height:6px;border-radius:50%;background:#b99aae;animation:tp 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{transform:translateY(-4px);opacity:.5}}
+.qr{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start}
+.qr button{border:1.5px solid var(--wine);background:#fff;color:var(--wine);border-radius:16px;padding:6px 11px;font:500 12.5px 'Jost';cursor:pointer}
+.ai-in{display:flex;gap:6px;padding:9px;border-top:1px solid #efe2e8;background:#fff}
+.ai-in input{flex:1;border:1.5px solid #ead9e1;border-radius:20px;padding:10px 13px;font-size:14px;outline:none}
+.ai-in button{border:0;background:var(--wine);color:#fff;border-radius:20px;padding:0 15px;font:600 13px 'Jost';cursor:pointer}
+.ai-f{font-size:10.5px;color:var(--muted);text-align:center;padding:6px 10px 9px;background:#fff}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr)}.hero{padding-left:6vw}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wmt" id="wmt"></div>
+<div class="badge">Preview by <b>[</b> BRACKET <b>]</b> · bracketkw.com</div>
+
+<nav>
+ <div class="logo">Kate<small>BEAUTY STUDIO</small></div>
+ <div class="tabs"><button class="on" id="tSite">Website</button><button id="tOwner">Owner view</button></div>
+</nav>
+
+<div id="site">
+<header class="hero">
+ <canvas id="rings"></canvas>
+ <div class="kick">Bridal make-up · skin · Chorlton</div>
+ <h1>Your day,<br><em>your glow.</em></h1>
+ <p>Bridal and soft glam make-up, party looks and HydraFacial skin treatments, by appointment at our new studio in Chorlton, Manchester. 2027 brides: check your date in seconds.</p>
+ <div class="cta"><button class="btn" id="bookTop">Book an appointment</button><a href="#check" class="btn ghost" style="text-decoration:none">Check my 2027 date</a></div>
+</header>
+<div class="strip"><div id="stripIn"></div></div>
+
+<section id="services"><div class="wrap">
+ <div class="eyebrow rv">What we do</div>
+ <h2 class="rv">Make-up for the <em>moments</em> that matter</h2>
+ <p class="lead rv">Tap any service to book it. Every appointment is in the studio in Chorlton, by appointment only.</p>
+ <div class="grid" id="svcGrid"></div>
+</div></section>
+
+<section id="check"><div class="wrap">
+ <div class="checker rv">
+  <div class="eyebrow" style="color:var(--gold2)">2027 brides</div>
+  <h2>Is your <em>wedding date</em> free?</h2>
+  <p class="lead">Only a few brides are taken each month, so dates go fast. Pick your month and day to see it straight away, with no waiting for a reply.</p>
+  <div class="months" id="months"></div>
+  <div class="cal" id="cal"></div>
+  <div class="legend"><span><i style="background:rgba(255,255,255,.12)"></i>Free</span><span><i style="background:rgba(201,163,90,.4)"></i>Weekend</span><span><i style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.2)"></i>Taken</span></div>
+  <div class="left" id="left"></div>
+  <div class="result" id="result"></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="eyebrow rv">Brides</div>
+ <h2 class="rv">How bridal <em>booking</em> works</h2>
+ <div class="steps">
+  <div class="step rv"><div class="n">01</div><h3>Check your date</h3><p>See if your wedding date is free, any time of day or night.</p></div>
+  <div class="step rv"><div class="n">02</div><h3>Hold it</h3><p>Leave your details and your date is held for you while we confirm.</p></div>
+  <div class="step rv"><div class="n">03</div><h3>Your trial</h3><p>Book a trial in the studio to plan your look together.</p></div>
+  <div class="step rv"><div class="n">04</div><h3>The big day</h3><p>Your look, your way. Bridal party looks can be added too.</p></div>
+ </div>
+</div></section>
+
+<section style="background:var(--blush)"><div class="wrap">
+ <div class="eyebrow rv">Looks</div>
+ <h2 class="rv">From <em>natural</em> to gothic bridal</h2>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+ <div class="eyebrow rv">Visit</div>
+ <h2 class="rv">The <em>studio</em></h2>
+ <div class="studio">
+  <div class="card rv"><div class="map"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 120 C80 110 120 60 200 70 S320 130 400 100" stroke="#e2cbd6" stroke-width="14" fill="none"/><path d="M180 0 L210 200" stroke="#e8d6de" stroke-width="10"/><path d="M0 40 L400 170" stroke="#efe0e6" stroke-width="6"/></svg><div class="pin"></div><div class="lbl">Chorlton, Manchester</div></div></div>
+  <div class="card rv"><h3>Good to know</h3><ul>
+   <li>Studio in Chorlton, open since December 2026</li>
+   <li>Every visit is by appointment</li>
+   <li>Bridal, soft glam, party and graduation make-up</li>
+   <li>HydraFacial skin treatments</li>
+   <li>2027 bridal dates are limited each month</li></ul>
+   <div class="row"><button class="btn plum" id="bookVisit">Book now</button><button class="btn line" id="chatVisit">Ask a question</button></div></div>
+ </div>
+</div></section>
+
+<footer>
+ <div class="logo">Kate</div>
+ <p style="letter-spacing:3px;font-size:10px;margin-bottom:12px">BEAUTY STUDIO · CHORLTON</p>
+ <p>Bridal make-up · Soft glam · Party looks · HydraFacial</p>
+ <p style="margin-top:14px;font-size:12px;color:#8f7a89">Free preview made for Kate Beauty Studio by Bracket. Not the live site.</p>
+</footer>
+</div>
+
+<div class="owner" id="owner">
+ <div class="eyebrow">Owner view · demo</div>
+ <h2 style="font-size:40px">Good morning, Kate</h2>
+ <p class="lead" style="margin-bottom:6px">Everything booked from the website and the AI assistant lands here, even while you're with a client.</p>
+ <div class="kpis"><div class="kpi"><b id="kBook">0</b><small>bookings</small></div><div class="kpi"><b id="kBride">0</b><small>2027 dates held</small></div><div class="kpi"><b id="kAi">0</b><small>by AI assistant</small></div></div>
+ <h3 style="font-size:24px;color:var(--plum);margin:18px 0 10px">Latest bookings</h3>
+ <div id="list"></div>
+ <h3 style="font-size:24px;color:var(--plum);margin:22px 0 4px">Your price list</h3>
+ <p class="demo" style="margin:0 0 6px">Example prices for this preview. You set your real ones here and the assistant uses them.</p>
+ <div class="card" id="prices" style="padding:8px 16px"></div>
+</div>
+
+<button class="ai-fab" id="aiFab" aria-label="Chat with our assistant">Chat<i></i></button>
+<div class="ai" id="ai">
+ <div class="ai-h"><div><b>Kate Beauty Studio</b><small>AI assistant · replies in seconds, day or night</small></div><button id="aiX" aria-label="Close">×</button></div>
+ <div class="ai-b" id="aiB"></div>
+ <form class="ai-in" id="aiForm" autocomplete="off"><input id="aiIn" placeholder="Type a message…" aria-label="Message"><button type="submit">Send</button></form>
+ <div class="ai-f">Demo chat. Want to try a real one? Send @bracketkw a message on Instagram.</div>
+</div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>{if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','s','u','p'].includes(e.key.toLowerCase())&&!/INPUT/.test(document.activeElement.tagName))e.preventDefault()});
+document.getElementById('wmt').innerHTML=Array(70).fill('<span>[ BRACKET ] preview</span>').join('');
+document.getElementById('stripIn').innerHTML=Array(2).fill('Bridal ✦ Soft glam ✦ Party looks ✦ Graduation ✦ Gothic bridal ✦ HydraFacial ✦ 2027 brides now booking ✦').join(' ');
+
+// ---- business knowledge (public facts) + example prices (owner sets real ones) ----
+const SVC=[
+ {k:'bridal',ic:'♛',name:'Bridal make-up',d:'Your wedding day look, planned with you and made to last all day.',price:180,mins:120,bridal:true},
+ {k:'trial',ic:'✧',name:'Bridal trial',d:'Plan your look in the studio before the big day.',price:75,mins:90},
+ {k:'party',ic:'✦',name:'Bridal party make-up',d:'Bridesmaids and mums, so the whole party matches.',price:60,mins:60},
+ {k:'glam',ic:'❦',name:'Soft glam',d:'A polished, soft glam look for any occasion.',price:50,mins:60},
+ {k:'festive',ic:'❄',name:'Party & festive make-up',d:'Christmas parties, New Year and nights out.',price:45,mins:50},
+ {k:'grad',ic:'🎓',name:'Graduation make-up',d:'Camera ready for the big photo.',price:45,mins:50},
+ {k:'goth',ic:'☾',name:'Gothic bridal',d:'A dark, dramatic bridal look, done beautifully.',price:190,mins:120,bridal:true},
+ {k:'hydra',ic:'◌',name:'HydraFacial',d:'Deep cleanse and glow. Lovely before the wedding.',price:85,mins:60}];
+const byK=k=>SVC.find(s=>s.k===k);
+const lc=s=>s.k==='hydra'?s.name:s.name.toLowerCase();
+const onDay=d=>/^(tomorrow|today)$/.test(d)?d:'on '+d;
+const GROUP=k=>['party','festive','glam','grad'].includes(k);
+document.getElementById('svcGrid').innerHTML=SVC.map(s=>`<div class="svc rv" data-k="${s.k}"><div class="ic">${s.ic}</div><h3>${s.name}</h3><p>${s.d}</p><span class="tag">Book online</span></div>`).join('');
+document.getElementById('prices').innerHTML=SVC.map(s=>`<div class="price"><span>${s.name}</span><b>£${s.price}</b></div>`).join('');
+const LOOKS=[['Natural','#c79a8a','#c76d7d','#5a3a2e'],['Bridal','#a7748a','#b0566c','#3d2620',1],['Soft glam','#8a5a74','#9c3d57','#2a1714'],['Gothic bridal','#2b1626','#4a0f24','#120a0c',1],['Graduation','#9a6b7c','#b04e63','#6b4430'],['Festive','#6e2a5c','#8c1d3c','#2c1a16'],['Party','#b38a5e','#a83b55','#4b2b22'],['Skin glow','#d9b3a3','#d28a8f','#3b2a24']];
+const BG=['#f1dde3','#2b0f26','#e9d6c4','#14070f','#f4e5d8','#4a1c40','#efd3b0','#f7ecef'];
+document.getElementById('gal').innerHTML=LOOKS.map((l,i)=>`<div class="look rv" style="background:${BG[i]};--lid:${l[1]};--lipc:${l[2]};--hairc:${l[3]};color:${[1,3,5].includes(i)?'#fff':'var(--plum)'}"><div class="hair"></div><div class="face"></div><div class="lip"></div>${l[4]?'<div class="veil"></div>':''}${[0,1,2].map(j=>`<i class="sp" style="left:${15+j*30}%;top:${12+j*9}%;animation-delay:${j*.6}s"></i>`).join('')}<span>${l[0]}</span></div>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*80)+'ms';io.observe(el)});
+
+// ---- 2027 bridal availability (demo data, stable per day) ----
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const SLOTS=4; // brides a month (demo)
+function taken(m,d){const h=((m+1)*37+d*61)%23;const dow=new Date(2027,m,d).getDay();return (dow===6&&h<11)||(dow===5&&h<6)||(h===4)}
+function monthTaken(m){let n=0;const dim=new Date(2027,m+1,0).getDate();for(let d=1;d<=dim;d++)if(taken(m,d))n++;return n}
+function leftIn(m){return Math.max(0,SLOTS-Math.min(SLOTS,Math.round(monthTaken(m)/2)))}
+function freeSats(m,n=3,after=0){const out=[];const dim=new Date(2027,m+1,0).getDate();for(let d=after+1;d<=dim&&out.length<n;d++){if(new Date(2027,m,d).getDay()===6&&!taken(m,d))out.push(d)}return out}
+const held=new Set();
+function isFree(m,d){return !taken(m,d)&&!held.has(m+'-'+d)&&leftIn(m)>0}
+let curM=5,selD=null;
+const monthsEl=document.getElementById('months'),calEl=document.getElementById('cal'),resEl=document.getElementById('result');
+monthsEl.innerHTML=MN.map((n,i)=>`<button data-m="${i}">${n.slice(0,3)} 27</button>`).join('');
+monthsEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{curM=+b.dataset.m;selD=null;drawCal()});
+function nice(m,d){const dt=new Date(2027,m,d);return dt.toLocaleDateString('en-GB',{weekday:'long'})+' '+d+' '+MN[m]+' 2027'}
+function drawCal(){
+ monthsEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.m===curM));
+ const first=(new Date(2027,curM,1).getDay()+6)%7,dim=new Date(2027,curM+1,0).getDate();
+ let h=['M','T','W','T','F','S','S'].map(x=>`<div class="h">${x}</div>`).join('')+'<div class="e"></div>'.repeat(first);
+ for(let d=1;d<=dim;d++){const dow=new Date(2027,curM,d).getDay();const f=isFree(curM,d);h+=`<button data-d="${d}" class="${f?'':'full'} ${(dow===0||dow===6)&&f?'wk':''} ${selD===d?'sel':''}">${d}</button>`}
+ calEl.innerHTML=h;
+ document.getElementById('left').innerHTML=`<b>${leftIn(curM)}</b> of ${SLOTS} bridal spots left in ${MN[curM]} 2027`;
+ calEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!isFree(curM,d)){showRes(`Sorry, ${nice(curM,d)} is already taken. Free Saturdays this month: ${freeSats(curM).map(x=>x+' '+MN[curM].slice(0,3)).join(', ')||'none, try the next month'}.`);return}selD=d;drawCal();showRes(`<b>${nice(curM,d)} is free.</b><br>Hold it now and we'll confirm with you.<div class="row"><button class="btn" id="holdBtn">Hold this date</button></div>`);document.getElementById('holdBtn').onclick=()=>openBook('bridal',{m:curM,d})});
+}
+function showRes(h){resEl.innerHTML=h;resEl.classList.remove('on');void resEl.offsetWidth;resEl.classList.add('on')}
+drawCal();
+
+// ---- booking sheet ----
+const panel=document.getElementById('panel'),sheet=document.getElementById('sheet');
+const st={};
+function openBook(k,date){Object.assign(st,{k:k||null,m:date?date.m:null,d:date?date.d:null,day:null,time:null});sheet.classList.add('open');k?stepWhen():step1()}
+function close(){sheet.classList.remove('open')}
+sheet.addEventListener('click',e=>{if(e.target===sheet)close()});
+function step1(){panel.innerHTML=`<div class="grab"></div><div class="stepl">Step 1 of 3</div><h3>What would you like?</h3><div class="opts">${SVC.map(s=>`<button class="opt" data-k="${s.k}"><b>${s.name}</b>${s.d}</button>`).join('')}</div><p class="demo">Demo only: nothing is sent or charged.</p>`;
+ panel.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;b.classList.add('sel');setTimeout(stepWhen,220)})}
+const DAYS=(()=>{const out=[],base=new Date();for(let i=1;out.length<7;i++){const d=new Date(base);d.setDate(base.getDate()+i);if(d.getDay()!==0)out.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}return out})();
+function stepWhen(){const s=byK(st.k);
+ if(s.bridal&&st.m!=null){panel.innerHTML=`<div class="grab"></div><div class="stepl">Step 2 of 3</div><h3>${s.name}</h3><p style="color:var(--muted);line-height:1.6">Wedding date: <b style="color:var(--plum)">${nice(st.m,st.d)}</b><br>We'll plan your trial with you after you hold the date.</p><div class="row"><button class="btn plum" id="n2">Next</button></div>`;panel.querySelector('#n2').onclick=stepDetails;return}
+ if(s.bridal){panel.innerHTML=`<div class="grab"></div><div class="stepl">Step 2 of 3</div><h3>Your wedding date</h3><p style="color:var(--muted);margin-bottom:10px">Pick your month and we'll show free Saturdays.</p><div class="chips" id="bm">${MN.map((n,i)=>`<button class="chip" data-m="${i}">${n.slice(0,3)}</button>`).join('')}</div><div class="chips" id="bd" style="margin-top:12px"></div><div class="row"><button class="btn plum" id="n2">Next</button></div>`;
+  panel.querySelectorAll('#bm .chip').forEach(c=>c.onclick=()=>{panel.querySelectorAll('#bm .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');const m=+c.dataset.m;st.m=m;const fs=freeSats(m,4);panel.querySelector('#bd').innerHTML=fs.length?fs.map(d=>`<button class="chip" data-d="${d}">Sat ${d}</button>`).join(''):'<span class="demo">No Saturdays left this month. Try another.</span>';panel.querySelectorAll('#bd .chip').forEach(x=>x.onclick=()=>{panel.querySelectorAll('#bd .chip').forEach(y=>y.classList.remove('sel'));x.classList.add('sel');st.d=+x.dataset.d})});
+  panel.querySelector('#n2').onclick=()=>{if(st.m==null){st.m=5}if(st.d==null){st.d=freeSats(st.m,1)[0]||freeSats(6,1)[0];if(!freeSats(st.m,1).length)st.m=6}stepDetails()};return}
+ panel.innerHTML=`<div class="grab"></div><div class="stepl">Step 2 of 3</div><h3>${s.name}</h3><p style="color:var(--muted);margin-bottom:8px">Day</p><div class="chips" id="dd">${DAYS.map(d=>`<button class="chip">${d}</button>`).join('')}</div><p style="color:var(--muted);margin:14px 0 8px">Time</p><div class="chips" id="tt">${['10:00','11:30','13:00','15:30','17:00'].map(t=>`<button class="chip">${t}</button>`).join('')}</div><div class="row"><button class="btn plum" id="n2">Next</button></div>`;
+ const pick=(sel,key)=>panel.querySelectorAll(sel+' .chip').forEach(c=>c.onclick=()=>{panel.querySelectorAll(sel+' .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');st[key]=c.textContent});
+ pick('#dd','day');pick('#tt','time');
+ panel.querySelector('#n2').onclick=()=>{st.day=st.day||DAYS[1];st.time=st.time||'11:30';stepDetails()}}
+function stepDetails(){panel.innerHTML=`<div class="grab"></div><div class="stepl">Step 3 of 3</div><h3>Your details</h3><label class="field"><input id="fn" placeholder="Your name"></label><label class="field"><input id="fm" placeholder="Mobile" inputmode="tel"></label><label class="field"><input id="fe" placeholder="Email" inputmode="email"></label><div class="row"><button class="btn" id="cf">Confirm</button><button class="btn line" id="bk">Back</button></div><p class="demo">Demo only: nothing is sent or charged.</p>`;
+ panel.querySelector('#bk').onclick=()=>{byK(st.k).bridal&&st.m!=null?stepWhen():step1()};
+ panel.querySelector('#cf').onclick=()=>{const name=(panel.querySelector('#fn').value||'New client').trim();const s=byK(st.k);let when;
+  if(s.bridal){held.add(st.m+'-'+st.d);when=nice(st.m,st.d);addBk(s.name,when,name,'Website',1);drawCal()}else{when=st.day+' at '+st.time;addBk(s.name,when,name,'Website')}
+  panel.innerHTML=`<div class="grab"></div><div class="done"><div class="tick">✓</div><h3>${s.bridal?'Your date is held!':"You're booked in!"}</h3><p style="color:var(--muted);line-height:1.6">${s.name}<br>${when}<br>Kate Beauty Studio, Chorlton</p><div class="row" style="justify-content:center"><button class="btn plum" id="ok">Done</button></div><p class="demo">It now shows in the Owner view. Demo only.</p></div>`;panel.querySelector('#ok').onclick=close}}
+document.getElementById('bookTop').onclick=()=>openBook();
+document.getElementById('bookVisit').onclick=()=>openBook();
+document.querySelectorAll('.svc').forEach(el=>el.onclick=()=>openBook(el.dataset.k));
+
+// ---- owner view ----
+const bks=[];
+function addBk(svc,when,who,src,bride){bks.unshift({svc,when,who,src,bride,isNew:1});render()}
+[['Bridal make-up','Saturday 12 June 2027','Website',1],['HydraFacial','This week, 11:30','Website'],['Soft glam','This week, 15:30','Website']].forEach(b=>bks.push({svc:b[0],when:b[1],who:'Client',src:b[2],bride:b[3]}));
+function render(){document.getElementById('list').innerHTML=bks.map(b=>`<div class="bk"><div><b>${b.svc}</b> · ${b.who}<br><small>${b.when} · via ${b.src}</small></div>${b.isNew?`<span class="new ${b.src==='AI assistant'?'ai-tag':''}">${b.src==='AI assistant'?'AI · NEW':'NEW'}</span>`:''}</div>`).join('');
+ document.getElementById('kBook').textContent=bks.length;document.getElementById('kBride').textContent=bks.filter(b=>b.bride).length;document.getElementById('kAi').textContent=bks.filter(b=>b.src==='AI assistant').length}
+render();
+const tS=document.getElementById('tSite'),tO=document.getElementById('tOwner');
+tO.onclick=()=>{close();tO.classList.add('on');tS.classList.remove('on');document.getElementById('site').style.display='none';document.getElementById('owner').classList.add('on');scrollTo(0,0)};
+tS.onclick=()=>{tS.classList.add('on');tO.classList.remove('on');document.getElementById('site').style.display='';document.getElementById('owner').classList.remove('on')};
+
+// ---- AI assistant demo: rule-based, runs in the page, never calls any AI service ----
+const Chat=(function(){
+ const fab=document.getElementById('aiFab'),box=document.getElementById('ai'),body=document.getElementById('aiB'),form=document.getElementById('aiForm'),inp=document.getElementById('aiIn');
+ const S={name:null,k:null,m:null,d:null,people:null,budget:null,day:null,time:null,stage:null,offered:null,priceNoted:false,booked:[]};
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ function add(cls,h){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=h;body.appendChild(d);body.scrollTop=body.scrollHeight;return d}
+ let busy=Promise.resolve(),outq=Promise.resolve();
+ function bot(h,chips,note){outq=outq.then(async()=>{const t=document.createElement('div');t.className='typing';t.innerHTML='<span></span><span></span><span></span>';body.appendChild(t);body.scrollTop=body.scrollHeight;await wait(Math.min(1400,500+h.length*6));t.remove();add('a',h+(note?`<span class="note">${note}</span>`:'')+'<small>AI ASSISTANT</small>');if(chips&&chips.length){const q=document.createElement('div');q.className='qr';q.innerHTML=chips.map(c=>`<button type="button">${c}</button>`).join('');body.appendChild(q);body.scrollTop=body.scrollHeight;q.querySelectorAll('button').forEach(b=>b.onclick=()=>{q.remove();user(b.textContent)})}});return outq}
+ function clearChips(){body.querySelectorAll('.qr').forEach(q=>q.remove())}
+ const has=(t,re)=>re.test(t);
+ const NUMW={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10};
+ function svcFrom(t){
+  if(/\bgoth|gothic|dark brid|alt(ernative)? brid/.test(t))return'goth';
+  if(/\btrial\b/.test(t))return'trial';
+  if(/hydra|facial|skin|glow treat/.test(t))return'hydra';
+  if(/bridesmaid|bridal party|mother of the bride|\bmum\b|maid of honour|the girls/.test(t)&&!/\bmy wedding\b|i'?m (the )?bride|i am (the )?bride/.test(t))return'party';
+  if(/wedding|bride|bridal|getting married|big day|engaged/.test(t))return'bridal';
+  if(/graduat|prom/.test(t))return'grad';
+  if(/soft glam/.test(t))return'glam';
+  if(/christmas|xmas|festive|new year|nye|night out|party|birthday|event|do on/.test(t))return'festive';
+  if(/soft glam|\bglam\b|make ?up|makeup|mua/.test(t))return'glam';
+  return null}
+ function dateFrom(t){
+  const mi=MN.findIndex(n=>new RegExp('\\b'+n.slice(0,3).toLowerCase()+'(?:'+n.slice(3).toLowerCase()+')?\\b').test(t));
+  let m=null,d=null;
+  const nm=t.match(/\b(\d{1,2})[\/.](\d{1,2})(?:[\/.](\d{2,4}))?\b/);
+  if(nm){d=+nm[1];m=+nm[2]-1;if(m>11||d>31){m=null;d=null}}
+  if(mi>=0){m=mi;const dm=t.match(new RegExp('(\\d{1,2})(?:st|nd|rd|th)?\\s*(?:of\\s*)?'+MN[mi].slice(0,3).toLowerCase()))||t.match(new RegExp(MN[mi].slice(0,3).toLowerCase()+'[a-z]*\\s*(\\d{1,2})(?:st|nd|rd|th)?\\b(?!\\d)'));d=dm?+dm[1]:null}
+  if(m==null)return null;
+  if(d!=null&&(d<1||d>new Date(2027,m+1,0).getDate()))d=null;
+  return{m,d}}
+ function peopleFrom(t){
+  let m=t.match(/(\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*(people|of us|persons|faces|girls|ladies|bridesmaids|guests)/);
+  if(m){let n=NUMW[m[1]]||+m[1];if(/bridesmaid/.test(m[2])&&/\b(me|i|myself|and me|plus me)\b/.test(t))n+=1;return n}
+  m=t.match(/(?:me|myself)\s*(?:and|\+|plus)\s*(\d+|one|two|three|four|five|six|seven|eight|nine|ten)/);if(m)return(NUMW[m[1]]||+m[1])+1;
+  m=t.match(/party of (\d+|one|two|three|four|five|six|seven|eight|nine|ten)/);if(m)return NUMW[m[1]]||+m[1];
+  if(/just me|only me|myself only|on my own|for me$/.test(t))return 1;
+  return null}
+ function budgetFrom(t){
+  if(!/£|budget|pound|quid|spend|afford|price|cost|how much|range|under|max|cheap|between/.test(t))return null;
+  t=t.replace(/\b\d{1,2}(?:st|nd|rd|th)?\s*(?:of\s*)?(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*/g,' ').replace(/(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*\d{1,2}(?:st|nd|rd|th)?\b/g,' ').replace(/\d{1,2}[\/.]\d{1,2}([\/.]\d{2,4})?/g,' ');
+  const nums=[...t.matchAll(/£?\s?(\d{2,4})(?!\s*(?:st|nd|rd|th|people|of us|am|pm|:))/g)].map(x=>+x[1]).filter(n=>n>=10&&n<=5000&&!(n>=2020&&n<=2030));
+  if(!nums.length)return /how much|price|cost|prices/.test(t)?{ask:true}:null;
+  if(nums.length>=2)return{lo:Math.min(...nums),hi:Math.max(...nums)};
+  if(/over|above|at least|from/.test(t))return{lo:nums[0],hi:9999};
+  return{lo:0,hi:nums[0]}}
+ function timeFrom(t){
+  const m=t.match(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\b/);
+  if(!m)return null;let h=+m[1];if(h>23)return null;if(m[3]==='pm'&&h<12)h+=12;if(!m[3]&&h<8)h+=12;return(h<10?'0':'')+h+':'+(m[2]||'00')}
+ function nameFrom(raw){const m=raw.match(/(?:my name is|my name's|i'm|i am|it's|its|this is|call me|name:?)\s+([A-Z][a-z]{1,15})\b/i);
+  if(!m)return null;const n=m[1];if(/^(a|the|getting|looking|interested|after|so|just|not|really|very|free|here|going|planning|wondering|engaged|married|having|thinking|on|in|ok|fine|good|for|my|about|at|the|me|booking|trying|after|hoping|yes|no|sorry|late|back|fixed|free|busy|sure|happy|done|great|ready|booked|available|coming|not|still|flexible|off)$/i.test(n))return null;return n[0].toUpperCase()+n.slice(1).toLowerCase()}
+ const nm=()=>S.name?', '+S.name:'';
+ const PN='Preview: example prices. Kate sets her real ones in Owner view.';
+ function priceLine(s){return `${s.name}: £${s.price}${s.k==='party'?' each':''}`}
+ function answerBudget(b){
+  S.budget=b;
+  if(b.ask){
+   if(S.k){const s=byK(S.k);let x=`${priceLine(s)}${GROUP(s.k)&&S.people>1?`, so £${s.price*S.people} for ${S.people} of you`:''}.`;if(S.k==='bridal'||S.k==='goth')x+=` Bridesmaids and mums are £${byK('party').price} each, and a trial is £${byK('trial').price}.`;if(S.people>1&&(S.k==='bridal'||S.k==='goth'))x+=` For you plus ${S.people-1} that's about £${s.price+(S.people-1)*byK('party').price} on the day.`;bot(x+' Do you have a budget in mind?',null,S.priceNoted?null:(S.priceNoted=true,PN));return}
+   bot('Here are the main ones: '+SVC.map(priceLine).join(', ')+'. What are you looking for, and is there a budget you want to stay within?',['Under £60','£100 to £200','Bridal prices'],S.priceNoted?null:(S.priceNoted=true,PN));return}
+  const total=s=>s.price*(S.people&&s.k!=='hydra'&&s.k!=='trial'?(s.bridal?1:S.people):1)+(s.bridal&&S.people>1?(S.people-1)*byK('party').price:0);
+  const pool=S.k?[byK(S.k)].concat(SVC.filter(s=>s.k!==S.k)):SVC;
+  const ok=pool.filter(s=>total(s)>=b.lo&&total(s)<=b.hi),no=pool.filter(s=>total(s)>b.hi);
+  const rng=b.hi>=9999?`over £${b.lo}`:b.lo?`£${b.lo} to £${b.hi}`:`up to £${b.hi}`;
+  const forWho=S.people>1?` for ${S.people} people`:'';
+  let x='';
+  if(S.k){const s=byK(S.k);const tt=total(s);
+   x=tt<=b.hi&&tt>=b.lo?`That works${nm()}: ${lc(s)}${forWho} comes to about £${tt}, within ${b.lo&&b.hi<9999?'your '+rng+' range':'your £'+(b.hi<9999?b.hi:b.lo)+' budget'}. `:`${s.name}${forWho} would be about £${tt}, which is ${tt>b.hi?(b.lo?'above your '+rng+' range':'over your £'+b.hi+' budget'):'below your '+rng+' range'}. `;
+   const alt=ok.filter(o=>o.k!==S.k).slice(0,3);if(tt>b.hi&&alt.length)x+=`Within that budget you could have ${alt.map(a=>a.name.toLowerCase()+' (£'+total(a)+')').join(', ')}. `}
+  else{x=ok.length?`With a budget of ${rng}${forWho} you could have: ${ok.slice(0,5).map(a=>a.name+' £'+total(a)).join(', ')}. `:`Nothing quite fits ${rng}${forWho}, sorry. The closest is ${pool.slice().sort((a,c)=>total(a)-total(c))[0].name} at £${total(pool.slice().sort((a,c)=>total(a)-total(c))[0])}. `;
+   if(no.length&&ok.length)x+=`Outside it: ${no.slice(0,3).map(a=>a.name.toLowerCase()).join(', ')}. `}
+  const sb=S.k&&byK(S.k);
+  if(sb&&sb.bridal&&S.m!=null&&S.d!=null&&S.stage!=='dateChecked'){bot(x,null,S.priceNoted?null:(S.priceNoted=true,PN));return progress()}
+  bot(x+next(true),chipsFor(),S.priceNoted?null:(S.priceNoted=true,PN))}
+ function chipsFor(){if(!S.k)return['Bridal','Party make-up','HydraFacial'];if(byK(S.k).bridal&&S.m==null)return['June 2027','August 2027','September 2027'];if(!byK(S.k).bridal&&!S.day)return['This week','Next week'];return null}
+ function next(silent){
+  if(!S.k)return 'What is it for: your wedding, a party or night out, graduation, or a skin treatment?';
+  const s=byK(S.k);
+  if(s.bridal){
+   if(S.m==null)return 'When is the wedding? Tell me the date and I\'ll check it now.';
+   if(S.d==null)return `Which day in ${MN[S.m]} 2027? Free Saturdays: ${freeSats(S.m).map(d=>d+' '+MN[S.m].slice(0,3)).join(', ')||'none left, sorry'}.`;
+   if(S.people==null)return 'How many of you need make-up on the day, including you?';
+   if(!S.name)return 'Lovely. What name shall I hold the date under?';
+   return null}
+  if(S.k==='party'&&S.people==null)return 'How many people need make-up?';
+  if(!S.day)return 'Which day suits you? I can see this week and next.';
+  if(!S.time)return null;
+  if(!S.name)return 'What name shall I book it under?';
+  return null}
+ async function progress(){
+  const s=S.k&&byK(S.k);
+  if(s&&s.bridal&&S.m!=null&&S.d!=null&&S.stage!=='dateChecked'){
+   S.stage='dateChecked';
+   if(!isFree(S.m,S.d)){const alt=freeSats(S.m,3).filter(x=>x!==S.d);const dd=S.d;S.lastTaken={m:S.m,d:dd};S.d=null;S.stage=null;
+    return bot(`Sorry${nm()}, ${nice(S.m,dd)} is already taken. ${alt.length?'Still free that month: '+alt.map(d=>'Sat '+d+' '+MN[S.m].slice(0,3)).join(', ')+'. Would one of those work, or is your date fixed?':'That month is full now. Is your date fixed, or could you look at another month?'}`,alt.map(d=>'Sat '+d+' '+MN[S.m].slice(0,3)))}
+   await bot(`Good news${nm()}! ${nice(S.m,S.d)} is free. There ${leftIn(S.m)===1?'is only 1 bridal spot':'are only '+leftIn(S.m)+' bridal spots'} left in ${MN[S.m]}, so it's worth holding it.`);
+  }
+  const q=next();let pre=S.ack?S.ack+' ':'';S.ack='';if(S.intro){pre=S.intro+' '+pre;S.intro=''}
+  if(q)return bot(pre+q,chipsFor()||(s&&!s.bridal&&S.day&&!S.time?null:null));
+  if(s&&!s.bridal&&S.day&&!S.time){S.offered=['10:00','13:00','16:30'];return bot(`For ${lc(s)} ${onDay(S.day)} I have 10:00, 13:00 or 16:30. Which one?`,S.offered)}
+  return book()}
+ async function book(){
+  const s=byK(S.k);
+  if(s.bridal){held.add(S.m+'-'+S.d);drawCal();addBk(s.name+(S.people>1?` + ${S.people-1} more`:''),nice(S.m,S.d),S.name||'Client','AI assistant',1);S.booked.push(s.k);
+   await bot(`Done${nm()}! ${nice(S.m,S.d)} is held for you: ${s.name.toLowerCase()}${S.people>1?' plus '+(S.people-1)+' more in your party':''}. Kate will confirm with you personally. Would you like to book your trial in the studio too?`,['Yes, book a trial','Not yet']);
+   S.stage='afterBridal';return}
+  addBk(s.name+(S.people>1&&GROUP(s.k)?` x${S.people}`:''),S.day+' at '+S.time,S.name||'Client','AI assistant');S.booked.push(s.k);
+  await bot(`You're booked${nm()}! ${s.name}${S.people>1&&GROUP(s.k)?' for '+S.people:''}, ${S.day} at ${S.time}, at the studio in Chorlton. I'll send a reminder the day before. Anything else I can help with?`,['Where is the studio?','That\'s all, thanks']);
+  S.stage='done'}
+ function reset(k){Object.assign(S,{k,day:null,time:null,offered:null,stage:null});if(!byK(k).bridal){S.m=S.m;}}
+ async function handle(raw){
+  const t=raw.toLowerCase().trim();
+  let n=nameFrom(raw);
+  if(!n&&!S.name&&/^[A-Z][a-z]{1,14}$/.test(raw.trim())&&!svcFrom(t)&&!MN.some(x=>t.startsWith(x.slice(0,3).toLowerCase()))&&!/^(yes|no|ok|okay|thanks|hi|hello|hey|monday|tuesday|wednesday|thursday|friday|saturday|sunday|morning|afternoon|evening|prices?|bridal|tomorrow|today)$/i.test(raw.trim()))n=raw.trim();
+  if(n)S.name=n;
+  if(S.lastTaken&&/fixed|has to be|must be|can'?t move|cannot|^no\b|waiting list|wait ?list/.test(t)&&!dateFrom(t)){const lt=S.lastTaken;S.lastTaken=null;addBk('Waiting list · bridal',nice(lt.m,lt.d),S.name||'Client','AI assistant',1);
+   return bot(`I understand${nm()}. I've put you on Kate's waiting list for ${nice(lt.m,lt.d)}, and she'll message you if it frees up. ${S.name?'':'What name shall I put on the list?'}`,S.name?['Check another date','That\'s all, thanks']:null)}
+  if(!S.name&&S.askName&&/^[a-z]{2,15}$/i.test(raw.trim())&&!svcFrom(t)&&!/^(yes|no|ok|okay|thanks|hi|hello)$/i.test(raw.trim())){S.askName=false;S.name=raw.trim()[0].toUpperCase()+raw.trim().slice(1).toLowerCase()}
+  // after-bridal follow up
+  if(S.stage==='afterBridal'){if(/^(yes|yeah|yep|sure|ok|please)|trial/.test(t)){S.stage=null;S.k='trial';S.day=null;S.time=null;return bot(`Lovely. Trials are best a couple of months before. Which day suits you for the trial? I can see this week and next, or tell me a month.`,['This week','Next week'])}
+   if(/^(no|not yet|later|nah)/.test(t)){S.stage='done';return bot(`No problem${nm()}. You can book the trial any time here. Congratulations on the wedding! 💍`)}}
+  // small talk / info intents
+  if(/^(hi|hello|hey|hiya|good (morning|afternoon|evening)|hii+)\b/.test(t)&&t.length<25&&!svcFrom(t)){return bot(`Hello${nm()}! I'm Kate Beauty Studio's assistant. Are you looking for bridal make-up, a party look, graduation, or a HydraFacial?`,['Bridal','Party make-up','HydraFacial','Prices'])}
+  if(/where|location|address|parking|find you|based/.test(t)){return bot(`We're a studio in Chorlton, Manchester, and every visit is by appointment. You get the exact address when you book. ${next()||'Would you like to book something?'}`,chipsFor())}
+  if(/open|hours|what time|when are you|available|weekend|sunday|evening/.test(t)&&!dateFrom(t)&&!S.k){return bot('Everything is by appointment, so it depends on what you need. Tell me what it\'s for and the day you\'d like, and I\'ll show you free times.',['Bridal','Party make-up','HydraFacial'])}
+  if(/come to (you|me|my)|travel|on location|at (my|the) (house|home|venue|hotel)|mobile/.test(t)){return bot('Most appointments are in the studio in Chorlton. If you need Kate to come to you on the wedding morning, I\'ll pass that on and she\'ll confirm personally. '+(next()||''),chipsFor())}
+  if(/what.*(do you do|services|offer)|menu|list/.test(t)){return bot('We do bridal make-up and trials, bridal party make-up, soft glam, party and festive looks, graduation make-up, gothic bridal looks and HydraFacial skin treatments. Which one are you after?',['Bridal','Soft glam','HydraFacial'])}
+  if(/what is (a )?hydra|hydrafacial\?|what does (a )?hydra/.test(t)){S.k=S.k||'hydra';return bot('A HydraFacial deep cleans, exfoliates and hydrates the skin in one go, so you leave glowing. A lot of brides book one a week or two before the wedding. Would you like to book one?',['Yes please','Prices'])}
+  if(/whatsapp|phone|call|number|instagram|dm/.test(t)){return bot('You can still WhatsApp Kate as usual, but I can book you in right here, day or night, without waiting for a reply. '+(next()||'What would you like to book?'),chipsFor())}
+  if(/are you (a )?(bot|real|human|ai)|is this (a )?bot/.test(t)){return bot('I\'m Kate\'s AI assistant, here day and night. Kate sees every booking and confirms the important ones herself. '+(next()||''))}
+  if(/^(thanks|thank you|ta|cheers|that'?s all|bye|no thanks)/.test(t)){return bot(`You're welcome${nm()}! ${S.booked.length?'See you soon at the studio.':'Message me any time if you want to book.'} ✨`)}
+  // slot extraction
+  const k=svcFrom(t);
+  if(k&&/do you (do|offer)|can i (get|book|have)|is there|have you got/.test(t)){const sv=byK(k);S.intro=`Yes, we do ${lc(sv)}. ${sv.d}`}
+  if(k&&k!==S.k&&!(k==='party'&&S.k&&byK(S.k).bridal&&!S.booked.includes(S.k))){if(S.k&&S.booked.includes(S.k)){S.day=null;S.time=null;S.stage=null}S.k=k;S.time=null;if(!byK(k).bridal)S.stage=null}
+  const ack=[];
+  const p=peopleFrom(t);if(p&&p!==S.people){S.people=p;if(p>1)ack.push(`Got it, ${p} of you.`)}
+  if(n&&!S.ackName){S.ackName=1;ack.push(`Nice to meet you, ${n}.`)}
+  S.ack=ack.join(' ');
+  if(S.k&&byK(S.k).bridal&&S.m!=null&&S.d==null&&!dateFrom(t)&&!p){const bd=t.match(/(?:^|the |on |sat(?:urday)? )(\d{1,2})(?:st|nd|rd|th)?\b/);if(bd&&+bd[1]>=1&&+bd[1]<=31){S.d=+bd[1];S.stage=null}}
+  const dt=dateFrom(t);
+  const wed=/wedding|bride|bridal|marr|2027/.test(t);
+  if(dt&&!S.k&&wed)S.k='bridal';
+  if(dt&&!S.k)S.pd=dt;
+  if(!dt&&S.pd&&S.k){Object.assign(S,{pdUse:S.pd});S.pd=null}
+  const useDt=dt&&S.k?dt:(S.pdUse||null);S.pdUse=null;
+  if(useDt){if(byK(S.k).bridal){S.m=useDt.m;S.d=useDt.d;S.stage=null}else if(useDt.d){S.day=`${useDt.d} ${MN[useDt.m].slice(0,3)}`}}
+  if(/sat (\d{1,2}) ([a-z]{3})/.test(t)&&S.k&&byK(S.k).bridal){const mm=t.match(/sat (\d{1,2}) ([a-z]{3})/);S.d=+mm[1];S.m=MN.findIndex(x=>x.slice(0,3).toLowerCase()===mm[2]);S.stage=null}
+  if(S.k&&!byK(S.k).bridal){
+   if(/this week|tomorrow|today|next week|monday|tuesday|wednesday|thursday|friday|saturday|\bmon\b|\btue|\bwed\b|\bthu|\bfri\b|\bsat\b/.test(t)&&!S.day){const dm=t.match(/monday|tuesday|wednesday|thursday|friday|saturday/);S.day=dm?dm[0][0].toUpperCase()+dm[0].slice(1):/tomorrow/.test(t)?'tomorrow':/next week/.test(t)?DAYS[5]:DAYS[1]}
+   if(S.day&&!S.time){const tm=timeFrom(t.replace(/\d{1,2}\s*(people|of us)/,''));if(tm&&(S.offered||/am|pm|:|\bat\b|o'?clock|morning|afternoon/.test(t)))S.time=tm;else if(/morning/.test(t))S.time='10:00';else if(/afternoon/.test(t))S.time='13:00';else if(/evening|after work|late/.test(t))S.time='16:30'}
+  }
+  const b=budgetFrom(t);
+  if(b)return answerBudget(b);
+  if(/^(yes|yeah|yep|sure|ok|okay|please|yes please)\b/.test(t)&&S.k==='hydra'&&!S.day){return bot('Great. Which day suits you? I can see this week and next.',['This week','Next week'])}
+  if(!k&&!p&&!dt&&!n&&!S.k&&!(S.day||S.time)&&!S.pd){
+   return bot(`Sorry${nm()}, I didn't quite catch that. Is it for your wedding, a party or night out, graduation, or a skin treatment? You can also ask me about prices or your budget.`,['Bridal','Party make-up','My budget is £100'])}
+  if(S.pd&&!S.k)return bot(`Got it, ${S.pd.d?S.pd.d+' ':''}${MN[S.pd.m]}. Is that for your wedding, or for a party look, graduation or a facial?`,['My wedding','Party make-up','HydraFacial']);
+  if(S.stage==='done'&&!k&&!dt){return bot(`Is there anything else${nm()}? I can book another treatment, check a wedding date, or answer questions about prices.`)}
+  if(!S.name&&/name/.test(next()||''))S.askName=true;
+  return progress()}
+ function user(txt){if(!txt.trim())return;clearChips();add('c',esc(txt));busy=busy.then(()=>handle(txt)).catch(e=>{console.error('chat',e&&e.stack);bot('Sorry, could you say that another way?')})}
+ form.addEventListener('submit',e=>{e.preventDefault();const v=inp.value;inp.value='';user(v)});
+ let opened=false;
+ function open(){box.classList.add('open');fab.style.display='none';if(!opened){opened=true;bot('Hi! I\'m Kate Beauty Studio\'s assistant 👋 I can check your 2027 wedding date, book make-up or a HydraFacial, and answer questions about prices. What are you looking for?',['Check my wedding date','Party make-up','Prices'])}setTimeout(()=>inp.focus(),300)}
+ fab.onclick=open;document.getElementById('chatVisit').onclick=open;
+ document.getElementById('aiX').onclick=()=>{box.classList.remove('open');fab.style.display=''};
+ return{open,user,S};
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// 3D hero: slowly turning gold rings with floating glitter
+(function(){
+ if(!window.THREE)return;
+ const cv=document.getElementById('rings');
+ const r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.z=11;
+ sc.add(new THREE.AmbientLight(0xffffff,.5));const hl=new THREE.HemisphereLight(0xfff2d6,0x5b2350,.45);sc.add(hl);
+ const l1=new THREE.PointLight(0xffe2a8,1.4);l1.position.set(5,6,8);sc.add(l1);
+ const l2=new THREE.PointLight(0xd06aa8,.9);l2.position.set(-6,-3,5);sc.add(l2);
+ const gold=new THREE.MeshStandardMaterial({color:0xe2bd70,metalness:.6,roughness:.28,emissive:0x24180a});
+ const g1=new THREE.Mesh(new THREE.TorusGeometry(2.1,.16,48,160),gold);g1.position.set(2.4,2.2,0);sc.add(g1);
+ const g2=new THREE.Mesh(new THREE.TorusGeometry(1.6,.12,48,160),gold);g2.position.set(3.4,1.4,-1);sc.add(g2);
+ const gem=new THREE.Mesh(new THREE.OctahedronGeometry(.55,0),new THREE.MeshStandardMaterial({color:0xf3d6e4,metalness:.4,roughness:.1,emissive:0x2b0f26}));gem.position.set(2.4,4.35,0);sc.add(gem);
+ const N=260,pos=new Float32Array(N*3),sp=[];for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*16;pos[i*3+1]=(Math.random()-.5)*16;pos[i*3+2]=(Math.random()-.5)*8;sp.push(.004+Math.random()*.01)}
+ const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xe7cf98,size:.07,transparent:true,opacity:.85}));sc.add(pts);
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);r.setPixelRatio(Math.min(2,devicePixelRatio));cam.aspect=w/h;cam.updateProjectionMatrix();const narrow=w<700;[g1,g2,gem].forEach(o=>{o.position.x=(o===g2?3.4:2.4)*(narrow?.62:1);o.scale.setScalar(narrow?.68:1)});g1.position.y=narrow?3.1:2.2;g2.position.y=narrow?2.55:1.4;gem.userData.y=narrow?4.55:4.35}
+ addEventListener('resize',size);size();
+ let t=0,mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ (function loop(){t+=.016;g1.rotation.x=1.1+Math.sin(t*.6)*.25;g1.rotation.y=t*.45;g2.rotation.x=.6+Math.cos(t*.5)*.3;g2.rotation.y=-t*.35;gem.rotation.y=t*1.2;gem.position.y=(gem.userData.y||4.35)+Math.sin(t*1.5)*.12;
+  const a=pg.attributes.position.array;for(let i=0;i<N;i++){a[i*3+1]+=sp[i];if(a[i*3+1]>8)a[i*3+1]=-8}pg.attributes.position.needsUpdate=true;
+  cam.position.x+=(mx*1.2-cam.position.x)*.04;cam.position.y+=(-my*1.2-cam.position.y)*.04;cam.lookAt(0,0,0);r.render(sc,cam);requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
