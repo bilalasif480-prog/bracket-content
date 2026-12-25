@@ -1,6 +1,53 @@
 Hooks bank: see research/hooks-bank.md (added 26 Nov from @theo.vizuals).
 
-# Niche report for instamake (last updated 2026-12-18)
+# Niche report for instamake (last updated 2026-12-25)
+
+## This week (25 Dec): new outliers + trends
+How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Chrome dropped offline twice during the run, so this is a lighter check. Views from each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels, posted in the last 14 days. Accounts checked (12): @febtech.in, @honeywavecreative, @aiwithhazim, @alphaagency1, @makeuforward, @codefactorykw, @theo.vizuals, @genesisworks.jo, @moujtabakhalifa, @trywebsight, @madeinkwt_, @tocaan. **UK/Manchester:** #manchestersmallbusiness shows posts from 22–25 Dec (photos: nail spa, candles, jewellery workshop, a takeaway, a bookkeeper), no UK small-business reels with view counts to compare (fourth week running).
+
+| Account | URL | Date | Views (x median) | Likes / comments | Hook (frame 1 / caption) | Beats | Seen |
+|---|---|---|---|---|---|---|---|
+| aiwithhazim | https://www.instagram.com/reel/Dg9t-vUIEex/ | 15 Dec | 534K (~10x of ~50K) | 13K / 87 | "This is how every company builds its AI assistant" (same hook as its 11 Dec reel) | layers of an AI assistant → the joke → save/send | caption; tech-education, **not for Bracket's audience**; shows a proven hook re-posted can beat the original by 3x |
+| aiwithhazim | https://www.instagram.com/reel/DhDVq7HIDP-/ | 17 Dec | 152K (~3x) | 2,706 / 24 | "7 hours of YouTube to learn Claude? No, 12 points in 60 seconds" | numbered list → "save the video and start" | caption; list/save format, **not for Bracket** |
+| alphaagency1 (Pakistan web seller) | https://www.instagram.com/reel/DhRohYptS79/ | 22 Dec | 6,247 (~2.5x of ~2.5K, just under the bar) | 70 / 4 | "Think a website is expensive?" | the real cost is the customer who asked "Price?" and left while waiting → a simple sum of lost customers → "on a website the customer sees the price and orders, even at 3 a.m." → Comment WEBSITE → **"Send this to the friend who writes 'DM for price' under every post"** | caption; the counted lost customer + a share line aimed at a type of friend; price sum not usable (rule 1) |
+| honeywavecreative | https://www.instagram.com/reel/DhDdywjzD3q/ | 17 Dec | now 57.5K (~9x; was 34.5K last week) | – | office skit + "go into 2027 with a website that brings in enquiries" | (see 18 Dec) | still growing a week on; the New-Year line keeps working |
+| tocaan | https://www.instagram.com/reel/DhF1M4yo4bp/ | 18 Dec | 4,526 (~11x of ~400) | 10 / 0 | delivery app promo | – | caption only; 10 likes on 4.5K views = paid reach, ignore |
+| febtech.in · makeuforward · codefactorykw · theo.vizuals · genesisworks.jo · moujtabakhalifa · trywebsight · madeinkwt_ | – | – | no new reel ≥3x since 11 Dec | – | febtech 172–587 (median ~290); genesisworks.jo, moujtabakhalifa and trywebsight posted no reels since late Nov | – | – |
+
+**Trends this week**
+1. **Meta now gives every WhatsApp Business account its own AI agent** (Meta Business Agent, launched 3 Jun 2026 on WhatsApp, Messenger and Instagram; free to start, paid plans "in the coming months": about.fb.com/news/2026/06/meta-business-agent/). UK autocomplete is full of owners trying it: "whatsapp business ai agent free / pricing / turn on / turn off / not showing", "meta ai whatsapp business not working" (sheet row 97). Owners now know AI can answer messages; the gap Bracket fills is one set up with their own prices, hours and diary that hands them the tricky ones. Don't name Meta or WhatsApp's AI in a hook (item 19); use it in captions/FAQs.
+2. **"Can AI answer my phone calls?"** is a common UK query now (autocomplete: "can ai answer my phone", "ai to answer phone calls", "ai call answering service uk", "ai agent for plumbers"), and BT Business launched an AI receptionist for UK SMBs on 1 Oct 2026, saying 67% of UK SMBs miss at least one call a day (BT's own figure). Row 100.
+3. **Share lines aimed at a friend:** alphaagency1's "Send this to the friend who writes 'DM for price'…" again shows big accounts ask for the share by naming the friend. Bracket still has ~0 shares: end captions with e.g. "Know a salon owner who misses messages at night? Send them this." (from 18 Dec, still not used).
+4. **A proven hook re-posted wins again** (aiwithhazim's 15 Dec repost of its own 11 Dec hook got ~3.5x the first one). Supports Bilal's "remake the winners" rule: the 4–5 Dec loss hooks are worth re-telling, not retiring.
+5. **New Year:** UK owners and customers are searching "hairdresser open New Year's Eve", "barbers open New Year's Eve" (row 109) and "driving instructor cancellation policy" (row 95): last-minute customers and January no-shows are live right now.
+Not checked this week: Google Trends (showed a reCAPTCHA in Chrome and blocks the cloud; not attempted), AnswerThePublic (Chrome dropped before it), AlsoAsked (set to UK, then Chrome dropped mid-search; it may have used 1 of its 3 free searches).
+
+### Format card Q: "Three tries, then gone" (from BT's "75% of customers give three call attempts" + febtech's clock card M)
+- **Hook (0 s):** the owner big, hands busy (under a sink, mid-colour, driving), his phone lighting up "1", "2", "3" beside him; first line counts the customers lost today ("He lost three customers today. Each one rang three times.").
+- **Beats:** the third ring stops → the customer's thumb taps the next business → the owner sees the missed calls (gutted) → the fix answers on the first ring by itself → "I can fix this for you." + CTA.
+- **Fits the locked shape;** never a phone call app brand; the count on screen must match the voice (item 22).
+
+### Format card R: "Send it to the friend who…" (alphaagency1 DhRohYptS79, share line only)
+- Keep the reel unchanged; add one caption line before the hashtags that names a kind of friend: "Know an owner who answers messages the next morning? Send them this." Test it on all 4 week-08 reels and read shares in the daily review.
+
+### 10 reel ideas for next week (UK, British spelling, no price, locked winning shape, a counted loss the owner feels today, CTA word + "no sales call", 15 s)
+Week 08 (Instapulse plan) is ideas 1–4; each now has sourced sheet rows. 5–10 are spares (rule 9 and the "2 remakes" rule still apply).
+| # | Business type | Problem | First line (0 s) → turn at ~6 s | Service | CTA | Website fact | Sheet rows |
+|---|---|---|---|---|---|---|---|
+| 1 | Café (Tue 29) | Menu won't open on a phone | "She lost eight customers this morning. Her menu never loaded." → at her window people tap her menu link, the spinner turns, they walk into the café opposite | Websites | MENU | Café page: menu the owner can update; websites "phones first", checked on real phones | 90, 91 |
+| 2 | Hairdresser (Thu 31, remake) | Messages unanswered, hands full on New Year's Eve | "She lost six bookings today. Hands full on New Year's Eve." → her phone buzzes under the foils; each "Can I book for tonight?" turns to "Booked elsewhere" | AI agents | REPLY | "My AI agents reply on Instagram, WhatsApp and your website, day and night" | 11, 80, 97, 109 |
+| 3 | Locksmith (Sat 2) | Few, old, unanswered reviews | "He lost five customers today. They read his reviews first." → a locked-out customer compares two locksmiths: his 3 old reviews, none answered; she taps the other | SEO | REVIEWS | SEO FAQ "How do I get more Google reviews?" | 92, 94, 93, 19 |
+| 4 | Driving instructor (Mon 4, remake) | January no-shows | "Monday, 9 a.m. He lost three lessons. Nobody turned up." → he waits outside each house, clock ticking, three slots crossed out | AI agents (reminders) | REMIND | AI receptionist & booking | 95, 96, 60 |
+| 5 | Plumber / electrician | Callers give up after three rings | "He lost three customers today. Each one rang three times." (card Q) | AI agents | REPLY | Instagram/WhatsApp agent; website chat | 100, 54, 115 |
+| 6 | Restaurant | Table bookings at 7 pm, nobody free to answer | "Friday, 7 p.m. Six tables wanted to book. Nobody could answer." → phone ringing by the till during service | AI agents | TABLE | AI receptionist & booking | 99, 14 |
+| 7 | Tattoo artist | Booking DMs while tattooing | "Twelve people asked about a tattoo this week. Four got an answer." → her gloved hands, the DMs stacking on the counter | Websites (booking) | BOOK | Websites: booking built in | 105 |
+| 8 | Cleaner / dog walker | Booking texts buried while working | "Four homes wanted a clean this week. She booked one." → texts pile up while she's mid-job | Websites (booking + payments) | BOOK | Websites: booking + card payments | 107, 108 |
+| 9 | Roofer / builder | Not found by local searches | "Twenty people searched for a roofer near him today. None saw his name." → the map shows three other roofers | SEO | MAP | SEO page: Google Business Profile | 122, 6 |
+| 10 | Hairdresser / café | No website, prices only in DMs | "Eight people looked for her prices tonight. They booked the salon with a website." → phone search, her name only on Instagram | Websites | SITE | Websites from the site's pages; "I write the text" | 117, 118 |
+Note: 2 and 5 count as the replies topic (rule 9); 2 uses it in week 08, so 5 belongs to week 09 or later. 9 and the 20 Dec bike-shop MAP reel are 2 weeks apart: fine. Hold "not in AI answers" (rows 57, 7) until views recover (item 19).
+
+---
+
 
 ## This week (18 Dec): new outliers + trends
 How: Bilal's Chrome, read-only (nothing liked, followed, saved, commented or DM'd; no screenshots kept). Views from each account's Reels grid today; dates decoded from the reel ID. Outlier = 3x or more the account's median for its last ~12 reels, posted in the last 14 days. Accounts checked (12): @febtech.in, @makeuforward, @alphaagency1, @genesisworks.jo, @moujtabakhalifa, @aiwithhazim, @honeywavecreative, @theo.vizuals, @trywebsight, @codefactorykw, @madeinkwt_, @tocaan. **UK/Manchester:** #manchestersmallbusiness now shows recent posts (9–18 Dec) for the first time, but they are photos (products, Christmas menus, price lists as images, service businesses posting "cancellation policy update: deposit required"); no UK small-business reels with view counts to compare.

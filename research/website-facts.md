@@ -1,4 +1,16 @@
-# Website facts (research agent) · updated Fri 18 Dec 2026
+# Website facts (research agent) · updated Fri 25 Dec 2026
+
+Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud (read-only, one load per page, 8 s apart; nothing submitted, chat not used). Pages read: all 29 in sitemap.xml plus llms.txt, /demo-cafe and /careers; **all 32 returned 200**. Every page's server "last-modified" is still **Sun 13 Dec 2026** (09:03 GMT pages, 11:21 GMT articles and sitemap, 07:56 GMT llms.txt). **No changes on the site since 13 Dec** (second week running). Prices checked on the pages again: websites from £655, apps from £3,995, AI agents £875 setup + £109/month, local SEO from £325/month, GEO from £215/month or £490/month with SEO, care plan £43/month: all unchanged. hello@bracketkw.com is the only email on the site (126 mentions). The founding offer appears only inside hidden HTML comments ("FOUNDING-OFFER-PAUSED"), never on screen.
+
+## Changed since last week (18 Dec → 25 Dec)
+- Nothing. Same pages, same prices, services, offers, payment methods, contact routes and process. The sitemap still lists 29 pages; /careers ("Nothing posted right now") and /demo-cafe are still outside it; llms.txt still says "Main service: websites" and lists only the 5 older guides.
+
+## PROFILE NEEDS UPDATE (still open; research doesn't edit the profile)
+`business/bracket.md` has not changed these since 18 Dec. Still open: (1) email bracketkw@gmail.com → hello@bracketkw.com (§1); (2) "Not deployed yet" (§1) though live since 1 Dec; (3) hosting in the client's own name, paid by the client; (4) care plan excludes text/photo changes (quoted separately); (5) the site states only "bank transfer or PayPal", not the 50/20/30 split; (6) the Terms page; (7) website AI chat, Microsoft Clarity after consent, the four AI-agent names; (8) old reel lines (§2 end card "Comment START", §10 START keyword, 20:00 posting) contradict CLAUDE.md; (9) homepage "WhatsApp agent" card; (10) /ai-agent/ "Example Salon" demo; (11) llms.txt behind the homepage (site change, needs Bilal's yes). Details for each are in the 18 Dec section below.
+
+---
+
+# Previous check · Fri 18 Dec 2026 (kept for reference)
 
 Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud (read-only, one load per page, 8 s apart; nothing submitted, chat not used). Pages read: all 29 in sitemap.xml plus llms.txt, /demo-cafe and /careers; all returned 200. Every page's server "last-modified" is **Sun 13 Dec 2026** (09:03 GMT pages, 11:21 GMT articles, 07:56 GMT llms.txt). **Nothing has changed on the site since 13 Dec.** The 13 Dec changes below are new to this file (last week's check was on 11 Dec, before them).
 
