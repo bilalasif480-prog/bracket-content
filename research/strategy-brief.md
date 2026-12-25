@@ -1,5 +1,39 @@
-# Strategy brief (Instapulse) · updated Fri 18 Dec 2026, 17:43 Kuwait (Meta Graph API + YouTube Data API)
+# Strategy brief (Instapulse) · updated Fri 25 Dec 2026, 17:43 Kuwait (Meta Graph API + YouTube Data API)
 
+## Next week's plan (week 08: Tue 29 Dec 2026 – Mon 4 Jan 2027): for instamake (the 19:37 reel task), the PM and research
+Follows CLAUDE.md: **4 reels, Tue/Thu/Sat/Mon at 21:00 Kuwait (18:00 UK)** on Instagram + Facebook + YouTube Shorts; **2 winner remakes** (Thu, Mon: not back to back, different business types from each other and the last 3 reels); the other 2 are new problems per rule 9. Every first line counts customers/bookings lost TODAY (Bilal 23 Dec "Views first"); only the cause changes, never repeated this week. **15 s max**, end card from ≤13.3 s. Locked winning shape, every Past-mistakes item (esp. 17, 20, 21, 23, 25–29), motion/sound brief. No panel test, no filming, no extra reels on the same night. Full numbers: `analytics/week-07.md` (Friday report).
+
+### What the numbers say (14 days, 14 reels)
+- Instagram **3,405 views** (last 7 days 1,045); Facebook 536; **YouTube Shorts 2,873** (channel 652 → 3,182 in a week). No reel hit 1,000+ and 10 s+ this week.
+- **Best:** café reviews "She lost nine customers today. To the café opposite." 355 IG / 8.5 s / **1,059 YouTube**; bike shop "He lost nine customers today. None of them found him." 132 IG / **8.7 s** / 780 YouTube. Both kept the owner big and worried 0–6 s with a loss you watch.
+- **Weak (6.6–6.9 s):** groomer no-shows 15 s remake (163, owner small, empty band, item 29), plumber (139, small inset at 3.3 s), window cleaner PAY (123, money-only), salon GIFT (133, money-only).
+- **Not shown:** barber MOBILE 15, electrician 13; all four carousels 0–1 view. Instagram's first push still stops at ~110–160 views.
+- 0 comments, 0 CTA words, 1 save, 0 shares; followers 6 (=). Countries: not available (<100 followers).
+
+### The plan for week 08
+| # | Day (21:00 Kuwait / 18:00 UK) | Type | Business | Cause (rule 9) | First line (0 s) | Turn at ~6 s (shown happening) | Fix working by itself | CTA |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tue 29 Dec | new | Café | Website too slow / menu won't open on a phone (research row needed) | "She lost eight customers this morning. Her menu never loaded." | outside her window people tap her menu link, a spinner turns, they give up and walk into the café opposite while she watches, worried | a fast phone page opens the menu in one tap; "Ordered ✓" lands 1→8 | MENU |
+| 2 | Thu 31 Dec | **remake** (4 Dec salon) | Hairdresser | Messages unanswered while hands are full on New Year's Eve | "She lost six bookings today. Hands full on New Year's Eve." | her phone buzzes on the counter under the foil and dye; each "Hello? Can I book for tonight?" turns to "Booked elsewhere" | an instant reply answers each message and books the slot while she works | REPLY |
+| 3 | Sat 2 Jan | new | Locksmith | Few, old, unanswered Google reviews (row as used for the 18 Dec café, plus a new row for trades) | "He lost five customers today. They read his reviews first." | a locked-out customer compares two locksmiths on her phone: his 3 old reviews, none answered; taps the other one | after each job a review request goes out by itself; reviews climb and replies are drafted | REVIEWS |
+| 4 | Mon 4 Jan | **remake** (12 Dec nails) | Driving instructor | January no-shows | "Monday, 9 a.m. He lost three lessons. Nobody turned up." | he waits in the car outside each house, checking the clock; nobody comes out, three slots crossed out | a reminder text goes out the day before ("Reply YES"), empty slots refill from a waiting list | REMIND |
+Checks: business types differ from each other and the last 3 (groomer 24, garage 26, trainer 28). Remakes not back to back and not the same type. Causes this week all different; MENU and REVIEWS aren't in the last 7 reels (GIFT, MAP, REPLY, PAY, REMIND, PRICE, REPLY). Instamake confirms a sourced research-sheet row for every reel (item 16) and swaps if none. Owner at least a third of the screen height from frame 0, kept big through 6 s, no empty band (items 27–29). Layouts, end cards differ from the last 3 (item 20); brand colours only (item 21). Captions: first line to all Manchester small business owners.
+**Carousels (2):** Wed 30 Dec "New year, new customers: 5 ways not to lose them in January" (CTA REPLY) and Sun 3 Jan "Is your website losing customers on a phone? 5 quick signs" (CTA MENU). They get 0 reach now: keep them light, don't count on them.
+
+### Keep / drop
+- **Keep:** counted lost customers/bookings in frame 0; owner big and worried from 0 to 6 s; "to the place opposite / next door"; 15 s; 21:00 Kuwait; YouTube Short + Facebook for every reel (YouTube now brings the most views).
+- **Drop:** money-only losses (unpaid jobs, voucher sales); cutting to a customer or a small inset before 6 s; owner small in a corner; empty bands; extra reels the same night.
+- **Boost:** only a reel holding ~9 s+ in its first hours (item 19). None this week.
+
+### Needs Bilal
+1. Instagram app → Professional dashboard → Account status (recommendation eligibility): reach still stuck at ~110–160 per reel and carousels at 0, while YouTube shows the same reels to 500–1,000 people.
+2. Optional: enable the YouTube Analytics API in Google Cloud project 967055020813 (Shorts watch time) and add `read_insights` to the Meta app (Facebook watch time).
+3. Meta token expires ~4 Feb 2027.
+
+---
+
+# Earlier brief · Fri 18 Dec 2026 (week 07 plan; superseded above)
+ 
 ## Next week's plan (week 07: Tue 22 – Mon 28 Dec 2026): for instamake (the 19:37 reel task), the PM and research
 Follows CLAUDE.md and Bilal's new plan (18 Dec): **4 reels a week, Tue/Thu/Sat/Mon at 21:00 Kuwait (18:00 UK)** on Instagram + Facebook + YouTube Shorts, **2 of them remakes of the winners' format** (counted loss of bookings/customers from missed messages, slow replies or no-shows) for different business types, never back to back, never the same type as each other or the last 3 reels; the other 2 follow rule 9. Plus 2 carousels. Illustrated story style, the locked winning shape, every Past-mistakes item (esp. 14, 16, 17, 20, 21, 23, 25, 26), motion/sound brief. No panel test, no filming, no extra reels on the same night. Full numbers: `analytics/week-06.md` (Friday report).
 
