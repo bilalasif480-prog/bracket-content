@@ -64,18 +64,18 @@ More: bracketkw.com
 
 ## Reel 3 · 2026-12-26 · 03-garage-no-prices.mp4 · Comment PRICE
 
-YouTube title: Six drivers wanted a price. All six went elsewhere. #Shorts
+YouTube title: He lost six customers today. #Shorts
 
 ```
-Manchester garages, mechanics and trades: can a new customer see a price and book you from their phone?
+Manchester small business owners: can a new customer see your price and book you from their phone?
 
-Drivers want a rough price and a time before they choose. If your page just says "call for prices", many won't call. They tap the garage that shows it. Clear prices for your main jobs and a Book button means bookings land while you're under a car.
+People want a rough price and a time before they choose. If your page just says "call for prices", many won't call. They tap the business down the road that shows it. Clear prices for your main jobs and a Book button means bookings land while you're busy working.
 
 Comment PRICE and I'll check for free what a new customer sees when they look you up on their phone, and send you a short screenshot report. No sales call.
 
 More: bracketkw.com
 
-#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterGarage
+#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #OnlineBooking
 ```
 
 ## Reel 4 · 2026-12-28 · 04-personal-trainer-11pm.mp4 · Comment REPLY · WINNER REMAKE
