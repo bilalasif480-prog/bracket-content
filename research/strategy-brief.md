@@ -275,7 +275,7 @@ The 8 Nov clinic-first brief is kept below for detail; it is now **one strong ni
    `Websites · Apps · AI agents · SEO · GEO`
    `مواقع · تطبيقات · وكلاء ذكاء اصطناعي · الظهور في قوقل والذكاء الاصطناعي`
    `💬 WhatsApp or DM "START" | راسلنا "ابدأ"`
-3. **Link:** wa.me/96599494186 now (site not live). Add the website as a second link once deployed.
+3. **Link:** wa.me/96567758182 now (site not live). Add the website as a second link once deployed.
 4. **Contact buttons:** turn on Email (bracketkw@gmail.com) and WhatsApp in Edit profile → Contact options, category "Software company".
 5. **Pin 3 posts** (once posted): the best hisaab reel (Mon), the "5 things we build" carousel (Wed), the "How to start with Bracket" carousel (Sat).
 6. **Highlights (covers in brand colours):** Services / خدماتنا · How to start / كيف نبدأ · Demos / نماذج (label as demos) · FAQ / أسئلة. No "Reviews" until there are real ones.
@@ -327,15 +327,15 @@ Calculator cards: example numbers labelled "مثال / Example", the sum checked
 - No ManyChat or other tool (Bilal, 18 Nov). Instapulse checks comments in the first hour after each post and sends this exact DM + a short public reply **only after Bilal turns that on in chat**. Until then, drafts wait for his yes.
 - **Approved DM (Arabic first):**
   > هلا 👋 شكراً على تعليقك! إحنا Bracket، شركة برمجيات في الكويت: مواقع، تطبيقات، وكلاء ذكاء اصطناعي، والظهور في قوقل والذكاء الاصطناعي.
-  > شنو نوع مشروعك؟ وأي وحدة تحتاج أكثر؟ كلمنا هني أو واتساب: wa.me/96599494186
+  > شنو نوع مشروعك؟ وأي وحدة تحتاج أكثر؟ كلمنا هني أو واتساب: wa.me/96567758182
   > —
   > Hi 👋 thanks for commenting! We're Bracket, a software house in Kuwait: websites, apps, AI agents, SEO and GEO.
-  > What's your business, and which one do you need most? Reply here or WhatsApp: wa.me/96599494186
+  > What's your business, and which one do you need most? Reply here or WhatsApp: wa.me/96567758182
 - **Approved public reply:** "أرسلنا لك رسالة 📩 / Sent you a DM 📩"
 
 ### DM reply scripts for leads (drafts; nothing sent without Bilal's yes; match their language and length)
 1. **Message one (answer first, no pitch):** answer what they asked in 1-2 lines (no prices, no timelines), then one question: "What's your business, and what do you want it to do for you: more bookings, fewer missed messages, or getting found?" / "شنو مجال مشروعك؟ وشنو تبيه يسوي لك: حجوزات أكثر، رسائل ما تضيع، ولا يلقونك بسهولة؟"
-2. **Interested:** "Great. Easiest is a short call or WhatsApp so we see what fits; then we send a demo or a quote. What time suits you?" / "حلو. أسهل شي مكالمة قصيرة أو واتساب نشوف شنو يناسبك، وبعدها نرسل لك نموذج أو عرض سعر. أي وقت يناسبك؟" + wa.me/96599494186
+2. **Interested:** "Great. Easiest is a short call or WhatsApp so we see what fits; then we send a demo or a quote. What time suits you?" / "حلو. أسهل شي مكالمة قصيرة أو واتساب نشوف شنو يناسبك، وبعدها نرسل لك نموذج أو عرض سعر. أي وقت يناسبك؟" + wa.me/96567758182
 3. **Asks the price:** "Every project is quoted after a short chat, because a landing page and a booking app are very different jobs. Tell me what you need and we'll send a quote." / "كل مشروع نسعّره بعد سوالف قصيرة، لأن صفحة بسيطة غير تطبيق حجوزات. قول لي شنو تحتاج ونرسل لك عرض سعر."
 4. **Not now:** "No problem. Save the post and message us when you're ready." / "ولا يهمك. احفظ البوست وكلمنا وقت ما تكون جاهز." No follow-up push.
 5. **Wrong fit:** thank them, say honestly it's not something we do, no pitch.

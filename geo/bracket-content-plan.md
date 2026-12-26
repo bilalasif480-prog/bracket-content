@@ -152,7 +152,7 @@ DO NOW = can be written from the profile today. NEEDS BILAL = needs his input/pe
 | 4 | **Honest Work page** (keep `noindex` until real projects) | Replace empty page with: "No public client projects yet — here's how we build." Show (a) Bracket's own site as the first project: screens EN/AR, what was done (bilingual, schema, llms.txt, robots for AI crawlers, FAQ) — all true; (b) the tech we use (list only what Bilal actually uses); (c) a sample written scope (blank template, no client). No client names/logos. | DO NOW (tech list: NEEDS BILAL to confirm) |
 | 5 | Name a real client (e.g. Musa AC booking system) | Short case note only with written permission; no numbers unless the client gives them. | NEEDS BILAL (client permission) |
 | 6 | Contact everywhere | Already in footer on every page (email, WhatsApp, Instagram, Kuwait) — keep. Add a floating WhatsApp button on articles. | DONE / DO NOW (button) |
-| 7 | Response channel line | "Fastest reply: WhatsApp +965 9949 4186" — no reply-time promise. | DO NOW |
+| 7 | Response channel line | "Fastest reply: WhatsApp +965 6775 8182" — no reply-time promise. | DO NOW |
 | 8 | Privacy page | Exists (EN + AR). Add "Updated" date and link from contact form. | DO NOW |
 | 9 | Terms/"How we quote" note | Short page or section: quotes are written, scope-based; what's included; who owns the domain/code. | NEEDS BILAL (what he actually agrees to on ownership/support) |
 | 10 | Kuwait commercial licence no. / legal name | Show in footer + About + schema (`legalName`, `identifier`) — only if a licence exists. | NEEDS BILAL |
@@ -187,7 +187,7 @@ Replace `DOMAIN` at launch. Keep the `#org` @id identical on every page.
   "logo": "https://DOMAIN/bracket-lockup-1A.png",
   "image": "https://DOMAIN/og-image.png",
   "email": "bracketkw@gmail.com",
-  "telephone": "+96599494186",
+  "telephone": "+96567758182",
   "address": { "@type": "PostalAddress", "addressCountry": "KW" },
   "founder": { "@id": "https://DOMAIN/about.html#bilal" },
   "areaServed": [
@@ -203,7 +203,7 @@ Replace `DOMAIN` at launch. Keep the `#org` @id identical on every page.
     "@type": "ContactPoint",
     "contactType": "sales",
     "email": "bracketkw@gmail.com",
-    "telephone": "+96599494186",
+    "telephone": "+96567758182",
     "availableLanguage": ["English", "Arabic"],
     "areaServed": "KW"
   }

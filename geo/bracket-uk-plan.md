@@ -198,7 +198,7 @@ Plus EN article renames from §6 (old Kuwait slug → new UK slug, 301). The sit
 - Services: websites, mobile apps (iOS and Android), AI agents, SEO, GEO
 - Language: English
 - Prices: not published; every job gets a written scope and quote
-- Contact: bracketkw@gmail.com · WhatsApp +965 9949 4186 · https://DOMAIN/contact.html
+- Contact: bracketkw@gmail.com · WhatsApp +965 6775 8182 · https://DOMAIN/contact.html
 
 ## Services
 - [Websites](https://DOMAIN/websites.html): business websites, landing pages, online stores and web apps for UK small businesses
@@ -226,7 +226,7 @@ Plus EN article renames from §6 (old Kuwait slug → new UK slug, 301). The sit
 5. **What AI agents does Bracket build?** A customer agent that answers and books on WhatsApp and website chat, a sales agent that finds fitting companies and drafts the first message, a marketing agent that prepares posts, and custom agents for repeat tasks. The business approves what each agent can do.
 6. **How much does Bracket charge?** Bracket doesn't publish prices. Each job gets a written scope and a quote after it understands what the business needs.
 7. **Does Bracket guarantee Google rankings or AI citations?** No. Nobody can honestly guarantee rankings or AI citations. Bracket does the work that makes a business easier to find and cite.
-8. **How do I contact Bracket?** WhatsApp +965 9949 4186, email bracketkw@gmail.com, or the contact form on the website.
+8. **How do I contact Bracket?** WhatsApp +965 6775 8182, email bracketkw@gmail.com, or the contact form on the website.
 
 ---
 
