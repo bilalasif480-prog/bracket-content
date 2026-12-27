@@ -7,6 +7,7 @@
 //   ANTHROPIC_API_KEY Claude API key
 // KV binding: STATE (remembers threads handed to Bilal or answered by him).
 
+const BOT_ON = false; // Bilal, 27 Dec 2026 15:52 Kuwait: bot switched OFF until he says to turn it back on
 const GRAPH = 'https://graph.facebook.com/v21.0';
 const MODEL = 'claude-haiku-5-5';
 const QUIET_SECONDS = 120; // after Bilal or the salesman writes in a thread, the bot stays quiet this long (Bilal, 20 Dec 2026: 2 minutes, was 24 h)
@@ -56,6 +57,7 @@ export default {
 };
 
 export async function handle(body, env) {
+  if (!BOT_ON) return;
   if (body.object !== 'instagram' && body.object !== 'page') return;
   for (const entry of body.entry || []) {
     for (const ev of entry.messaging || []) {
