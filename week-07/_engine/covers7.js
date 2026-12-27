@@ -4,7 +4,7 @@ const SET = {
   71: { r: 'r71', t: 2.9, l1: 'Eight jobs.', l2: 'Paid for three.', bg: C.paper, c1: C.ink, c2: C.red, s: 124 },
   72: { r: 'r72', t: 2.9, l1: 'Christmas Eve.', l2: 'Three no-shows.', bg: C.red, c1: '#fff', c2: C.ink, s: 116 },
   73: { r: 'r73', t: 2.9, l1: 'Six customers.', l2: 'Lost today.', bg: C.ink, c1: '#fff', c2: C.peach, s: 112 },
-  74: { r: 'r74', t: 2.9, l1: '11 p.m.', l2: 'Five missed.', bg: C.peach, c1: C.ink, c2: '#fff', s: 136 },
+  74: { r: 'r74', t: 2.6, l1: 'Five clients.', l2: 'Lost overnight.', bg: C.peach, c1: C.ink, c2: '#fff', s: 118 },
 };
 const cfg = SET[process.env.COVER];
 const reel = require('./' + cfg.r + '.js');

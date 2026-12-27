@@ -21,7 +21,7 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 | 1 | Tue 22 Dec | 2026-12-22 18:00 | https://youtube.com/shorts/-6tkUEdW9pc | scheduled, uploaded 22 Dec by the daily review (ink end card); old QPvOZIrZ5iQ set to Private |
 | 2 | Thu 24 Dec | 2026-12-24 18:00 | https://youtube.com/shorts/_dEm8k6DfRU | scheduled, uploaded 24 Dec by the daily review (15 s cut, caption first line for all owners); old GEM0gNclM00 (17.4 s) and 7iOai3kQHr4 set to Private |
 | 3 | Sat 26 Dec | 2026-12-26 18:00 | https://youtube.com/shorts/uK7sjnmH86k | scheduled, uploaded 25 Dec by the daily review (rebuilt: "He lost six customers today.", 15 s, caption for all owners); old w2jFc5DcBSE set to Private |
-| 4 | Mon 28 Dec | 2026-12-28 18:00 | https://youtube.com/shorts/PDDqDoaZwWU | scheduled, uploaded 18 Dec |
+| 4 | Mon 28 Dec | 2026-12-28 18:00 | https://youtube.com/shorts/Yxl12uQhbaM | scheduled, uploaded 27 Dec by the daily review (rebuilt: "He lost five clients while he slept.", 15 s, caption for all owners); old PDDqDoaZwWU still scheduled: YouTube Studio didn't load in Chrome on 27 Dec, so it MUST be set to Private before 21:00 Kuwait on 28 Dec (28 Dec daily review or Bilal) |
 
 Title ends "#Shorts", description = caption + "More: bracketkw.com", not made for kids. If the daily review changes a reel, upload the new file for the same slot and set the old Short to Private (these API scopes can't edit an existing video).
 

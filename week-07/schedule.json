@@ -167,14 +167,14 @@
       "youtube"
     ],
     "location": "Manchester, United Kingdom",
-    "caption": "Manchester personal trainers, gyms and studios: who answers your new-year enquiries at 11 p.m.?\n\nJanuary is when people decide to start, often late at night. If nobody replies until morning, they've already signed up somewhere else. An instant reply that answers in your words and books a free first session means you get them first, even while you sleep.\n\nComment REPLY and I'll check for free what happens when a new customer messages you at night, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #ManchesterPersonalTrainer",
-    "hook": "11 p.m. Five new clients. All missed.",
-    "problem": "Messages at night go unanswered",
+    "caption": "Manchester small business owners: who answers your customers at 11 p.m.?\n\nPeople decide late at night, message the first place they find, and book whoever answers. If nobody replies until morning, they've already gone somewhere else. An instant reply that answers in your words and books them in means you get them first, even while you sleep. I can fix this for you.\n\nComment REPLY and I'll check for free what happens when a new customer messages you at night, and send you a short screenshot report. No sales call.\n\nMore: bracketkw.com\n\n#ManchesterSmallBusiness #ManchesterBusiness #UKSmallBusiness #MissedMessages",
+    "hook": "He lost five clients while he slept.",
+    "problem": "Messages at night go unanswered (rebuilt 27 Dec: lost-clients hook, owner big, 15 s)",
     "service": "AI agent (instant reply + booking)",
     "research_rows": "75, 79",
     "style": "illustrated rehook story",
     "winner_remake": true,
-    "youtube_title": "11 p.m. Five new clients. All missed. #Shorts",
+    "youtube_title": "He lost five clients while he slept. #Shorts",
     "cta": "REPLY",
     "post_via": "api",
     "status": "approved"
