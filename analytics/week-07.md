@@ -109,3 +109,17 @@ Not readable: Facebook watch time (page token lacks read_insights) and YouTube w
 ### Repeat / drop
 - **Repeat:** "She lost N customers today. To the <place> opposite/next door." (café reviews); "He lost N customers today. None of them found him." (bike shop); owner big and worried in frame 0 and kept big through 6 s; the 11 pm / no-shows remakes; 15 s length; YouTube Short for every reel.
 - **Drop:** money-only hooks (PAY, GIFT); cutting away from the owner before 6 s; small owner in a corner with an empty band; carousels as a reach tool.
+
+### Evening check Sun 27 Dec 2026, 21:13 Kuwait (API)
+Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels (read per reel via video_reels). FB plays not read (read_insights missing on page token).
+
+| Item | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Garage no prices (PRICE) | Sat 26 Dec 21:00 | ~24 h | 117 | 110 | 0 | 0 | 0 | 0 | 4.8 s | <7 s weak hook (item 30 already added) |
+| Dog groomer Christmas no-shows (REMIND) | Thu 24 Dec 21:00 | ~72 h | 163 | 148 | 0 | 0 | 0 | 0 | 6.9 s | <7 s weak hook |
+| January messages carousel (REPLY) | Thu 24 Dec 13:00 | ~80 h | 0 | 0 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Window cleaner unpaid jobs (PAY) | Tue 22 Dec 21:00 | ~120 h | 123 | 119 | 0 | 0 | 0 | 0 | 6.8 s | flat |
+| Closed for Christmas carousel (BOOK) | Tue 22 Dec 13:00 | ~128 h | 0 | 0 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Plumber missed calls (REPLY) | Mon 21 Dec 21:00 | ~144 h | 139 | 132 | 0 | 0 | 0 | 0 | 6.8 s | flat |
+| Bike shop not on map (MAP) | Sun 20 Dec 21:00 | ~168 h | 132 | 113 | 0 | 0 | 0 | 0 | 8.7 s | flat |
+Against Bilal's target (1,000+ views, 10 s+): none of the last 7 days' reels meet it. No new reel tonight (next: Tue 29 Dec café MENU).
