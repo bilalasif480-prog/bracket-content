@@ -4,6 +4,55 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2026-12-27 (Sun, 10:23 Kuwait)
+
+**Verdict: PASS, nothing broken.** No site problems. The new WhatsApp number (+965 6775 8182) is live on /contact and /about and the old number is gone from every page. The 2 old small notes are still open, plus 1 new small wording note. Visits are still very low (GA4 20–26 Dec: 2 users, 1 of them in Kuwait) and still 0 enquiries.
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. Numbers read in Chrome on Bilal's Mac (Search Console + GA4, read-only, own tab, closed after); bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap incl. /ai-agent/, + /thanks) | PASS | All 200 at 390 and 1366. Load 0.19–0.94 s; homepage 1.5–1.8 s; /contact 1.1 s at 390 |
+| Horizontal overflow | PASS | 0 px on every page, both widths |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | 21 screenshots looked at (homepage, /services, /cafes, /ai-agent/, /articles, /contact at 390 and 1366; open mobile menu; AI demo reply; contact form error state; loader timing shots), 21 of 21 fine apart from note 1. 4 shots caught the intro loader (dark "[ BRACKET ]" screen) or the headline still animating in; timed separately: the loader clears 2.7–3.4 s after the page opens, as designed, then the page shows normally |
+| One H1 per page | PASS | Exactly 1 on all 30 |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling |
+| Console errors | PASS | 0 on every page, both widths. One aborted `blob:` request on /work at 390 (the old harmless video/canvas note, nothing visible) |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 42 unique internal links, all 200 |
+| Mobile menu | PASS | Opens (aria-expanded true) and closes (false) at 390 |
+| HTTPS certificate | PASS | Newest public certificate for bracketkw.com + *.bracketkw.com (Cert Spotter logs): 26 Nov 2026 to 24 Feb 2027, **59 days left** |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP (frame-ancestors 'none'), HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10am–6pm, Sat 9am–4pm, closed Sun/Mon) and offered a booking; chat-demo.php 200; no console errors |
+| Contact form endpoint | PASS | In the page, a bad email + empty fields is stopped in the browser (name, email, "What do you need?" and message marked invalid, nothing sent). Direct call with a bad email, empty message and normal fill time: HTTP 422 "Please check your email address." No real enquiry or email sent |
+| Content vs business/bracket.md | PASS (new minor note 3) | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. New number +965 6775 8182 on /contact and /about (wa.me/96567758182); old 9949 4186 on no page. No "studio/agency/software house", no KD/$, no placeholder text |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: still on /cafes (pieces over "booking" and "ordering" in the headline). Still readable. Suggest keeping the pieces out of the text column (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. **New, minor wording: /services intro still says "My main service is websites for UK small businesses"** (seen at 390, same text at 1366), while the homepage and business/bracket.md lead with AI agents since 13 Dec. Suggest: "My main service is AI agents that answer your customers on Instagram, WhatsApp and your website. I also build websites…" (needs Bilal's yes).
+4. **Watch: very few visits.** GA4 20–26 Dec: 2 active users (1 Kuwait, likely Bilal; 1 US), 3 sessions (Organic Search 2, Organic Social 1), 5 views (/ 3, /services 1, /websites 1), 0 enquiries. GA4 only counts people who press Accept, so real visits are higher.
+5. Google indexing: 13 indexed (same), 16 "Discovered, currently not indexed" (same), 6 redirects (same), 3 noindex on purpose.
+
+### Numbers
+| | Last 7 days | Last 28 days | Change since 25 Dec |
+|---|---|---|---|
+| Google clicks | 0 | 1 ("bracket") | 28 d: 2 → 1 (an old click dropped out of the window) |
+| Google impressions | 14 | 68 | 7 d: 21 → 14, 28 d: 68 → 68 |
+| Average position | 24.8 | 35.9 | 7 d: 26.9 → 24.8, 28 d: 36.0 → 35.9 |
+| Top queries (7 d) | "online reservations for cafés" 4, "identify cafe online" 1, "determine cafe online" 1 | 28 d: "online reservations for cafés" 16, "online café bookings" 5, "ai assistant for booking on instagram" 4, "bracket" 4 (1 click) | |
+| GA4 active users (20–26 Dec) | 2 (Kuwait 1, US 1) | | 1 → 2 |
+| GA4 sessions by source | Organic Search 2, Organic Social 1 | | first Organic Search sessions in GA4 |
+| GA4 views | 5 | | |
+| Enquiries (key events) | 0 | | same |
+
+Search Console data runs to 25 Dec (Google's normal 2-day delay).
+
+---
+
 ## Run 2026-12-25 (Fri, 12:10 Kuwait)
 
 **Verdict: PASS, nothing broken.** No new site problems. The 2 small notes are still open. Visits are still very low (GA4: 1 visitor, US, in 18–24 Dec) and still 0 enquiries. Google impressions dipped this week (34 → 21) but the average position improved (37.8 → 26.9).
