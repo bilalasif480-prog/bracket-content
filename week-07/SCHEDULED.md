@@ -39,7 +39,10 @@ Title ends "#Shorts", description = caption + "More: bracketkw.com", not made fo
 | Thu 24 Dec 2026 | 21:00 | reel | 2 02-dog-groomer-christmas-no-shows | Facebook page | https://www.facebook.com/reel/1901028407746085/ |
 | Sat 26 Dec 2026 | 21:00 | reel | 3 03-garage-no-prices | Instagram | https://www.instagram.com/reel/Dha8g5Otg5g/ |
 | Sat 26 Dec 2026 | 21:00 | reel | 3 03-garage-no-prices | Facebook page | https://www.facebook.com/reel/2714387579001724/ |
+| Mon 28 Dec 2026 | 21:00 | reel | 4 04-personal-trainer-11pm | Instagram | https://www.instagram.com/reel/DhgGJDbse8z/ |
+| Mon 28 Dec 2026 | 21:00 | reel | 4 04-personal-trainer-11pm | Facebook page | https://www.facebook.com/reel/2304426633485304/ |
 
 Live check Tue 22 Dec 21:03 Kuwait (API): Instagram reel live (18:00:29 UTC); Facebook reel published (18:00:37 UTC, no copyright matches).
 Live check Thu 24 Dec 21:02 Kuwait (API): Instagram reel live (18:00:03 UTC); Facebook reel published (18:00:12 UTC, no copyright matches).
 Live check Sat 26 Dec 21:03 Kuwait (API): Instagram reel live (18:00:07 UTC); Facebook reel published (18:00:15 UTC, no copyright matches).
+Live check Mon 28 Dec 21:04 Kuwait (API): Instagram reel live (18:00:26 UTC); Facebook reel published (18:00:34 UTC, no copyright matches).
