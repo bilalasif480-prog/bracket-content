@@ -17,7 +17,7 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 ## YouTube Shorts (scheduled by the YouTube Data API, publishAt 18:00 UTC = 21:00 Kuwait)
 | # | Date | publishAt (UTC) | Link | Status |
 |---|---|---|---|---|
-| 1 | Tue 29 Dec | 2026-12-29 18:00 | https://youtube.com/shorts/f1ke2xtytyk | scheduled, uploaded 29 Dec by the daily review (big readable "Loading menu…"/"Gave up" bubbles, dark end card); old 9zoB1yfAtGI to be set Private |
+| 1 | Tue 29 Dec | 2026-12-29 18:00 | https://youtube.com/shorts/f1ke2xtytyk | scheduled, uploaded 29 Dec by the daily review (big readable "Loading menu…"/"Gave up" bubbles, dark end card); old 9zoB1yfAtGI set to Private (unscheduled) in Studio |
 | 2 | Thu 31 Dec | 2026-12-31 18:00 | https://youtube.com/shorts/YOrjwKktUdg | scheduled, uploaded 25 Dec by the weekly run |
 | 3 | Sat 2 Jan | 2027-01-02 18:00 | https://youtube.com/shorts/HjKztnWRKr8 | scheduled, uploaded 25 Dec by the weekly run |
 | 4 | Mon 4 Jan | 2027-01-04 18:00 | https://youtube.com/shorts/JrtMDHqK6XA | scheduled, uploaded 25 Dec by the weekly run |
