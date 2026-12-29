@@ -27,3 +27,5 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 |---|---|---|---|---|---|
 | Tue 29 Dec | 13:00 | carousel | C1 menu-on-a-phone (7 slides) | Instagram | https://www.instagram.com/p/Dhh0DVTpfNy/ |
 | Tue 29 Dec | 13:00 | carousel | C1 menu-on-a-phone (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122122376967540614 |
+| Tue 29 Dec | 21:00 | reel | 1 01-cafe-menu-wont-open | Instagram | https://www.instagram.com/reel/DhiqvqJh_uj/ (confirmed live 21:04) |
+| Tue 29 Dec | 21:00 | reel | 1 01-cafe-menu-wont-open | Facebook page | https://www.facebook.com/reel/3346307785561216/ (confirmed live 21:04) |
