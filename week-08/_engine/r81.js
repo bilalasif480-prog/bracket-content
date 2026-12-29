@@ -51,17 +51,20 @@ function counter(t, cupState) {
   return s;
 }
 // a customer at her window, holding up a phone; a big copy of their screen floats beside them
-function atWindow(t, i, L) {
+function atWindow(t, i, L, bubbleOnly) {
   const a = L - .45, lt = t - a; if (lt < 0 || t > L + .45) return '';
   const xs = i % 2 ? 840 : 650, cy = i % 2 ? 680 : 520;
   let x;
   if (lt < .25) x = 1150 - (1150 - xs) * eo(lt / .25); else if (t < L + .05) x = xs; else x = xs + 520 * Math.pow(seg(t, L + .05, L + .45), 1.3);
   const gone = t >= L;
-  let s = Ch.person(x, 1180, t + i, { ...CUS[i], pose: 'phoneIdle', dir: -1, mood: gone ? 'grumpy' : 'tired', s: .78, acc: { phone: '#fff' } });
+  let s = bubbleOnly ? '' : Ch.person(x, 1180, t + i, { ...CUS[i], pose: 'phoneIdle', dir: -1, mood: gone ? 'grumpy' : 'tired', s: .78, acc: { phone: '#fff' } });
   const k = clamp(lt / .2);
-  s += `<g opacity="${f(t > L + .3 ? 1 - seg(t, L + .3, L + .45) : k)}" transform="translate(${f(x)} ${cy})"><rect x="-128" y="-70" width="256" height="120" rx="26" fill="#fff" stroke="${INK}" stroke-width="6"/>`;
-  s += gone ? W.T('✕ Gave up', 0, 4, 40, RED, { ls: -.5 })
-    : E.spinner(-78, -10, 26, t) + W.T('Loading…', 26, 2, 34, GREY, { ls: -.5 });
+  // 29 Dec daily review (item 30): the cause must read at a glance, so the bubble is big, dark-on-white, and stays put inside the window
+  if (!bubbleOnly) return s;
+  const bx = i % 2 ? 740 : 560;
+  s += `<g opacity="${f(t > L + .3 ? 1 - seg(t, L + .3, L + .45) : k)}" transform="translate(${bx} ${cy})"><rect x="-220" y="-82" width="440" height="148" rx="32" fill="#fff" stroke="${INK}" stroke-width="7"/>`;
+  s += gone ? W.T('✕ Gave up', 0, 14, 60, RED, { ls: -1 })
+    : E.spinner(-170, -8, 28, t, INK) + W.T('Loading menu…', 36, 10, 44, INK, { ls: -1 });
   return s + `</g>`;
 }
 
@@ -70,6 +73,7 @@ function hook(t) {
   const [n, last] = Z.count(t, LOST);
   let street = ''; LOST.forEach((L, i) => street += atWindow(t, i, L));
   let sc = wall(t) + windowStreet(t, street) + qrSticker(120, 420);
+  LOST.forEach((L, i) => sc += atWindow(t, i, L, true)); // bubbles drawn over the window frame, never cut by the mullion
   // her, big, behind the counter: worried, head following each one away
   const look = last == null ? 0 : D.settle(t, last, 8, 1.8, 3.5);
   sc += Ch.person(300, 2000, t, { ...owner, pose: 'idle', mood: t < 1.2 ? 'sad' : 'shock', s: 2.15, headTilt: -4 + look, sweat: t > 1.3 });
@@ -194,7 +198,7 @@ module.exports = {
   frame(t) {
     let s = t < STORY ? hook(t) : t < TURN ? story(t) : t < COST ? turn(t) : t < FIX ? cost(t) : fix(t);
     s += S.wipe(t, STORY, INK, 0.3) + S.wipe(t, TURN, INK, 0.35) + S.wipe(t, COST, PEACH, 0.35) + S.wipe(t, FIX, PALE, 0.4);
-    s += V.endCard(t, END, 'red', 'Comment MENU', 'Free check · no sales call', { reveal: 'up' });
+    s += V.endCard(t, END, 'dark', 'Comment MENU', 'Free check · no sales call', { reveal: 'up' });
     return s;
   },
 };
