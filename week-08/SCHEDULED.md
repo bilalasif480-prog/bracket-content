@@ -23,3 +23,7 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 | 4 | Mon 4 Jan | 2027-01-04 18:00 | https://youtube.com/shorts/JrtMDHqK6XA | scheduled, uploaded 25 Dec by the weekly run |
 
 ## Posted (filled in by the daily posting task)
+| Date | Kuwait time | Type | Item | Platform | Link |
+|---|---|---|---|---|---|
+| Tue 29 Dec | 13:00 | carousel | C1 menu-on-a-phone (7 slides) | Instagram | https://www.instagram.com/p/Dhh0DVTpfNy/ |
+| Tue 29 Dec | 13:00 | carousel | C1 menu-on-a-phone (7 slides) | Facebook page | https://www.facebook.com/122119797927540614/posts/122122376967540614 |
