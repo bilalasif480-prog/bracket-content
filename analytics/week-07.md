@@ -137,3 +137,17 @@ Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels (read per ree
 | Closed for Christmas carousel (BOOK) | Tue 22 Dec 13:00 | ~152 h | 1 | 1 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
 | Plumber missed calls (REPLY) | Mon 21 Dec 21:00 | ~168 h | 139 | 133 | 0 | 0 | 0 | 0 | 6.8 s | flat |
 Against Bilal's target (1,000+ views, 10 s+): none of the last 7 days' reels meet it. Garage PRICE stopped at 117 (no growth 24→48 h).
+
+### Evening check Tue 29 Dec 2026, 21:13 Kuwait (API)
+Followers 6 (=). Comments: 0 on IG (last 3 days) and 0 on FB reels (read per reel via video_reels). FB plays not read (read_insights missing on page token).
+
+| Item | Posted (Kuwait) | Age | Views | Reach | Likes | Comments | Saves | Shares | Avg watch | Flag |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Café menu won't open (MENU, tonight) | Tue 29 Dec 21:00 | ~0 h | 0 | 0 | 0 | 0 | 0 | 0 | n/a | just posted |
+| Menu on a phone carousel (MENU) | Tue 29 Dec 13:00 | ~8 h | 0 | 0 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Who answers your customers 11 pm (REPLY) | Mon 28 Dec 21:00 | ~24 h | 10 | 9 | 0 | 0 | 0 | 0 | 5.9 s | <7 s, and ~10x below the usual ~120 views at 24 h |
+| Garage no prices (PRICE) | Sat 26 Dec 21:00 | ~72 h | 117 | 110 | 0 | 0 | 0 | 0 | 4.8 s | <7 s weak hook (item 30); no growth since 24 h |
+| Dog groomer Christmas no-shows (REMIND) | Thu 24 Dec 21:00 | ~120 h | 163 | 148 | 0 | 0 | 0 | 0 | 6.9 s | flat |
+| January messages carousel (REPLY) | Thu 24 Dec 13:00 | ~128 h | 0 | 0 | 0 | 0 | 0 | 0 | n/a | ~0 reach |
+| Window cleaner unpaid jobs (PAY) | Tue 22 Dec 21:00 | ~168 h | 123 | 120 | 0 | 0 | 0 | 0 | 6.8 s | flat |
+Against Bilal's target (1,000+ views, 10 s+): none of the last 7 days' reels meet it. The 28 Dec 11 pm remake got only 10 views in 24 h.
