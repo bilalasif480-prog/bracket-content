@@ -79,8 +79,9 @@ function hook(t) {
     const a = L - .32; if (t < a || t > L + .38) return;
     const gone = t >= L, k = seg(t, a, a + .18), out = seg(t, L + .25, L + .38);
     const cy = i % 2 ? 700 : 880;
-    const card = `<rect x="610" y="${cy + (gone ? 20 : 0)}" width="440" height="120" rx="28" fill="${gone ? MUTE : '#fff'}" stroke="${INK}" stroke-width="6"/>` +
-      (gone ? W.T('✕ Booked elsewhere', 830, cy + 96, 38, '#fff', { ls: -.5 }) : W.T(MSG[i], 830, cy + 76, 38, INK, { ls: -.5 }));
+    // 30 Dec daily review (item 30): the cause must read at a glance on a phone: 44 px, dark on white, then white on red
+    const card = `<rect x="506" y="${cy - 14 + (gone ? 20 : 0)}" width="512" height="150" rx="32" fill="${gone ? RED : '#fff'}" stroke="${INK}" stroke-width="7"/>` +
+      (gone ? W.T('✕ Booked elsewhere', 762, cy + 97, 44, '#fff', { ls: -1 }) : W.T(MSG[i], 762, cy + 76, 44, INK, { ls: -1 }));
     sc += `<g opacity="${f(1 - out)}">` + E.rise(k, card, 60) + `</g>`;
   });
   sc += D.light(330, 1150, 640, .18);
