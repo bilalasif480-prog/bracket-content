@@ -63,6 +63,7 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 | T-20261111-01 | rental-app | research | Research how rental apps (tenant applications with salary/doc upload, owner listings) structure every screen | `clients/rental-app/research/screens.md` — 44 screens, 26 sources | 2026-11-11 |
 
 ## Log
+- 2026-12-30 12:28 UK · pm · engagement: 5 comments (#138, #139, #140, #141, #143), all prospects with a checked problem (no website, booking only by DM or phone); #142 waits to 2 Jan (closed). No warnings, no replies asking for help. All five ready for a first DM from Thu 31 Dec.
 - 2026-12-30 14:55 Kuwait · salesman: forum: 0 replies, 0 answered (no thread from 27 to 30 Dec fit our services; nothing blocked).
 - 2026-12-29 21:13 Kuwait instapulse: evening check (API). 0 CTA comments IG/FB. 28 Dec 11 pm remake 10 views / 5.9 s at 24 h (far below usual ~120); garage 117 / 4.8 s at 72 h. Followers 6. Figures in analytics/week-07.md.
 - 2026-12-14 11:55 Kuwait · daily review: 06-cafe-stamp-card 233 views/7.5 s (extra AI-DM reel 123/6.3 s; nails now 568/10.6 s); lesson: count lost jobs/bookings in frame 1, not a slow drift, one reel per evening; today's reel changed: yes (07-electrician-page-3 hook → "He lost four jobs this week." + jobs-lost counter 1→4).
