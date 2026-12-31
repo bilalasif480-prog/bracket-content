@@ -63,6 +63,7 @@ Status: `queued` → `running` → `done` | `blocked` | `needs-approval`
 | T-20261111-01 | rental-app | research | Research how rental apps (tenant applications with salary/doc upload, owner listings) structure every screen | `clients/rental-app/research/screens.md` — 44 screens, 26 sources | 2026-11-11 |
 
 ## Log
+- 2026-12-31 12:26 UK · pm · engagement: 2 comments (#144, #145, new Leigh/Atherton prospects), all prospects with a checked problem (no website, booking only by DM). #142 waits to 2 Jan (closed). No warnings, no replies asking for help. Both ready for a first DM from Sat 2 Jan (1 Jan already has 9 due).
 - 2026-12-31 14:20 Kuwait · support: site check 2026-12-31: 30 pages, 0 problems (3 old small notes open), clicks n/a, users n/a, enquiries n/a (numbers skipped, Mac offline); certificate 55 days left
 - 2026-12-30 12:28 UK · pm · engagement: 5 comments (#138, #139, #140, #141, #143), all prospects with a checked problem (no website, booking only by DM or phone); #142 waits to 2 Jan (closed). No warnings, no replies asking for help. All five ready for a first DM from Thu 31 Dec.
 - 2026-12-30 14:55 Kuwait · salesman: forum: 0 replies, 0 answered (no thread from 27 to 30 Dec fit our services; nothing blocked).
