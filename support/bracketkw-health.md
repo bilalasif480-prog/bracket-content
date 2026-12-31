@@ -4,6 +4,42 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2026-12-31 (Thu, 14:01 Kuwait)
+
+**Verdict: PASS, nothing broken.** No site problems. The 3 small notes from last time are still open (none of them breaks anything). **Numbers skipped, Mac offline** (Claude in Chrome could not be reached, so Search Console and GA4 were not read this run; last numbers are in the 29 Dec run below).
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap incl. /ai-agent/, + /thanks) | PASS | All 200 at 390 and 1366. Load 0.21–0.89 s; homepage 1.5 s, /ai-agent/ 1.4 s at 390 |
+| Horizontal overflow | PASS | 0 px on every page, both widths |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | 14 screenshots looked at (homepage, /services, /cafes, /ai-agent/, /articles, /contact at 1366; /services, /cafes, /articles, /contact, homepage at 390; open mobile menu; AI demo reply; contact form error state), all fine apart from note 1 |
+| One H1 per page | PASS | Exactly 1 on all 30 |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling |
+| Console errors | PASS | 0 on every page, both widths. One aborted `blob:` request on /work at 390 (the old harmless video note, nothing visible) |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 42 unique internal links, all 200 |
+| Mobile menu | PASS | Opens (aria-expanded true) and closes (false) at 390 |
+| HTTPS certificate | PASS | Newest public certificate for bracketkw.com + *.bracketkw.com (Cert Spotter logs): 26 Nov 2026 to 24 Feb 2027, **55 days left**, not revoked |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP (frame-ancestors 'none'), HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10am–6pm, Sat 9am–4pm, closed Sun/Mon) and offered a booking; chat-demo.php 200; no console errors |
+| Contact form endpoint | PASS | In the page, a bad email + empty fields is stopped in the browser (name, email, "What do you need?" and message marked invalid, nothing sent). Direct call with a bad email, empty fields and a normal fill time: HTTP 422 "Please add your name." No real enquiry or email sent |
+| Content vs business/bracket.md | PASS (old notes 2, 3) | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. Only number on the site is +965 6775 8182; old number on no page. No "studio/agency/software house", no KD/$, no placeholder text |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: still on /cafes, /articles, /services and the homepage intro (pieces over a few words). Still readable. Suggest keeping the pieces out of the text column (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. **From 27 Dec: /services intro still says "My main service is websites for UK small businesses…"** while the homepage and profile lead with AI agents. Suggest rewording to lead with AI agents (needs Bilal's yes).
+
+### Numbers
+Skipped this run: Mac offline (Chrome extension not reachable). Last numbers (29 Dec run): Google 7 days 0 clicks, 12 impressions; 24 pages indexed; GA4 22–28 Dec 2 users; 0 enquiries.
+
+---
+
 ## Run 2026-12-29 (Tue, 10:23 Kuwait)
 
 **Verdict: PASS, nothing broken.** No site problems. The 3 small notes from last time are still open (none of them breaks anything). Good news from Google: **24 pages are now indexed (was 13)**, including all the articles and /ai-agent/. Visits are still very low (GA4 22–28 Dec: 2 users, 1 of them in Kuwait) and still 0 enquiries.
