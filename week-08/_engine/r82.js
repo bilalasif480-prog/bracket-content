@@ -100,8 +100,8 @@ function story(t) {
   let inner = `<rect x="522" y="404" width="496" height="104" fill="${INK}"/>` + W.T('Messages', 548, 470, 40, '#fff', { a: 'start' }) + E.timeTag(940, 470, `${hh}:${String(mm).padStart(2, '0')}`, PEACH, 30);
   MSG.forEach((m, i) => {
     const a = D.stagger(STORY + .15, i, .14), k = seg(t, a, a + .25), y = 530 + i * 122;
-    inner += E.rise(k, `<rect x="540" y="${y}" width="460" height="106" rx="18" fill="${PAPER}"/><circle cx="584" cy="${y + 53}" r="26" fill="${[RED, PEACH, GREY, INK, MUTE, RED][i]}"/>` + W.T(m, 624, y + 48, 30, INK, { a: 'start', ls: 0 }) +
-      `<rect x="624" y="${y + 62}" width="132" height="34" rx="17" fill="${RED}" opacity="${f(seg(t, a + .2, a + .35))}"/>` + W.T('No reply', 690, y + 87, 22, '#fff', { ls: 0, op: seg(t, a + .2, a + .35) }), 40);
+    inner += E.rise(k, `<rect x="540" y="${y}" width="460" height="106" rx="18" fill="${PAPER}"/><circle cx="584" cy="${y + 53}" r="26" fill="${[RED, PEACH, GREY, INK, MUTE, RED][i]}"/>` + W.T(m, 624, y + 44, 33, INK, { a: 'start', ls: 0 }) +
+      `<rect x="624" y="${y + 56}" width="176" height="44" rx="22" fill="${RED}" opacity="${f(seg(t, a + .2, a + .35))}"/>` + W.T('No reply', 712, y + 88, 30, '#fff', { ls: 0, op: seg(t, a + .2, a + .35) }), 40);
   });
   const py = 260 * (1 - eo(seg(t, STORY, STORY + .4)));
   sc += `<g transform="translate(0 ${f(py)})">` + W.phone(500, 340, 540, 1180, inner, { demo: false }) + `</g>`;
