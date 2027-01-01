@@ -47,15 +47,18 @@ function hisVan(t, n, last) {
   let s = E.van(780, 1700, PAPER, 'YOUR LOCKS', t, { s: 1.1, lc: INK, dir: 1 });
   return s;
 }
-function doorPerson(t, i, L) {
+function doorPerson(t, i, L, part = 'all') {
   const a = L - .5, lt = t - a; if (lt < 0) return '';
   const x = DX[i];
+  if (part === 'card' && t > L + .5) return '';
   if (t > L + .5) return W.T('✓', x, 760, 70, '#fff') + `<rect x="${x - 70}" y="700" width="140" height="70" rx="20" fill="${RED}"/>` + W.T('Other one', x, 746, 26, '#fff', { ls: 0 });
-  let s = Ch.person(x, 1060, t + i, { ...CUS[i], pose: 'phoneIdle', mood: t < L ? 'tired' : 'grumpy', s: .7, acc: { phone: '#fff' } });
+  let s = part === 'card' ? '' : Ch.person(x, 1060, t + i, { ...CUS[i], pose: 'phoneIdle', mood: t < L ? 'tired' : 'grumpy', s: .7, acc: { phone: '#fff' } });
+  if (part === 'person') return s;
   const k = clamp(lt / .18), gone = t >= L;
-  s += `<g opacity="${f(t > L + .35 ? 1 - seg(t, L + .35, L + .5) : k)}" transform="translate(${f(clamp(x, 200, 880))} ${i % 2 ? 640 : 500})"><rect x="-190" y="-80" width="380" height="140" rx="24" fill="#fff" stroke="${INK}" stroke-width="6"/>`;
-  s += gone ? W.T('✕ Called someone else', 0, 8, 32, RED, { ls: -.5 })
-    : W.T('Your Locks', -166, -22, 34, INK, { a: 'start', ls: 0 }) + E.stars(56, -34, 3, 13) + W.T('3 old reviews', -166, 32, 32, RED, { a: 'start', ls: 0 });
+  // item 30 (1 Jan 2027): the cause must read at a glance on a phone: cards 540x176, text 44-46 px, "Called someone else" white on red
+  s += `<g opacity="${f(t > L + .35 ? 1 - seg(t, L + .35, L + .5) : k)}" transform="translate(${f(clamp(x, 290, 790))} ${i % 2 ? 690 : 490})"><rect x="-270" y="-88" width="540" height="176" rx="26" fill="${gone ? RED : '#fff'}" stroke="${INK}" stroke-width="6"/>`;
+  s += gone ? W.T('✕ Called someone else', 0, 14, 44, '#fff', { ls: -.5 })
+    : W.T('Your Locks', -236, -20, 46, INK, { a: 'start', ls: 0 }) + E.stars(90, -36, 3, 17) + W.T('3 old reviews', -236, 50, 46, RED, { a: 'start', ls: 0 });
   return s + `</g>`;
 }
 // the other locksmith's red van, driving past to the door just lost
@@ -69,8 +72,10 @@ function otherVan(t) {
 function hook(t) {
   const [n, last] = Z.count(t, LOST);
   let sc = street(t);
-  LOST.forEach((L, i) => sc += doorPerson(t, i, L));
-  sc += otherVan(t) + hisVan(t, n, last);
+  LOST.forEach((L, i) => sc += doorPerson(t, i, L, 'person'));
+  sc += otherVan(t);
+  LOST.forEach((L, i) => sc += doorPerson(t, i, L, 'card')); // cards over every person and van (1 Jan 2027)
+  sc += hisVan(t, n, last);
   // him, big, by his van, looking at a silent phone; head turns as each van goes past
   const look = last == null ? 0 : D.settle(t, last + .2, 9, 1.8, 3.5);
   sc += Ch.person(270, 2010, t, { ...owner, pose: 'phoneIdle', mood: n < 2 ? 'sad' : 'shock', s: 2.05, headTilt: -4 + look, acc: { ...owner.acc, phone: '#3a3735' }, sweat: n > 2 });
@@ -90,11 +95,11 @@ function story(t) {
   // his listing
   const k1 = seg(t, STORY + .15, STORY + .4);
   inner += E.rise(k1, `<rect x="494" y="548" width="496" height="300" rx="22" fill="${PAPER}" stroke="${lt > 1.2 ? MUTE : INK}" stroke-width="5"/>` + W.T('Your Locks', 520, 610, 42, INK, { a: 'start', ls: -.5 }) + E.stars(534, 660, 3, 20) +
-    W.T('3 reviews', 800, 672, 30, GREY, { a: 'start', ls: 0 }) + W.T('Last one: 2 years ago', 520, 730, 32, RED, { a: 'start', ls: 0 }) + W.T('No replies', 520, 790, 32, RED, { a: 'start', ls: 0 }), 40);
+    W.T('3 reviews', 800, 672, 30, GREY, { a: 'start', ls: 0 }) + W.T('Last one: 2 years ago', 520, 734, 38, RED, { a: 'start', ls: 0 }) + W.T('No replies', 520, 798, 38, RED, { a: 'start', ls: 0 }), 40);
   // the other listing
   const k2 = seg(t, STORY + .75, STORY + 1.0);
   inner += E.rise(k2, `<rect x="494" y="872" width="496" height="300" rx="22" fill="#fff" stroke="${INK}" stroke-width="5"/>` + W.T('Locks Nearby', 520, 934, 42, INK, { a: 'start', ls: -.5 }) + E.stars(534, 984, 5, 20) +
-    W.T('New reviews this week', 520, 1050, 30, GREEN, { a: 'start', ls: 0 }) + W.T('Owner replies ✓', 520, 1104, 30, GREEN, { a: 'start', ls: 0 }) +
+    W.T('New reviews this week', 520, 1050, 34, GREEN, { a: 'start', ls: 0 }) + W.T('Owner replies ✓', 520, 1104, 34, GREEN, { a: 'start', ls: 0 }) +
     `<rect x="800" y="1100" width="170" height="56" rx="28" fill="${lt > 2.0 ? GREEN : INK}"/>` + W.T(lt > 2.0 ? 'Calling' : 'Call', 885, 1139, 30, '#fff', { ls: 0 }), 40);
   const py = 260 * (1 - eo(seg(t, STORY, STORY + .4)));
   sc += `<g transform="translate(0 ${f(py)})">` + W.phone(450, 350, 584, 900, inner, { demo: false }) + `</g>`;
