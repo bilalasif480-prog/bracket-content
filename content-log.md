@@ -120,3 +120,11 @@ Used topics (don't repeat the same angle within 6 weeks):
 - 02 Thu 31: "He lost six bookings today. Clippers in both hands." (WINNER REMAKE of 4 Dec salon hands full; AI agent instant reply + booking; barber, New Year's Eve; Comment REPLY; rows 11, 80, 97, 109)
 - 03 Sat 2: "He lost five customers today. They read his reviews." (SEO: automatic review requests + replies; locksmith; Comment REVIEWS; rows 92, 93, 94)
 - 04 Mon 4: "He lost three lessons this morning." (WINNER REMAKE of 12 Dec nails no-shows; AI agent reminders + waiting list; driving instructor; Comment REMIND; rows 95, 96, 60)
+
+## Week 9 (5 – 11 Jan 2027), files in week-09/ (instamake via PM, built 1 Jan; 4 reels, 15 s, Tue/Thu/Sat/Mon 21:00 Kuwait, IG + FB + YouTube Shorts, 2 winner remakes; 2 carousels 13:00 Kuwait)
+- C1 Tue 5 13:00 carousel: "No website? They'll book someone else." (5 things customers check before they call; Comment SITE; rows 113, 124, 115)
+- 01 Tue 5: "He lost six customers today. No website." (Website with services + Book button; mobile car valeter; Comment SITE; rows 113, 124, 115, 41)
+- C2 Thu 7 13:00 carousel: "Closed at six? Your messages aren't." (5 ways no message goes unanswered; Comment REPLY; rows 122, 11, 76)
+- 02 Thu 7: "11 p.m. Three owners. Nine customers lost." (WINNER REMAKE of 5 Dec "11 pm"; AI agent answers and books after hours; tattoo artist, dog walker, florist; Comment REPLY; rows 122, 11, 76, 53)
+- 03 Sat 9: "He lost eight customers tonight. The map sent them next door." (SEO: map listing set up and kept right; fish and chip shop; Comment MAP; rows 118, 119, 5, 127)
+- 04 Mon 11: "She lost three clients this morning. None of them came." (WINNER REMAKE of 12 Dec nails no-shows; AI agent reminders + waiting list; lash technician; Comment REMIND; rows 116, 117, 60, 29)

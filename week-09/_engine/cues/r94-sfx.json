@@ -1,0 +1,175 @@
+{
+"dur": 15.0,
+"cues": [
+{
+"t": 0.05,
+"s": "click",
+"for": "board"
+},
+{
+"t": 0.35,
+"s": "tick",
+"for": "time passes"
+},
+{
+"t": 0.75,
+"s": "thud",
+"for": "NO SHOW"
+},
+{
+"t": 1.2,
+"s": "tick",
+"for": "time passes"
+},
+{
+"t": 1.6,
+"s": "thud",
+"for": "NO SHOW"
+},
+{
+"t": 2.05,
+"s": "tick",
+"for": "time passes"
+},
+{
+"t": 2.45,
+"s": "hit",
+"for": "NO SHOW 3"
+},
+{
+"t": 2.85,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 3.05,
+"s": "slide",
+"for": "phone up"
+},
+{
+"t": 3.15,
+"s": "pop",
+"for": "texts"
+},
+{
+"t": 3.53,
+"s": "pop",
+"for": "texts"
+},
+{
+"t": 3.91,
+"s": "pop",
+"for": "texts"
+},
+{
+"t": 4.9,
+"s": "thud",
+"for": "facepalm"
+},
+{
+"t": 5.8,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 6.13,
+"s": "paper",
+"for": "sticky notes"
+},
+{
+"t": 6.35,
+"s": "paper",
+"for": "sticky notes"
+},
+{
+"t": 6.57,
+"s": "paper",
+"for": "sticky notes"
+},
+{
+"t": 6.79,
+"s": "paper",
+"for": "sticky notes"
+},
+{
+"t": 7.0,
+"s": "hit",
+"for": "no reminder"
+},
+{
+"t": 7.65,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 7.9,
+"s": "thud",
+"for": "EMPTY"
+},
+{
+"t": 8.04,
+"s": "thud",
+"for": "EMPTY"
+},
+{
+"t": 8.18,
+"s": "thud",
+"for": "EMPTY"
+},
+{
+"t": 9.35,
+"s": "whoosh-big",
+"for": "wipe to fix"
+},
+{
+"t": 9.52,
+"s": "air",
+"for": "reminders fly"
+},
+{
+"t": 9.62,
+"s": "air",
+"for": "reminders fly"
+},
+{
+"t": 9.72,
+"s": "air",
+"for": "reminders fly"
+},
+{
+"t": 10.35,
+"s": "chime",
+"for": "YES"
+},
+{
+"t": 10.75,
+"s": "chime",
+"for": "YES"
+},
+{
+"t": 11.05,
+"s": "click",
+"for": "cant"
+},
+{
+"t": 11.45,
+"s": "pop",
+"for": "waiting list"
+},
+{
+"t": 11.75,
+"s": "chime",
+"for": "3/3"
+},
+{
+"t": 12.55,
+"s": "whoosh",
+"for": "end card"
+},
+{
+"t": 12.75,
+"s": "pop",
+"for": "CTA pill"
+}
+]
+}

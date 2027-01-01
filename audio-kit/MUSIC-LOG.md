@@ -97,3 +97,7 @@ week-05 (built 5 Dec 2026, illustrated rehook stories, one a day 8–14 Dec)
 | 2026-12-18 | week-07 02-dog-groomer-christmas-no-shows | ambient | 9702 |
 | 2026-12-18 | week-07 03-garage-no-prices | lofi | 9703 |
 | 2026-12-18 | week-07 04-personal-trainer-11pm | piano | 9704 |
+| 2027-01-01 | week-09 01-valeter-no-website | pluck | 9901 |
+| 2027-01-01 | week-09 02-three-owners-11pm-replies | ambient | 9902 |
+| 2027-01-01 | week-09 03-chippy-not-on-map | lofi | 9903 |
+| 2027-01-01 | week-09 04-lash-tech-no-shows | piano | 9904 |

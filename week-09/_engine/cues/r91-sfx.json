@@ -1,0 +1,210 @@
+{
+"dur": 15.0,
+"cues": [
+{
+"t": 0.05,
+"s": "click",
+"for": "phone lights"
+},
+{
+"t": 0.13,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 0.45,
+"s": "thud",
+"for": "booked elsewhere"
+},
+{
+"t": 0.58,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 0.9,
+"s": "thud",
+"for": "booked elsewhere"
+},
+{
+"t": 1.03,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 1.35,
+"s": "thud",
+"for": "booked elsewhere"
+},
+{
+"t": 1.48,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 1.8,
+"s": "thud",
+"for": "booked elsewhere"
+},
+{
+"t": 1.93,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 2.25,
+"s": "thud",
+"for": "booked elsewhere"
+},
+{
+"t": 2.38,
+"s": "tap",
+"for": "tap Book online"
+},
+{
+"t": 2.7,
+"s": "hit",
+"for": "6th lost"
+},
+{
+"t": 2.85,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 3.05,
+"s": "slide",
+"for": "old page rises"
+},
+{
+"t": 3.5,
+"s": "paper",
+"for": "cobweb"
+},
+{
+"t": 3.5,
+"s": "pop",
+"for": "last post"
+},
+{
+"t": 3.88,
+"s": "knock",
+"for": "no prices/times/book"
+},
+{
+"t": 4.26,
+"s": "knock",
+"for": "no prices/times/book"
+},
+{
+"t": 4.4,
+"s": "thud",
+"for": "shock"
+},
+{
+"t": 5.8,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 6.0,
+"s": "slide",
+"for": "phone in"
+},
+{
+"t": 6.5,
+"s": "tap",
+"for": "tap book"
+},
+{
+"t": 6.75,
+"s": "chime",
+"for": "booked other"
+},
+{
+"t": 6.85,
+"s": "thud",
+"for": "not with him"
+},
+{
+"t": 7.65,
+"s": "whoosh",
+"for": "wipe"
+},
+{
+"t": 7.9,
+"s": "thud",
+"for": "LOST stamps"
+},
+{
+"t": 8.14,
+"s": "thud",
+"for": "LOST stamps"
+},
+{
+"t": 8.38,
+"s": "thud",
+"for": "LOST stamps"
+},
+{
+"t": 8.62,
+"s": "hit",
+"for": "LOST 6"
+},
+{
+"t": 9.35,
+"s": "whoosh-big",
+"for": "wipe to fix"
+},
+{
+"t": 9.55,
+"s": "slide",
+"for": "phone up"
+},
+{
+"t": 10.1,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 10.45,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 10.8,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 11.15,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 11.5,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 11.85,
+"s": "pop",
+"for": "booked"
+},
+{
+"t": 11.86,
+"s": "chime",
+"for": "6 booked"
+},
+{
+"t": 12.55,
+"s": "whoosh",
+"for": "end card"
+},
+{
+"t": 12.75,
+"s": "pop",
+"for": "CTA pill"
+}
+]
+}
