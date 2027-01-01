@@ -70,3 +70,6 @@ Tomorrow's locksmith (Sat 2 Jan, I5qnJTG2zz8) and Monday's driving instructor (J
 ### Repeat / drop
 - **Repeat:** "lost N customers today" + a rival they go to ("to the café opposite", "the map sent them next door"); owner big in a bright, full frame through the ~6 s turn; big readable cause cards from frame 0; the "several owners, same loss" frame of the 5 Dec winner; 15 s; YouTube Short + Facebook for every reel.
 - **Drop:** a dark or new-room scene at the ~6 s turn with the owner small; technical causes shown small (loading spinners, PDF sizes); money-only and one-trade hooks (PAY, GIFT, garage PRICE); carousels as a reach tool.
+
+### Evening check Fri 1 Jan 2027 21:13 Kuwait (API)
+Followers 6 (=). IG reels (views / reach / avg watch): barber REPLY 31 Dec 137 / 117 / 7.1 s (24 h); café MENU 29 Dec 179 / 169 / 6.4 s (72 h, weak hook); trainer REPLY 28 Dec 10 / 9 / 5.8 s; garage PRICE 26 Dec 117 / 110 / 4.8 s. Likes 0, comments 0, saves 0, shares 0 on all. Carousels 31 Dec + 29 Dec: 0 reach. FB reels (22–31 Dec): 0 comments. CTA comments: 0.
