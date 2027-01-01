@@ -129,39 +129,42 @@ Distilled from the reels above (visual hooks) and turned into Bracket formulas. 
 
 ---
 
-## Bracket's own results (instapulse, updated Fri 25 Dec 2026, Meta Graph API + YouTube Data API)
-Judged mainly on average watch time (winners 10–12 s) and views. Full table: `analytics/week-07.md` (Friday report). Bilal's target (23 Dec): 1,000+ views and 10 s+ on every reel.
+## Bracket's own results (instapulse, updated Fri 1 Jan 2027, Meta Graph API + YouTube Data API)
+Judged mainly on average watch time (winners 10–12 s) and views. Full table: `analytics/week-08.md` (Friday report). Bilal's target (23 Dec): 1,000+ views and 10 s+ on every reel.
 
 ### Worked
 - "She lost five bookings today. With her hands full of hair dye." (salon, REPLY, 4 Dec): 1,711 views, 10.3 s.
-- "Eleven p.m. Three new customers. All three missed." (REPLY, 5 Dec): 1,581 views, 10.1 s.
+- "Eleven p.m. Three new customers. All three missed." (REPLY, 5 Dec, three businesses at once): 1,581 views, 10.1 s.
 - "Saturday, 10 a.m. Her best slot… empty. Again." (nails no-shows, REMIND, 12 Dec): 568 views, 10.5 s.
 - "Lost 3 customers. Asleep." (1 Dec): 252 views, 11.7 s · "Lost by one button." (1 Dec): 145, 10.8 s.
-- Pattern: a counted loss of bookings/customers TODAY from missed messages, slow replies or no-shows; the owner busy or asleep, big on screen; "booked the place next door".
+- Pattern: a counted loss of bookings/customers TODAY from missed messages, slow replies or no-shows; the owner busy or asleep, big on screen; "booked the place next door". Nothing new has reached this group since 12 Dec.
 
 ### Average
-- "She lost nine customers today. To the café opposite." (café reviews, 18 Dec): 355 IG views, 8.5 s; **1,059 on YouTube**. Owner big and worried, loss you watch (chalk board 1→9).
-- "He lost nine customers today. None of them found him." (bike shop MAP, 20 Dec): 132 IG, **8.7 s** (best hold since 12 Dec); **780 on YouTube**. Owner kept big on screen 0–6 s.
+- "She lost nine customers today. To the café opposite." (café reviews, 18 Dec): 355 IG, 8.5 s; **1,059 on YouTube**. Owner big and worried, loss you watch (chalk board 1→9).
+- "He lost nine customers today. None of them found him." (bike shop MAP, 20 Dec): 132 IG, **8.7 s**; **780 on YouTube**. Owner kept big 0–6 s.
+- "He lost six bookings today. Clippers in both hands." (barber REPLY remake, 31 Dec): 137 IG, **7.1 s** at 0.9 d (best hold since 20 Dec; New Year's Eve). Big readable hook cards and 3–6 s inbox; people left at the dark ~6 s turn.
 - "His best regular walked straight past… for three weeks." (café stamp card, 13 Dec): 1,017 views but 7.7 s.
 - "He lost six orders tonight. Both hands on the wok." (takeaway, 11 Dec): 341, 6.5 s.
 - "A new client stood outside her salon…" (Maps, 6 Dec): 223, 7.9 s · "One bad review. Two years old." (7 Dec): 148, 8.2 s.
 
 ### Flopped
-- "Christmas Eve. Three dogs never came." (groomer no-shows remake, 24 Dec, 15 s): 163, 6.9 s at 0.9 d. Owner small in a corner, black band under the scene, cut to a customer at ~5.3 s (items 27, 29).
-- "He did eight jobs this week. He's been paid for three." (window cleaner PAY, 22 Dec): 123, 6.8 s. Money-only trades loss.
-- "He lost four jobs today. Both hands under a sink." (plumber REPLY, 21 Dec): 139, 6.8 s. Owner shrank into a small inset at 3.3 s (item 28).
-- "She lost twelve sales tonight. To the salon next door." (salon GIFT, 19 Dec): 133, 6.6 s (YouTube 553). Money-only, cut to a customer at 3.3 s.
+- "She lost six customers this morning." (café MENU, 29 Dec): 179, 6.4 s. Hook read well; 3–6 s was a small technical loading screen (item 13).
+- "He lost six customers today." (garage PRICE, 26 Dec): 117, **4.8 s** (lowest yet). Cause only in tiny bubbles 0–3 s (item 30); one-trade topic.
+- "Christmas Eve. Three dogs never came." (groomer no-shows remake, 24 Dec): 163, 6.9 s. Owner small, black band, cut to a customer (items 27, 29).
+- "He did eight jobs this week. He's been paid for three." (window cleaner PAY, 22 Dec): 123, 6.8 s. Money-only.
+- "He lost four jobs today. Both hands under a sink." (plumber REPLY, 21 Dec): 139, 6.8 s. Owner shrank into an inset at 3.3 s (item 28).
+- "She lost twelve sales tonight. To the salon next door." (salon GIFT, 19 Dec): 133, 6.6 s (YouTube 553). Money-only.
 - "Twenty people looked at his website today. Nobody called." (decorator, 15 Dec): 117, 5.8 s · "Three people asked her for a quote. She never knew." (florist, 16 Dec): 135, 6.2 s · "Eleven people messaged to book. She answered three." (extra, 13 Dec 23:28): 154, 5.8 s.
 - Older: groomer "dog photos/likes" 108, 6.0 s · bakery cake 132, 6.3 s · "5.2s / No number." 6 · "Booked at 11:48 pm." 16 · cartoon 4.
 
 ### Not shown (near-zero reach: no content verdict)
+- "He lost five clients while he slept." (trainer REPLY remake, 28 Dec): 10 views (YouTube 29).
 - "Five people tried to book him today. All five gave up." (barber MOBILE, 17 Dec): 15 views (Facebook 93, YouTube 50).
-- "He lost four jobs this week." (electrician PAGE, 14 Dec): 13 views.
-- "He lost three customers today. He never knew." (dentist/AI, 10 Dec): 0 views.
-- All four December carousels: 0–1 view each.
+- "He lost four jobs this week." (electrician PAGE, 14 Dec): 13 views · dentist/AI (10 Dec): 0.
+- All eight carousels since 15 Dec: 0–1 view each.
 
-### To try next (week 08, Tue 29 Dec – Mon 4 Jan)
-- Tue 29 · new: café, slow website on a phone: "She lost eight customers this morning. Her menu never loaded." (MENU)
-- Thu 31 · REMAKE (4 Dec salon): hairdresser, New Year's Eve, hands full, messages unanswered: "She lost six bookings today. Hands full on New Year's Eve." (REPLY)
-- Sat 2 Jan · new: locksmith, few old unanswered reviews: "He lost five customers today. They read his reviews first." (REVIEWS)
-- Mon 4 Jan · REMAKE (12 Dec nails): driving instructor, January no-shows: "Monday, 9 a.m. He lost three lessons. Nobody turned up." (REMIND)
+### To try next (week 09, Tue 5 – Mon 11 Jan 2027)
+- Tue 5 · new: mobile car valeter, no website (only an old Facebook page): "He lost six customers today. They searched his name. Nothing." (SITE)
+- Thu 7 · REMAKE (5 Dec "11 pm", three owners at once): tattoo artist, dog walker, florist: "Eleven p.m. Three owners. Nine customers lost." (REPLY)
+- Sat 9 · new: fish and chip shop, not on the map: "He lost eight customers tonight. The map sent them next door." (MAP)
+- Mon 11 · REMAKE (12 Dec nails no-shows): lash technician: "She lost three clients this morning. None of them came." (REMIND)
