@@ -34,7 +34,8 @@ const path = require('path');
   const allSteps = () => page.$$eval('[data-step]', els => [...new Set(els.map(e => +e.dataset.step))].sort((a, b) => a - b));
   let done = 0, uniq = [];
   for (let guard = 0; guard < 40; guard++) {
-    const next = (await allSteps()).find(n => n > done);
+    let next = (await allSteps()).find(n => n > done);
+    if (next === undefined) { await page.waitForTimeout(1500); next = (await allSteps()).find(n => n > done); }
     if (next === undefined) break;
     uniq.push(next);
     for (const el of await page.$$(`[data-step="${next}"]`)) {
