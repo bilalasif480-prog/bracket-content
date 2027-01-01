@@ -19,7 +19,7 @@ Not scheduled in Business Suite (that would post twice). The daily task posts ea
 |---|---|---|---|---|
 | 1 | Tue 29 Dec | 2026-12-29 18:00 | https://youtube.com/shorts/f1ke2xtytyk | scheduled, uploaded 29 Dec by the daily review (big readable "Loading menu…"/"Gave up" bubbles, dark end card); old 9zoB1yfAtGI set to Private (unscheduled) in Studio |
 | 2 | Thu 31 Dec | 2026-12-31 18:00 | https://youtube.com/shorts/28RgRSo9HG0 | scheduled, uploaded 31 Dec by the daily review (3–6 s inbox rows 33 px, "No reply" tags 30 px); old IojW97AXG_I set to Private (unscheduled) in Studio, earlier YOrjwKktUdg Private |
-| 3 | Sat 2 Jan | 2027-01-02 18:00 | https://youtube.com/shorts/I5qnJTG2zz8 | scheduled, uploaded 1 Jan by the daily review (hook cards 44–46 px, "Called someone else" white on red, drawn over the people; listing lines 34–38 px); old HjKztnWRKr8 to be set Private (see TASKBOARD 1 Jan) |
+| 3 | Sat 2 Jan | 2027-01-02 18:00 | https://youtube.com/shorts/I5qnJTG2zz8 | scheduled, uploaded 1 Jan by the daily review (hook cards 44–46 px, "Called someone else" white on red, drawn over the people; listing lines 34–38 px); old HjKztnWRKr8 set to Private (unscheduled) in Studio, checked by API |
 | 4 | Mon 4 Jan | 2027-01-04 18:00 | https://youtube.com/shorts/JrtMDHqK6XA | scheduled, uploaded 25 Dec by the weekly run |
 
 ## Posted (filled in by the daily posting task)
