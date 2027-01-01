@@ -4,6 +4,54 @@ Owned by `bracket-support` (scheduled check every two days, Bilal 13 Dec 2026). 
 
 ---
 
+## Run 2027-01-01 (Fri, 15:44 Kuwait)
+
+**Verdict: PASS, nothing broken.** No site problems. The 3 small notes are still open (none breaks anything). Good news: **Google now has 29 pages indexed (was 24)**, and GA4 shows **1 key event (enquiry) in the last 7 days**, the first one since checks began: the "Message sent" page was viewed once (visitors this week were from India and Kuwait, so it may be a real lead or a test by Bilal; check the hello@ inbox).
+
+How it was checked: cloud only (Playwright Chromium + curl), 4+ s between requests, each page loaded once per viewport (390 px phone, 1366 px desktop), each unique internal link fetched once. No firewall block, no 403/406/429. Numbers read in Chrome on Bilal's Mac (Search Console + GA4, read-only, own tab, closed after); bracketkw.com was never opened in Chrome.
+
+| Area | Result | Notes |
+|---|---|---|
+| Pages up (30: 29 in sitemap incl. /ai-agent/, + /thanks) | PASS | All 200 at 390 and 1366. Load 0.18–0.82 s; homepage 1.7 s at 390, 1.1 s at 1366 |
+| Horizontal overflow | PASS | 0 px on every page, both widths |
+| Clipped / overlapping text | PASS (old cosmetic note 1) | Screenshots looked at: homepage, /services, /contact (with form error state) at 1366; homepage, open mobile menu, AI demo reply at 390. All fine apart from note 1 |
+| One H1 per page | PASS | Exactly 1 on all 30 |
+| Title + meta description | PASS | Present on all 30 |
+| Images (incl. /media/articles/*.webp) | PASS | 0 broken on any page after scrolling |
+| Console errors | PASS | 0 on every page, both widths. One aborted `blob:` request on /work at 390 (the old harmless video note, nothing visible) |
+| JSON-LD | PASS | Parses on all 29 sitemap pages; /thanks has none (fine) |
+| Internal links / buttons | PASS | 42 unique internal links, all 200 |
+| Mobile menu | PASS | Opens (aria-expanded true) and closes (false) at 390 |
+| HTTPS certificate | PASS | Newest public certificate for bracketkw.com + *.bracketkw.com (Cert Spotter logs, Let's Encrypt): 26 Nov 2026 to 24 Feb 2027, **54 days left**, not revoked. (The cloud's own proxy shows its own short certificate; ignored) |
+| http → https | PASS | 301 to https://bracketkw.com/ |
+| Security headers | PASS | CSP, HSTS 1 year + subdomains, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy |
+| robots.txt + sitemap.xml | PASS | Both 200; sitemap has 29 URLs |
+| AI agent demo (/ai-agent/) | PASS | "What are your opening hours?" answered with the demo salon's hours (Tue–Fri 10am–6pm, Sat 9am–4pm, closed Sun/Mon) and offered a booking; chat-demo.php 200; no console errors |
+| Contact form endpoint | PASS | In the page, a bad email + empty fields is stopped in the browser (name, email, "What do you need?" and message marked invalid, nothing sent). Direct call with a bad email, empty fields and a normal fill time: HTTP 422 "Please add your name." Calls with a wrong fill time got the silent fake OK (bot trap, as designed). No real enquiry or email sent |
+| Content vs business/bracket.md | PASS (old notes 2, 3) | Headline "Your business, answering itself.", AI agents first. Prices on site £655, £43, £875, £109, £3,995, £325, £215, £490 all match the profile. Only number on the site is +965 6775 8182; old number on no page. No "studio/agency/software house", no founding offer, no placeholder text |
+
+### Notes (not broken, still open)
+1. **Cosmetic, from 17 Dec: floating 3D bracket pieces drift over text on desktop (1366)**: still over the homepage intro ("My AI agents…") and the /contact headline. Still readable. Suggest keeping the pieces out of the text column (needs Bilal's yes).
+2. **From 15 Dec: header menu still has no "AI agents" item** (Websites, Services, How I work, Work, Articles, Contact), while the homepage leads with AI agents. Suggest adding "AI agents" first.
+3. **From 27 Dec: /services intro still says "My main service is websites for UK small businesses…"** while the homepage and profile lead with AI agents. Suggest rewording to lead with AI agents (needs Bilal's yes).
+4. **New: 1 enquiry (GA4 key event) in the last 7 days.** Check the hello@bracketkw.com inbox and answer it if it's a real lead.
+
+### Numbers
+| | Last 7 days | Last 28 days | Change since 29 Dec |
+|---|---|---|---|
+| Google clicks | 0 | 0 | 28 d: 1 → 0 (the old click dropped out) |
+| Google impressions | 11 | 72 | 7 d: 12 → 11, 28 d: same |
+| Average position | 11.3 | 34.3 | |
+| Pages indexed | 29 | | 24 → 29; not indexed 12 (6 redirects, 3 noindex on purpose, 2 canonical alternates, 1 "Discovered, not indexed"; was 5) |
+| GA4 active users | 2 (India 1, Kuwait 1) | 8 | same |
+| GA4 views | 7 | 63 | |
+| GA4 sessions by source | Organic Search 3, Direct 1 | | |
+| Enquiries (key events) | **1** | 1 | 0 → 1 |
+
+Top Google queries (28 d): "online reservations for cafés" 16 impressions, "online café bookings" 5, "ai assistant for booking on instagram" 4, "which sites should i get listed on to show up in chatgpt answers?" 3. GA4 only counts people who press Accept.
+
+---
+
 ## Run 2026-12-31 (Thu, 14:01 Kuwait)
 
 **Verdict: PASS, nothing broken.** No site problems. The 3 small notes from last time are still open (none of them breaks anything). **Numbers skipped, Mac offline** (Claude in Chrome could not be reached, so Search Console and GA4 were not read this run; last numbers are in the 29 Dec run below).
