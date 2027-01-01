@@ -1,5 +1,18 @@
-# Website facts (research agent) · updated Fri 25 Dec 2026
+# Website facts (research agent) · updated Fri 1 Jan 2027
 
+Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud with a plain HTTP fetch (read-only, one load per page, 8 s apart; nothing submitted, chat not used; no firewall block). Pages read: all 29 in sitemap.xml plus llms.txt, /demo-cafe and /careers (32 in all); **all 32 returned 200**. **Every page's server "last-modified" is now Sat 26 Dec 2026, 15:10 GMT** (was 13 Dec): the whole site was re-uploaded on 26 Dec, the day the phone number changed. sitemap.xml itself is still dated 13 Dec and still lists 29 pages.
+
+## Changed since last week (25 Dec → 1 Jan)
+- **New WhatsApp number everywhere (26 Dec):** +965 6775 8182 (wa.me/96567758182) is on all 32 pages and in llms.txt; the old +965 9949 4186 is on **no page**. Matches CLAUDE.md and profile §1.
+- Nothing else changed that an agent might quote: same pages and titles, same services, same "from" prices (websites £655, apps £3,995, AI agents £875 setup + £109/month, local SEO £325/month, GEO £215/month or £490/month with SEO, care plan £43/month), same offers, payment methods (bank transfer or PayPal), process and contact routes. hello@bracketkw.com is still the only email (126 mentions). The founding offer is only in hidden HTML comments ("FOUNDING-OFFER-PAUSED", 30 pages), never on screen.
+- Still as before: header menu has no "AI agents" item; /services still opens "My main service is websites for UK small businesses…" while the homepage leads with AI agents; llms.txt still says "Main service: websites" and lists only the 5 older guides; /careers and /demo-cafe still outside the sitemap. (For the PM; site changes need Bilal's yes.)
+
+## PROFILE NEEDS UPDATE (still open; research doesn't edit the profile)
+`business/bracket.md` already has the new phone number (26 Dec). Still open from earlier weeks: (1) email bracketkw@gmail.com → hello@bracketkw.com (§1); (2) "Not deployed yet" (§1, §8) though live since 1 Dec; (3) hosting in the client's own name, paid by the client; (4) care plan excludes text/photo changes (quoted separately); (5) the site states only "bank transfer or PayPal", not the 50/20/30 split; (6) the Terms page; (7) website AI chat, Microsoft Clarity after consent, the four AI-agent names; (8) old reel lines (§2 end card "Comment START", §10 START keyword, 20:00 posting, cartoon style, prices in reels) contradict CLAUDE.md; (9) homepage "WhatsApp agent" card; (10) /ai-agent/ "Example Salon" demo; (11) llms.txt behind the homepage (site change, needs Bilal's yes). Details in the 18 Dec section below.
+
+---
+
+# Previous check · Fri 25 Dec 2026 (kept for reference)
 Source: the LIVE site https://bracketkw.com, read as a visitor from the cloud (read-only, one load per page, 8 s apart; nothing submitted, chat not used). Pages read: all 29 in sitemap.xml plus llms.txt, /demo-cafe and /careers; **all 32 returned 200**. Every page's server "last-modified" is still **Sun 13 Dec 2026** (09:03 GMT pages, 11:21 GMT articles and sitemap, 07:56 GMT llms.txt). **No changes on the site since 13 Dec** (second week running). Prices checked on the pages again: websites from £655, apps from £3,995, AI agents £875 setup + £109/month, local SEO from £325/month, GEO from £215/month or £490/month with SEO, care plan £43/month: all unchanged. hello@bracketkw.com is the only email on the site (126 mentions). The founding offer appears only inside hidden HTML comments ("FOUNDING-OFFER-PAUSED"), never on screen.
 
 ## Changed since last week (18 Dec → 25 Dec)
