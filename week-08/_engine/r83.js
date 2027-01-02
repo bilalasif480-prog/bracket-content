@@ -119,25 +119,30 @@ function story(t) {
   return s;
 }
 
-// ---------- 5.95–7.8 TURN: the other van pulls up; she's let in ----------
+// ---------- 5.95–7.8 TURN: the other van pulls up at her door; she's let in; he stays big, watching it happen ----------
+// 2 Jan daily review: was a cut to her door with him small in a circle inset (items 27/28); now he stays big in frame.
 function turn(t) {
   const lt = t - TURN;
   let sc = `<rect width="1080" height="1920" fill="${PALE}"/>`;
-  // her door, big
-  sc += `<rect x="300" y="380" width="700" height="1080" fill="${PAPER}" stroke="${INK}" stroke-width="7"/><rect x="480" y="620" width="340" height="840" rx="10" fill="${RED}" stroke="${INK}" stroke-width="7"/>`;
+  // her house across the road, right side
+  sc += `<rect x="470" y="380" width="610" height="1040" fill="${PAPER}" stroke="${INK}" stroke-width="7"/><rect x="500" y="640" width="150" height="150" fill="${GREY}" stroke="${INK}" stroke-width="5"/>`;
+  sc += `<rect x="700" y="640" width="220" height="780" rx="8" fill="${RED}" stroke="${INK}" stroke-width="7"/>`;
   const open = eo(seg(t, TURN + 1.05, TURN + 1.4));
-  sc += `<rect x="490" y="630" width="${f(320 * (1 - .8 * open))}" height="820" fill="${RED}" stroke="${INK}" stroke-width="5"/><circle cx="${f(780 - 256 * open)}" cy="1060" r="14" fill="${PEACH}"/>`;
-  if (open > 0) sc += `<rect x="${f(490 + 320 * (1 - .8 * open))}" y="630" width="${f(320 * .8 * open)}" height="820" fill="#3a3735"/>`;
-  sc += `<rect x="0" y="1460" width="1080" height="460" fill="${INK}"/>`;
-  const vx = 1400 - 760 * eo(seg(t, TURN + .1, TURN + .7));
-  sc += E.van(vx, 1800, RED, 'LOCKS NEARBY', t, { s: .95, dir: -1, moving: lt < .7 });
-  sc += Ch.person(lt > 1.3 ? 650 - 120 * seg(t, TURN + 1.3, TURN + 1.8) : 650, 1460, t, { ...CUS[0], pose: lt > 1.3 ? 'walk' : 'idle', dir: -1, mood: lt > .7 ? 'happy' : 'tired', s: 1.3 });
-  if (lt > .75) sc += E.rise(seg(t, TURN + .75, TURN + 1.0), `<rect x="560" y="430" width="420" height="120" rx="28" fill="${GREEN}"/>` + W.T('Let in ✓', 770, 510, 56, '#fff'), 40);
-  // him, big, bottom-left, watching from his van seat
-  sc += `<circle cx="210" cy="1560" r="200" fill="#fff" stroke="${INK}" stroke-width="8"/>` + Ch.head(210, 1580, t, { ...owner, mood: lt > .8 ? 'shock' : 'sad', s: 1.25 });
-  let s = D.cam(sc, t, TURN, COST, 1.0, 1.04, 540, 900);
+  if (open > 0) sc += `<rect x="${f(708 + 204 * (1 - open))}" y="648" width="${f(204 * open)}" height="764" fill="#3a3735"/>`;
+  sc += `<circle cx="${f(890 - 170 * open)}" cy="1040" r="12" fill="${PEACH}"/>`;
+  sc += `<rect x="0" y="1420" width="1080" height="500" fill="#dedad6"/><rect x="0" y="1420" width="1080" height="14" fill="${INK}"/>`;
+  // her, at the door, waiting, then let in
+  sc += Ch.person(lt > 1.3 ? 810 + 30 * seg(t, TURN + 1.3, TURN + 1.8) : 810, 1420, t, { ...CUS[0], pose: lt > 1.3 ? 'walk' : 'idle', dir: -1, mood: lt > .7 ? 'happy' : 'tired', s: .95 });
+  // the other van pulls up outside her house
+  const vx = 1500 - 740 * eo(seg(t, TURN + .1, TURN + .7)) + D.settle(t, TURN + .7, 18, 1.2, 3);
+  sc += E.van(vx, 1700, RED, 'LOCKS NEARBY', t, { s: .9, dir: -1, moving: lt < .7 });
+  if (lt > .75) sc += E.rise(seg(t, TURN + .75, TURN + 1.0), `<rect x="600" y="450" width="420" height="130" rx="30" fill="${GREEN}" stroke="${INK}" stroke-width="5"/>` + W.T('Let in ✓', 810, 536, 64, '#fff'), 40);
+  // him, big, bottom-left, on his own side of the road, watching the job go to someone else
+  sc += Ch.person(250, 2010, t, { ...owner, pose: 'phoneIdle', mood: lt > .8 ? 'shock' : 'sad', s: 2.05, headTilt: 6 + D.settle(t, TURN + .8, 6, 1.4, 3), acc: { ...owner.acc, phone: '#3a3735' } });
+  sc += D.light(260, 1250, 520, .2);
+  let s = D.cam(sc, t, TURN, COST, 1.0, 1.04, 540, 1100);
   s += `<rect y="0" width="1080" height="350" fill="${PALE}"/>`;
-  s += S.head(t, TURN + .05, 'So they called the one | with *new* *reviews.*', { col: INK, acc: RED, size: 72, y: 110 });
+  s += S.head(t, TURN + .05, 'So they called the one | with *new* *reviews.*', { col: INK, acc: RED, size: 76, y: 110 });
   return s;
 }
 
